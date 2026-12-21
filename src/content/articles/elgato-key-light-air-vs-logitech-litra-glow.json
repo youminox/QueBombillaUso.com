@@ -1,0 +1,204 @@
+{
+  "id": 203,
+  "slug": "elgato-key-light-air-vs-logitech-litra-glow",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Elgato Key Light Air vs Logitech Litra Glow: Qué Luz Elegir para Cámara",
+  "metaDescription": "1400 lúmenes con pie telescópico y Wi-Fi frente a 250 lúmenes compactos por USB-C en el monitor: cuál te hace ver mejor en Zoom y Twitch.",
+  "primaryKeyword": "elgato key light air vs logitech litra glow",
+  "secondaryKeywords": [
+    "elgato key light air vs logitech litra glow amazon",
+    "elgato key light air vs logitech litra glow opiniones",
+    "elgato key light air vs logitech litra glow especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Elgato Key Light Air",
+    "Logitech Litra Glow"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Panel LED Edge-Lit para Streaming y Videollamadas",
+    "lumensRange": "1400 lm (Elgato) vs 250 lm (Logitech)",
+    "kelvinRange": "2900K–7000K (Elgato) vs 2700K–6500K (Logitech)",
+    "criOrIp": "CRI ≥ 92–94 · Sin parpadeo en cámara (Flicker-free)",
+    "keyAlert": "La Logitech Litra Glow funciona por USB-C sobre el monitor (250 lm para distancia corta); la Elgato Key Light Air necesita enchufe de pared y ofrece 5,6 veces más potencia."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1591,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige Elgato Key Light Air si creas contenido para YouTube o Twitch, trabajas con cámaras DSLR/mirrorless o necesitas iluminar un escritorio amplio sin subir el ISO gracias a sus 1400 lúmenes y control Wi-Fi. Elige Logitech Litra Glow si buscas mejorar tus videollamadas en Zoom o Teams en un escritorio pequeño por menos de la mitad de precio y sin cables de pared.",
+  "comparisonTable": {
+    "caption": "Elgato Key Light Air vs Logitech Litra Glow: comparativa fotométrica y de escritorio",
+    "headers": [
+      "Especificación",
+      "Elgato Key Light Air",
+      "Logitech Litra Glow"
+    ],
+    "rows": [
+      [
+        "Flujo luminoso máximo",
+        "1400 lúmenes (25W)",
+        "250 lúmenes (USB 5V)"
+      ],
+      [
+        "Temperatura de color",
+        "2900K – 7000K",
+        "2700K – 6500K"
+      ],
+      [
+        "Fidelidad cromática (CRI)",
+        "CRI ≥ 92 (LEDs Osram)",
+        "CRI ≥ 93 (TrueSoft)"
+      ],
+      [
+        "Alimentación",
+        "Adaptador de pared AC (100–240V)",
+        "Cable USB-C a USB-A (PC o cargador)"
+      ],
+      [
+        "Soporte incluido",
+        "Base pesada + mástil telescópico (60–88 cm)",
+        "Pinza articulada para marco de monitor"
+      ],
+      [
+        "Control software",
+        "Wi-Fi (App PC/Mac/iOS/Android + Stream Deck)",
+        "Botones traseros físicos + Logitech G Hub (USB)"
+      ],
+      [
+        "Precio orientativo",
+        "115–135 € / $",
+        "55–69 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Key Light Air",
+      "badge": "Mejor para Streaming y Cámaras Pro",
+      "bestFor": "Creadores de contenido en Twitch/YouTube, fotógrafos de escritorio y usuarios de cámaras mirrorless o Stream Deck",
+      "powerAndLumens": "25W · 1400 lm (Óptica Edge-Lit multicapa)",
+      "kelvinAndCri": "2900K–7000K · CRI ≥ 92",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Fuente 100–240V AC · Rótula 1/4\" estándar",
+      "priceRange": "115–135 € / $",
+      "keySpecs": [
+        "1400 lúmenes regulables sin saltos y completamente libre de parpadeos",
+        "Mástil telescópico metálico independiente de 60 a 88 cm con base compacta",
+        "Control instantáneo por Wi-Fi desde Control Center o botones de Elgato Stream Deck",
+        "Diseño Edge-Lit indirecto que evita deslumbrar cuando miras hacia el monitor"
+      ],
+      "pros": [
+        "Potencia de sobra (1400 lm) para usar a 1 metro de distancia o rebotar en pared",
+        "Control Wi-Fi comodísimo sin levantarte ni buscar botones detrás de la pantalla",
+        "Soporte independiente de mesa que no sobrecarga monitores ultrafinos o curvos"
+      ],
+      "cons": [
+        "Cuesta aproximadamente el doble que la Logitech Litra Glow",
+        "La base ocupa espacio en el escritorio y requiere un enchufe libre"
+      ],
+      "analysis": "La Elgato Key Light Air es una auténtica luz de estudio miniaturizada para escritorio. Gracias a sus 80 LEDs Osram premium montados en el borde interno del marco (tecnología Edge-Lit), la luz rebota primero en un difusor interno antes de salir por la placa opalina frontal, logrando una suavidad que elimina los reflejos duros en gafas y frente. Sus 1400 lúmenes marcan una diferencia abismal en calidad de imagen: permiten bajar el ISO de tu webcam o cámara Sony/Canon, reduciendo drásticamente el grano digital incluso si colocas el panel a un metro de distancia en ángulo de 45 grados. Además, su integración Wi-Fi con Elgato Control Center y Stream Deck te permite encender la luz y ajustar los Kelvin exactos (entre 2900K y 7000K) con un clic desde el teclado o automáticamente al abrir OBS.",
+      "queryES": "Elgato Key Light Air panel LED",
+      "queryUS": "Elgato Key Light Air LED panel"
+    },
+    {
+      "name": "Logitech Litra Glow",
+      "badge": "Mejor para Teletrabajo y Espacios Reducidos",
+      "bestFor": "Reuniones en Zoom/Teams, escritorios pequeños o setups portátiles con ordenador portátil",
+      "powerAndLumens": "5V USB-C · 250 lm (Tecnología difusora TrueSoft)",
+      "kelvinAndCri": "2700K–6500K · CRI ≥ 93",
+      "protocolOrSocket": "USB-C a USB-A · Pinza extensible para monitor + rosca 1/4\"",
+      "priceRange": "55–69 € / $",
+      "keySpecs": [
+        "Alimentación directa por puerto USB del ordenador o hub (sin ladrillo de corriente)",
+        "Botones físicos traseros de brillo y Kelvin en 5 pasos + control fino en G Hub",
+        "Difusor sin bordes TrueSoft muy suave para la vista a corta distancia",
+        "Pesa apenas 177 gramos y se monta encima de cualquier monitor o portátil"
+      ],
+      "pros": [
+        "Cero ocupación en la mesa y precio muy accesible (~60 €/$)",
+        "Excelente fidelidad de tonos de piel (CRI 93) a 50–70 cm de distancia",
+        "Botones físicos integrados para usarla sin instalar software en PCs de empresa"
+      ],
+      "cons": [
+        "Sus 250 lúmenes se quedan cortos si la alejas más de 80 cm o grabas con DSLR",
+        "No tiene Wi-Fi; si la conectas a un cargador de pared pierdes el control por software"
+      ],
+      "analysis": "La Logitech Litra Glow resuelve con brillantez el problema del teletrabajador promedio: mejorar radicalmente el aspecto en videollamadas sin llenar la mesa de trípodes ni cables gruesos. Con un peso pluma y una pinza muy bien resuelta con guía pasacables, se acopla sobre el bisel del monitor y se alimenta directamente de un puerto USB del PC. Aunque sus 250 lúmenes son casi seis veces inferiores a los de la Elgato Key Light Air, a una distancia típica de escritorio (50–65 cm) resultan más que suficientes para iluminar el rostro de forma natural con un CRI ≥ 93. Si tu ordenador de empresa no te deja instalar Logitech G Hub, sus botones físicos traseros permiten encender, regular intensidad y alternar entre cinco temperaturas de color al instante.",
+      "queryES": "Logitech Litra Glow luz streaming",
+      "queryUS": "Logitech Litra Glow premium LED streaming light"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia real de potencia: 1400 lúmenes vs 250 lúmenes en cámara",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, la cifra de 1400 lm frente a 250 lm parece abrumadora, pero conviene traducirla a distancia real de trabajo. La iluminancia cae con el cuadrado de la distancia: a 60 centímetros del rostro sobre el monitor, los 250 lúmenes de la Logitech Litra Glow generan luz suficiente para que una webcam moderna (como Logitech Brio o Elgato Facecam) exponga bien la cara con luz ambiental media.",
+        "En cuanto alejas la luz a un metro para situarla en ángulo de 45 grados (iluminación Rembrandt clásica sin reflejo frontal en gafas) o cuando trabajas de noche con la habitación a oscuras, la Litra Glow al 100% empieza a exigir que la cámara suba la ganancia ISO. La Elgato Key Light Air, operando cómodamente al 40–60% de sus 1400 lúmenes, mantiene la piel limpia y nítida sin esfuerzo y sin calentarse."
+      ]
+    },
+    {
+      "heading": "Ergonomía en el escritorio, montaje y reflejos en gafas",
+      "level": 2,
+      "paragraphs": [
+        "El montaje determina la comodidad visual durante jornadas de 8 horas. La Logitech Litra Glow se sujeta directamente en el centro superior del monitor junto a la webcam. Esa posición frontal es rápida y ahorra espacio, pero si llevas gafas graduadas puede provocar dos pequeños rectángulos blancos reflejados en los cristales al mirar a la pantalla.",
+        "La Elgato Key Light Air, gracias a su base metálica y mástil telescópico de hasta 88 cm, se coloca libremente a un lateral del monitor y elevada por encima de la línea de los ojos. Ese ángulo oblicuo (45° lateral y 30° superior) elimina los reflejos en las gafas y aporta volumen tridimensional al rostro, evitando el aspecto plano de la iluminación frontal."
+      ]
+    },
+    {
+      "heading": "Control Wi-Fi vs USB-C y uso en ordenadores corporativos",
+      "level": 2,
+      "paragraphs": [
+        "La Elgato Key Light Air se conecta a tu red Wi-Fi de 2,4 GHz y funciona con la aplicación Control Center desde Windows, Mac, iPhone o Android, además de integrarse nativamente con Stream Deck y Home Assistant. No consume puertos USB del ordenador, aunque sí ocupa un enchufe de pared (compatible 100–240V en España y Latinoamérica).",
+        "La Logitech Litra Glow apuesta por la sencillez plug-and-play: un único cable USB-C a USB-A la alimenta y la comunica con Logitech G Hub. Si utilizas un portátil corporativo bloqueado donde no puedes instalar programas ni conectar dispositivos a la red Wi-Fi de casa, los botones físicos traseros de la Litra Glow se convierten en una ventaja decisiva frente a Elgato, que carece de botones frontales accesibles (solo tiene un interruptor trasero de encendido)."
+      ],
+      "callout": {
+        "label": "Consejo de iluminador",
+        "text": "Si usas gafas y compras la Logitech Litra Glow, no la pongas justo encima de la webcam: muévela hacia una esquina del monitor o móntala en un pequeño brazo lateral usando su rosca estándar de 1/4 de pulgada."
+      }
+    },
+    {
+      "heading": "Veredicto: qué luz comprar según tu cámara y presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Compra la Elgato Key Light Air si haces streaming en Twitch, grabas vídeos para YouTube con cámara dedicada, usas gafas y quieres evitar reflejos gracias a su mástil lateral, o ya formas parte del ecosistema Stream Deck.",
+        "Compra la Logitech Litra Glow si tu objetivo principal es verte profesional en reuniones diarias de Zoom, Google Meet o Microsoft Teams, tienes un escritorio compacto o portátil, y prefieres gastar la mitad de dinero en una luz USB discreta y sin ladrillos de corriente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo ajustar temperatura y brillo para no parecer artificial",
+    "paragraphs": [
+      "Tanto en la Elgato Key Light Air como en la Logitech Litra Glow, evita el error de ajustar los Kelvin a 6500K por la noche si las lámparas de tu habitación son cálidas (2700K–3000K): esa mezcla hace que tu cara parezca azulada frente a un fondo naranja. Iguala la temperatura del panel a la de tu entorno (normalmente entre 4000K y 4800K de día, y 3200K–3800K de noche).",
+      "Si utilizas dos paneles (o combinas una Key Light Air como luz principal con una Litra Glow como luz de relleno suave en el lado opuesto), mantén la luz secundaria al 30–40% de intensidad respecto a la principal para conservar sombras naturales y profundidad en cámara."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Logitech Litra Glow funciona conectada a un cargador de móvil USB?",
+      "answer": "Sí, puede alimentarse desde cualquier cargador USB de 5V (mínimo 1A / 5W) y controlarse manualmente con sus botones físicos traseros, aunque perderás el control desde la app Logitech G Hub del ordenador."
+    },
+    {
+      "question": "¿Puedo usar la Elgato Key Light Air si no tengo Wi-Fi o en un PC de empresa?",
+      "answer": "La Key Light Air necesita configurarse inicialmente por Wi-Fi desde un móvil o PC para controlar el brillo y los Kelvin; una vez ajustada, recuerda su último estado al apagarla y encenderla desde el interruptor trasero, pero no tiene botones físicos de regulación en el panel."
+    },
+    {
+      "question": "¿Alguna de las dos provoca parpadeo o bandas en grabaciones a 60 fps?",
+      "answer": "No. Tanto la Elgato Key Light Air como la Logitech Litra Glow utilizan regulación de corriente constante libre de parpadeos (flicker-free), funcionando limpiamente a 24, 30 y 60 fps."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "que-es-deslumbramiento-ugr-19-oficinas-y-estudios",
+    "normativa-iluminacion-oficinas-comercios-talleres-lux",
+    "que-son-par-ppfd-dli-lamparas-led-plantas-interior"
+  ]
+}

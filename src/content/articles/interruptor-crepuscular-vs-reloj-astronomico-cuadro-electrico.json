@@ -1,0 +1,184 @@
+{
+  "id": 112,
+  "slug": "interruptor-crepuscular-vs-reloj-astronomico-cuadro-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Interruptor Crepuscular vs Reloj Astronómico: Qué Conviene en Fachadas y Tiendas",
+  "metaDescription": "Cuándo conviene medir luz real con fotocélula exterior y cuándo gana el reloj astronómico en carril DIN que calcula orto y ocaso por coordenadas.",
+  "primaryKeyword": "interruptor crepuscular vs reloj astronomico",
+  "secondaryKeywords": [
+    "interruptor crepuscular vs reloj astronomico guia",
+    "interruptor crepuscular vs reloj astronomico calculo",
+    "interruptor crepuscular vs reloj astronomico consejos"
+  ],
+  "amazonBrandsModels": [
+    "Orbis Data Astro / Steinel NightMatic"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Carril DIN (1–2 módulos) o Fotocélula Exterior IP54/IP65",
+    "lumensRange": "Umbral crepuscular típico: 2 – 100 lux (ajustable)",
+    "kelvinRange": "Compatible con alumbrado LED exterior y rótulos",
+    "criOrIp": "Reloj DIN IP20 (en cuadro) · Sonda exterior IP54/IP65",
+    "keyAlert": "Evita instalar un interruptor crepuscular cerca de farolas o cristales que reflejen su propia luz: provocará encendido y apagado cíclico."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1488,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El interruptor crepuscular mide la luz ambiente real mediante una fotocélula (en lux) y enciende cuando oscurece de verdad, incluso en días de tormenta o niebla densa. El reloj astronómico se instala en el cuadro eléctrico sin sensores exteriores y calcula automáticamente la hora exacta de salida y puesta del sol según tu latitud, permitiendo además apagar de madrugada (por ejemplo, de 01:00 a 06:00) para ahorrar energía en comercios.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre interruptor crepuscular y reloj astronómico de carril DIN",
+    "headers": [
+      "Criterio técnico",
+      "Interruptor Crepuscular (Fotocélula)",
+      "Reloj Astronómico (Carril DIN)",
+      "Ganador según escenario"
+    ],
+    "rows": [
+      [
+        "Principio de activación",
+        "Mide lux reales con sensor óptico",
+        "Calcula orto y ocaso por fecha y GPS/ciudad",
+        "Crepuscular si hay tormentas/sombras; Astro en ciudad"
+      ],
+      [
+        "Necesidad de cableado exterior",
+        "Sí (sonda o equipo en fachada)",
+        "No (todo va dentro del cuadro eléctrico)",
+        "Reloj Astronómico en locales y portales"
+      ],
+      [
+        "Apagado nocturno programable",
+        "No (salvo modelos híbridos con timer)",
+        "Sí (ej. apagar escaparate a las 00:30)",
+        "Reloj Astronómico en tiendas y rótulos"
+      ],
+      [
+        "Mantenimiento",
+        "Limpiar suciedad/polvo del sensor anual",
+        "Cero mantenimiento (pila reserva ~4–10 años)",
+        "Reloj Astronómico"
+      ],
+      [
+        "Precio orientativo",
+        "18 – 45 € / $",
+        "55 – 110 € / $",
+        "Crepuscular en presupuesto ajustado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Orbis Data Astro (OB174012) Interruptor Horario Astronómico Carril DIN 2 Módulos",
+      "badge": "Referencia en Cuadros Comerciales",
+      "bestFor": "Escaparates, rótulos luminosos, portales comunitarios y alumbrado de fachada sin sonda exterior",
+      "powerAndLumens": "230V AC · Contacto libre de potencial 16A (3500W incand. / ~600W LED)",
+      "kelvinAndCri": "Reserva de marcha de 4 años · Cambio verano/invierno automático",
+      "protocolOrSocket": "Carril DIN 35 mm (2 módulos) · Programación por ciudad o coordenadas",
+      "priceRange": "65–85 € / $",
+      "keySpecs": [
+        "1 circuito conmutable de 16A y hasta 40 maniobras programables",
+        "Cálculo astronómico diario con desplazamiento (offset) ±120 min",
+        "Pantalla retroiluminada y programación opcional mediante app vía NFC/Bluetooth en versiones actuales",
+        "Permite desconexión nocturna fija para cumplir normativas municipales de escaparates"
+      ],
+      "pros": [
+        "No requiere sacar cables ni perforar la fachada para colocar una fotocélula",
+        "Inmune a suciedad, hojas secas, farolas cercanas o faros de coches",
+        "Ahorra factura eléctrica apagando el rótulo de madrugada"
+      ],
+      "cons": [
+        "No enciende las luces durante una tormenta oscura a mediodía",
+        "Requiere saber configurar el código postal o coordenadas la primera vez"
+      ],
+      "analysis": "El Orbis Data Astro es uno de los interruptores horarios astronómicos más extendidos entre instaladores eléctricos en España y Latinoamérica por su fiabilidad en carril DIN. Frente a un reloj horario mecánico tradicional (que exige ajustar la rueda cada mes cuando cambian las horas de luz), el modelo astronómico actualiza automáticamente la hora exacta del ocaso y el amanecer los 365 días del año en función de la provincia o coordenadas introducidas. Su mayor ventaja comercial frente a una fotocélula crepuscular es la flexibilidad horaria: puedes programar que el rótulo de una tienda encienda 15 minutos antes del ocaso real, se apague a la 01:00 de la madrugada para reducir consumo y vuelva a encenderse si el negocio abre antes del amanecer.",
+      "queryES": "Orbis Data Astro interruptor astronomico",
+      "queryUS": "astronomical time switch DIN rail 120V"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona un interruptor crepuscular y cuándo falla por mala ubicación",
+      "level": 2,
+      "paragraphs": [
+        "Un interruptor crepuscular incorpora una fotorresistencia (LDR) o fotodiodo que mide de forma continua la iluminancia ambiental en lux. Mediante un potenciómetro frontal puedes ajustar el umbral de disparo, normalmente entre 2 y 100 lux (el crepúsculo civil suele situarse en torno a 10–20 lux). Para evitar que el paso rápido de una nube o los faros de un vehículo enciendan y apaguen los focos al instante, los modelos de calidad integran un retardo de histéresis de entre 30 y 90 segundos.",
+        "Su principal punto débil no es electrónico, sino de instalación: si colocas el sensor crepuscular en un porche muy sombrío, las luces quedarán encendidas a las cuatro de la tarde en pleno verano. A la inversa, si lo orientas hacia una farola municipal o debajo del propio proyector que controla, al encenderse el foco la fotocélula detectará luz, apagará el circuito a los 60 segundos y entrará en un bucle infinito de parpadeos."
+      ],
+      "bullets": [
+        "Orientación ideal en el hemisferio norte: fachada norte para evitar sol directo y lecturas extremas.",
+        "Altura mínima recomendada: por encima de 2,5 metros para evitar vandalismo o sombras de coches aparcados."
+      ]
+    },
+    {
+      "heading": "Cómo funciona el reloj astronómico de carril DIN en el cuadro eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "El reloj astronómico prescinde por completo de sensores ópticos exteriores. Es un dispositivo modular (normalmente de 1 o 2 módulos DIN de ancho) que se aloja dentro del propio cuadro general de mando y protección, junto a los magnetotérmicos. Al configurarlo por primera vez introduces la fecha, la hora y tu ciudad o coordenadas geográficas (latitud y longitud). A partir de ese algoritmo solar interno, el relé cierra el circuito exactamente al atardecer y lo abre al amanecer durante todo el año.",
+        "Además, incluye una función crítica para fachadas y comercios: la programación horaria combinada. Puedes indicar que el encendido siga la curva astronómica del ocaso, pero forzar un apagado fijo a medianoche (por ejemplo a las 23:30 o 00:00) para cumplir ordenanzas de ahorro energético, o aplicar un desplazamiento (offset) de ±30 minutos si la calle es estrecha y oscurece antes que en campo abierto."
+      ],
+      "bullets": [
+        "Reserva de pila: mantiene la programación y el reloj interno entre 4 y 10 años aunque haya cortes de luz.",
+        "Cambio de hora estacional: automático entre horario de verano e invierno."
+      ]
+    },
+    {
+      "heading": "Cuidado con la carga LED: por qué debes proteger el relé con un contactor",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en un interruptor crepuscular como en un reloj astronómico, la ficha técnica suele anunciar una capacidad de corte de ‘16A’ o ‘3500W’. Esa cifra corresponde a cargas resistivas antiguas (bombillas incandescentes o halógenas), pero los proyectores y rótulos LED actuales tienen fuentes conmutadas con condensadores que generan picos de corriente de arranque (inrush current) de hasta 30 o 50 veces su corriente nominal durante unos milisegundos.",
+        "Si conectas diez proyectores LED de 50W (500W nominales) directamente al contacto interno de un crepuscular económico, los contactos del relé pueden quedarse soldados por el arco eléctrico en pocos meses, dejando las luces encendidas las 24 horas. La solución profesional es revisar siempre la potencia máxima especificada para ‘cargas LED’ (suele rondar 200W–600W) o intercalar un contactor modular de 25A en el cuadro eléctrico para que sea el contactor quien soporte el golpe de arranque."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si vas a controlar más de 400W reales en luminarias LED o varios drivers de neón/rótulo, haz que el reloj astronómico active la bobina de un contactor y nunca la carga directa."
+      }
+    },
+    {
+      "heading": "Resumen de decisión: qué dispositivo elegir según tu proyecto",
+      "level": 2,
+      "paragraphs": [
+        "Elige un interruptor crepuscular (como un Steinel NightMatic o un crepuscular con sonda remota en caja estanca) cuando se trate de una vivienda unifamiliar, jardín o camino rural donde quieras que la luz responda a la oscuridad real del cielo, incluyendo días muy nublados o niebla a media tarde, y no necesites apagar a una hora fija de la madrugada.",
+        "Elige un reloj astronómico en carril DIN (tipo Orbis Data Astro o Finder serie 12) para locales comerciales, escaparates, comunidades de vecinos, vallas publicitarias o fachadas urbanas donde sacar un cable exterior sea complejo, exista contaminación lumínica de farolas cercanas o necesites apagar el rótulo durante la madrugada."
+      ],
+      "bullets": [
+        "Jardín privado con necesidad de luz en días de tormenta → Interruptor crepuscular.",
+        "Escaparate o portal con apagado nocturno obligatorio → Reloj astronómico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Detalles clave antes de comprar para 230V o 120V",
+    "paragraphs": [
+      "Verifica primero la tensión de alimentación del equipo: en Europa, Argentina, Chile y Perú necesitarás modelos a 230V AC 50Hz; en México, Colombia o Estados Unidos asegúrate de adquirir versiones de 110–127V AC 60Hz (o modelos multivoltaje 100–240V) para que el relé cierre correctamente.",
+      "Si optas por un reloj astronómico, comprueba que tenga pantalla legible y botón de anulación manual (‘Override’ o modo permanente) en el frontal: te permitirá encender las luces de la fachada en pleno día para comprobar bombillas fundidas o hacer mantenimiento sin alterar la programación anual."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede combinar un reloj astronómico con un detector de movimiento?",
+      "answer": "Sí, es una combinación muy eficiente en portales y entradas de garaje. El reloj astronómico habilita el circuito solo durante las horas nocturnas y alimenta al detector de movimiento; de ese modo, los focos solo se encienden de noche cuando pasa alguien, evitando disparos inútiles a plena luz del día."
+    },
+    {
+      "question": "¿Un interruptor crepuscular consume electricidad mientras está apagado?",
+      "answer": "Sí, pero su consumo en espera (standby) es mínimo, entre 0,5W y 1,5W constantes para alimentar el circuito electrónico de medición y el relé. A lo largo de todo un año supone apenas entre 4 y 13 kWh (alrededor de 1 a 3 euros anuales)."
+    },
+    {
+      "question": "¿Qué ocurre con un reloj astronómico si se va la luz en el edificio?",
+      "answer": "Los relojes astronómicos de carril DIN integran una batería interna de litio (habitualmente reemplazable en modelos de marca como Orbis o Finder) que conserva la hora, la fecha y los programas en memoria entre 4 y 10 años sin suministro eléctrico. Cuando vuelve la luz, el reloj retoma el estado correcto al instante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "mejores-luces-nocturnas-sensor-movimiento-pasillos-armarios",
+    "mejores-sensores-presencia-humana-mmwave-domotica"
+  ]
+}

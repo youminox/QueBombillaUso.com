@@ -1,0 +1,210 @@
+{
+  "id": 279,
+  "slug": "philips-hue-go-v2-vs-xiaomi-mi-bedside-lamp-2",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Philips Hue Go V2 vs Xiaomi Mi Bedside Lamp 2: Lámpara de Ambiente",
+  "metaDescription": "Portabilidad con batería y ecosistema Zigbee frente a difusor 360° económico con HomeKit nativo: cuál encaja mejor en tu mesita o salón.",
+  "primaryKeyword": "philips hue go vs xiaomi bedside lamp 2",
+  "secondaryKeywords": [
+    "philips hue go vs xiaomi bedside lamp 2 amazon",
+    "philips hue go vs xiaomi bedside lamp 2 opiniones",
+    "philips hue go vs xiaomi bedside lamp 2 especificaciones"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Lámpara de ambiente portátil / sobremesa",
+    "lumensRange": "400 lm (Xiaomi) vs 520 lm (Hue Go V2)",
+    "kelvinRange": "1700K–6500K + RGB (16M colores)",
+    "criOrIp": "CRI ≥ 80 · IP20 (uso interior / terraza seca)",
+    "keyAlert": "La Hue Go V2 requiere Hue Bridge para automatizaciones fuera de casa; la Xiaomi opera por Wi-Fi directo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1644,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "amazonBrandsModels": [
+    "Philips Hue Go V2",
+    "Xiaomi Mi Bedside Lamp 2"
+  ],
+  "directAnswer": "La Philips Hue Go V2 es superior si buscas portabilidad real gracias a su batería recargable (hasta 18 horas), mayor potencia (520 lm a 4000K) e integración Zigbee/Bluetooth en el ecosistema Hue. La Xiaomi Mi Bedside Lamp 2 cuesta menos de la mitad, ofrece un cilindro difusor de 360° muy cómodo para la mesita de noche con control táctil frontal y es compatible de forma nativa con Apple HomeKit por Wi-Fi sin comprar ningún puente.",
+  "comparisonTable": {
+    "caption": "Philips Hue Go V2 frente a Xiaomi Mi Bedside Lamp 2: especificaciones reales",
+    "headers": [
+      "Característica",
+      "Philips Hue Go V2",
+      "Xiaomi Mi Bedside Lamp 2",
+      "Impacto en el uso"
+    ],
+    "rows": [
+      [
+        "Flujo luminoso máximo",
+        "520 lm (a 4000K)",
+        "400 lm (a 4000K) · Mínimo < 2 lm",
+        "Hue ilumina más el salón; Xiaomi es mejor luz nocturna"
+      ],
+      [
+        "Alimentación y batería",
+        "Corriente 24V + batería interna (2,5–18 h)",
+        "Solo corriente continua (12V 1A, sin batería)",
+        "Hue se mueve a terraza, baño o rincón sin enchufe"
+      ],
+      [
+        "Conectividad",
+        "Bluetooth + Zigbee (con Hue Bridge)",
+        "Wi-Fi 2,4 GHz + Bluetooth LE",
+        "Xiaomi no necesita hub para control remoto"
+      ],
+      [
+        "Apple HomeKit",
+        "Solo mediante Philips Hue Bridge",
+        "Nativo integrado de serie",
+        "Xiaomi ahorra ~55 € si usas iPhone/Siri"
+      ],
+      [
+        "Control físico",
+        "Botón único trasero (7 efectos)",
+        "Barra táctil capacitiva frontal (brillo/modo)",
+        "Xiaomi es mucho más intuitiva a oscuras"
+      ],
+      [
+        "Rango de temperatura",
+        "2000K – 6500K + 16M colores",
+        "1700K – 6500K + WRGB",
+        "Ambas bajan a tonos vela ultracálidos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue Go V2 (Portátil Zigbee + Bluetooth)",
+      "badge": "Mejor Portabilidad y Ecosistema",
+      "bestFor": "Salones, usuarios con Philips Hue Bridge y cenas sin cables",
+      "powerAndLumens": "6W · 520 lm (86 lm/W)",
+      "kelvinAndCri": "2000K–6500K + RGB · CRI ≥ 80",
+      "protocolOrSocket": "Zigbee + Bluetooth · Cargador 100–240V",
+      "priceRange": "75–90 € / $",
+      "keySpecs": [
+        "Batería integrada: ~2,5 h a máximo brillo y hasta 18 h en modo vela",
+        "7 efectos dinámicos integrados accesibles sin móvil",
+        "Base inclinada a 45° para proyectar luz rasante contra la pared",
+        "Compatible con Hue Sync (PC/TV) al vincularse al Bridge"
+      ],
+      "pros": [
+        "Única de las dos con batería interna para moverla por toda la casa",
+        "520 lúmenes reales capaces de bañar una pared completa de color",
+        "Transiciones de color y atenuación extremadamente suaves sin parpadeo"
+      ],
+      "cons": [
+        "Botón físico escondido en la base: incómodo para apagarla medio dormido",
+        "Exige comprar el Hue Bridge aparte para usar HomeKit o automatizar fuera de casa"
+      ],
+      "analysis": "La Philips Hue Go V2 perfeccionó el diseño de la primera generación añadiendo radio Bluetooth para funcionar sin hub desde el primer minuto y aumentando la capacidad de su batería interna. Con forma de cuenco semiesférico de 15 cm de diámetro, puede apoyarse plana apuntando al techo o inclinada sobre su muesca trasera para bañar una pared o librería. Sus 520 lúmenes a 4000K superan en un 30 % a la propuesta de Xiaomi, y la calidad de su mezcla cromática es notablemente más saturada en verdes, turquesas y magentas gracias al calibrado óptico de Signify. El punto flaco aparece en el dormitorio: el botón único inferior resulta poco práctico cuando te despiertas a medianoche y quieres bajar el brillo rápidamente sin abrir la app. Tampoco tiene certificación IP44/IP65, por lo que si la sacas al balcón en verano debes recogerla si hay rocío o lluvia.",
+      "queryES": "Philips Hue Go V2 lampara portatil",
+      "queryUS": "Philips Hue Go V2 portable smart light"
+    },
+    {
+      "name": "Xiaomi Mi Bedside Lamp 2",
+      "badge": "Mejor Lámpara de Mesita Calidad-Precio",
+      "bestFor": "Mesita de noche, lactancia nocturna y usuarios de Apple HomeKit sin hub",
+      "powerAndLumens": "9W · 400 lm (44 lm/W)",
+      "kelvinAndCri": "1700K–6500K + WRGB · CRI ≥ 80",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz + Bluetooth · HomeKit nativo",
+      "priceRange": "35–48 € / $",
+      "keySpecs": [
+        "Cilindro difusor 360° de doble capa sin puntos calientes visibles",
+        "Brillo mínimo inferior a 2 lúmenes para iluminación nocturna",
+        "Panel táctil frontal capacitivo para deslizar intensidad al tacto",
+        "Integración nativa con Apple HomeKit, Alexa, Google Home y Mi Home"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que la Hue Go V2 y no requiere puente adicional",
+        "Atenuación mínima < 2 lm perfecta para dormitorio o cuarto infantil",
+        "Control táctil frontal muy cómodo sin necesidad de usar el teléfono"
+      ],
+      "cons": [
+        "Depende permanentemente de un cable de alimentación conectado al enchufe",
+        "Menor potencia máxima (400 lm) y colores ligeramente menos intensos"
+      ],
+      "analysis": "La Xiaomi Mi Bedside Lamp 2 es un clásico de la iluminación de dormitorio por una razón técnica muy concreta: su doble capa óptica cilíndrica reparte la luz en 360 grados con una uniformidad sobresaliente y permite bajar la intensidad por debajo de los 2 lúmenes. Ese nivel tan tenue resulta clave si buscas una luz quitamiedos para niños o una luminaria para levantarte de noche sin inhibir la melatonina. En la parte frontal integra un control táctil alargado donde basta deslizar el dedo arriba o abajo para regular el brillo, además de botones dedicados de encendido y cambio de modo/color. Al conectar directamente por Wi-Fi de 2,4 GHz e incorporar código QR nativo de Apple HomeKit en la base, ahorras el coste de cualquier controlador Zigbee. Su única limitación es la ausencia de batería y un consumo de 9W para entregar 400 lúmenes, menos eficiente que los 6W para 520 lm de Philips Hue.",
+      "queryES": "Xiaomi Mi Bedside Lamp 2",
+      "queryUS": "Xiaomi Mi Bedside Lamp 2"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Iluminación práctica: 520 lm direccionales vs 400 lm en 360 grados",
+      "level": 2,
+      "paragraphs": [
+        "Aunque sobre el papel la diferencia entre 520 y 400 lúmenes parece modesta, la distribución óptica cambia por completo el resultado en la habitación. La Philips Hue Go V2 proyecta la luz hacia una semiesfera superior; colocada en un aparador del salón o inclinada frente a una pared blanca, genera un lavado de luz ambiental potente que sirve incluso como iluminación secundaria mientras ves una serie.",
+        "La Xiaomi Mi Bedside Lamp 2 emite de forma omnidireccional a través de todo su cuerpo cilíndrico de 20 cm de alto. Es menos brillante para bañar paredes lejanas, pero ilumina de manera más homogénea una mesita de noche y permite leer un rato antes de dormir si la sitúas a unos 40–50 cm del libro en torno a 3000K–4000K."
+      ],
+      "bullets": [
+        "Para lectura prolongada en cama, 400 lm difusos se quedan algo justos si la lámpara está lejos; acércala al borde interior de la mesita.",
+        "En modo nocturno extremo, la Xiaomi baja a < 2 lm (imperceptible con los párpados cerrados), mientras la Hue Go V2 mantiene un mínimo algo superior."
+      ]
+    },
+    {
+      "heading": "Ergonomía en la mesita de noche y control sin móvil",
+      "level": 2,
+      "paragraphs": [
+        "En un dormitorio, tener que desbloquear el móvil a las tres de la madrugada para apagar o atenuar una lámpara arruina la experiencia inteligente. Aquí la Xiaomi Mi Bedside Lamp 2 gana con claridad: su franja táctil frontal es fácil de localizar a tientas y responde al instante con un simple toque en cualquier punto para encenderse en modo noche o deslizando el dedo para graduar la potencia.",
+        "La Philips Hue Go V2 solo dispone de un pequeño botón en la parte inferior trasera. Pulsarlo una vez cambia entre efectos predefinidos, mantenerlo pulsado la apaga y requiere levantar o sujetar la lámpara para no moverla de sitio. Es un diseño pensado para llevarla de un espacio a otro, no para manipularla a diario a oscuras."
+      ],
+      "callout": {
+        "label": "Truco domótico",
+        "text": "Si eliges la Philips Hue Go V2 para el dormitorio, acompáñala con un Philips Hue Dimmer Switch V2 magnético en el cabecero para ganar botones físicos cómodos."
+      }
+    },
+    {
+      "heading": "Ecosistema inteligente: Zigbee frente a Wi-Fi y HomeKit nativo",
+      "level": 2,
+      "paragraphs": [
+        "La Xiaomi Mi Bedside Lamp 2 se conecta directamente a tu router Wi-Fi (banda 2,4 GHz, no compatible con 5 GHz) y es compatible con la app Mi Home, Apple HomeKit, Google Home y Alexa desde el primer minuto. No necesitas comprar ningún puente adicional para controlarla desde fuera de casa o crear rutinas de amanecer.",
+        "La Philips Hue Go V2 funciona por Bluetooth directo (hasta 10 luces en una misma habitación), pero desbloquea todo su potencial con el Philips Hue Bridge (Zigbee): control remoto fuera de casa, sincronización con juegos y música, respuesta instantánea sin saturar el router Wi-Fi y compatibilidad con HomeKit/Matter."
+      ]
+    },
+    {
+      "heading": "Veredicto: qué lámpara comprar según tu habitación",
+      "level": 2,
+      "paragraphs": [
+        "Compra la Xiaomi Mi Bedside Lamp 2 si tu objetivo principal es la mesita de noche del dormitorio o una habitación infantil, si quieres gastar menos de 50 € y si valoras tener HomeKit nativo y control táctil cómodo sin comprar hubs.",
+        "Elige la Philips Hue Go V2 si ya tienes bombillas Philips Hue en casa, si quieres mover la lámpara entre el salón, el despacho y cenas en la terraza sin depender de cables, o si buscas un baño de color más vivo y potente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Aspectos clave antes de elegir tu lámpara inteligente de ambiente",
+    "paragraphs": [
+      "Fíjate primero en la disponibilidad de enchufes y en el uso real que darás a la lámpara. Mucha gente compra una lámpara portátil pensando que la moverá a diario y termina dejándola conectada siempre en el mismo rincón; en ese caso, pagar el sobrecoste de la batería de litio de la Hue Go V2 no compensa frente a la Xiaomi.",
+      "Comprueba también la compatibilidad eléctrica si compras de importación: la fuente de la Hue Go V2 admite 100–240V (clavija intercambiable EU/US según versión), y la Xiaomi Mi Bedside Lamp 2 se vende en versión EU (220–240V) o US/Global (100–240V) con adaptador de 12V 1A. Verifica siempre el tipo de enchufe en la ficha del vendedor antes de confirmar el pedido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura realmente la batería de la Philips Hue Go V2?",
+      "answer": "Al brillo máximo en blanco cálido o frío dura unas 2,5 a 3 horas. En los efectos ambientales dinámicos (como luz de vela acogedora) alcanza entre 12 y 18 horas antes de requerir carga mediante su cable propietario."
+    },
+    {
+      "question": "¿La Xiaomi Mi Bedside Lamp 2 funciona sin tener el móvil cerca?",
+      "answer": "Sí. Una vez configurada en tu red Wi-Fi de 2,4 GHz, puedes controlarla con los botones táctiles frontales, con comandos de voz en Alexa/Siri/Google o mediante programaciones horarias guardadas en la nube."
+    },
+    {
+      "question": "¿Puedo usar la Philips Hue Go V2 en el exterior o en el baño?",
+      "answer": "Solo de forma puntual y en ambientes secos. Tiene certificación IP20, lo que significa que no está sellada contra salpicaduras directas de ducha ni lluvia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "tabla-temperatura-color-kelvin-1800k-a-6500k"
+  ]
+}

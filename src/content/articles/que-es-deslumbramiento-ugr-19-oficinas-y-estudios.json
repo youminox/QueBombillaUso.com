@@ -1,0 +1,162 @@
+{
+  "id": 58,
+  "slug": "que-es-deslumbramiento-ugr-19-oficinas-y-estudios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Qué es el Índice UGR (<19 vs <22) y Por Qué Evita Fatiga Visual en Oficinas",
+  "metaDescription": "Cómo mide el UGR el deslumbramiento molesto de pantallas y techos LED y por qué la normativa UNE-EN 12464-1 exige UGR<19 frente a ordenadores.",
+  "primaryKeyword": "que es ugr 19 iluminacion oficinas",
+  "secondaryKeywords": [
+    "que es ugr 19 iluminacion oficinas guia",
+    "que es ugr 19 iluminacion oficinas calculo",
+    "que es ugr 19 iluminacion oficinas consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips CoreLine Panel LED 60x60 UGR<19"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Paneles / Downlights Óptica Prismática",
+    "lumensRange": "3400 – 4200 lm (60×60 cm)",
+    "kelvinRange": "4000K neutro (oficina estándar)",
+    "criOrIp": "UGR < 19 · CRI ≥ 80–90",
+    "keyAlert": "El UGR NO es un atributo fijo de la bombilla sola: depende de la óptica, la altura del techo y la reflectancia de las paredes."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1111,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El índice UGR (Unified Glare Rating) mide el deslumbramiento molesto producido por las luminarias de una estancia en una escala de 10 a 30. Cuanto más bajo es el valor, mayor es el confort visual: la normativa europea UNE-EN 12464-1 exige UGR < 19 en oficinas, despachos y aulas con ordenadores para evitar reflejos en pantalla, dolor de cabeza y fatiga ocular.",
+  "comparisonTable": {
+    "caption": "Tabla de valores límite UGR según el tipo de espacio y tarea visual (UNE-EN 12464-1)",
+    "headers": [
+      "Límite UGR",
+      "Nivel de confort",
+      "Actividades recomendadas",
+      "Óptica habitual necesaria"
+    ],
+    "rows": [
+      [
+        "UGR ≤ 16",
+        "Confort máximo",
+        "Dibujo técnico, diseño CAD, inspección fina",
+        "Óptica alveolar profunda (darklight)"
+      ],
+      [
+        "UGR ≤ 19",
+        "Alto confort (estándar oficina)",
+        "Oficinas, teletrabajo, aulas, lectura prolongada",
+        "Difusor microprismático o reflector empotrado"
+      ],
+      [
+        "UGR ≤ 22",
+        "Confort medio",
+        "Comercios, talleres ligeros, cocinas, recepción",
+        "Panel opal estándar o campana difusa"
+      ],
+      [
+        "UGR ≤ 25",
+        "Deslumbramiento tolerable",
+        "Pasillos, vestuarios, almacenes de paso",
+        "Pantallas estancas o tubos con difusor"
+      ],
+      [
+        "UGR ≥ 28",
+        "Deslumbramiento molesto",
+        "Zonas de carga exterior o tránsito breve",
+        "Proyectores abiertos sin apantallamiento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips CoreLine Panel LED 60x60 cm (RC132V UGR<19)",
+      "badge": "Estándar Profesional UGR < 19",
+      "bestFor": "Oficinas, despachos de arquitectura, clínicas y estudios en casa con techo técnico registrable",
+      "powerAndLumens": "34,5 W · 3600 lm (104 lm/W)",
+      "kelvinAndCri": "4000K neutro · CRI ≥ 80 · UGR < 19",
+      "protocolOrSocket": "220–240V · Driver externo sin parpadeo (Opcional DALI)",
+      "priceRange": "55–75 € / $",
+      "keySpecs": [
+        "Óptica microprismática certificada para UGR < 19 en salas estándar",
+        "Driver Philips libre de parpadeo visible (Flicker-Free) con factor de potencia > 0,9",
+        "Vida útil nominal de 50.000 horas (L80) con mantenimiento de flujo estable",
+        "Instalación empotrada en techo Armstrong 60×60 cm o suspendida con kit"
+      ],
+      "pros": [
+        "Cumple sin problemas inspecciones de prevención de riesgos laborales en oficinas",
+        "Luz muy limpia y homogénea sin amarilleamiento del difusor con los años",
+        "Permite pasar largas jornadas frente a monitores sin pesadez ocular"
+      ],
+      "cons": [
+        "Diseño estrictamente técnico pensado para falsos techos modulares o kits de superficie",
+        "La versión básica no es regulable salvo elegir la variante DALI o PSD"
+      ],
+      "analysis": "Muchos paneles LED de 60×60 cm económicos vendidos en ferreterías declaran 'bajo deslumbramiento' en la caja, pero utilizan un difusor plástico opal liso cuyo UGR real ronda entre 22 y 25, provocando un reflejo lechoso constante sobre las pantallas de ordenador. El Philips CoreLine RC132V UGR<19 emplea un difusor microprismático estructurado que redirige la luz hacia abajo dentro de un cono controlado (por debajo de 65° respecto a la vertical), cumpliendo de verdad con la norma UNE-EN 12464-1 para puestos con pantallas de visualización.",
+      "queryES": "Philips CoreLine Panel LED 60x60 UGR19 4000K",
+      "queryUS": "Philips CoreLine LED panel 600x600 UGR19"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona la fórmula del UGR y por qué un panel barato te engaña",
+      "level": 2,
+      "paragraphs": [
+        "El Unified Glare Rating fue desarrollado por la CIE (Comisión Internacional de Iluminación) para cuantificar cuánto molesta una fuente luminosa en comparación con la luminancia de fondo de la habitación. No mide solo la potencia de la luminaria, sino la relación entre el brillo aparente del panel LED desde el ángulo de visión del trabajador (normalmente por encima de 65°), el área luminosa vista y la claridad de las paredes.",
+        "Por eso una etiqueta comercial de 'UGR<19' es siempre una estimación calculada para una sala estándar de referencia (habitualmente dimensiones 4H × 8H con reflectancias 70/50/20). Si colocas un panel LED con difusor opal completamente liso —que reparte luz casi por igual hasta los 85° laterales—, es físicamente imposible que alcance UGR < 19 en una oficina real; necesitas ópticas microprismáticas o reflectores empotrados profundos."
+      ],
+      "bullets": [
+        "Difusor opal liso: ángulo de haz amplio (120°), luminancia alta en ángulos rasantes, UGR típico 22–25.",
+        "Difusor microprismático: micro-lentes en rombo o pirámide que concentran el haz por debajo de 65°, UGR < 19.",
+        "Óptica darklight / alveolar: celdas metalizadas negras o especulares que ocultan el LED a la vista lateral, UGR < 16."
+      ],
+      "callout": {
+        "label": "Truco visual en tienda",
+        "text": "Mira el panel o downlight LED desde un ángulo lateral de 70° (casi paralelo al techo). Si ves la superficie brillando intensamente, tiene un UGR alto; si la óptica parece casi apagada o muy suave hasta que te colocas debajo, es una verdadera luminaria UGR < 19."
+      }
+    },
+    {
+      "heading": "Diferencia práctica entre UGR < 19 y UGR < 22 en casa y en la empresa",
+      "level": 2,
+      "paragraphs": [
+        "En una tienda de ropa, una cocina doméstica o un pasillo, un índice UGR < 22 es perfectamente cómodo porque las personas están en movimiento y no fijan la vista durante ocho horas en un monitor iluminado. De hecho, en comercios se busca cierto brillo vivo para destacar el producto.",
+        "Sin embargo, en un despacho de teletrabajo, un estudio de arquitectura o una oficina abierta, trabajar bajo luminarias UGR 22–25 obliga a la pupila a contraerse continuamente ante el exceso de luminancia periférica del techo mientras intenta leer texto pequeño en pantalla. El resultado al final de la tarde es picor de ojos, postura encorvada para esquivar reflejos y fatiga cognitiva."
+      ]
+    },
+    {
+      "heading": "Cómo reducir el deslumbramiento en tu despacho sin cambiar todo el techo",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas en casa con un plafón de techo estándar o focos GU10 antiguos que te deslumbran en la pantalla, puedes mejorar drásticamente el confort visual aplicando tres ajustes sencillos. Primero, orienta el escritorio perpendicular a las ventanas y nunca coloques un foco justo detrás de tu espalda reflejándose en el monitor.",
+        "Segundo, sustituye las bombillas GU10 planas a ras de techo por modelos con óptica empotrada más profunda o añade aros basculantes oscuros que oculten el punto de luz. Tercero, apoya la mesa con una barra de luz asimétrica sobre el monitor (ScreenBar) y mantén la luz del techo atenuada al 30–40 % para equilibrar el contraste."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio cumplir UGR < 19 en todas las oficinas en España y Europa?",
+      "answer": "Sí. La norma técnica UNE-EN 12464-1 (referenciada en guías de evaluación de riesgos laborales del INSST sobre lugares de trabajo y pantallas de visualización de datos) establece UGRL ≤ 19 como límite máximo de deslumbramiento unificado para tareas de oficina, lectura, escritura y trabajo con ordenador."
+    },
+    {
+      "question": "¿Un panel LED UGR < 19 da menos luz que un panel opal normal de los mismos vatios?",
+      "answer": "Emite prácticamente los mismos lúmenes totales (alrededor de 3400–3800 lm en formato 60×60 cm), pero en lugar de desperdiciar luz hacia la parte alta de las paredes y los ojos de los trabajadores, concentra el flujo hacia el plano útil de las mesas, por lo que incluso mejora los lux sobre el escritorio."
+    },
+    {
+      "question": "¿Qué significa UGR < 19 con CRI 90 en estudios de diseño o clínicas?",
+      "answer": "Combina dos parámetros independientes: UGR < 19 garantiza que el techo no deslumbra ni cansa la vista, mientras que CRI ≥ 90 asegura que los colores de fotografías, tejidos, piel o materiales odontológicos se reproduzcan con alta fidelidad cromática."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "mejores-lamparas-led-cultivo-plantas-interior",
+    "mejores-luces-streaming-elgato-key-light-logitech-litra",
+    "mejores-paneles-led-cultivo-sansi-spider-farmer-mars-hydro"
+  ]
+}

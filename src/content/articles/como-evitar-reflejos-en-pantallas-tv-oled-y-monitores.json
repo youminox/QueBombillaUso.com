@@ -1,0 +1,178 @@
+{
+  "id": 156,
+  "slug": "como-evitar-reflejos-en-pantallas-tv-oled-y-monitores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Cómo Evitar Reflejos de Lámparas en Pantallas OLED, QLED y Monitores",
+  "metaDescription": "Geometría básica de incidencia de luz en salones y despachos: dónde nunca colocar ojos de buey y cómo usar luz indirecta trasera.",
+  "primaryKeyword": "evitar reflejos luces en pantalla tv monitor",
+  "secondaryKeywords": [
+    "evitar reflejos luces en pantalla tv monitor guia",
+    "evitar reflejos luces en pantalla tv monitor calculo",
+    "evitar reflejos luces en pantalla tv monitor consejos"
+  ],
+  "amazonBrandsModels": [
+    "BenQ ScreenBar Halo"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Óptica asimétrica / Bias lighting 6500K",
+    "lumensRange": "300 – 500 lm indirectos",
+    "kelvinRange": "2700K – 6500K (D65 para cine)",
+    "criOrIp": "CRI ≥ 90–95 · UGR < 16",
+    "keyAlert": "Nunca ubiques un downlight o lámpara de pie dentro del cono de reflexión especular detrás del sofá o silla."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1669,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para eliminar reflejos en televisores OLED, QLED y monitores brillantes, aplica la ley de reflexión especular (ángulo de incidencia igual al ángulo de reflexión): retira cualquier luminaria situada detrás del espectador dentro de un cono de 30° a 45° respecto a la pantalla. Sustituye la iluminación frontal por luz de sesgo trasera (bias lighting) a 6500K detrás del televisor o barras asimétricas sobre el monitor.",
+  "comparisonTable": {
+    "caption": "Zonas críticas de reflexión y soluciones fotométricas según tipo de pantalla",
+    "headers": [
+      "Tipo de pantalla",
+      "Acabado superficial",
+      "Luminaria prohibida",
+      "Solución óptica recomendada",
+      "Nivel de luz de apoyo"
+    ],
+    "rows": [
+      [
+        "TV OLED (WOLED / QD-OLED)",
+        "Brillante / Semibrillante (Glossy)",
+        "Ojos de buey GU10 detrás del sofá",
+        "Tira LED trasera D65 (6500K) CRI ≥ 90",
+        "10 % del brillo máximo de la TV (~5–15 cd/m²)"
+      ],
+      [
+        "TV QLED / Mini-LED",
+        "Filtro antirreflejo direccional",
+        "Lámpara de pie sin pantalla opaca lateral",
+        "Aplique de pared bañado indirecto",
+        "50 – 100 lux ambientales en pared frontal"
+      ],
+      [
+        "Monitor IPS / VA mate",
+        "Recubrimiento AG (Anti-Glare)",
+        "Flexo clásico apuntando al teclado",
+        "Barra asimétrica ScreenBar sobre marco",
+        "500 lux en escritorio / 0 lux en panel"
+      ],
+      [
+        "Monitor OLED / Cristal",
+        "Glossy puro de alto contraste",
+        "Ventana trasera o plafón central",
+        "Luz asimétrica + retroiluminación trasera",
+        "300 – 400 lux en mesa + halo trasero 4000K"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BenQ ScreenBar Halo",
+      "badge": "Referencia Óptica Asimétrica",
+      "bestFor": "Escritorios con monitores OLED o IPS de marco fino que sufren reflejos de lámparas convencionales",
+      "powerAndLumens": "6.5W · ~500 lm (iluminancia > 800 lux en centro de mesa)",
+      "kelvinAndCri": "2700K – 6500K continuo · CRI Ra ≥ 95",
+      "protocolOrSocket": "USB-A (5V / 1.3A) + Dial inalámbrico RF",
+      "priceRange": "159 – 179 € / $",
+      "keySpecs": [
+        "Reflector óptico asimétrico patentado con corte exacto antes del panel",
+        "Luz trasera integrada (bias light) para reducir fatiga ocular nocturna",
+        "Controlador inalámbrico rotatorio de escritorio con memoria de escenas",
+        "Contrapeso compatible con monitores planos y curvos (0.7 a 6 cm)"
+      ],
+      "pros": [
+        "Cero reflejos directos sobre la superficie del monitor incluso con brillo máximo",
+        "Fidelidad cromática Ra 95 real sin parpadeo perceptible (IEEE 1789 compliant)",
+        "Incluye luz trasera ambiental independiente para equilibrar el contraste"
+      ],
+      "cons": [
+        "Precio elevado frente a barras LED básicas",
+        "Requiere un puerto USB de al menos 1.3A o cargador de pared dedicado para máxima potencia"
+      ],
+      "analysis": "La BenQ ScreenBar Halo resuelve el problema clásico del flexo de escritorio mediante un reflector metálico asimétrico que dirige el haz exclusivamente hacia el plano horizontal del teclado y la mesa, bloqueando cualquier rayo directo hacia el cristal del monitor. Su doble fuente luminosa —frontal de 500 lúmenes con CRI 95 y trasera ambiental de relleno— equilibra la luminancia entre la pantalla y la pared posterior, evitando que la pupila se contraiga y dilate bruscamente en sesiones nocturnas. El dial inalámbrico permite fijar temperatura de 2700K a 6500K sin tocar el marco del monitor ni mover cámaras web acopladas.",
+      "queryES": "BenQ ScreenBar Halo luz monitor",
+      "queryUS": "BenQ ScreenBar Halo monitor light bar"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La geometría de la reflexión especular: dónde nunca colocar ojos de buey",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un televisor OLED o un monitor con acabado brillante muestra el contorno nítido de una bombilla, no se trata de un defecto del panel, sino de geometría óptica elemental. La ley de reflexión especular dicta que el ángulo con el que un rayo de luz incide sobre el cristal respecto a la normal es idéntico al ángulo con el que rebota hacia tus ojos. Si te sientas a 2,5 metros de un televisor cuyo centro está a 1,10 metros de altura y tienes un techo de 2,60 metros, cualquier downlight empotrado situado entre 1,8 y 3,5 metros por detrás de tu cabeza caerá exactamente dentro de la línea de visión reflejada.",
+        "En salones con distribución tradicional, el error más frecuente es instalar una fila de ojos de buey GU10 sobre el sofá para iluminar la zona de descanso. Aunque parezca lógico iluminar donde te sientas, esos focos de 36° o 60° apuntan oblicuamente hacia la pared opuesta y convierten la pantalla apagada o las escenas oscuras de una película en un espejo molesto. Para evitarlo, la línea de downlights paralela al sofá debe desplazarse lateralmente o sustituirse por luminarias de haz muy cerrado orientadas hacia cuadros laterales o mesas auxiliares, manteniendo siempre la zona de visión libre de puntos brillantes directos."
+      ],
+      "bullets": [
+        "Calcula la zona prohibida trazando una línea imaginaria desde tus ojos al borde superior e inferior de la pantalla y proyectándola hacia el techo detrás de ti.",
+        "Evita bombillas de filamento visto o globos desnudos en lámparas de pie ubicadas en el campo trasero del espectador.",
+        "En paneles QD-OLED sin polarizador frontal, la luz directa superior levanta el nivel de negro hacia tonos magenta o grisáceos; apaga cualquier foco cenital delantero."
+      ],
+      "callout": {
+        "label": "Regla práctica de replanteo",
+        "text": "Siéntate en tu posición habitual con la pantalla apagada y pide a otra persona que sostenga una linterna en los puntos donde planeas instalar focos: si ves el punto de luz reflejado en el cristal, esa ubicación generará deslumbramiento."
+      }
+    },
+    {
+      "heading": "Luz de sesgo trasera (bias lighting) D65 para televisores OLED y QLED",
+      "level": 2,
+      "paragraphs": [
+        "Ver un televisor completamente a oscuras maximiza el contraste nativo del panel OLED, pero somete al ojo humano a una fatiga considerable cuando una escena nocturna pasa bruscamente a un destello HDR de 800 o 1.000 nits. La solución profesional utilizada en salas de etalonaje es el bias lighting o luz de sesgo: una tira LED instalada en la parte posterior del televisor que baña suavemente la pared trasera sin proyectar ni un solo lumen hacia la cara frontal del panel.",
+        "Para no alterar la percepción cromática ni desvirtuar la calibración de fábrica, esta tira debe tener un blanco neutro exacto de 6500K (estándar D65) y un índice de reproducción cromática CRI igual o superior a 90 (idealmente CRI 95+). Un error común es colocar tiras RGB económicas en modo blanco frío de 8000K o azulado, lo que engaña al cerebro y hace que los blancos de la película parezcan amarillentos por contraste simultáneo. En cuanto a intensidad, la pared iluminada detrás de la tele debe situarse en torno al 10 % de la luminancia máxima de la pantalla, es decir, unos 150 a 300 lúmenes regulados al 20-30 %."
+      ],
+      "bullets": [
+        "Pega la tira LED a unos 5–8 cm del borde exterior del chasis trasero para evitar que los diodos asomen por los laterales.",
+        "En televisores colgados en pared con soporte ultrafino, usa perfiles o tiras COB de 24V para lograr un halo continuo sin puntos visibles en el gotelé o pintura satinada.",
+        "Mantén la pintura de la pared trasera en tonos neutros mate (blanco roto, gris neutro N5–N7) para que no tiña la luz reflejada."
+      ]
+    },
+    {
+      "heading": "Iluminación de escritorios: barras asimétricas vs. flexos convencionales",
+      "level": 2,
+      "paragraphs": [
+        "En un despacho doméstico o puesto de teletrabajo, la norma europea UNE-EN 12464-1 recomienda 500 lux sobre el plano de trabajo (teclado, libreta y ratón). Un flexo articulado tradicional con bombilla E27 o cabezal circular emite luz de forma simétrica en un cono amplio de 100° a 120°: parte de esa luz cae sobre la mesa, pero otra parte golpea directamente el recubrimiento antirreflejo del monitor, lavando el contraste y creando un velo blanquecino conocido como veiling glare.",
+        "Las barras de luz para monitor (ScreenBars) integran reflectores parabólicos asimétricos que cortan el haz luminoso en un ángulo estricto. La luz cae hacia abajo y ligeramente hacia delante, bañando únicamente el escritorio y dejando el plano vertical de la pantalla completamente en sombra. Si trabajas en doble pantalla o con portátiles brillantes, añade una lámpara indirecta dirigida hacia la pared posterior del escritorio (a 4000K durante el día y 3000K al atardecer) para mantener una relación de luminancia equilibrada inferior a 1:3 entre monitor y entorno."
+      ],
+      "callout": {
+        "label": "Dato fotométrico clave",
+        "text": "Un monitor calibrado a 120 cd/m² en una habitación totalmente oscura genera mayor fatiga visual que el mismo monitor rodeado por un fondo iluminado suavemente a 35–40 cd/m² con CRI ≥ 90."
+      }
+    },
+    {
+      "heading": "Cómo controlar lámparas de pie y ventanas laterales sin perder luz ambiental",
+      "level": 2,
+      "paragraphs": [
+        "No siempre es posible reubicar tomas de techo en pisos de alquiler o salones ya terminados. En esos casos, el control del deslumbramiento pasa por modificar la óptica de las luminarias portátiles y la orientación del mobiliario. Una lámpara de pie de tipo uplighter —que proyecta el 100 % de su flujo hacia el techo con una bombilla E27 potente de 1055 a 1521 lúmenes— crea una iluminación difusa general sin fuente puntual visible, reduciendo drásticamente los reflejos en televisores OLED.",
+        "Si utilizas lámparas de mesa auxiliares junto al sofá, elige pantallas textiles opacas o metálicas cerradas en su cara lateral, asegurándote de que la bombilla quede oculta por debajo del borde inferior del difusor cuando estás sentado. En el caso de ventanas laterales o frontales respecto al televisor, los estores screen con factor de apertura del 3 % o 5 % permiten conservar luz natural suave en el salón mientras bloquean el pico especular solar que arruina el contraste durante la tarde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en mi TV OLED se ven los reflejos más morados o más nítidos que en mi antigua LED?",
+      "answer": "Los paneles OLED utilizan filtros frontales brillantes (glossy) para preservar el contraste infinito y la pureza del negro. Además, los paneles QD-OLED carecen de capa polarizadora tradicional, por lo que la luz ambiental directa excitada en la superficie genera un ligero tinte gris-violáceo. Usar luz indirecta trasera o lateral evita por completo este efecto."
+    },
+    {
+      "question": "¿Qué temperatura de color debo usar detrás del televisor para no alterar los colores?",
+      "answer": "La temperatura recomendada por estándares de cine y calibración (SMPTE e ISF) es 6500K (blanco D65) con un CRI mínimo de 90. Esta referencia neutra coincide con el punto blanco estándar de películas y videojuegos, evitando que la vista perciba los tonos de piel o el cielo con desviaciones artificiales."
+    },
+    {
+      "question": "¿Puedo usar una barra ScreenBar en un monitor curvo o con webcam encima?",
+      "answer": "Sí, pero debes verificar el rango de apertura del contrapeso. Modelos como la BenQ ScreenBar Halo admiten curvaturas de hasta 1000R–1800R y grosores de 0,7 a 6 cm. Si usas webcam externa, conviene elegir una barra con base plana superior o colocar la cámara mediante un soporte lateral independiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "mejores-lamparas-mesita-noche-tactiles-inteligentes"
+  ]
+}

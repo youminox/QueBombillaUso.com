@@ -1,0 +1,172 @@
+{
+  "id": 162,
+  "slug": "por-que-parpadea-proyector-led-exterior-tras-lluvia-sellar-caja",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-solares-y-exterior-jardin",
+  "title": "Por Qué Parpadea un Foco Exterior Tras la Lluvia y Cómo Sellar Cajas IP68",
+  "metaDescription": "Cómo evitar filtraciones por capilaridad en el cable usando prensaestopas hacia abajo, bucles antigoteo y cajas estancas con gel aislante IP68.",
+  "primaryKeyword": "proyector led exterior parpadea despues de lluvia",
+  "secondaryKeywords": [
+    "proyector led exterior parpadea despues de lluvia guia",
+    "proyector led exterior parpadea despues de lluvia calculo",
+    "proyector led exterior parpadea despues de lluvia consejos"
+  ],
+  "amazonBrandsModels": [
+    "Caja Estanca Gel IP68 + Ledvance Endura"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Proyector IP65/IP66 + Caja de gel IP68",
+    "lumensRange": "1500 – 5000 lm (según jardín/fachada)",
+    "kelvinRange": "3000K – 4000K exterior residencial",
+    "criOrIp": "IP65 / IP66 en foco · IP68 en empalmes",
+    "keyAlert": "La mayoría de fallos tras la lluvia no ocurren por el cristal del foco, sino por agua entrando por capilaridad desde un empalme mal sellado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1397,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un proyector LED exterior parpadea tras la lluvia porque la humedad ha entrado al driver o al empalme eléctrico, ya sea por condensación interna o por capilaridad a través de la funda del cable. Para resolverlo definitivamente, sustituye la cinta aislante por una caja estanca IP68 rellena de gel aislante, orienta los prensaestopas siempre hacia abajo y deja un bucle antigoteo (drip loop) en el cable antes de entrar en la caja.",
+  "comparisonTable": {
+    "caption": "Grados de protección IP y métodos de sellado recomendados en exteriores",
+    "headers": [
+      "Zona de instalación",
+      "Grado IP mínimo",
+      "Método de empalme válido",
+      "Método prohibido",
+      "Orientación de entrada"
+    ],
+    "rows": [
+      [
+        "Bajo porche cubierto",
+        "IP44 / IP54",
+        "Caja estanca IP55 con regleta",
+        "Clemas sueltas o cinta aislante",
+        "Lateral o inferior"
+      ],
+      [
+        "Fachada expuesta a lluvia",
+        "IP65 / IP66",
+        "Conector estanco IP68 roscado",
+        "Cinta vulcanizada sin caja",
+        "Prensaestopas hacia abajo + bucle"
+      ],
+      [
+        "Jardín / Arqueta enterrada",
+        "IP67 / IP68",
+        "Caja de derivación con gel IP68",
+        "Cajas IP55 con tapa a presión",
+        "Gel encapsulante completo"
+      ],
+      [
+        "Sensor PIR integrado en foco",
+        "IP44 / IP65",
+        "Sellado de fábrica + caja trasera",
+        "Montaje invertido (sensor arriba)",
+        "Sensor siempre en parte inferior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Caja Estanca Gel IP68 + Ledvance Endura",
+      "badge": "Combinación Antihumedad Definitiva",
+      "bestFor": "Reemplazar focos exteriores que fallan cada invierno y blindar empalmes expuestos en jardín o fachada",
+      "powerAndLumens": "20W – 50W · 1800 – 4500 lm (Ledvance Endura Flood)",
+      "kelvinAndCri": "3000K / 4000K · CRI ≥ 80 · IP65 foco / IP68 caja gel",
+      "protocolOrSocket": "Cable H05RN-F + Caja derivación gel IP68",
+      "priceRange": "28 – 45 € / $ (conjunto foco + caja)",
+      "keySpecs": [
+        "Proyector Ledvance Endura con cuerpo de aluminio fundido IP65 y vidrio templado",
+        "Válvula de compensación de presión en gamas superiores para evitar condensación",
+        "Caja estanca con gel de silicona reticulado IP68 lista para usar sin mezclas",
+        "Admite cables de sección 3G1.5 mm² con cierre hermético a presión"
+      ],
+      "pros": [
+        "El gel IP68 rodea por completo las clemas o bornes Wago impidiendo el paso de humedad y hormigas",
+        "Instalación rápida en menos de 5 minutos sin resinas líquidas ni tiempos de curado",
+        "El proyector Ledvance ofrece disipación térmica real y driver protegido frente a picos"
+      ],
+      "cons": [
+        "Las cajas de gel requieren algo más de espacio que un conector cilíndrico fino",
+        "El proyector viene con cable corto de fábrica (~1 m), lo que hace imprescindible el empalme estanco"
+      ],
+      "analysis": "Muchos proyectores LED de bajo coste mueren tras el primer temporal porque su cable corto obliga a hacer un empalme improvisado con cinta aislante o una caja de registro barata detrás del soporte. Combinar un proyector fiable de aluminio como el Ledvance Endura Flood IP65 con una caja estanca de gel IP68 (tipo Raytech Magic Box o Wago Gelbox) ataca el problema de raíz: el gel abraza el cobre y el aislante del cable formando una barrera hidrofóbica total, incluso si la conexión queda en una arqueta inundable del jardín.",
+      "queryES": "caja estanca gel IP68 exterior + Ledvance Endura foco",
+      "queryUS": "IP68 gel waterproof junction box + LED floodlight outdoor"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué falla un foco IP65 tras la lluvia: capilaridad y condensación térmica",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un proyector exterior IP65 o IP66 empieza a parpadear o brilla tenuemente tras una tormenta, la primera sospecha recae sobre la junta de goma del cristal frontal. Sin embargo, en la mayoría de inspecciones técnicas el cristal está intacto y el agua ha entrado por detrás, viajando por el interior de la manguera eléctrica mediante un fenómeno físico llamado capilaridad.",
+        "Al enfriarse bruscamente el foco cuando empieza a llover (pasa de 65 °C encendido a 12 °C por el agua fría), el aire interior se contrae y genera un ligero vacío que succiona humedad a través del punto de menor resistencia: los hilos de cobre dentro de la funda del cable si el empalme exterior quedó mal sellado. Una vez la humedad alcanza el driver interno, provoca derivaciones a tierra (haciendo saltar el diferencial) o corrosión en las soldaduras SMD que genera el clásico parpadeo estroboscópico."
+      ],
+      "bullets": [
+        "Si ves gotitas de vaho en la cara interior del cristal, el sello ya ha sido vulnerado o la junta trasera está agrietada.",
+        "Un foco que parpadea en frío y se estabiliza a los 10 minutos suele tener humedad acumulada en los condensadores del driver."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica prioritaria",
+        "text": "Antes de abrir cualquier caja exterior o desmontar un foco húmedo, corta el interruptor magnetotérmico y el diferencial de la línea exterior y verifica ausencia de tensión."
+      }
+    },
+    {
+      "heading": "La regla de oro del montaje: prensaestopas hacia abajo y bucle antigoteo",
+      "level": 2,
+      "paragraphs": [
+        "Incluso la mejor caja estanca del mercado puede inundarse si perforas la tapa superior para pasar el cable. La gravedad siempre trabaja a favor del agua: si un cable entra por la parte alta de una caja de derivación o de un foco, las gotas de lluvia resbalarán por la funda directamente hacia la goma del prensaestopas hasta filtrarse dentro.",
+        "Para evitarlo de forma permanente, aplica dos normas de instalador profesional. Primera: todos los cables deben entrar en la caja estanca desde la cara inferior (prensaestopas mirando al suelo). Segunda: deja siempre un bucle antigoteo (drip loop), es decir, haz que el cable descienda unos 5–10 cm por debajo del prensaestopas formando una 'U' antes de volver a subir para entrar en la caja. De este modo, cualquier agua que escurra por la pared caerá al suelo desde la parte baja de la curva y nunca alcanzará la entrada de la caja."
+      ]
+    },
+    {
+      "heading": "Cinta aislante vs. conectores IP68 vs. cajas de gel: comparativa real",
+      "level": 2,
+      "paragraphs": [
+        "La cinta aislante de PVC convencional jamás debe usarse en empalmes exteriores: el sol degrada su adhesivo en un verano y deja pasar humedad en cuestión de semanas. Tampoco basta con una caja de derivación IP55 con conos de goma cortados a cuchillo, ya que los cambios térmicos diarios entre día y noche aspiran aire húmedo que termina condensando agua en el fondo de la caja.",
+        "Las únicas soluciones duraderas a largo plazo son los conectores estancos roscados IP68 (con triple junta tórica adaptada al diámetro exacto de tu manguera de goma H05RN-F o H07RN-F) o las cajas rellenas de gel de silicona IP68. Las cajas de gel tienen una ventaja enorme: sirven para empalmar en T (derivación hacia varios focos), se rellenan sin herramientas especiales y pueden reabrirse en el futuro si necesitas sustituir el proyector."
+      ],
+      "bullets": [
+        "Usa siempre cable redondo de goma neopreno (H05RN-F o H07RN-F) en exterior; los cables planos o paralelos no sellan bien en prensaestopas circulares.",
+        "Asegúrate de que las clemas (preferiblemente Wago 221) queden totalmente sumergidas dentro del gel o centradas en el cuerpo estanco."
+      ]
+    },
+    {
+      "heading": "Qué hacer si el proyector ya tiene agua dentro",
+      "level": 2,
+      "paragraphs": [
+        "Si un foco recién parpadeante tiene condensación o agua visible dentro, desconéctalo de inmediato de la red para evitar que la electrólisis destruya las pistas de cobre del driver. Si el modelo es atornillado (no sellado con silicona de fábrica), puedes abrir la tapa trasera en un lugar seco, secar la placa con aire tibio suave y dejarlo 24 horas junto a bolsitas de gel de sílice antes de volver a cerrar revisando la junta tórica.",
+        "No obstante, en la mayoría de proyectores LED extraplanos modernos el cristal delantero viene pegado de fábrica con adhesivo estructural. Si ha entrado agua y ha comenzado a parpadear tras la lluvia, lo más seguro y económico es sustituir el proyector completo por un modelo IP65/IP66 de marca reconocida y rehacer el empalme exterior con una caja de gel IP68 y su bucle antigoteo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué salta el diferencial de casa cada vez que llueve y tengo focos exteriores?",
+      "answer": "Porque el agua ha puesto en contacto la fase o el neutro con la carcasa metálica (toma de tierra) o con la pared húmeda dentro de un empalme mal sellado o del propio foco. Desconecta los focos exteriores uno a uno para localizar el punto con fuga y sella el empalme con una caja IP68."
+    },
+    {
+      "question": "¿Sirve poner silicona de baño normal para sellar un foco exterior?",
+      "answer": "La silicona acética común de baño contiene ácido acético, que corroe el cobre y los componentes electrónicos si toca cables o placas, además de despegarse con los rayos UV. En exterior debes usar selladores neutros de poliuretano o polímero MS, y para empalmes eléctricos siempre cajas o geles certificados IP68."
+    },
+    {
+      "question": "¿Qué diferencia hay entre IP65, IP66 e IP68 en iluminación exterior?",
+      "answer": "IP65 protege contra chorros de agua de lluvia desde cualquier ángulo; IP66 resiste chorros potentes de agua (ideal para fachadas muy expuestas al viento); e IP68 certifica estanqueidad bajo inmersión continua en agua, imprescindible para empalmes en arquetas de jardín o focos sumergibles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-focos-solares-exterior-sensor-movimiento",
+    "mejores-guirnaldas-luces-exterior-ip65-terraza",
+    "mejores-proyectores-led-exterior-cableados-ip66",
+    "mejores-luces-solares-jardin-caminos-vallas"
+  ]
+}

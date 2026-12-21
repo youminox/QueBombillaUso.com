@@ -1,0 +1,186 @@
+{
+  "id": 236,
+  "slug": "errores-iluminacion-que-envejecen-casa-recien-reformada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "7 Errores de Iluminación que Arruinan una Reforma (Techo Queso Gruyer)",
+  "metaDescription": "Cómo evitar cuadrículas excesivas de focos empotrables, mezclar distintas temperaturas Kelvin en la misma estancia y olvidar interruptores conmutados.",
+  "primaryKeyword": "errores comunes iluminacion casa reforma",
+  "secondaryKeywords": [
+    "errores comunes iluminacion casa reforma guia",
+    "errores comunes iluminacion casa reforma calculo",
+    "errores comunes iluminacion casa reforma consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "GU10 / Downlight / Tira 24V",
+    "lumensRange": "150 – 300 lx (salón) · 500 lx (cocina)",
+    "kelvinRange": "2700K – 3000K (hogar) · 4000K (trabajo)",
+    "criOrIp": "CRI ≥ 90 · UGR < 19 · IP44 baños",
+    "keyAlert": "Evita mezclar 3000K y 4000K en el mismo espacio abierto y nunca coloques focos sin estudiar el deslumbramiento UGR."
+  },
+  "amazonBrandsModels": [
+    "Philips Master LEDspot GU10"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1591,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los errores de iluminación que más arruinan una reforma son perforar el falso techo con una cuadrícula uniforme de downlights (efecto queso gruyer), mezclar temperaturas de color entre 2700K y 4000K en estancias abiertas, elegir LEDs con CRI inferior a 85 que apagan los materiales nobles y olvidarse de separar los circuitos con conmutadores e iluminación indirecta regulable.",
+  "comparisonTable": {
+    "caption": "Errores frecuentes en reformas residenciales y su corrección técnica",
+    "headers": [
+      "Error de reforma",
+      "Impacto visual y eléctrico",
+      "Solución fotométrica",
+      "Parámetro objetivo",
+      "Coste de corrección a posteriori"
+    ],
+    "rows": [
+      [
+        "Techo queso gruyer (focos cada 1 m)",
+        "Deslumbramiento, sombras duras y estética de oficina",
+        "Agrupar focos en zonas de uso y usar bañadores de pared",
+        "UGR < 19 · 150–200 lx en salón",
+        "Alto (requiere tapar escayola y pintar)"
+      ],
+      [
+        "Mezclar 3000K y 4000K en salón-cocina",
+        "Sensación de parcheo cromático y fatiga visual",
+        "Unificar temperatura a 2700K–3000K en todo el espacio abierto",
+        "ΔK ≤ 300K entre luminarias",
+        "Bajo (cambio de bombillas GU10/E27)"
+      ],
+      [
+        "Todo encendido en un único interruptor",
+        "Imposibilidad de crear escenas nocturnas o ver TV sin reflejos",
+        "Dividir en 3 circuitos independientes (general, acento, ambiente)",
+        "Regulación TRIAC o DALI 1%–100%",
+        "Medio-Alto (cableado o módulos Zigbee)"
+      ],
+      [
+        "Focos sin óptica antideslumbrante",
+        "Efecto cegador al sentarse en el sofá o la cama",
+        "Focos con reflector profundo (retranqueados) y ángulo 36°",
+        "Ángulo de corte > 30°",
+        "Medio (sustitución de aro y portalámparas)"
+      ],
+      [
+        "Tiras LED de 12V vistas sin perfil",
+        "Punteado de diodos en suelos brillantes y caída de tensión",
+        "Tira 24V COB en perfil de aluminio con difusor opal",
+        "≥ 480 LED/m · CRI ≥ 90",
+        "Medio (desmontar moldura o foseado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Master LEDspot Value GU10 4.9W CRI 90",
+      "badge": "Estándar de reforma fiable",
+      "bestFor": "Sustituir focos halógenos o LED baratos en aros empotrables de salón y pasillo",
+      "powerAndLumens": "4.9W · 355 lm (equivalente 50W halógeno)",
+      "kelvinAndCri": "2700K o 3000K · CRI 90",
+      "protocolOrSocket": "GU10 · 220-240V (DimTone / Regulable)",
+      "priceRange": "7–10 € / $ por unidad",
+      "keySpecs": [
+        "Índice de reproducción cromática CRI 90 real",
+        "Óptica de 36° para luz focalizada sin dispersión molesta",
+        "Tecnología DimTone: baja a 2200K al atenuar la intensidad",
+        "Vida útil nominal de 25.000 horas con 50.000 ciclos"
+      ],
+      "pros": [
+        "Devuelve el tono natural a maderas, textiles y tonos de piel",
+        "Compatible con la mayoría de reguladores LED de corte de fase (trailing edge)",
+        "Cero parpadeo perceptible (flicker-free) ideal para lectura"
+      ],
+      "cons": [
+        "Requiere comprobar compatibilidad del dimmer antiguo antes de instalar",
+        "En Latinoamérica con red 127V debe adquirirse la versión multivoltaje 100-240V"
+      ],
+      "analysis": "Cuando una reforma ya tiene hechos los huecos en el techo, la forma más rápida y económica de corregir un ambiente frío o plano es sustituir las dicroicas genéricas de CRI 80 por lámparas GU10 de gama profesional como la Philips Master Value. Su índice CRI 90 evita que los robles parezcan verdosos o que los blancos viren a gris. Además, la óptica de 36 grados concentra el haz sobre mesas o cuadros sin inundar el techo de luz parásita, y la función DimTone emula la calidez de un halógeno antiguo al bajar la intensidad por la noche.",
+      "queryES": "Philips Master LEDspot GU10 CRI 90 regulable",
+      "queryUS": "Philips Master LEDspot GU10 90 CRI dimmable"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. El techo queso gruyer: perforar toda la casa en cuadrícula",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más costoso en una reforma integral ocurre cuando el electricista o el contratista traza una rejilla simétrica de downlights de 12W cada metro y medio en salón, pasillo y dormitorios. Esta distribución uniforme aplana por completo la arquitectura, elimina los contrastes entre luces y sombras y convierte una vivienda recién estrenada en la sala de espera de una clínica.",
+        "La iluminación residencial moderna trabaja por capas: una iluminación general suave (entre 100 y 150 lux en zonas de estar), luz puntual o de tarea (300 a 500 lux sobre la isla de cocina o la mesa de estudio) y luz ambiental indirecta. En lugar de colocar 12 empotrables en un salón de 24 m², basta con 4 o 6 focos retranqueados orientados hacia paredes, estanterías o cuadros, complementados con apliques, foseados perimetrales y lámparas de pie."
+      ],
+      "bullets": [
+        "Nunca coloques un foco empotrable directamente encima de la almohada o de la vertical del sofá.",
+        "Deja al menos 60 cm de separación entre la pared y el centro del foco si quieres bañar un muro sin crear arcos de luz agresivos."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Antes de cerrar el falso techo de pladur, marca con cinta de pintor en el suelo la posición exacta de sofás, cabecero y mesa de comedor para alinear los puntos de luz con el mobiliario real."
+      }
+    },
+    {
+      "heading": "2. Mezclar temperaturas Kelvin y elegir LEDs de bajo CRI",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas con cocina abierta al salón es muy habitual instalar paneles de 4000K (blanco neutro) en la zona de cocinado y focos de 2700K o 3000K (blanco cálido) en el área de descanso. Al encender ambos circuitos a la vez, la estancia queda partida en dos tonos incompatibles que transmiten sensación de obra inacabada.",
+        "La solución técnica pasa por unificar todo el espacio continuo en 3000K —o en 2700K si buscas máxima calidez nocturna— y compensar la cocina aumentando el flujo luminoso (lux) bajo los muebles altos, nunca cambiando a luz fría. Igual de determinante es exigir un índice de reproducción cromática CRI ≥ 90 (con valor R9 elevado para rojos): un LED barato de CRI 80 apaga el color natural de la piedra, la madera y los alimentos."
+      ]
+    },
+    {
+      "heading": "3. Circuitos únicos, falta de conmutadores y enchufes mal ubicados",
+      "level": 2,
+      "paragraphs": [
+        "Dejar toda la iluminación de un salón o un dormitorio conectada a un único interruptor en la puerta obliga a elegir entre tener la casa a oscuras o encender 3.500 lúmenes de golpe para ver una película. Planificar al menos dos o tres encendidos independientes (techo general, foseado o apliques, y luz puntual) multiplica el confort diario por una fracción mínima del presupuesto eléctrico.",
+        "En el dormitorio, olvidar los interruptores conmutados o cruzados a ambos lados de la cama es otro clásico que envejece la reforma al instante. Asimismo, conviene prever un par de tomas de corriente controladas por interruptor de pared en las esquinas del salón para enchufar lámparas de pie sin depender de regletas ni de bombillas inteligentes que pierden la conexión si alguien corta la corriente."
+      ]
+    },
+    {
+      "heading": "4. Tiras LED mal disipadas y errores de voltaje en cocina y baño",
+      "level": 2,
+      "paragraphs": [
+        "Pegar una tira LED económica de 12V directamente sobre la madera de un armario o dentro de un foseado de escayola sin perfil de aluminio reduce su vida útil a menos de dos años por sobrecalentamiento de los diodos. Además, en tiradas superiores a 5 metros a 12V se produce una caída de tensión visible: el extremo final brilla con menos intensidad y un tono más amarillento que el inicio.",
+        "Para instalaciones empotradas o bajo mueble exige siempre tiras de 24V DC en formato COB (Chip on Board, que ofrece una línea de luz continua sin puntos) alojadas en perfiles de aluminio anodizado con difusor opal. Y en el cuarto de baño, recuerda respetar las zonas de seguridad eléctrica: cualquier luminaria sobre la ducha o a menos de 60 cm de la bañera debe contar con protección mínima IP44 o IP65 y transformador de muy baja tensión de seguridad (SELV)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista de verificación luminotécnica antes de cerrar el falso techo",
+    "paragraphs": [
+      "Antes de dar el visto bueno al replanteo eléctrico de tu reforma, revisa tres datos en la ficha técnica de cada luminaria: el ángulo de haz (24°–36° para acento, 60°–100° para luz general), el índice de deslumbramiento UGR (busca UGR < 19 en zonas de lectura o pantallas) y el tipo de driver. Si piensas regular la intensidad desde mecanismos de pared, confirma que las fuentes de alimentación soporten regulación por corte de fase (TRIAC/IGBT) o bus DALI-2 para evitar zumbidos y parpadeos al bajar del 30%.",
+      "Por último, ten en cuenta la red eléctrica de tu país: en España, Argentina, Chile y Perú las luminarias trabajan a 220–240V 50Hz con casquillos E27 y GU10, mientras que en México y Colombia la red residencial estándar es de 110–127V 60Hz con rosca E26 o drivers multivoltaje 100–240V. Verificar este detalle evita fallos prematuros en fuentes conmutadas y tiras LED importadas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos focos empotrables necesito realmente por metro cuadrado en el salón?",
+      "answer": "No existe una regla rígida por metro cuadrado porque depende de los lúmenes de cada foco y de si hay luz indirecta. Como referencia práctica en un salón de 20 m² con techos de 2,5 m, bastan entre 4 y 6 focos empotrables de 500–700 lm cada uno (unos 150 lux totales) si se combinan con una tira LED perimetral o lámparas de pie."
+    },
+    {
+      "question": "¿Es mejor poner 2700K o 3000K en una casa recién reformada?",
+      "answer": "El tono 2700K ofrece una calidez muy acogedora para dormitorios y salones con maderas oscuras o textiles cálidos. El 3000K sigue siendo blanco cálido, pero aporta un punto extra de nitidez sobre paredes blancas, encimeras de cocina y baños modernos, siendo la opción más versátil para espacios abiertos."
+    },
+    {
+      "question": "¿Se puede arreglar un techo con demasiados focos sin hacer obra de albañilería?",
+      "answer": "Sí. Puedes desconectar y retirar los focos sobrantes tapando los huecos con tapas ciegas enrasadas pintadas del mismo color del techo, o sustituir las bombillas actuales por ópticas de haz estrecho (24°) y menor flujo luminoso (300 lm) con aro negro antideslumbrante para suavizar el contraste."
+    },
+    {
+      "question": "¿Por qué parpadean mis focos LED nuevos al bajar el regulador de pared?",
+      "answer": "Ocurre cuando se conecta un regulador antiguo pensado para cargas halógenas (corte de fase ascendente o carga mínima alta, de 40W a 60W) a bombillas LED de apenas 5W. La solución es instalar un regulador universal LED de corte de fase descendente (trailing edge) calibrado para cargas bajas desde 3W."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "mejores-lamparas-mesita-noche-tactiles-inteligentes"
+  ]
+}

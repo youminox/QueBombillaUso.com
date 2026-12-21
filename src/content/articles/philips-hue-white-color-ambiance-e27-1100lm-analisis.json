@@ -1,0 +1,225 @@
+{
+  "id": 275,
+  "slug": "philips-hue-white-color-ambiance-e27-1100lm-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Philips Hue White & Color Ambiance E27 (1100 lm): Análisis a Fondo",
+  "metaDescription": "¿Justifica su precio la bombilla estrella de Philips Hue? Analizamos su brillo de 1100 lm, atenuación ultrabaja, Zigbee/Bluetooth y rivales.",
+  "primaryKeyword": "philips hue white and color ambiance e27 1100 lm",
+  "secondaryKeywords": [
+    "philips hue white and color ambiance e27 1100 lm amazon",
+    "philips hue white and color ambiance e27 1100 lm opiniones",
+    "philips hue white and color ambiance e27 1100 lm especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Philips Hue White & Color E27 1100lm",
+    "TP-Link Tapo L535E Matter",
+    "WiZ A60 E27 RGBIC"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 (EU) / E26 (US) · A60",
+    "lumensRange": "1100 lm (a 4000K)",
+    "kelvinRange": "2000K – 6500K + 16M colores",
+    "criOrIp": "CRI ≥ 80 · IP20 · Zigbee + BT",
+    "keyAlert": "Los 1100 lm se miden a 4000K; en blanco cálido 2700K entrega aprox. 1055 lm y en colores saturados baja notablemente."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "10 min de lectura",
+  "wordCount": 1903,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Philips Hue White & Color Ambiance E27 de 1100 lúmenes (equivalente a 75W) sigue siendo la referencia en fiabilidad, suavidad de atenuación hasta el 0,2% y fidelidad cromática en tonos verdes y cianes. Aunque su precio individual triplica al de rivales Wi-Fi como TP-Link Tapo L535E o WiZ, su red Zigbee no satura el router y conserva la memoria exacta tras cortes de luz.",
+  "comparisonTable": {
+    "caption": "Philips Hue 1100 lm frente a sus principales rivales inteligentes E27",
+    "headers": [
+      "Modelo",
+      "Flujo y Consumo",
+      "Conectividad",
+      "Atenuación mínima",
+      "Precio aprox. (unidad)"
+    ],
+    "rows": [
+      [
+        "Philips Hue White & Color E27 (1100 lm)",
+        "1100 lm (4000K) · 9W–10W",
+        "Zigbee 3.0 + Bluetooth (Matter vía Bridge)",
+        "Ultrabaixa (~0,2% real sin saltos)",
+        "45–55 € / $"
+      ],
+      [
+        "TP-Link Tapo L535E Matter",
+        "1055 lm · 8,6W",
+        "Wi-Fi 2.4 GHz + Matter nativo",
+        "~1% (algo más brusca al bajar)",
+        "12–16 € / $"
+      ],
+      [
+        "WiZ A60 E27 RGBIC / Color",
+        "806 lm · 8W",
+        "Wi-Fi + Bluetooth + Matter",
+        "~1–2% (buenos efectos dinámicos)",
+        "11–15 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue White & Color Ambiance E27 (1100 lm)",
+      "badge": "Protagonista · Referencia del Mercado",
+      "bestFor": "Salones y dormitorios donde se busca atenuación nocturna ultrabaja, cero caídas de red y automatizaciones Zigbee.",
+      "powerAndLumens": "9W (EU 230V) / 9,5W (US 120V) · 1100 lm a 4000K (~1055 lm a 2700K)",
+      "kelvinAndCri": "2000K – 6500K + RGB completo · CRI ≥ 80",
+      "protocolOrSocket": "E27 (220–240V) / E26 (120V) · Zigbee 3.0 + Bluetooth",
+      "priceRange": "45–55 € / $ (baja a ~35 €/$ en packs de 2 o 3)",
+      "keySpecs": [
+        "Brillo equivalente a antigua incandescente de 75W",
+        "Regulación continua sin parpadeos hasta el 0,2% de intensidad",
+        "Recuperación configurable ante cortes de luz (Power-on behavior)"
+      ],
+      "pros": [
+        "Atenuación más suave y profunda de todo el sector doméstico",
+        "Colores saturados muy fieles (especialmente verdes, turquesas y ámbar)",
+        "Funciona sin internet en red local Zigbee con Hue Bridge o Home Assistant"
+      ],
+      "cons": [
+        "Precio muy elevado por bombilla frente a opciones Wi-Fi o Matter",
+        "Dimensiones algo mayores (A60 de 110 × 60 mm) que pueden sobresalir",
+        "Para funciones fuera de casa, Matter o Hue Sync exige el Hue Bridge"
+      ],
+      "analysis": "La generación de 1100 lúmenes de la Philips Hue White & Color Ambiance E27 corrige el único punto débil histórico de la marca: los antiguos 806 lúmenes se quedaban algo cortos en salones amplios o lámparas de techo con pantallas de tela densa. Con 1100 lm a 4000K (y unos 1055 lm reales en el modo blanco cálido estándar de 2700K) consumiendo apenas 9W, ilumina sobradamente una estancia de 15 a 20 m² con un solo punto de luz. Donde realmente justifica su coste frente a bombillas de 12 euros es en la electrónica interna: su driver de alta frecuencia permite bajar el brillo hasta un 0,2% real para usarla como luz quitamiedos nocturna sin ningún parpadeo ni salto escalonado. Además, su mezcla de diodos RGBWW ofrece blancos ultra cálidos de 2000K y verdes/cianes limpios donde los modelos baratos suelen verse lavados. Al operar sobre Zigbee 3.0 en malla, cada bombilla actúa como repetidor y no satura el router Wi-Fi de casa, aunque necesitarás el Hue Bridge (o un coordinador Zigbee2MQTT) para exprimirla al 100%.",
+      "queryES": "Philips Hue White and Color Ambiance E27 1100 lm",
+      "queryUS": "Philips Hue 75W A19 White and Color Ambiance E26"
+    },
+    {
+      "name": "TP-Link Tapo L535E Matter",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Usuarios que quieren 1055 lm reales, soporte Matter directo y ahorro máximo sin comprar puente.",
+      "powerAndLumens": "8,6W · 1055 lm (122 lm/W)",
+      "kelvinAndCri": "2500K – 6500K + 16M colores · CRI ≥ 80",
+      "protocolOrSocket": "E27 (EU) / E26 (US) · Wi-Fi 2.4 GHz + Matter",
+      "priceRange": "12–16 € / $",
+      "keySpecs": [
+        "Certificación Matter nativa para Apple Home, Alexa y Google Home",
+        "Monitorización de consumo eléctrico integrada en la app Tapo",
+        "Encendido directo por Wi-Fi sin necesidad de hub adicional"
+      ],
+      "pros": [
+        "Cuesta menos de un tercio que la Philips Hue con brillo casi idéntico",
+        "Incluye medición de consumo en kWh desde la aplicación",
+        "Emparejamiento rápido por código QR Matter"
+      ],
+      "cons": [
+        "La atenuación mínima (1%) es notablemente más brillante que el 0,2% de Hue",
+        "Satura la red Wi-Fi si instalas más de 15–20 bombillas en casa",
+        "No baja hasta 2000K (se queda en 2500K en blanco cálido)"
+      ],
+      "analysis": "La TP-Link Tapo L535E es la prueba de cuánto se ha acortado la distancia en brillo bruto: entrega 1055 lúmenes con solo 8,6W (122 lm/W de eficacia) e incorpora Matter nativo por unos 14 euros. Si solo vas a poner dos o tres bombillas inteligentes en casa y no quieres invertir en un Hue Bridge, es una compra imbatible que además registra su propio consumo energético. Sin embargo, al compararlas lado a lado de noche, la Hue gana claramente en la suavidad del encendido progresivo, en el nivel mínimo nocturno y en la profundidad de los colores verdes y azules.",
+      "queryES": "TP-Link Tapo L535E E27 Matter",
+      "queryUS": "TP-Link Tapo L535E Matter A19"
+    },
+    {
+      "name": "WiZ A60 E27 RGBIC / Color (Matter)",
+      "badge": "Mejores Efectos Dinámicos Baratos",
+      "bestFor": "Habitaciones juveniles, lámparas de pie y efectos de luz dinámicos económicos bajo el paraguas Signify.",
+      "powerAndLumens": "8W · 806 lm",
+      "kelvinAndCri": "2200K – 6500K + RGB · CRI 90 (en versiones recientes)",
+      "protocolOrSocket": "E27 · Wi-Fi + Bluetooth + Matter",
+      "priceRange": "11–15 € / $",
+      "keySpecs": [
+        "Fabricada por Signify (misma matriz que Philips Hue)",
+        "Modo SpaceSense que detecta movimiento por perturbación Wi-Fi",
+        "Control sin hub con decenas de escenas dinámicas predefinidas"
+      ],
+      "pros": [
+        "Excelente relación precio-prestaciones con calidad de fabricación Signify",
+        "Efectos dinámicos (chimenea, océano, ritmo circadiano) muy logrados",
+        "Compatible con Matter y control local por UDP"
+      ],
+      "cons": [
+        "Se queda en 806 lm frente a los 1100 lm de la Hue protagonista",
+        "Dependiente de la cobertura Wi-Fi de 2,4 GHz en cada habitación",
+        "Sin acceso al ecosistema Hue Sync ni a interruptores Zigbee sin pilas"
+      ],
+      "analysis": "WiZ pertenece a Signify, la misma empresa detrás de Philips Hue, pero orientada al mercado Wi-Fi sin puente. Su bombilla A60 E27 ofrece una calidad de luz y temperatura de color (2200K–6500K) sorprendentemente refinada para costar alrededor de 12–15 euros, además de funciones curiosas como SpaceSense (detección de presencia usando dos dispositivos WiZ en la misma sala). Aunque no alcanza los 1100 lúmenes ni la atenuación extrema de la Hue White & Color, es la alternativa ideal para lámparas secundarias donde no quieres gastar 50 euros por casquillo.",
+      "queryES": "WiZ bombilla inteligente E27 Color Matter",
+      "queryUS": "WiZ 60W A19 Color Smart Bulb Matter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fotometría real: por qué 1100 lúmenes cambian la experiencia frente a 806 lm",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, el estándar de las bombillas inteligentes E27 fue de 806 lúmenes (equivalente a 60W incandescentes). Ese flujo funcionaba bien en lámparas de mesita de noche o pantallas abiertas, pero se quedaba justo cuando intentabas iluminar un salón o una cocina con una sola lámpara de techo. La versión de 1100 lúmenes da un salto del 36% en flujo útil, equivalente a una bombilla clásica de 75W, manteniendo el tamaño compacto A60.",
+        "Un detalle técnico importante que pocos fabricantes explican en portada es que el pico de 1100 lúmenes se mide en blanco neutro (4000K), donde todos los diodos blancos trabajan al máximo. Al pasar a luz cálida acogedora de 2700K el flujo baja ligeramente a unos 1055 lm (apenas inapreciable), y al seleccionar colores puros como azul profundo o rojo intenso la potencia luminosa cae a unos 150–300 lm debido a la física de los diodos monocromáticos."
+      ],
+      "bullets": [
+        "Flujo a 4000K: 1100 lm (~9W).",
+        "Flujo a 2700K: ~1055 lm.",
+        "Ángulo de apertura omnidireccional: ~240° gracias al difusor opal esférico."
+      ],
+      "callout": {
+        "label": "Dato de instalador",
+        "text": "Si tu techo tiene una lámpara colgante con pantalla muy opaca o necesitas iluminar un comedor de más de 22 m² con un único casquillo, Philips Hue también fabrica una variante superior de 1600 lúmenes (equivalente a 100W), aunque su bulbo es más grande (A67)."
+      }
+    },
+    {
+      "heading": "Atenuación al 0,2%, Zigbee 3.0 y comportamiento ante cortes de luz",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia que separa a Philips Hue de las bombillas inteligentes económicas se aprecia en dos momentos cotidianos: al atenuar la luz por la noche y cuando se va la electricidad. Mientras la mayoría de bombillas Wi-Fi de 12 € bajan hasta un 1% que sigue resultando bastante luminoso en una habitación a oscuras, la Hue White & Color de 1100 lm cae hasta un 0,2% real sin parpadeos ni saltos visibles, perfecta para despertadores progresivos o habitaciones de bebés.",
+        "Por otro lado, al utilizar Zigbee 3.0 en lugar de Wi-Fi (aunque también integra Bluetooth para pruebas rápidas sin puente), cada bombilla funciona como nodo repetidor de malla. Si sufres un corte de corriente en el barrio, puedes configurar dentro de la app Hue la opción 'Recuperación de energía' para que la bombilla permanezca apagada o vuelva a su último estado, evitando que toda la casa se encienda al 100% a las cuatro de la madrugada."
+      ]
+    },
+    {
+      "heading": "Bluetooth sin puente frente a Hue Bridge: qué pierdes si no compras el Bridge",
+      "level": 2,
+      "paragraphs": [
+        "Puedes usar esta bombilla nada más sacarla de la caja mediante Bluetooth desde tu teléfono (hasta 10 bombillas en una misma habitación) o emparejarla directamente con altavoces Amazon Echo compatibles con Zigbee. Sin embargo, usarla solo por Bluetooth limita enormemente su potencial.",
+        "Al añadir el Philips Hue Bridge conectado por cable al router desbloqueas el control fuera de casa, el soporte Matter, las rutinas de amanecer/atardecer locales (que siguen funcionando incluso si cae tu conexión a internet), la sincronización rápida con Hue Sync PC/TV y la compatibilidad con interruptores físicos sin pilas como el Hue Tap Dial o los módulos de pared."
+      ]
+    },
+    {
+      "heading": "Para quién sí vale la pena pagar el sobreprecio de Philips Hue",
+      "level": 2,
+      "paragraphs": [
+        "Pagar entre 45 y 55 euros por una sola bombilla E27 no tiene sentido si solo quieres encender y apagar una lámpara de pasillo desde el móvil o decirle a Alexa que ponga luz blanca; para eso una TP-Link Tapo L535E o una WiZ cumplen de sobra por una cuarta parte del dinero.",
+        "En cambio, la Philips Hue White & Color 1100 lm sí merece la inversión si estás construyendo un ecosistema domótico serio con más de 10 puntos de luz, si usas interruptores inalámbricos Hue en las paredes, si eres muy sensible al parpadeo/atenuación mínima en el dormitorio, o si planeas sincronizar la iluminación con videojuegos y películas sin retraso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo comprar la Philips Hue E27 1100 lm al mejor precio sin equivocarte",
+    "paragraphs": [
+      "Nunca compres las bombillas Philips Hue de una en una a su precio oficial de tarifa si necesitas equipar varias lámparas: los packs de 2 o 3 unidades (y los Starter Kits que incluyen el Hue Bridge y un Dimmer Switch) suelen rebajar el coste por bombilla entre un 25% y un 35% en ofertas habituales de Amazon. Verifica en la caja que ponga claramente '1100 lm' o '75W equiv.', ya que todavía quedan restos de stock antiguos de la generación de 806 lm ('60W equiv.') a precios parecidos.",
+      "Por último, comprueba tu casquillo y tensión de red: en España, Argentina, Chile y Perú necesitas la versión E27 (220–240V), mientras que en México, Colombia o Estados Unidos debes buscar la versión E26 (110–130V) marcada como A19 75W."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito obligatoriamente el Hue Bridge para usar la Philips Hue de 1100 lm?",
+      "answer": "No es obligatorio para empezar: puedes controlarla directamente por Bluetooth desde el móvil o conectarla a un Amazon Echo con hub Zigbee integrado. Sin embargo, necesitarás el Hue Bridge para controlarla fuera de casa, usar Matter, configurar escenas complejas o sincronizarla con PC y TV."
+    },
+    {
+      "question": "¿Qué ocurre si alguien apaga el interruptor tradicional de la pared?",
+      "answer": "Al cortar la corriente física, la bombilla se apaga y queda sin conexión hasta que vuelvan a pulsar el interruptor. Para evitar esto en casas con visitas, se suele colocar un módulo interruptor Hue tras el mecanismo original o un mando magnético Hue Dimmer Switch cubriendo el interruptor."
+    },
+    {
+      "question": "¿Consume electricidad aunque esté apagada desde la app?",
+      "answer": "Sí, como cualquier bombilla inteligente, mantiene su radio Zigbee/Bluetooth en escucha constante. Su consumo en reposo (standby) es mínimo, inferior a 0,4W–0,5W, lo que equivale a menos de 0,70 € al año por bombilla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

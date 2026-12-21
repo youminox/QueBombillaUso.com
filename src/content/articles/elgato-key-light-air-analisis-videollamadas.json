@@ -1,0 +1,205 @@
+{
+  "id": 139,
+  "slug": "elgato-key-light-air-analisis-videollamadas",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Elgato Key Light Air (1400 lm): Análisis para Streaming y Videollamadas",
+  "metaDescription": "Probamos el panel LED edge-lit con difusor multicapa de Elgato: control Wi-Fi desde PC/Stream Deck, confort visual sin deslumbrar y frente a Litra.",
+  "primaryKeyword": "elgato key light air opiniones analisis",
+  "secondaryKeywords": [
+    "elgato key light air opiniones analisis amazon",
+    "elgato key light air opiniones analisis opiniones",
+    "elgato key light air opiniones analisis especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Elgato Key Light Air",
+    "Elgato Key Light Neo",
+    "Logitech Litra Glow"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Panel LED Edge-Lit Wi-Fi con pie telescópico",
+    "lumensRange": "1400 lm (máximo regulable 1–100 %)",
+    "kelvinRange": "2900K – 7000K",
+    "criOrIp": "CRI ≥ 92 · Flicker-Free CC · IP20",
+    "keyAlert": "Necesita una red Wi-Fi de 2,4 GHz para emparejarse con Control Center; no tiene botones físicos de brillo ni Kelvin en el propio panel."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1808,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "El Elgato Key Light Air es uno de los mejores paneles LED de escritorio para videollamadas y streaming por su tecnología edge-lit con difusor multicapa, que entrega 1400 lúmenes suaves sin deslumbrar ni provocar fatiga ocular durante horas. Su rango de 2900K a 7000K con CRI ≥ 92 garantiza pieles naturales sin parpadeos en cámara, aunque su dependencia total del control por Wi-Fi lo hace menos práctico si buscas botones físicos.",
+  "comparisonTable": {
+    "caption": "Elgato Key Light Air frente a Elgato Key Light Neo y Logitech Litra Glow",
+    "headers": [
+      "Modelo",
+      "Flujo y Tecnología",
+      "Rango Kelvin y CRI",
+      "Control y Alimentación",
+      "Montaje Incluido"
+    ],
+    "rows": [
+      [
+        "Elgato Key Light Air",
+        "1400 lm · 80 LEDs OSRAM Edge-Lit",
+        "2900K – 7000K · CRI ≥ 92",
+        "Wi-Fi 2.4 GHz (App PC/Mac/Móvil/Stream Deck) · Fuente 13V",
+        "Base pesada independiente + mástil 60–88 cm"
+      ],
+      [
+        "Elgato Key Light Neo",
+        "400 lm (USB-A) / 1000 lm (USB-C PD) · Edge-Lit",
+        "2900K – 7000K · CRI ≥ 94",
+        "Botones traseros físicos + Wi-Fi opcional · USB-C",
+        "Pinza para monitor / portátil (rosca 1/4\")"
+      ],
+      [
+        "Logitech Litra Glow",
+        "250 lm · TrueSoft difusor sin marco",
+        "2700K – 6500K · CRI 93",
+        "Botones físicos + USB-A (software G HUB)",
+        "Pinza articulada para monitor (rosca 1/4\")"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Key Light Air (Panel LED Wi-Fi 1400 lm)",
+      "badge": "Análisis Protagonista · Confort Pro",
+      "bestFor": "Teletrabajo intensivo, creadores en escritorio pequeño/medio y usuarios de Stream Deck",
+      "powerAndLumens": "25W · 1400 lm (regulable sin saltos 1 % – 100 %)",
+      "kelvinAndCri": "2900K – 7000K · CRI ≥ 92 (80 LEDs OSRAM)",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz · Alimentador 100–240V a 13V CC",
+      "priceRange": "115–135 € / $",
+      "keySpecs": [
+        "Arquitectura edge-lit: los 80 LEDs apuntan hacia el marco lateral y rebotan en un difusor multicapa",
+        "Base pesada autoportante de perfil bajo que no ocupa espacio ni muerde la mesa",
+        "Mástil telescópico ajustable de 60 cm a 88 cm con rótula 3D de 1/4\"",
+        "Driver de corriente continua libre de parpadeo (Flicker-Free) para 24/30/60/120 fps"
+      ],
+      "pros": [
+        "Luz extremadamente suave que evita el reflejo redondo típico de los aros LED en las gafas",
+        "Cero parpadeo en vídeo y excelente fidelidad cromática CRI ≥ 92",
+        "Integración automática con Windows, macOS y Stream Deck (puede encenderse al abrir Zoom/OBS)"
+      ],
+      "cons": [
+        "Sin botones físicos en el panel: si falla el Wi-Fi o cambias de PC corporativo con VPN bloqueada, pierdes control",
+        "El mástil máximo de 88 cm queda justo si trabajas de pie en un standing desk muy alto"
+      ],
+      "analysis": "Elgato diseñó el Key Light Air como una versión compacta y con pie de escritorio de su hermano mayor Key Light (2800 lm). Su punto fuerte diferencial frente a paneles LED baratos de Amazon reside en la óptica edge-lit: en lugar de colocar los diodos apuntando directo a tu cara tras un plástico fino, los 80 LEDs OSRAM de alta eficiencia están ocultos en el perímetro interior, proyectando la luz hacia una guía acrílica y un difusor multicapa. El resultado es una superficie luminosa uniforme de 20,5 x 20,5 cm que puedes mirar de frente durante una jornada laboral de 8 horas sin irritación ocular y sin el antiestético anillo reflejado en las gafas. Con 1400 lúmenes reales, un solo Key Light Air colocado a 60–80 cm ilumina con holgura un plano de busto en 4K a ISO bajo. Su único talón de Aquiles es depender exclusivamente de Wi-Fi 2,4 GHz para regular brillo y temperatura desde la app Control Center.",
+      "queryES": "Elgato Key Light Air",
+      "queryUS": "Elgato Key Light Air"
+    },
+    {
+      "name": "Elgato Key Light Neo",
+      "badge": "Alternativa Compacta con Botones",
+      "bestFor": "Portátiles, mesas muy pequeñas y usuarios que quieren botones físicos + alimentación USB-C",
+      "powerAndLumens": "400 lm (USB 5V) / 1000 lm (USB-C PD 3A)",
+      "kelvinAndCri": "2900K – 7000K · CRI ≥ 94",
+      "protocolOrSocket": "USB-C + Wi-Fi opcional · Botones traseros",
+      "priceRange": "85–95 € / $",
+      "keySpecs": [
+        "Se alimenta directamente por USB-C desde el ordenador o un cargador PD para desbloquear 1000 lm",
+        "Dial y botones físicos integrados en la carcasa para no depender del Wi-Fi",
+        "Incluye pinza para montar sobre el borde del monitor"
+      ],
+      "pros": [
+        "Funciona sin configurar redes Wi-Fi, ideal para portátiles de empresa con restricciones",
+        "CRI ≥ 94 ligeramente superior y tamaño muy transportable"
+      ],
+      "cons": [
+        "Si lo conectas a un puerto USB-A normal de PC, queda limitado a 400 lm",
+        "No incluye pie de escritorio autoportante (solo pinza de monitor)"
+      ],
+      "analysis": "El Elgato Key Light Neo soluciona la principal crítica que recibía el Key Light Air: la ausencia de controles físicos. Incorpora una rueda y botones traseros para ajustar intensidad y temperatura al instante, además de conexión USB-C sin ladrillo de corriente propietario. Eso sí, para alcanzar sus 1000 lúmenes máximos exige conectarse a un cargador USB-C Power Delivery de al menos 15W (5V/3A), ya que un puerto USB estándar de portátil lo limita a 400 lúmenes. Si tienes espacio en la mesa y quieres más potencia (1400 lm) y un pie separado del monitor para colocar la luz en ángulo de 45 grados (esquema Rembrandt), el Key Light Air sigue dando un resultado más cinematográfico.",
+      "queryES": "Elgato Key Light Neo",
+      "queryUS": "Elgato Key Light Neo"
+    },
+    {
+      "name": "Logitech Litra Glow",
+      "badge": "Alternativa Económica para Monitor",
+      "bestFor": "Videollamadas diarias en Teams/Zoom con presupuesto contenido y sin espacio en mesa",
+      "powerAndLumens": "250 lm · Difusor TrueSoft",
+      "kelvinAndCri": "2700K – 6500K · CRI 93",
+      "protocolOrSocket": "USB-A (5V) · Botones traseros + Logitech G HUB",
+      "priceRange": "55–69 € / $",
+      "keySpecs": [
+        "Tecnología TrueSoft de Logitech con difusión muy suave para uso cercano",
+        "Certificación UL para seguridad ocular durante exposiciones prolongadas",
+        "Botones traseros de brillo y temperatura en 5 pasos + control fino por USB en PC/Mac"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que el Key Light Air y se instala en 30 segundos sobre el monitor",
+        "Se enciende automáticamente con la webcam si usas Logitech G HUB"
+      ],
+      "cons": [
+        "Sus 250 lúmenes se quedan cortos si la habitación está muy oscura o si alejas la luz más de 60 cm",
+        "Al ir justo sobre el monitor, ilumina de forma más plana que un panel lateral a 45°"
+      ],
+      "analysis": "Logitech Litra Glow juega en una liga de potencia inferior (250 lm frente a los 1400 lm del Key Light Air), pero es un rival directo en escritorio para quienes solo hacen videollamadas de trabajo y no quieren cables ni trípodes sobre la mesa. Su difusor TrueSoft con CRI 93 favorece muchísimo el tono de piel a distancias cortas de 45–60 cm. Sin embargo, si grabas vídeo con cámara dedicada, usas fondos oscuros o quieres colocar la luz en un lateral a un metro de distancia para modelar el rostro con sombras suaves, los 250 lúmenes del Litra Glow no llegan y la reserva de potencia del Elgato Key Light Air marca la diferencia.",
+      "queryES": "Logitech Litra Glow",
+      "queryUS": "Logitech Litra Glow"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Óptica Edge-Lit y confort visual frente a los aros de luz convencionales",
+      "level": 2,
+      "paragraphs": [
+        "La razón por la que muchos profesionales terminan guardando en un cajón su aro de luz barato tras dos semanas de teletrabajo es doble: fatiga ocular y reflejos artificiales. En un aro LED estándar, cientos de diodos SMD apuntan directamente hacia tus ojos tras un plástico translúcido fino, creando un punto de alta luminancia que provoca sequedad ocular y dibuja un círculo blanco brillante en el centro de las pupilas o sobre los cristales de las gafas.",
+        "Elgato Key Light Air utiliza una arquitectura de iluminación lateral (edge-lit) idéntica a la de los monitores profesionales: los 80 LEDs OSRAM están montados en los bordes internos apuntando hacia el centro de una placa guía óptica acrílica, y un difusor opalino multicapa reparte la luz en toda la superficie cuadrada. Esto reduce drásticamente el brillo puntual por centímetro cuadrado (nits) manteniendo 1400 lúmenes totales, logrando una luz envolvente mucho más amable para la vista."
+      ],
+      "bullets": [
+        "Superficie emisora efectiva de 20,5 × 20,5 cm (420 cm² de difusión continua).",
+        "Rango Kelvin continuo de 2900K (cálido nocturno) a 7000K (luz día fría) para igualar la luz de tu ventana."
+      ]
+    },
+    {
+      "heading": "Control Wi-Fi, Stream Deck y el detalle de las redes corporativas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de focos de estudio con mando infrarrojo o potenciómetros traseros, el Key Light Air se gobierna íntegramente a través de la aplicación Elgato Control Center (Windows, macOS, iOS y Android) o mediante botones asignados en un Stream Deck. Esto resulta comodísimo en un escritorio doméstico: puedes encender la luz, bajarla del 60 % al 35 % o cambiar de 5600K a 3800K sin levantarte de la silla, e incluso automatizar el encendido al abrir OBS Studio o una llamada de Zoom.",
+        "No obstante, conviene conocer una limitación práctica antes de comprar: la configuración inicial y el control requieren que el ordenador y el panel estén en la misma red Wi-Fi de 2,4 GHz. Si trabajas con un portátil de empresa bloqueado por VPN estricta que impide ver dispositivos de la red local (mDNS), no podrás controlarlo desde ese PC y tendrás que usar la app del teléfono móvil como mando a distancia."
+      ],
+      "callout": {
+        "label": "Posición óptima en el escritorio",
+        "text": "Coloca el Key Light Air ligeramente por encima de la línea de los ojos y desplazado unos 35°–45° a un lado de la cámara (no justo detrás del monitor). Así evitarás reflejos en las gafas y darás volumen natural al rostro."
+      }
+    },
+    {
+      "heading": "Para quién sí merece la pena el Elgato Key Light Air y para quién no",
+      "level": 2,
+      "paragraphs": [
+        "El Key Light Air es la compra acertada si pasas varias horas al día en videollamadas o haciendo streaming en un escritorio de tamaño pequeño o medio, valoras una mesa despejada (su base metálica plana pesa lo suficiente para no volcar sin necesidad de mordazas que dañen mesas de cristal o melamina fina) y necesitas suficiente potencia para trabajar con cámaras réflex o webcams exigentes a ISO bajo.",
+        "En cambio, no es el producto ideal si buscas iluminación móvil para grabar en exteriores (requiere enchufe de pared 100–240V, no funciona por batería ni USB), si tu estudio es muy amplio y necesitas colocar la luz a más de 1,5 metros de distancia (donde el Elgato Key Light de 2800 lm o un foco COB con softbox rinden mejor), o si prefieres controles físicos analógicos sin depender del Wi-Fi."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Elgato Key Light Air funciona sin conexión a internet o sin Wi-Fi?",
+      "answer": "El panel solo tiene un interruptor físico trasero de encendido/apagado (I/O) y un botón de reset. Una vez configurado con tu brillo y temperatura favoritos, los recuerda en memoria al encenderlo desde el interruptor, pero para modificar brillo o grados Kelvin necesitas conectarlo a tu red Wi-Fi local de 2,4 GHz mediante la app Control Center en móvil o PC."
+    },
+    {
+      "question": "¿Genera parpadeo o bandas negras al grabar con cámara DSLR o iPhone?",
+      "answer": "No. Elgato utiliza un driver de corriente continua (CC) alimentado por fuente externa de 13V libre de modulación PWM visible. Es totalmente estable a 24, 25, 30, 50 y 60 fps tanto en Europa (50 Hz) como en América (60 Hz)."
+    },
+    {
+      "question": "¿Es suficiente un solo Elgato Key Light Air o necesito dos?",
+      "answer": "Para videollamadas y streaming de plano medio/busto a menos de 90 cm de distancia, una sola unidad al 40 %–65 % de brillo suele ser más que suficiente, apoyada por la luz ambiental de la habitación o del monitor. Solo necesitarías un segundo panel si buscas eliminar por completo la sombra del lado opuesto en grabaciones de estudio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "que-es-deslumbramiento-ugr-19-oficinas-y-estudios",
+    "normativa-iluminacion-oficinas-comercios-talleres-lux",
+    "que-son-par-ppfd-dli-lamparas-led-plantas-interior"
+  ]
+}

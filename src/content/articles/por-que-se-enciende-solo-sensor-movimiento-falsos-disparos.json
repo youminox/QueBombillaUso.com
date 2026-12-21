@@ -1,0 +1,193 @@
+{
+  "id": 80,
+  "slug": "por-que-se-enciende-solo-sensor-movimiento-falsos-disparos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Por Qué Salta Solo un Sensor de Movimiento (Falsos Disparos y Soluciones)",
+  "metaDescription": "Corrientes de aire caliente, radiadores, ramas al viento, ventiladores en radar mmWave y picos de red: guía de diagnóstico y corrección.",
+  "primaryKeyword": "por que salta solo sensor de movimiento solucion",
+  "secondaryKeywords": [
+    "por que salta solo sensor de movimiento solucion guia",
+    "por que salta solo sensor de movimiento solucion calculo",
+    "por que salta solo sensor de movimiento solucion consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Sensor PIR / Radar mmWave / Microondas",
+    "lumensRange": "Control de carga 5W – 1200W",
+    "kelvinRange": "N/A (Detección térmica o Doppler)",
+    "criOrIp": "IP20 interior · IP44–IP65 exterior",
+    "keyAlert": "Un sensor PIR no detecta movimiento físico sino cambios bruscos de calor; un radar mmWave atraviesa puertas finas y detecta ventiladores."
+  },
+  "amazonBrandsModels": [
+    "Aqara Presence Sensor FP1E"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1546,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un sensor de movimiento se enciende solo por causas distintas según su tecnología: los sensores infrarrojos (PIR) saltan por corrientes de aire caliente, radiadores, luz solar directa o insectos sobre la lente; los radares mmWave o de microondas disparan por aspas de ventiladores, cortinas en movimiento o vibraciones tras tabiques finos; y los interruptores con sensor cableados a 230V pueden rearmarse solos por picos de tensión eléctrica.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido de falsos disparos según tipo de sensor de movimiento",
+    "headers": [
+      "Síntoma / Falso disparo",
+      "Tecnología afectada",
+      "Causa física real",
+      "Solución inmediata",
+      "Dificultad"
+    ],
+    "rows": [
+      [
+        "Salta al encender calefacción o A/C",
+        "PIR (Infrarrojo pasivo)",
+        "Cambio brusco de gradiente térmico (> 2 °C)",
+        "Reorientar lejos de rejillas o radiadores",
+        "Baja"
+      ],
+      [
+        "Se enciende de noche en jardín sin nadie",
+        "PIR exterior / Foco solar",
+        "Ramas calientes al viento, gatos o arañas en lente",
+        "Limpiar lente Fresnel y bajar dial SENS",
+        "Baja"
+      ],
+      [
+        "Nunca apaga o salta con puerta cerrada",
+        "Radar mmWave / Microondas",
+        "Atraviesa pladur o detecta ventilador/cortina",
+        "Reducir alcance en app o usar filtro IA",
+        "Media"
+      ],
+      [
+        "Parpadea o salta tras corte de luz",
+        "Sensor cableado 230V/120V",
+        "Autotest al volver la red o neutro ausente",
+        "Añadir condensador bypass o revisar fase",
+        "Media"
+      ],
+      [
+        "Enciende a pleno sol de mediodía",
+        "PIR / Microondas con LUX",
+        "Dial LUX girado hacia el icono del Sol",
+        "Girar potenciómetro LUX hacia la Luna",
+        "Muy baja"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aqara Presence Sensor FP1E",
+      "badge": "Radar mmWave con Filtro IA",
+      "bestFor": "Sustituir sensores que fallan en salones, baños o despachos con aire acondicionado y mascotas",
+      "powerAndLumens": "USB-A 5V 1A (< 1.5W consumo continuo)",
+      "kelvinAndCri": "N/A · Radar milimétrico 60 GHz + IA espacial",
+      "protocolOrSocket": "Zigbee 3.0 · Compatible Matter vía Hub Aqara",
+      "priceRange": "42 – 52 € / $",
+      "keySpecs": [
+        "Algoritmo de IA integrado que aprende a ignorar ventiladores, cortinas y mascotas pequeñas",
+        "Detección de presencia estática real (sigue activo aunque no te muevas leyendo)",
+        "Ajuste preciso de distancia máxima en centímetros desde la app (hasta 6 metros)",
+        "Cabezal magnético rotatorio 360° para evitar zonas problemáticas"
+      ],
+      "pros": [
+        "Inmune a radiadores, cambios de temperatura y corrientes de aire caliente",
+        "Configuración mucho más sencilla y económica que el FP2 de múltiples zonas",
+        "Latencia inferior a 200 ms al entrar en la habitación"
+      ],
+      "cons": [
+        "Requiere cable USB enchufado permanentemente (no funciona a pilas)",
+        "Necesita un Hub Zigbee de Aqara (M2, M3, E1 o cámara G3) para operar"
+      ],
+      "analysis": "El Aqara Presence Sensor FP1E soluciona los dos extremos que desesperan en domótica: los sensores PIR que se disparan solos cuando arranca la calefacción y los radares mmWave baratos que no dejan de encender la luz porque detectan el movimiento de una cortina o del ventilador de techo. Al operar en la banda de 60 GHz combinada con un filtro de aprendizaje espacial en el propio dispositivo, el FP1E identifica fuentes de ruido repetitivas y permite acotar el rango exacto en metros desde el móvil. Si tu pasillo o baño da falsos disparos constantes con un sensor infrarrojo clásico, pasar a este radar calibrado elimina el problema de raíz y además evita que la luz se apague mientras estás quieto.",
+      "queryES": "Aqara Presence Sensor FP1E Zigbee",
+      "queryUS": "Aqara Presence Sensor FP1E mmWave"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Causas térmicas en sensores PIR: aire, radiadores y sol",
+      "level": 2,
+      "paragraphs": [
+        "La inmensa mayoría de focos exteriores y sensores de pasillo funcionan mediante infrarrojos pasivos (PIR). Un PIR no 've' objetos en movimiento, sino variaciones rápidas de radiación térmica entre las distintas facetas de su lente blanca de Fresnel. Cuando una persona camina, su calor corporal (unos 36 °C) cruza de una zona a otra frente a un fondo a 21 °C y el circuito cierra el relé.",
+        "Por esa razón física, cualquier fuente capaz de alterar rápidamente la temperatura del aire o de una superficie dentro de su cono de visión disparará la luz sin que haya nadie. Los culpables más habituales en interiores son las salidas de aire acondicionado, los radiadores bajo ventanas, las secadoras de ropa y los rayos de sol entrando entre persianas movidas por el viento."
+      ],
+      "bullets": [
+        "Solución 1: nunca apuntes un PIR hacia una ventana, un split de climatización ni una caldera.",
+        "Solución 2: en exterior, limpia telarañas e insectos sobre la cúpula cada 3 meses; una araña a 2 cm de la lente cubre varios segmentos térmicos.",
+        "Solución 3: usa cinta aislante opaca o las viseras de plástico incluidas para tapar el tercio inferior o lateral de la lente si apunta hacia la calle o setos."
+      ],
+      "callout": {
+        "label": "Truco de calibración de potenciómetros",
+        "text": "Si tu foco tiene tres diales (TIME, SENS, LUX), pon SENS al 40 % y LUX casi al mínimo (símbolo de luna). Mucha gente deja SENS al máximo de fábrica, haciendo que salte hasta con una polilla."
+      }
+    },
+    {
+      "heading": "Falsos disparos en radares de microondas y mmWave (5.8 y 60 GHz)",
+      "level": 2,
+      "paragraphs": [
+        "Los sensores de microondas (5.8 GHz) y de onda milimétrica (24 o 60 GHz) emiten una señal electromagnética continua y analizan el efecto Doppler del rebote. Su gran ventaja es que detectan incluso la respiración de una persona inmóvil y no les afecta el calor del ambiente. Sin embargo, presentan dos trampas muy frecuentes en viviendas reales.",
+        "En primer lugar, las ondas de 5.8 GHz atraviesan con facilidad puertas de madera, mamparas de ducha, cristales y tabiques ligeros de pladur: puedes encender la luz del baño simplemente caminando por el pasillo contiguo. En segundo lugar, cualquier objeto metálico o con agua que oscile —aspas de ventilador de techo, robots aspiradores, cortinas junto a una ventana abierta o incluso tuberías de desagüe vibrantes— genera un eco Doppler idéntico al de una persona."
+      ],
+      "bullets": [
+        "Baja la potencia o distancia de detección desde la app o los microinterruptores DIP (de 8 m a 3–4 m).",
+        "Excluye zonas del mapa si usas un radar avanzado como Aqara FP1E o FP2.",
+        "Orienta el sensor en ángulo descendente hacia el centro útil de la sala, evitando apuntar directamente al techo si tienes ventilador."
+      ]
+    },
+    {
+      "heading": "Fallos eléctricos: picos de red, relés pegados y bombillas LED sin neutro",
+      "level": 2,
+      "paragraphs": [
+        "A veces el sensor no detecta nada extraño, pero la luz se enciende sola justo después de que arranque la nevera, suba la persiana motorizada o haya un microcorte eléctrico. Muchos sensores empotrables económicos de 2 hilos (sin cable neutro) utilizan la propia carga de la bombilla para alimentar su electrónica interna mediante una pequeña corriente residual.",
+        "Cuando sustituyes una bombilla incandescente por una LED de bajo consumo (5W–8W), esa corriente residual carga los condensadores del driver LED hasta que provocan un destello o confunden al triac del sensor, manteniéndolo encendido en bucle. Asimismo, tras cualquier microcorte en la línea de 230V o 120V, casi todos los sensores ejecutan un ciclo de calentamiento de 30 a 60 segundos dejando la luz encendida automáticamente."
+      ],
+      "bullets": [
+        "Si el interruptor-sensor no lleva cable neutro, instala un condensador antiparpadeo (bypass) en paralelo con la bombilla.",
+        "Comprueba que el sensor admite carga mínima LED (muchos antiguos exigen mínimo 40W para cerrar bien el triac).",
+        "En exterior, revisa la junta de goma del prensaestopas: la humedad en la regleta de conexiones deriva corriente y dispara el relé."
+      ]
+    },
+    {
+      "heading": "Protocolo de 5 minutos para aislar el problema en casa",
+      "level": 2,
+      "paragraphs": [
+        "Para saber con certeza si el fallo es ambiental o de hardware averiado, realiza una prueba de aislamiento sencilla. Cubre completamente la cúpula del sensor PIR con una caja de cartón opaca o un paño grueso (sin tocar los cables) y espera 15 minutos. Si la luz sigue encendiéndose sola bajo el cartón, el problema es eléctrico (triac dañado, picos de red, humedad en bornes o incompatibilidad con la bombilla LED) y debes sustituir el sensor.",
+        "Si bajo la caja opaca deja de saltar por completo, el circuito electrónico está sano y el disparador se encuentra dentro de la habitación: busca corrientes de aire, mascotas, plantas movidas por el viento o reflejos de faros de coches en el cristal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene cambiar de sensor en lugar de seguir ajustando",
+    "paragraphs": [
+      "Si tienes un sensor PIR económico de más de 5 años instalado en exterior o en un baño con mucha condensación, la lente de Fresnel amarilleada y los condensadores secos provocan disparos aleatorios imposibles de corregir con el dial de sensibilidad.",
+      "Para exteriores con mascotas o viento, elige un sensor PIR de doble elemento (pet-immune) o con ángulo restringido; para interiores domóticos donde quieres fiabilidad total sin depender de la temperatura ambiente, el salto a un radar mmWave calibrable con filtro inteligente como el Aqara FP1E resuelve definitivamente los falsos encendidos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi foco solar exterior se enciende solo por la noche aunque no haya viento?",
+      "answer": "Suele deberse a tres motivos: insectos pequeños o arañas atraídos por el calor del foco caminando sobre la lente, batería degradada que al bajar de voltaje reinicia el controlador cada pocos minutos, o un gato/pájaro entrando en el borde del ángulo de 120°."
+    },
+    {
+      "question": "¿Un sensor de movimiento consume mucha electricidad cuando está en reposo?",
+      "answer": "No. Un sensor PIR cableado estándar consume entre 0.4W y 0.9W en espera (alrededor de 4 a 7 kWh al año, menos de 1.5 € anuales). Los modelos de radar mmWave consumen algo más, entre 1W y 1.8W continuos."
+    },
+    {
+      "question": "¿Puedo conectar varios focos LED a un solo sensor de movimiento?",
+      "answer": "Sí, siempre que no superes la carga máxima especificada para iluminación LED (inductiva/capacitiva), que suele ser mucho menor que la carga resistiva. Un sensor marcado para 1000W incandescentes normalmente admite un máximo de 150W a 300W en bombillas LED debido al pico de arranque de sus drivers."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "mejores-luces-nocturnas-sensor-movimiento-pasillos-armarios",
+    "mejores-sensores-presencia-humana-mmwave-domotica"
+  ]
+}

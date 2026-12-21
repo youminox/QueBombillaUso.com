@@ -1,0 +1,160 @@
+{
+  "id": 292,
+  "slug": "como-reciclar-bombillas-led-fluorescentes-y-bajo-consumo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Cómo y Dónde Reciclar Bombillas LED, Tubos Fluorescentes y CFL",
+  "metaDescription": "Por qué las bombillas bajo consumo contienen mercurio, qué hacer si se rompe una en casa y cómo desechar LED y halógenas correctamente.",
+  "primaryKeyword": "donde tirar y reciclar bombillas led y fluorescentes",
+  "secondaryKeywords": [
+    "donde tirar y reciclar bombillas led y fluorescentes guia",
+    "donde tirar y reciclar bombillas led y fluorescentes calculo",
+    "donde tirar y reciclar bombillas led y fluorescentes consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips Ultra Efficient 50.000 h"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Residuos RAEE: LED, CFL, Fluorescentes T8, Halógenas",
+    "lumensRange": "Reciclaje obligatorio en Puntos Limpios / Contenedores RAEE",
+    "kelvinRange": "NUNCA al contenedor verde de vidrio",
+    "criOrIp": "CFL y T8 contienen 1,5–5 mg de mercurio recuperable",
+    "keyAlert": "Jamás tires una bombilla LED o fluorescente al contenedor verde del vidrio: contaminan el horno de fundición y arruinan lotes enteros de botellas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1122,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las bombillas LED, los tubos fluorescentes y las lámparas de bajo consumo (CFL) nunca deben tirarse a la basura orgánica ni al contenedor verde de vidrio. Son residuos electrónicos (RAEE) que debes depositar gratuitamente en los contenedores de reciclaje de ferreterías, supermercados, tiendas de iluminación (red Ambilamp en España o centros de acopio RAEE en Latinoamérica) o en el punto limpio municipal.",
+  "comparisonTable": {
+    "caption": "Dónde desechar cada tipo de bombilla según su tecnología y toxicidad",
+    "headers": [
+      "Tipo de lámpara",
+      "¿Contiene mercurio?",
+      "Dónde se recicla",
+      "Contenedor doméstico prohibido",
+      "Tasa de recuperación"
+    ],
+    "rows": [
+      [
+        "Bombilla LED (E27, E14, GU10)",
+        "No (contiene placa PCB y aluminio)",
+        "Punto limpio / Contenedor tienda (RAEE)",
+        "Vidrio (verde) y envases (amarillo)",
+        "Hasta 90 % (aluminio, cobre, plástico)"
+      ],
+      [
+        "Bajo consumo (CFL espiral/tubo)",
+        "Sí (1,5 – 5 mg de mercurio)",
+        "Punto limpio / Contenedor específico RAEE",
+        "Orgánica (gris) y vidrio (verde)",
+        "~95 % (vidrio, metales y mercurio)"
+      ],
+      [
+        "Tubos fluorescentes (T8 / T5)",
+        "Sí (3 – 10 mg de mercurio)",
+        "Punto limpio / Almacén eléctrico",
+        "Basura general (riesgo rotura)",
+        "~95 % (fósforo y mercurio sellado)"
+      ],
+      [
+        "Incandescentes y Halógenas",
+        "No (vidrio + tungsteno)",
+        "Basura resto (gris) o punto limpio",
+        "Contenedor verde de vidrio",
+        "Vidrio no compatible con envases"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips LED Ultra Efficient E27 (Clase A · 50.000 horas)",
+      "badge": "Menos Residuos a Largo Plazo",
+      "bestFor": "Reducir al mínimo el reemplazo frecuente de bombillas en pasillos, salones y luminarias de uso intenso",
+      "powerAndLumens": "4W · 840 lm (210 lm/W, equivalente a 60W)",
+      "kelvinAndCri": "2700K Blanco Cálido o 4000K Neutro · CRI ≥ 80",
+      "protocolOrSocket": "Casquillo E27 · 220–240V AC (vidrio transparente o mate)",
+      "priceRange": "9–13 € / $ (unidad)",
+      "keySpecs": [
+        "Vida útil certificada de 50.000 horas (más de 3 veces la de un LED estándar)",
+        "Etiqueta energética Clase A real con eficacia récord de 210 lúmenes por vatio",
+        "Cero mercurio y cero sustancias peligrosas conforme a normativa RoHS",
+        "Ahorra más de un 60 % de electricidad frente a un LED convencional de 9–10W"
+      ],
+      "pros": [
+        "Una sola bombilla dura hasta 30–40 años con 3,5 horas de uso diario",
+        "Reduce drásticamente la generación de residuos electrónicos domésticos",
+        "Amortiza su precio extra en menos de dos años en zonas muy encendidas"
+      ],
+      "cons": [
+        "Precio inicial por unidad superior al de una bombilla LED estándar",
+        "No es regulable mediante dimmer"
+      ],
+      "analysis": "La forma más efectiva de gestionar residuos de iluminación consiste en generar los menos posibles. La serie Ultra Efficient de Philips marca el techo tecnológico actual en eficiencia residencial: entrega 840 lúmenes consumiendo apenas 4 vatios (210 lm/W) y está diseñada para alcanzar las 50.000 horas de funcionamiento antes de bajar del 70 % de su flujo inicial. Frente a una bombilla CFL antigua que duraba 8.000 horas y contenía mercurio, o incluso frente a un LED básico de 15.000 horas, esta luminaria multiplica por tres la vida útil y elimina de raíz las sustituciones anuales en techos altos o lámparas de difícil acceso.",
+      "queryES": "Philips Ultra Efficient LED E27 4W Clase A",
+      "queryUS": "Philips Ultra Efficient LED A19 50000 hours"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué está prohibido tirar bombillas al contenedor verde de vidrio",
+      "level": 2,
+      "paragraphs": [
+        "El error doméstico más extendido al fundirse una bombilla consiste en arrojarla al iglú verde pensando que, como tiene ampolla de cristal, se recicla junto a los tarros y botellas. Sin embargo, el vidrio de las bombillas tiene una composición química distinta (vidrio borosilicatado o con recubrimientos internos de fósforo y plomo en casquillos antiguos) cuyo punto de fusión no coincide con el vidrio de envases.",
+        "Además, las bombillas LED incorporan disipadores de aluminio, resinas epoxi y placas electrónicas con soldaduras, mientras que las bombillas de bajo consumo y tubos fluorescentes contienen vapor de mercurio en su interior. Basta una sola bombilla mezclada en el camión de vidrio para contaminar toneladas de material reciclado."
+      ],
+      "callout": {
+        "label": "Obligación legal de recogida en tienda",
+        "text": "En España y toda la Unión Europea, cualquier comercio de iluminación, ferretería o gran superficie que venda bombillas está obligado por ley (Real Decreto 110/2015) a aceptar gratuitamente tu bombilla vieja al comprar una nueva, o disponer de contenedor público si supera los 400 m²."
+      }
+    },
+    {
+      "heading": "Protocolo de emergencia si se rompe una bombilla CFL o tubo fluorescente en casa",
+      "level": 2,
+      "paragraphs": [
+        "Si se te cae al suelo una bombilla de bajo consumo (de tubo en espiral) o un tubo fluorescente, libera entre 1,5 y 10 miligramos de mercurio en forma de vapor y polvo fino de fósforo. No entres en pánico, pero sigue un protocolo ordenado para evitar inhalarlo.",
+        "En primer lugar, saca a niños y mascotas de la habitación, apaga el aire acondicionado o ventilador para no dispersar el polvo y abre las ventanas durante al menos 15 minutos. Ponte guantes de goma o nitrilo y recoge los cristales grandes y el polvo con dos trozos de cartón rígido y cinta adhesiva ancha. Nunca utilices una aspiradora ni una escoba convencional, ya que vaporizarían y esparcirían el mercurio por toda la estancia. Mete todo en un frasco de cristal con tapa o doble bolsa sellada y llévalo al punto limpio."
+      ],
+      "bullets": [
+        "Las bombillas LED modernas NO contienen mercurio ni gases tóxicos; si se rompen, solo debes recoger los restos con precaución por posibles cortes.",
+        "Las halógenas e incandescentes antiguas tampoco llevan mercurio y, si no hay punto limpio cerca, deben ir al contenedor de resto (gris), nunca al vidrio verde."
+      ]
+    },
+    {
+      "heading": "Dónde encontrar puntos de recogida en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "En España existen más de 35.000 puntos de recogida gestionados por sistemas colectivos como Ambilamp: los encontrarás en las entradas de casi todos los supermercados (Carrefour, Alcampo, Mercadona en zonas habilitadas, Leroy Merlin, Bricomart/Obramat), tiendas de electricidad de barrio y puntos limpios fijos o móviles de tu ayuntamiento.",
+        "En México, Colombia, Chile y Argentina, el reciclaje de lámparas con mercurio y LED se canaliza a través de los programas de Manejo Especial o Puntos Verdes municipales (como los Reciclatrones en CDMX o Puntos Limpios en Santiago y Buenos Aires) y en contenedores específicos dentro de cadenas de mejoramiento del hogar como Home Depot, Sodimac o Easy."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las bombillas LED tienen mercurio o gases peligrosos?",
+      "answer": "No. Las bombillas LED funcionan con semiconductores sólidos y no contienen mercurio ni gases pesados. Sin embargo, su base alberga circuitos electrónicos, cobre y aluminio que deben reciclarse como residuo eléctrico (RAEE) para recuperar esos materiales."
+    },
+    {
+      "question": "¿Qué hago con las tiras LED adhesivas viejas que ya no funcionan?",
+      "answer": "Las tiras LED y sus fuentes de alimentación externas de 12V o 24V también son residuos RAEE. Debes enrollarlas y depositarlas en el contenedor de pequeños aparatos electrónicos del punto limpio o en las cajas de reciclaje de tiendas de electrónica y bricolaje."
+    },
+    {
+      "question": "¿Puedo tirar las bombillas halógenas de pinchos G9 o dicroicas GU10 al contenedor amarillo?",
+      "answer": "No. El contenedor amarillo es exclusivo para envases de plástico, latas y briks. Las halógenas antiguas deben llevarse a un punto limpio o, en su defecto, depositarse en el contenedor de fracción resto (gris) envueltas en papel para evitar cortes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

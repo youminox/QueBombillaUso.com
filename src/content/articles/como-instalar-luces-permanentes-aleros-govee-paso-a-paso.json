@@ -1,0 +1,157 @@
+{
+  "id": 226,
+  "slug": "como-instalar-luces-permanentes-aleros-govee-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-solares-y-exterior-jardin",
+  "title": "Cómo Instalar Luces Permanentes en Aleros y Cornisas (Distancia a la Pared)",
+  "metaDescription": "Distancia exacta desde la fachada (5 a 10 cm) para lograr el cono arquitectónico perfecto, fijación con tornillos/clips y empalmes estancos.",
+  "primaryKeyword": "como instalar luces permanentes exterior aleros",
+  "secondaryKeywords": [
+    "como instalar luces permanentes exterior aleros guia",
+    "como instalar luces permanentes exterior aleros calculo",
+    "como instalar luces permanentes exterior aleros consejos"
+  ],
+  "amazonBrandsModels": [
+    "Govee Permanent Outdoor Lights 2"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Módulos LED exteriores en guirnalda 36V DC",
+    "lumensRange": "40 – 50 lm por módulo (RGBIC + Blanco 2700K–6500K)",
+    "kelvinRange": "2700K arquitectónico – 6500K + RGBIC",
+    "criOrIp": "IP67 (módulos) / IP65 (fuente) · -20°C a 60°C",
+    "keyAlert": "No confíes únicamente en el adhesivo 3M en aleros expuestos a humedad o sol; fija siempre cada módulo con los clips de tornillo incluidos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1211,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Para instalar luces permanentes en aleros y cornisas con un efecto de arcos arquitectónicos definidos, coloca los módulos mirando hacia abajo a una distancia exacta de entre 5 y 10 cm respecto al plano de la fachada. Limpia la superficie con alcohol isopropílico, fija cada punto con adhesivo VHB más clips atornillados y sella los empalmes con las roscas estancas IP67.",
+  "comparisonTable": {
+    "caption": "Efecto visual según la distancia del módulo LED respecto a la pared de fachada",
+    "headers": [
+      "Distancia a la pared",
+      "Forma del haz en fachada",
+      "Alcance vertical del cono",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "3 – 4 cm",
+        "Arco muy estrecho y marcado en la parte alta",
+        "1,2 – 1,8 metros",
+        "Fachadas de ladrillo visto o piedra con relieve pronunciado"
+      ],
+      [
+        "5 – 10 cm (Óptima)",
+        "Cono arquitectónico nítido y equilibrado",
+        "2,0 – 3,0 metros",
+        "Estuco, monocapa, ladrillo liso y revestimientos estándar"
+      ],
+      [
+        "12 – 18 cm",
+        "Luz difusa ancha sin arcos definidos",
+        "3,5+ metros (muy tenue)",
+        "Cuando se busca baño general de porche y no arcos individuales"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee Permanent Outdoor Lights 2 (30m / 100ft)",
+      "badge": "Sistema Permanente Recomendado",
+      "bestFor": "Viviendas unifamiliares, chalés y porches que buscan iluminación arquitectónica blanca todo el año y escenas festivas",
+      "powerAndLumens": "36V DC · ~40 lm por módulo (72 módulos en kit 30 m)",
+      "kelvinAndCri": "2700K–6500K blanco cálido/frío dedicado + RGBIC",
+      "protocolOrSocket": "Wi-Fi + Bluetooth + Matter · Fuente IP65 (100–240V)",
+      "priceRange": "240–300 € / $",
+      "keySpecs": [
+        "Resistencia al agua IP67 en módulos y cables con protección UV anti-amarilleo",
+        "Certificación Matter para integrarse en Apple Home, Alexa y Google Home",
+        "Incluye cables de extensión estancos para saltar huecos entre tejados a dos aguas",
+        "Modo blanco cálido arquitectónico de 2700K de uso diario más de 100 escenas dinámicas"
+      ],
+      "pros": [
+        "Sustituye las luces navideñas temporales por una instalación limpia invisible de día",
+        "Conectores roscados con junta tórica de goma que evitan filtraciones de lluvia",
+        "Rango térmico operativo certificado de -20 °C a 60 °C"
+      ],
+      "cons": [
+        "La instalación en altura requiere escalera estable y tiempo para atornillar clips",
+        "El adaptador de corriente es IP65 (resiste salpicaduras), pero conviene protegerlo bajo techo o en caja estanca"
+      ],
+      "analysis": "Las Govee Permanent Outdoor Lights 2 mejoran respecto a la primera generación en un aspecto clave para quienes viven en viviendas unifamiliares: aumentan la luminosidad por módulo hasta 40 lúmenes e integran un blanco cálido puro de 2700K mucho más elegante para el uso diario durante los 11 meses que no son Navidad. Su diseño de lente cónica proyecta un abanico triangular de luz hacia abajo sobre la fachada sin deslumbrar a los vecinos ni contaminar el cielo nocturno, cumpliendo además con Matter para automatizar el encendido al anochecer.",
+      "queryES": "Govee Permanent Outdoor Lights 2 exterior",
+      "queryUS": "Govee Permanent Outdoor Lights 2 100ft"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Planificación del recorrido, punto de corriente y prueba en suelo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de subirte a la escalera, mide todo el perímetro de los aleros y localiza la toma de corriente exterior más cercana (o un enchufe protegido dentro del garaje desde el que sacar el cable de 36V). Dibuja un croquis sencillo indicando dónde hay saltos de altura entre el porche de entrada y la planta superior para saber exactamente dónde intercalar los cables de extensión incluidos en el kit.",
+        "Desenrolla toda la guirnalda en el salón o el garaje, conecta todos los tramos y enciéndela durante 10 minutos antes de fijar nada en la fachada. Verificarás que todos los segmentos se comunican correctamente y podrás calcular en qué punto exacto termina el último módulo."
+      ],
+      "bullets": [
+        "No cortes ni empalmes los cables de Govee por tu cuenta salvo que uses kits preparados para empalme estanco; perderás la garantía IP67.",
+        "Respeta la longitud máxima soportada por la fuente de alimentación del fabricante (habitualmente 30 m o 45 m según modelo)."
+      ]
+    },
+    {
+      "heading": "La regla de los 5 a 10 cm: cómo lograr el cono arquitectónico perfecto",
+      "level": 2,
+      "paragraphs": [
+        "El secreto visual de las luces permanentes de alero está en la distancia horizontal entre el centro del módulo LED y la pared vertical de la fachada. Si las pegas demasiado lejos (a 20 cm, cerca del canalón), la luz se dispersa en el aire y apenas dibuja un halo tenue. Si las pegas pegadas a 2 cm, el haz rebota bruscamente en los primeros ladrillos y exagera cualquier imperfección del revoco.",
+        "La medida universal recomendada por instaladores es de 5 a 10 cm desde la pared (idealmente 7–8 cm). Para mantener esa distancia constante sin medir cada módulo con el flexómetro en lo alto de la escalera, fabrica una plantilla guía con un trozo de madera o cartón rígido de 7,5 cm de ancho: apóyalo contra la fachada y pega el módulo justo al ras de su borde."
+      ],
+      "callout": {
+        "label": "Truco profesional de alineación",
+        "text": "Si tu alero tiene vértices en ángulo recto o tejados a dos aguas, coloca un módulo justo en el centro del vértice superior (cumbrera) para que los arcos queden simétricos a izquierda y derecha."
+      }
+    },
+    {
+      "heading": "Fijación definitiva: limpieza, adhesivo VHB y clips con tornillo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las cápsulas incluyen cinta adhesiva de doble cara 3M VHB de alta resistencia, las variaciones térmicas entre el verano (más de 45 °C bajo la cubierta) y la humedad invernal terminan despegando cualquier adhesivo sobre madera pintada, PVC texturizado o aluminio poroso al cabo de uno o dos años.",
+        "Limpia primero la zona con un paño humedecido en alcohol isopropílico para retirar polvo, telarañas y grasa. Presiona cada módulo firmemente durante 10 segundos y, a continuación, asegura cada lado (o como mínimo cada cable junto al módulo) con los clips plásticos y tornillos de acero inoxidable adecuados al material de tu alero (tornillo autorroscante para aluminio/PVC o tirafondo para madera)."
+      ]
+    },
+    {
+      "heading": "Protección de la fuente de alimentación y empalmes estancos",
+      "level": 2,
+      "paragraphs": [
+        "Los módulos LED y las uniones roscadas entre tiras cuentan con certificación IP67 (resistentes a lluvia intensa e incluso inmersión temporal), siempre que aprietes a mano los capuchones roscados hasta comprimir la junta de goma interior. Sin embargo, el controlador central y la fuente de alimentación suelen tener grado IP65.",
+        "Nunca dejes el transformador apoyado directamente en el suelo del jardín donde pueda encharcarse. Fíjalo en vertical bajo el porche o dentro de una caja estanca de registro exterior IP66, dejando un pequeño bucle de goteo (drip loop) en el cable antes de entrar en la caja para que el agua de lluvia escurra hacia abajo y no penetre hacia los conectores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué hago si el alero de mi casa está inclinado (paralelo al tejado) en lugar de plano?",
+      "answer": "Si el sofito sigue la inclinación del tejado, pegar el módulo directamente hará que la luz apunte hacia afuera en lugar de bajar paralela a la fachada. En esos casos conviene fijar un pequeño perfil o listón en cuña (o usar soportes angulados impresos en 3D) para que la lente mire verticalmente hacia el suelo."
+    },
+    {
+      "question": "¿Puedo usar las luces permanentes en blanco cálido normal sin que parezca Navidad?",
+      "answer": "Sí. En la app puedes seleccionar blanco cálido de 2700K–3000K y apagar módulos alternos (por ejemplo, encender solo uno de cada dos o cada tres) para lograr una iluminación arquitectónica sobria y elegante durante todo el año."
+    },
+    {
+      "question": "¿Cuánto consumen 30 metros de luces permanentes de alero encendidas cada noche?",
+      "answer": "En modo blanco cálido al 50–60 % de brillo, un kit de 30 metros consume alrededor de 20W a 25W en total. Encendidas 5 horas cada noche consumen unos 0,11 kWh al día (unos 3,3 kWh al mes), menos de 0,70 € mensuales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-focos-solares-exterior-sensor-movimiento",
+    "mejores-guirnaldas-luces-exterior-ip65-terraza",
+    "mejores-proyectores-led-exterior-cableados-ip66",
+    "mejores-luces-solares-jardin-caminos-vallas"
+  ]
+}

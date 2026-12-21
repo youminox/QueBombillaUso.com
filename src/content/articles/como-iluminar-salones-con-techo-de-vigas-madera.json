@@ -1,0 +1,168 @@
+{
+  "id": 270,
+  "slug": "como-iluminar-salones-con-techo-de-vigas-madera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Cómo Iluminar Techos con Vigas de Madera sin Bajar el Techo",
+  "metaDescription": "Soluciones reales con carriles negros entre vigas, tiras indirectas superiores bañando el entrevigado y apliques de pared bidireccionales.",
+  "primaryKeyword": "como iluminar techo vigas madera sin falso techo",
+  "secondaryKeywords": [
+    "como iluminar techo vigas madera sin falso techo guia",
+    "como iluminar techo vigas madera sin falso techo calculo",
+    "como iluminar techo vigas madera sin falso techo consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips Limbali Regleta Focos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Carril GU10 / Tira 24V COB / Aplique",
+    "lumensRange": "150 – 250 lm/m² (salón)",
+    "kelvinRange": "2700K – 3000K (luz cálida)",
+    "criOrIp": "CRI ≥ 90 · Madera absorbe ~40% luz",
+    "keyAlert": "La madera oscura absorbe mucha luz; evita haces hacia abajo sin rebote indirecto o crearás efecto cueva."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminar un techo con vigas de madera sin instalar falso techo, la estrategia más efectiva combina tres capas: luz indirecta con tiras LED de 24V sobre la cara superior de las vigas para bañar el entrevigado, carriles o regletas negras de superficie centradas entre vigas para iluminación puntual, y apliques de pared bidireccionales. Es clave aumentar el flujo un 25–35% porque la madera oscura absorbe luz.",
+  "comparisonTable": {
+    "caption": "Sistemas recomendados para techos con vigas vistas sin obra de pladur",
+    "headers": [
+      "Solución luminotécnica",
+      "Dónde se instala",
+      "Nivel lumínico recomendado",
+      "Temperatura y CRI",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Tira LED 24V COB en perfil aluminio",
+        "Cara superior de las vigas (si hay espacio) o lateral alto",
+        "800 – 1200 lm/m (regulable)",
+        "2700K–3000K · CRI ≥ 90",
+        "Elimina sombras duras y da sensación de mayor altura"
+      ],
+      [
+        "Regleta o carril monofásico negro",
+        "Centrado en el entrevigado o paralelo a una viga",
+        "400 – 550 lm por foco GU10",
+        "2700K–3000K · haz 36°–60°",
+        "Usa un único punto de luz existente sin rozas"
+      ],
+      [
+        "Aplique de pared arriba/abajo",
+        "Paredes perimetrales a 1,80–2,00 m de altura",
+        "600 – 900 lm por aplique",
+        "2700K · CRI ≥ 80/90",
+        "Baña el techo y las paredes sin tocar las vigas"
+      ],
+      [
+        "Cableado visto con tubo metálico + lámparas colgantes",
+        "Descolgado sobre mesa de comedor o isla",
+        "700 – 1200 lm sobre mesa",
+        "2700K · UGR bajo",
+        "Estética industrial o rústica limpia sin regatas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue / Philips Limbali Regleta de 3 o 4 Focos GU10",
+      "badge": "Solución Práctica Sin Obra",
+      "bestFor": "Salones con un solo punto de luz en el entrevigado que necesitan dirigir la luz hacia sofá, mesa y cuadros.",
+      "powerAndLumens": "Hasta 3× o 4× 5W LED GU10 (1050–1500 lm totales)",
+      "kelvinAndCri": "2700K–4000K según bombilla GU10 · CRI ≥ 90 recomendado",
+      "protocolOrSocket": "Casquillo GU10 · 220–240V (EU) / 120V (con bombillas locales)",
+      "priceRange": "45–75 € / $",
+      "keySpecs": [
+        "Cabezales orientables 350° para apuntar a paredes y muebles",
+        "Acabado aluminio negro mate o blanco según el entrevigado",
+        "Compatible con bombillas GU10 regulables o inteligentes"
+      ],
+      "pros": [
+        "Aprovecha la toma de techo existente sin abrir rozas",
+        "Permite orientar un foco hacia la pared para crear luz rebotada",
+        "Fácil sustitución de bombillas GU10 en el futuro"
+      ],
+      "cons": [
+        "No incluye las bombillas GU10 en todas las referencias (revisar ficha)",
+        "Si el entrevigado es muy estrecho, la barra larga debe ir paralela a las vigas"
+      ],
+      "analysis": "Una regleta de focos orientables GU10 en acabado negro mate o blanco (como la serie Philips Limbali) resuelve de golpe la falta de empotrables en techos de vigas. Al fijarse directamente sobre el único punto eléctrico del entrevigado, permite dirigir dos focos hacia la zona de estar o lectura y orientar un tercer foco ligeramente hacia la pared más cercana para generar un baño vertical que amplía visualmente la estancia. Al utilizar casquillos GU10 estándar, puedes instalar bombillas LED de alto índice cromático (CRI 90 o superior) en 2700K para realzar la veta natural de la madera sin saturar el techo de cables.",
+      "queryES": "Philips Limbali regleta focos negro GU10",
+      "queryUS": "Philips Hue Runner 3-spot track light black"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los techos con vigas de madera pierden tanta luz (cálculo real)",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al iluminar un salón o dormitorio con vigas vistas es aplicar la regla estándar de 150 lúmenes por metro cuadrado. Una madera barnizada en nogal, roble oscuro o pino envejecido tiene un factor de reflectancia de apenas el 15% al 25%, frente al 75%–85% de un techo liso pintado en blanco mate. En términos prácticos, la madera absorbe buena parte del flujo luminoso en lugar de rebotarlo hacia el suelo.",
+        "Para un salón de 25 m² con techo blanco bastarían unos 3.750 lúmenes repartidos en varias fuentes. Sin embargo, si ese mismo salón tiene vigas oscuras y entrevigado de madera o ladrillo visto, necesitarás entre 4.800 y 5.500 lúmenes totales (unos 200–220 lm/m²) combinados con paredes en tonos claros para evitar el efecto cueva. Si el entrevigado entre vigas está pintado en blanco, la pérdida se reduce notablemente y bastará subir el cálculo un 15%."
+      ],
+      "bullets": [
+        "Entrevigado en madera oscura: calcula 200–240 lm/m² para zona de estar.",
+        "Entrevigado blanco con vigas de madera: calcula 170–190 lm/m².",
+        "Altura de techo superior a 3,2 metros: suma otro 20% extra de lúmenes o acerca la luz mediante colgantes."
+      ]
+    },
+    {
+      "heading": "Luz indirecta sobre las vigas: el truco que multiplica la sensación de altura",
+      "level": 2,
+      "paragraphs": [
+        "Si las vigas dejan un hueco libre respecto a la pared o tienen un rebaje superior donde apoyar un perfil de aluminio, colocar tiras LED de 24V orientadas hacia el entrevigado transforma por completo el ambiente. Al bañar la parte alta del techo con una luz cálida continua (2700K o 3000K), el techo parece flotar y las vigas ganan volumen sin deslumbrar jamás a quien está sentado en el sofá.",
+        "Es fundamental usar tiras LED COB (sin puntos visibles) o tiras SMD de al menos 120 LEDs/m dentro de un perfil de aluminio con difusor opal. El aluminio disipa el calor y evita que la madera reseca o el polvo reduzcan la vida útil de los diodos. Para tiradas de más de 5 metros conviene trabajar a 24V DC y esconder la fuente de alimentación en una caja de registro o sobre la falsa viga más cercana a la pared."
+      ],
+      "callout": {
+        "label": "Precaución térmica y estética",
+        "text": "Nunca pegues una tira LED directamente sobre madera barnizada sin perfil metálico: el adhesivo se despega con el calor en pocos meses y la madera no disipa la temperatura del LED."
+      }
+    },
+    {
+      "heading": "Carriles electrificados y cableado visto sin hacer rozas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no existe falso techo y solo dispones de una toma eléctrica central, el carril monofásico de superficie es tu mejor aliado. Un carril negro mate instalado en paralelo a las vigas permite deslizar 4, 5 o 6 focos orientables a lo largo de 2 o 3 metros alimentados desde un único punto de luz. Si las vigas son el elemento protagonista, también puedes fijar cables textiles trenzados o tubos metálicos vistos (conducción tipo industrial de 16 mm) sujetos con grapas discretas hasta el punto exacto donde quieras colgar una lámpara sobre la mesa de comedor.",
+        "En hogares de España, Argentina, Chile o Perú con red a 220–240V, los carriles estándar soportan sin problema bombillas GU10 LED de 5W a 7W. En México, Colombia o Estados Unidos (110–127V), asegúrate de elegir carriles tipo H/J/L compatibles con tu tensión local y bombillas GU10 o PAR20 de 120V."
+      ]
+    },
+    {
+      "heading": "Apliques de pared bidireccionales y lámparas de pie como apoyo",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces la solución más limpia consiste en dejar el techo completamente intacto y trasladar la iluminación general a las paredes. Instalar dos o tres apliques de pared bidireccionales (que emiten un haz hacia arriba y otro hacia abajo) a unos 1,90 metros del suelo proyecta abanicos de luz cálida que alcanzan las vigas desde abajo, resaltando su textura de forma muy acogedora.",
+        "Completa el esquema con una lámpara de pie arqueada junto al sofá y una lámpara de sobremesa en el aparador. Al encender varias fuentes a media altura con bombillas de CRI ≥ 90 en 2700K, los tonos ámbar y vetas de la madera se ven naturales y vibrantes, mientras que una luz fría de 4000K o 5000K apagaría la madera dándole un aspecto grisáceo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué temperatura de color (Kelvin) queda mejor con vigas de madera?",
+      "answer": "La temperatura ideal es 2700K (blanco muy cálido) o 3000K (blanco cálido) con un índice de reproducción cromática CRI ≥ 90. Las luces neutras de 4000K o frías de 6000K apagan los tonos rojizos y dorados de la madera, haciéndola parecer sucia o grisácea."
+    },
+    {
+      "question": "¿Puedo atornillar focos o carriles directamente a una viga de madera?",
+      "answer": "Sí, si la viga es estructural maciza admite tirafondos sin problema, aunque suele quedar más limpio instalar el carril en el entrevigado para no perforar la madera ni dejar cables a la vista. Si la viga es hueca decorativa de poliuretano o madera fina, usa tacos adecuados o fíjalo en el techo firme entre vigas."
+    },
+    {
+      "question": "¿Cuántos lúmenes necesito en un salón con techo de vigas de 20 m²?",
+      "answer": "Calcula entre 3.800 y 4.400 lúmenes totales repartidos en varias capas (luz indirecta o apliques + focos o lámpara de pie). Es aproximadamente un 30% más que en un techo blanco liso debido a la absorción de la madera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

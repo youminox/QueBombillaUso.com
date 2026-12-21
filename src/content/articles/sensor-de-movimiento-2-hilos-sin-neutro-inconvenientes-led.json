@@ -1,0 +1,169 @@
+{
+  "id": 224,
+  "slug": "sensor-de-movimiento-2-hilos-sin-neutro-inconvenientes-led",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Sensores de Movimiento de 2 Hilos (Sin Neutro): Por Qué Fallan con LED Bajo Consumo",
+  "metaDescription": "Cómo fluye la corriente de alimentación a través de la bombilla en detectores de 2 hilos y cuándo necesitas añadir carga mínima o cable neutro.",
+  "primaryKeyword": "sensor movimiento 2 hilos sin neutro led parpadeo",
+  "secondaryKeywords": [
+    "sensor movimiento 2 hilos sin neutro led parpadeo guia",
+    "sensor movimiento 2 hilos sin neutro led parpadeo calculo",
+    "sensor movimiento 2 hilos sin neutro led parpadeo consejos"
+  ],
+  "amazonBrandsModels": [
+    "Steinel IR 180 UP / Condensador Bypass"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Detector PIR empotrable 2 hilos vs 3 hilos",
+    "lumensRange": "Carga mínima típica: 10W–25W sin bypass",
+    "kelvinRange": "Compatible con cualquier CCT (2700K–6500K)",
+    "criOrIp": "Relé vs Triac · Requiere neutro o condensador",
+    "keyAlert": "Un sensor de 2 hilos con conmutación por Triac deja pasar corriente residual a través de la bombilla LED aunque esté apagada, provocando parpadeo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1392,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Los sensores de movimiento de 2 hilos (sin neutro) fallan con bombillas LED de bajo consumo porque su electrónica interna necesita cerrar el circuito a través del filamento o driver de la propia lámpara para mantenerse activa. Esa corriente de reposo carga los condensadores de la bombilla LED hasta que destella, zumba o se queda ligeramente encendida; se soluciona pasando un cable neutro (sensor de 3 hilos) o instalando un condensador Bypass en paralelo.",
+  "comparisonTable": {
+    "caption": "Diferencias eléctricas entre sensores de movimiento de 2 hilos y 3 hilos con carga LED",
+    "headers": [
+      "Característica",
+      "Sensor 2 hilos (Triac / Sin neutro)",
+      "Sensor 2 hilos + Condensador Bypass",
+      "Sensor 3 hilos (Con neutro + Relé)"
+    ],
+    "rows": [
+      [
+        "Cableado en caja de mecanismo",
+        "Fase (L) y vuelta de lámpara (L')",
+        "Fase (L), vuelta (L') + Bypass en luminaria",
+        "Fase (L), Neutro (N) y vuelta (L')"
+      ],
+      [
+        "Carga mínima LED estable",
+        "20W – 40W (según fabricante)",
+        "Desde 3W – 5W sin parpadeo",
+        "Desde 1W (conmutación mecánica limpia)"
+      ],
+      [
+        "Parpadeo en reposo (apagado)",
+        "Muy frecuente en LEDs < 15W",
+        "Eliminado si el Bypass está bien dimensionado",
+        "Nulo (el relé abre el circuito al 100 %)"
+      ],
+      [
+        "Compatibilidad con tubos/drivers",
+        "Baja (puede recalentar el Triac)",
+        "Media (no apto para cargas inductivas)",
+        "Total (halógenos, LED, fluorescentes, extractores)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinel IR 180 UP (Detector Empotrable 2/3 Hilos)",
+      "badge": "Sensor Técnico Recomendado",
+      "bestFor": "Pasillos, portales y aseos que sustituyen un interruptor clásico de pared por un detector PIR fiable",
+      "powerAndLumens": "Admite carga LED desde 3W (versión 3 hilos) o carga mínima superior en 2 hilos",
+      "kelvinAndCri": "Sensor infrarrojo pasivo de 180° · Alcance hasta 8 metros",
+      "protocolOrSocket": "230V AC · Caja empotrable universal 60 mm · Tecnología 3 hilos con relé",
+      "priceRange": "42–58 €",
+      "keySpecs": [
+        "Cobertura horizontal de 180° con ángulo de apertura optimizado para pasillos",
+        "Ajuste preciso de umbral crepuscular (2 a 2000 lux) y temporizador (5 s a 15 min)",
+        "Botón frontal para anulación manual (encendido permanente o apagado forzado)",
+        "Conmutación por relé de paso por cero que protege los drivers LED de picos de arranque"
+      ],
+      "pros": [
+        "Detección limpia sin falsos disparos térmicos ni retardos de arranque",
+        "El relé de paso por cero alarga la vida útil de los condensadores de bombillas LED",
+        "Estética discreta compatible con marcos estándar europeos de 55 mm"
+      ],
+      "cons": [
+        "Para aprovechar la estabilidad total con bombillas de 5W–8W conviene llevar cable neutro (3 hilos)",
+        "Precio superior a los detectores genéricos sin marca"
+      ],
+      "analysis": "Cuando un cliente sustituye un interruptor convencional de pasillo por un detector económico de 2 hilos de 12 €, suele encontrarse en pocos días con bombillas LED que parpadean como una luz estroboscópica o que nunca llegan a apagarse del todo. El Steinel IR 180 UP (disponible en variantes de 3 hilos con relé y versiones avanzadas para reforma) representa el estándar profesional para evitar ese fallo: incorpora conmutación por paso por cero, fundamental para soportar las elevadas corrientes de irrupción (inrush current) de las fuentes capacitivas LED sin soldar los contactos.",
+      "queryES": "Steinel IR 180 detector movimiento empotrable",
+      "queryUS": "Steinel occupancy sensor wall switch LED"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona un sensor de 2 hilos y por qué atraviesa la bombilla LED",
+      "level": 2,
+      "paragraphs": [
+        "Un detector de movimiento electrónico necesita energía constante las 24 horas para alimentar su sensor infrarrojo (PIR), el fotodiodo crepuscular y el temporizador interno, incluso cuando la luz está apagada. En una instalación clásica de interruptor en España o Latinoamérica, a la caja de pared solo llegan dos cables: la fase de entrada y el retorno hacia el punto de luz (sin cable neutro).",
+        "Para poder alimentarse sin neutro, el sensor de 2 hilos se conecta en serie con la bombilla y deja pasar una pequeña corriente continua de reposo (entre 1 y 5 miliamperios) a través de ella. Con las antiguas bombillas incandescentes de 60W, esa mínima corriente apenas calentaba el filamento de tungsteno y resultaba invisible; con una bombilla LED de 7W, esa corriente va cargando el condensador de entrada del driver hasta que alcanza su umbral de arranque, dispara un destello breve, se descarga y repite el ciclo cada pocos segundos."
+      ],
+      "bullets": [
+        "Con bombilla incandescente (60W): la corriente de reposo se disipa sin emitir luz.",
+        "Con bombilla LED (5W–12W): el condensador interno acumula carga y provoca destellos cíclicos o luz fantasma.",
+        "Con un único downlight de 18W: puede quedarse encendido al 5 % de brillo de forma permanente."
+      ]
+    },
+    {
+      "heading": "El problema oculto de la conmutación por Triac en drivers LED",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los sensores de 2 hilos económicos no emplean un relé mecánico, sino un semiconductor llamado Triac. Este componente exige una corriente mínima de mantenimiento (holding current) para permanecer cerrado mientras la luz está encendida. Si conectas una sola bombilla LED de 5W o 7W (apenas 0,03 amperios a 230V), el Triac no logra mantenerse cebado de forma estable.",
+        "El resultado práctico es un parpadeo continuo mientras el sensor cree estar encendido, acompañado a menudo de un zumbido eléctrico procedente de la caja de mecanismo y un calentamiento anormal que termina quemando la electrónica del detector en cuestión de meses."
+      ],
+      "callout": {
+        "label": "Advertencia de seguridad",
+        "text": "Nunca conectes un sensor de 2 hilos basado en Triac a luminarias con transformador magnético o tubos fluorescentes antiguos; la carga inductiva puede destruir el semiconductor en el primer apagado."
+      }
+    },
+    {
+      "heading": "Tres soluciones reales ordenadas de mayor a menor fiabilidad",
+      "level": 2,
+      "paragraphs": [
+        "La primera y mejor solución es convertir la caja a 3 hilos pasando un cable neutro (color azul en normativa europea, blanco en NEMA americana) desde la caja de derivación superior hasta el interruptor. Con neutro directo, el sensor alimenta su circuito independientemente de la carga y abre el circuito con un relé físico, permitiendo controlar desde una sola bombilla de 2W hasta varios downlights sin el menor destello.",
+        "Si las tuberías están atascadas o es imposible pasar un cable nuevo, la segunda solución consiste en instalar un condensador Bypass (también llamado filtro RC o carga ficticia, de unos 0,1 µF a 0,47 µF clase X2) conectado en paralelo entre la vuelta de fase y el neutro directamente en el portalámparas o en la caja de techo de la primera bombilla. Este componente deriva la corriente residual de reposo sin encender el LED. Como tercera vía rápida en pasillos con varias luminarias, basta con añadir carga resistiva o asegurar que la suma de focos LED supere la carga mínima exigida en la ficha técnica del sensor (habitualmente 20W–25W)."
+      ],
+      "bullets": [
+        "Solución 1 (definitiva): pasar cable neutro y montar un sensor PIR de 3 hilos con relé.",
+        "Solución 2 (sin obra): colocar un condensador Bypass X2 (ej. Shelly Bypass o Fibaro Bypass 2) en paralelo en la lámpara.",
+        "Solución 3 (provisional): usar bombillas LED de mayor potencia total o añadir un pequeño módulo de carga compatible."
+      ]
+    },
+    {
+      "heading": "Diferencias de instalación entre redes de 230V y 120V",
+      "level": 2,
+      "paragraphs": [
+        "El fenómeno de la corriente residual ocurre tanto en redes europeas y del Cono Sur (220–240V) como en redes de México, Colombia y Norteamérica (110–127V), aunque en 120V la corriente necesaria para la misma potencia es el doble, lo que a veces hace que ciertos detectores de 2 hilos de marcas como Lutron funcionen con cargas algo menores si la bombilla es compatible.",
+        "En ambos mercados, si estás realizando una reforma eléctrica, exige que el electricista baje siempre el cable neutro a todas las cajas de interruptores aunque hoy montes mecanismos simples. Te ahorrará problemas tanto con sensores de movimiento como con futuros interruptores inteligentes Wi-Fi o Zigbee."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué la bombilla LED parpadea cuando el sensor de 2 hilos está apagado?",
+      "answer": "Porque el sensor necesita alimentarse continuamente y, al no tener cable neutro, hace circular una pequeña corriente de reposo a través de la bombilla LED. Esa corriente carga el condensador interno del LED hasta que emite un destello breve y vuelve a empezar."
+    },
+    {
+      "question": "¿Dónde se conecta exactamente el condensador Bypass para quitar el parpadeo?",
+      "answer": "Se conecta en paralelo sobre la propia luminaria: un extremo va al cable de vuelta de fase que viene del sensor y el otro extremo va al cable neutro de la lámpara (en la regleta del techo o dentro del florón). Nunca se conecta dentro de la caja del interruptor sin neutro."
+    },
+    {
+      "question": "¿Sirve una bombilla LED regulable (dimmable) para evitar el fallo en sensores de 2 hilos?",
+      "answer": "A veces ayuda ligeramente porque su driver soporta mejor las corrientes de fuga, pero no garantiza que desaparezca el parpadeo si la potencia es inferior a 15W. La única garantía total es el cable neutro (3 hilos) o un condensador Bypass instalado en paralelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "mejores-luces-nocturnas-sensor-movimiento-pasillos-armarios",
+    "mejores-sensores-presencia-humana-mmwave-domotica"
+  ]
+}

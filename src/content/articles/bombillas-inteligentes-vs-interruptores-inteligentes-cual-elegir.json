@@ -1,0 +1,177 @@
+{
+  "id": 27,
+  "slug": "bombillas-inteligentes-vs-interruptores-inteligentes-cual-elegir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Bombillas Inteligentes vs Interruptores o Relés: Qué Conviene Más",
+  "metaDescription": "Guía de decisión práctica según el número de focos por circuito, presupuesto, necesidad de cambiar Kelvin/colores y convivencia en familia.",
+  "primaryKeyword": "bombillas inteligentes vs interruptores inteligentes",
+  "secondaryKeywords": [
+    "bombillas inteligentes vs interruptores inteligentes guia",
+    "bombillas inteligentes vs interruptores inteligentes calculo",
+    "bombillas inteligentes vs interruptores inteligentes consejos"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo L535E Matter / Sonoff ZBMINIL2"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Bombilla Smart vs Interruptor / Relé",
+    "lumensRange": "Control por punto vs por circuito",
+    "kelvinRange": "CCT/RGB vs Kelvin fijo de la lámpara",
+    "criOrIp": "Instalación plug&play vs caja eléctrica",
+    "keyAlert": "Si un techo tiene 6 focos GU10 en el mismo interruptor, un solo relé inteligente cuesta 12–18 € frente a los 70–150 € de cambiar los 6 focos por modelos inteligentes."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1328,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige bombillas inteligentes cuando quieras cambiar la temperatura de color (de cálida a fría), usar colores RGB o instalar domótica en 2 minutos sin tocar cables en lámparas de pie y mesilla. Elige interruptores o relés inteligentes cuando un mismo circuito controle 3 o más focos de techo (ahorras hasta un 75 %), cuando uses lámparas LED integradas no reemplazables o cuando quieras que la familia siga usando el interruptor de pared con total normalidad.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: bombillas inteligentes frente a interruptores y micromódulos relé",
+    "headers": [
+      "Criterio Técnico / Uso",
+      "Bombilla Inteligente",
+      "Interruptor Inteligente",
+      "Micromódulo Relé Empotrable"
+    ],
+    "rows": [
+      [
+        "Dificultad de instalación",
+        "Nula (enroscar y vincular)",
+        "Media (sustituir mecanismo de pared)",
+        "Media-Alta (cabe tras el interruptor)"
+      ],
+      [
+        "Coste en techo con 6 focos",
+        "Alto (6 bombillas: 70–180 €)",
+        "Bajo (1 interruptor: 18–35 €)",
+        "Muy bajo (1 relé: 12–20 €)"
+      ],
+      [
+        "Cambio de Kelvin y RGB",
+        "Sí (2200K–6500K + colores)",
+        "No (mantiene el tono de la lámpara)",
+        "No (mantiene el tono de la lámpara)"
+      ],
+      [
+        "Convivencia con interruptor físico",
+        "Mala (si lo apagan queda offline)",
+        "Perfecta (siempre conectado)",
+        "Perfecta (el interruptor clásico funciona)"
+      ],
+      [
+        "Compatibilidad sin cable neutro",
+        "No aplica (usa fase y neutro del casquillo)",
+        "Requiere modelos específicos 'No Neutral'",
+        "Requiere modelos específicos (ej. ZBMINIL2)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sonoff ZBMINIL2 Extreme (Micromódulo Relé Sin Neutro)",
+      "badge": "Solución Oculta Más Versátil",
+      "bestFor": "Domotizar circuitos de techo con varios focos conservando exactamente tus interruptores actuales",
+      "powerAndLumens": "Soporta hasta 6A (1440W en 240V) de carga LED",
+      "kelvinAndCri": "Depende de las bombillas instaladas en el techo",
+      "protocolOrSocket": "Zigbee 3.0 · 100–240V · Sin cable neutro requerido",
+      "priceRange": "12–17 € / unidad",
+      "keySpecs": [
+        "Tamaño ultracompacto (39.5 × 32 × 18.4 mm) que cabe en casi cualquier caja de mecanismo",
+        "Funciona sin cable neutro ni condensador antiparpadeo adicional en la mayoría de lámparas",
+        "Compatible con Alexa, Google Home y Home Assistant (vía Bridge Zigbee / Echo con Zigbee)",
+        "Mantiene la estética original de tus marcos y teclas de pared (Simon, Schneider, Niessen)"
+      ],
+      "pros": [
+        "Un solo módulo controla todos los focos de una habitación por menos de 17 €",
+        "Cero curvas de aprendizaje para visitas o niños: la tecla física funciona siempre",
+        "No necesitas cambiar el diseño de los interruptores ni pintar la pared"
+      ],
+      "cons": [
+        "Requiere un coordinador Zigbee (como Sonoff ZBDongle, Aqara o ciertos Amazon Echo)",
+        "No permite regular intensidad ni cambiar colores (solo encendido/apagado y temporización)"
+      ],
+      "analysis": "El Sonoff ZBMINIL2 demuestra por qué los micromódulos relé han ganado tanto terreno frente a las bombillas inteligentes en techos con múltiples focos. Su cuerpo miniaturizado cabe detrás del interruptor tradicional incluso en cajas europeas antiguas de poca profundidad donde no llega el cable neutro. Al quedar oculto en el cajetín, toda la familia sigue pulsando la tecla de siempre mientras tú puedes programar el apagado automático, encender la luz por voz con Alexa o vincularlo a un sensor de puerta. Es la alternativa más económica cuando tienes 4, 6 u 8 focos GU10 en el pasillo o la cocina y no necesitas luces de colores.",
+      "queryES": "Sonoff ZBMINIL2 Zigbee sin neutro",
+      "queryUS": "Sonoff ZBMINIL2 Zigbee No Neutral"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El cálculo económico: cuándo gana el interruptor por goleada",
+      "level": 2,
+      "paragraphs": [
+        "El factor decisivo para elegir entre bombilla o interruptor suele ser la aritmética simple de cuántos puntos de luz cuelgan de un mismo interruptor. En una lámpara de mesilla con una sola bombilla E27, una bombilla inteligente fiable como la TP-Link Tapo L535E Matter cuesta entre 12 y 15 €, por lo que resulta más barata y rápida de instalar que cualquier interruptor.",
+        "La ecuación se invierte por completo en salones, cocinas o pasillos con focos empotrables. Si tu cocina tiene 6 focos GU10 controlados por una única tecla de pared, comprar 6 bombillas GU10 inteligentes cuesta entre 72 € (gama económica) y 180 € (Philips Hue). En cambio, instalar un único interruptor inteligente o un relé como el Sonoff ZBMINIL2 detrás del mecanismo te cuesta entre 14 y 30 € en total, manteniendo tus focos LED CRI 90 actuales."
+      ],
+      "bullets": [
+        "1 o 2 bombillas por circuito: suele compensar bombilla inteligente.",
+        "3 o más focos por circuito: gana claramente el interruptor o relé inteligente.",
+        "Plafones o tiras LED integradas sin bombilla intercambiable: solo es posible con interruptor o relé."
+      ]
+    },
+    {
+      "heading": "Control de ambiente (Kelvin y RGB) vs encendido instantáneo en familia",
+      "level": 2,
+      "paragraphs": [
+        "Ningún interruptor inteligente convencional puede cambiar la temperatura de color de una bombilla normal de 4000K a 2700K ni proyectar luz ámbar para ver una película. Si valoras el ritmo circadiano —luz blanca neutra de 4000K para trabajar por la mañana y luz cálida de 2200K–2700K para cenar y descansar— necesitas obligatoriamente bombillas o luminarias inteligentes CCT/RGB.",
+        "Por otro lado, la convivencia diaria es el punto débil de las bombillas inteligentes. Si alguien apaga el interruptor tradicional de la pared por costumbre, la bombilla se queda sin corriente y ni Alexa ni las rutinas del móvil podrán volver a encenderla. Los interruptores inteligentes y relés eliminan este problema de raíz porque siempre permanecen energizados."
+      ],
+      "callout": {
+        "label": "Regla de oro en vivienda",
+        "text": "En habitaciones donde todos entran y salen rápido (baños, pasillos, cocina, garaje), pon interruptores o relés. En habitaciones donde pasas horas relajándote (salón, dormitorio, despacho), usa bombillas inteligentes en lámparas auxiliares."
+      }
+    },
+    {
+      "heading": "El problema del cable neutro y cómo comprobar tu caja eléctrica",
+      "level": 2,
+      "paragraphs": [
+        "Si decides optar por un interruptor inteligente o un relé empotrable, hay una comprobación eléctrica obligatoria antes de comprar: saber si dentro de la caja del interruptor llega un cable neutro (habitualmente azul en España/Europa y blanco en América). En la mayoría de instalaciones tradicionales, a la caja del interruptor solo baja el cable de fase y el retorno hacia la lámpara, mientras que el neutro pasa directo por las cajas de registro superiores.",
+        "Si no tienes neutro en el cajetín, no pasa nada: simplemente debes elegir modelos etiquetados explícitamente como 'Sin neutro' (No Neutral), como los interruptores Aqara H1 sin neutro, TP-Link Tapo S210/S220 (a pilas) o el relé Sonoff ZBMINIL2. Corta siempre el magnetotérmico general en el cuadro eléctrico antes de abrir cualquier mecanismo."
+      ]
+    },
+    {
+      "heading": "La solución definitiva: combinar ambos sistemas sin conflictos",
+      "level": 2,
+      "paragraphs": [
+        "No tienes por qué casarte con una sola tecnología en toda la casa. La arquitectura más práctica combina interruptores inteligentes para la iluminación general de techo y bombillas inteligentes para las lámparas de pie, apliques de lectura y tiras LED indirectas.",
+        "Incluso si quieres tener bombillas inteligentes en el techo y que el interruptor de pared siga funcionando, marcas como Aqara, Shelly o Philips Hue permiten activar el 'modo desacoplado' o instalar módulos detrás del pulsador que envían una orden digital por software en lugar de cortar la electricidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Decisión rápida en 3 preguntas",
+    "paragraphs": [
+      "1) ¿Vives de alquiler y no puedes tocar cables? Elige bombillas inteligentes Wi-Fi o Matter (como TP-Link Tapo L535E); cuando te mudes te las llevas contigo en dos minutos. 2) ¿Quieres domotizar un techo con 4 o más focos gastando lo mínimo? Instala un relé o interruptor inteligente.",
+      "3) ¿Quieres que la luz cambie de blanco frío a cálido según la hora del día? Necesitas bombillas inteligentes CCT/RGB, complementadas opcionalmente con un mando inalámbrico magnético sobre el interruptor tradicional para que nadie corte la corriente por error."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un interruptor inteligente regulable (dimmer) con cualquier bombilla LED?",
+      "answer": "No. Para usar un interruptor regulador (dimmer) las bombillas instaladas en el techo deben indicar expresamente 'Regulable' o 'Dimmable' en su caja. Si conectas bombillas LED estándar no regulables a un dimmer, parpadearán y se quemará su driver."
+    },
+    {
+      "question": "¿Qué pasa si conecto una bombilla inteligente a un interruptor inteligente?",
+      "answer": "Si el interruptor inteligente corta la corriente física, la bombilla inteligente perderá la conexión Wi-Fi/Zigbee cada vez que lo apagues y tardará varios segundos en reconectarse al encenderla. Solo deben combinarse si el interruptor admite modo desacoplado (smart bulb mode)."
+    },
+    {
+      "question": "¿Es seguro instalar un relé inteligente sin cable neutro?",
+      "answer": "Sí, siempre que sea un modelo certificado (CE/UL) de marca reconocida como Sonoff, Shelly o Aqara y respetes la potencia máxima indicada (por ejemplo, 6A en carga LED). Si notas un ligero parpadeo residual con la luz apagada en lámparas muy pequeñas (< 5W), suele bastar con añadir un bypass antiparpadeo en paralelo en la lámpara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

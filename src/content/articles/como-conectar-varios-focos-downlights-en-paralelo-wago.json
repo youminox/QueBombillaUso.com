@@ -1,0 +1,182 @@
+{
+  "id": 110,
+  "slug": "como-conectar-varios-focos-downlights-en-paralelo-wago",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Cómo Conectar Varios Focos Downlight o GU10 en Paralelo con Clemas Wago",
+  "metaDescription": "Por qué nunca deben ir en serie, sección de cable recomendada (1,5 mm²) y esquema limpio de derivación en falso techo con conectores rápidos.",
+  "primaryKeyword": "como conectar varios focos downlight en paralelo",
+  "secondaryKeywords": [
+    "como conectar varios focos downlight en paralelo guia",
+    "como conectar varios focos downlight en paralelo calculo",
+    "como conectar varios focos downlight en paralelo consejos"
+  ],
+  "amazonBrandsModels": [
+    "Conectores Wago 221 + Philips GU10"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Derivación en paralelo · Cable 1,5 mm² (14 AWG)",
+    "lumensRange": "Circuito alumbrado 10A (2300W a 230V / 1200W a 120V)",
+    "kelvinRange": "Compatible con drivers 230V AC y portalámparas GU10",
+    "criOrIp": "Clemas Wago 221 (450V / 32A) · Caja estanca IP20/IP44",
+    "keyAlert": "Corta siempre el magnetotérmico general y comprueba ausencia de tensión con buscapolos o multímetro antes de pelar cables."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1586,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Todos los focos downlight y bombillas GU10 a tensión de red (220–240V en España/Cono Sur o 110–127V en México/Colombia) deben conectarse en paralelo: cada foco recibe fase y neutro independientes desde una derivación, manteniendo el voltaje completo y encendiendo aunque otro falle. Con clemas rápidas Wago 221 de 3 vías y cable de 1,5 mm² (o 14 AWG) realizas cada empalme en segundos sin tornillos que se aflojen con el calor.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre conexión en paralelo y en serie para focos de techo",
+    "headers": [
+      "Parámetro eléctrico",
+      "Conexión en paralelo (Correcta)",
+      "Conexión en serie (Error habitual)",
+      "Impacto en la instalación"
+    ],
+    "rows": [
+      [
+        "Tensión en cada foco",
+        "230V (o 120V) completos en todos",
+        "Se divide entre el número de focos",
+        "En serie, 4 focos a 230V reciben 57,5V y ni encienden o parpadean"
+      ],
+      [
+        "Si se funde un foco",
+        "Los demás siguen funcionando normal",
+        "Se abre el circuito y se apagan todos",
+        "El paralelo facilita localizar averías al instante"
+      ],
+      [
+        "Sección de cable recomendada",
+        "1,5 mm² (Europa/Latam) o 14 AWG",
+        "No aplicable en AC doméstica",
+        "Soporta hasta 10A–15A en circuito de alumbrado"
+      ],
+      [
+        "Conector recomendado",
+        "Wago 221-413 (3 vías) con palanca",
+        "N/A",
+        "Admite cable rígido y flexible de 0,2 a 4 mm² sin herramientas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wago 221-413 Conectores Rápidos de 3 Vías (Caja 50 uds) + Portalámparas GU10 Cerámicos",
+      "badge": "Estándar Profesional de Empalme",
+      "bestFor": "Electricistas y reformas domésticas que buscan derivaciones seguras en falso techo sin tornillos flojos",
+      "powerAndLumens": "Hasta 450V · 32A continuos · Soporta cable 0,2–4 mm²",
+      "kelvinAndCri": "Compatible con cable flexible (H05VV-F) y rígido",
+      "protocolOrSocket": "3 palancas independientes por clema · Punto de prueba integrado",
+      "priceRange": "18–26 € / $",
+      "keySpecs": [
+        "Palancas naranjas de apertura sin destornillador",
+        "Carcasa transparente para verificar longitud de pelado (11 mm)",
+        "Orificio de comprobación para puntas de multímetro",
+        "Certificación ENEC / UL para cajas de derivación"
+      ],
+      "pros": [
+        "Mantiene presión constante del muelle ante dilataciones térmicas",
+        "Permite unir cable rígido de pared con cable flexible del driver LED",
+        "Reutilizable si necesitas cambiar o ampliar un downlight"
+      ],
+      "cons": [
+        "Ocupa algo más de volumen que una regleta clásica de plástico fina",
+        "En falsos techos con humedad (baños) debe alojarse dentro de caja estanca"
+      ],
+      "analysis": "Las regletas de tornillo tradicionales tienden a aflojarse con los ciclos de calentamiento del falso techo o al apretar cable flexible sin puntera, provocando falsos contactos y parpadeos en drivers LED. Los conectores Wago 221-413 resuelven este punto débil mediante un muelle de acero inoxidable que ejerce presión constante sobre cada conductor. Su diseño transparente deja ver si el cobre ha llegado al tope tras pelar exactamente 11 mm, evitando hilos sueltos fuera del bornero. Para una cadena de cuatro focos GU10 o downlights extraplanos, cada punto requiere solo dos clemas de 3 vías (una para fase y otra para neutro, más una tercera si el foco metálico exige toma de tierra): entra la línea, sale un cable corto hacia el foco y continúa la línea hacia el siguiente agujero.",
+      "queryES": "Wago 221-413 caja 50 conectores",
+      "queryUS": "Wago 221-413 lever nuts"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los focos de 230V o 120V siempre van en paralelo y nunca en serie",
+      "level": 2,
+      "paragraphs": [
+        "Existe una confusión frecuente al hablar de ‘conectar en cadena’ varios focos de techo: físicamente vas saltando de un agujero al siguiente por encima de la escayola o pladur, pero eléctricamente esa topología se llama derivación en paralelo (tipo guirnalda o daisy-chain). En una conexión en paralelo, todos los terminales de fase de los focos se unen al hilo de fase que viene del interruptor, y todos los terminales de neutro se unen al hilo neutro.",
+        "Si por error conectaras cuatro focos en serie (saliendo del neutro del foco 1 hacia la fase del foco 2), la tensión de red de 230V se repartiría entre los cuatro drivers. Cada uno recibiría menos de 60V, insuficientes para arrancar su fuente conmutada, o provocaría un parpadeo continuo que acaba quemando los condensadores internos. Además, en serie bastaría que fallara una bombilla GU10 para dejar todo el pasillo o cocina a oscuras."
+      ],
+      "bullets": [
+        "Paralelo = todos los focos reciben la misma tensión nominal (220–240V o 110–127V).",
+        "Serie = solo se usa en sistemas especiales de corriente constante (350 mA / 700 mA) con un único driver externo dimensionado para varios módulos LED sin driver propio."
+      ]
+    },
+    {
+      "heading": "Materiales, sección de cable y protecciones en el cuadro eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "En instalaciones residenciales de España y buena parte de Sudamérica, el circuito de iluminación está protegido por un interruptor magnetotérmico (PIA) de 10A y cableado con conductor de cobre de 1,5 mm² de sección (marrón o negro para fase vuelta de llave, azul para neutro y verde-amarillo para tierra). En países de 110–127V como México, Colombia o Estados Unidos se emplea habitualmente cable calibre 14 AWG sobre pastilla de 15A.",
+        "Dado que cuatro o seis downlights LED modernos suman apenas entre 28W y 60W en total (menos de 0,3 amperios a 230V), el cable de 1,5 mm² va sobrado de capacidad térmica. Sin embargo, nunca uses cable telefónico ni secciones inferiores como 0,75 mm² en la tirada principal del techo, porque no quedarían protegidos frente a un cortocircuito por el magnetotérmico de 10A o 15A del cuadro."
+      ],
+      "bullets": [
+        "Manguera recomendada sobre falso techo: cable libre de halógenos H07Z1-K (AS) o manguera 3G1,5 mm² para mayor protección mecánica.",
+        "Longitud de pelado para Wago 221: exactamente 11 mm (la propia clema trae una guía lateral impresa)."
+      ],
+      "callout": {
+        "label": "Seguridad obligatoria",
+        "text": "Antes de tocar un solo cable, baja el PIA de alumbrado (o el interruptor general si tienes dudas) y verifica con un multímetro que hay 0V entre fase, neutro y tierra."
+      }
+    },
+    {
+      "heading": "Paso a paso para derivar 4 focos downlight con clemas Wago 221",
+      "level": 2,
+      "paragraphs": [
+        "Una vez realizados los taladros en el falso techo con la corona adecuada (habitualmente 68–75 mm para aro GU10 o 100–200 mm para downlights integrados), pasa el cable desde el punto de luz original hasta el primer agujero, y de ahí ve pasando tramos de manguera hasta el segundo, tercero y cuarto agujero dejando unos 20 cm de holgura en cada hueco para trabajar cómodamente desde abajo.",
+        "En el foco 1, pela 11 mm de los dos cables de fase (el que viene del interruptor y el que sale hacia el foco 2) y del cable de fase del propio driver o portalámparas GU10. Abre las tres palancas de una clema Wago 221-413, introduce los tres conductores hasta el fondo y cierra las palancas. Repite exactamente la misma operación en una segunda clema para los tres neutros. En el último foco de la fila solo tendrás dos cables por polo (llegada y foco), por lo que puedes usar clemas Wago 221-412 de 2 vías."
+      ],
+      "bullets": [
+        "Si el downlight tiene carcasa metálica Clase I, conecta también el cable verde-amarillo de tierra usando una tercera clema de 3 vías.",
+        "Aloja las clemas dentro de una pequeña caja de empalmes aérea o en el compartimento cerrado que incluyen muchos portalámparas GU10 homologados."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes que provocan zumbidos, parpadeos o fallos de aislamiento",
+      "level": 2,
+      "paragraphs": [
+        "El primer error habitual es dejar las clemas apoyadas directamente sobre la lana de roca o aislante térmico sin protección, o peor aún, cubrir el driver del downlight con el aislante del techo. Aunque el LED consume poco, la electrónica del driver alcanza 60–75 °C y necesita ventilación superior para no acortar la vida de sus condensadores.",
+        "El segundo fallo común ocurre al conectar portalámparas GU10 baratos sin puente térmico ni sujeción antitracción: al empujar el foco hacia arriba, el peso tira de la clema si no dejaste margen de cable. Asegúrate de que el muelle de las patillas del foco no pellizque el cableado al encajarlo en el pladur y realiza una prueba de encendido antes de cerrar el último aro."
+      ],
+      "callout": {
+        "label": "Dato técnico de mantenimiento",
+        "text": "Si instalas bombillas LED regulables con dimmer de pared, evita mezclar distintos modelos o potencias en el mismo circuito paralelo para que todas atenúen al mismo ritmo."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido del esquema antes de cerrar el techo",
+    "paragraphs": [
+      "Comprueba visualmente a través del plástico transparente de cada Wago 221 que la punta de cobre toca el tope interior y que ningún hilo de cobre queda asomando por fuera de la carcasa naranja. Tira suavemente de cada cable tras cerrar la palanca para confirmar que el muelle ha mordido el conductor.",
+      "Con este sistema modular, si dentro de cinco años decides añadir un quinto foco o sustituir un driver averiado, bastará con levantar dos palancas sin cortar cables ni perder longitud en la instalación existente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos focos downlight LED puedo conectar en paralelo en un mismo interruptor?",
+      "answer": "Un interruptor doméstico estándar soporta 10A (unos 2300W a 230V o 1200W a 120V), y como cada foco LED consume entre 5W y 12W, podrías conectar decenas por potencia. Sin embargo, por caída de tensión y picos de arranque de los drivers conmutados (inrush current), los fabricantes recomiendan no superar 15–20 drivers LED en un mismo interruptor mecánico o 6–8 en interruptores inteligentes."
+    },
+    {
+      "question": "¿Es obligatorio conectar el cable de tierra en focos GU10 o downlights?",
+      "answer": "Depende de la clase de aislamiento del foco. Si la luminaria tiene carcasa de plástico o doble aislamiento (símbolo de dos cuadrados concéntricos, Clase II), no lleva borne de tierra y no se conecta. Si tiene carcasa metálica sin doble aislamiento (Clase I), es obligatorio conectar el conductor de tierra verde-amarillo."
+    },
+    {
+      "question": "¿Puedo usar clemas Wago 221 en el techo de un cuarto de baño?",
+      "answer": "Sí, pero nunca al aire libre sobre el falso techo húmedo. En baños y cocinas debes introducir las clemas Wago dentro de una caja de derivación estanca (mínimo IP44 o IP55 con prensacables) y usar downlights con protección frontal IP44 o IP65 sobre la zona de ducha."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": 277,
+  "slug": "govee-envisual-t2-vs-tv-backlight-3-lite",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "tiras-led-rgbic-y-ambilight-tv",
+  "title": "Govee Envisual T2 vs TV Backlight 3 Lite: Diferencias y Cuál Comprar",
+  "metaDescription": "Comparamos doble cámara + 60 LEDs/m frente a cámara única con chip RGBICW + Matter: precisión cromática, montaje en TV OLED fina y relación precio.",
+  "primaryKeyword": "govee t2 vs govee 3 lite",
+  "secondaryKeywords": [
+    "govee t2 vs govee 3 lite amazon",
+    "govee t2 vs govee 3 lite opiniones",
+    "govee t2 vs govee 3 lite especificaciones"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tira LED Ambilight USB-C / 24V CC",
+    "lumensRange": "Hasta 450 lm/m (retroiluminación ambiental)",
+    "kelvinRange": "RGBIC / RGBICW · 2200K–6500K",
+    "criOrIp": "CRI ≥ 85 (blanco dedicado en 3 Lite) · IP20",
+    "keyAlert": "La cámara superior requiere TVs de 55\"–65\" (o versión 75\"–85\") y pared mate clara detrás."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "9 min de lectura",
+  "wordCount": 1856,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "amazonBrandsModels": [
+    "Govee Envisual TV Backlight T2 H605C",
+    "Govee TV Backlight 3 Lite H6099"
+  ],
+  "directAnswer": "La Govee Envisual T2 (H605C) gana en fidelidad de color y densidad lumínica gracias a su doble cámara y 60 LEDs/m, ideal para cine exigente y pantallas OLED. La Govee TV Backlight 3 Lite (H6099) cuesta menos, incorpora diodo blanco dedicado (RGBICW) con blancos más limpios, corrección de ojo de pez y compatibilidad nativa con Matter, siendo la compra más equilibrada para la mayoría de salones.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Govee Envisual T2 (H605C) vs Govee TV Backlight 3 Lite (H6099)",
+    "headers": [
+      "Característica",
+      "Govee Envisual T2 (H605C)",
+      "Govee TV Backlight 3 Lite (H6099)",
+      "Ventaja práctica"
+    ],
+    "rows": [
+      [
+        "Sistema de captura",
+        "Doble cámara óptica",
+        "Cámara única con corrección ojo de pez",
+        "T2 capta bordes extremos con mayor precisión"
+      ],
+      [
+        "Tipo de chip LED",
+        "RGBIC (3 canales: R, G, B)",
+        "RGBICW (4 canales: R, G, B + Blanco cálido)",
+        "3 Lite logra blancos puros sin tinte azulado"
+      ],
+      [
+        "Densidad de LEDs",
+        "60 LEDs/metro (3,6 m para 55–65\")",
+        "30 LEDs/metro (3,6 m para 55–65\")",
+        "T2 ofrece transiciones más suaves en pared"
+      ],
+      [
+        "Protocolos Smart",
+        "Wi-Fi 2,4 GHz + Bluetooth + DreamView",
+        "Wi-Fi 2,4 GHz + Bluetooth + Matter",
+        "3 Lite se integra en Apple Home sin puente"
+      ],
+      [
+        "Soporte para TV fina",
+        "Contrapeso articulado en L (estable)",
+        "Contrapeso gravitacional mejorado",
+        "3 Lite se adapta mejor a bordes ultrafinos OLED"
+      ],
+      [
+        "Consumo eléctrico",
+        "24V / 1,5A (hasta 36W máx.)",
+        "12V / 2A (hasta 24W máx.)",
+        "Ambas suponen ~0,03 €/h al máximo brillo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee Envisual TV Backlight T2 (H605C)",
+      "badge": "Máxima Precisión Cromática",
+      "bestFor": "Cinéfilos, TVs QLED/OLED de 55\"–85\" y habitaciones oscuras",
+      "powerAndLumens": "36W máx. (24V 1,5A) · 60 LEDs/m",
+      "kelvinAndCri": "RGBIC · Mezcla RGB para blancos",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz + Bluetooth · Enchufe EU/US",
+      "priceRange": "110–140 € / $",
+      "keySpecs": [
+        "Doble cámara con muestreo de color por zonas ampliado",
+        "60 LEDs por metro para halo uniforme sin puntos visibles",
+        "Modo DreamView compatible con hasta 7 luces Govee secundarias",
+        "Alimentación universal 100–240V AC con salida 24V DC"
+      ],
+      "pros": [
+        "Transiciones espaciales más fluidas gracias al doble de densidad LED",
+        "Menor latencia aparente en escenas rápidas de acción o videojuegos",
+        "Mayor flujo luminoso para paredes con colores medios o grises"
+      ],
+      "cons": [
+        "No incluye soporte nativo para el estándar Matter",
+        "Los blancos neutros dependen de mezcla RGB y tienden ligeramente al rosa/cian"
+      ],
+      "analysis": "La Govee Envisual T2 (modelo H605C) sigue siendo la referencia dentro del catálogo con cámara de la marca cuando la prioridad es el seguimiento espacial de color. Al duplicar la densidad hasta los 60 LEDs por metro respecto a la generación anterior y a la propia 3 Lite, el halo proyectado sobre la pared trasera se percibe continuo incluso si el televisor está colgado a solo 5 o 6 centímetros del tabique. Su módulo de doble cámara divide la pantalla en más zonas de muestreo efectivas, reduciendo los errores de lectura en los tercios laterales cuando ves películas con bandas negras superiores e inferiores. Eso sí, al emplear chips RGBIC convencionales sin diodo blanco dedicado, cuando la escena muestra un cielo nublado o una interfaz blanca de consola, la tira mezcla rojo, verde y azul, consumiendo más vatios y generando un blanco menos neutro que su hermana menor. Funciona con fuente universal 100–240V válida tanto en España como en México, Colombia o Argentina.",
+      "queryES": "Govee Envisual TV Backlight T2 H605C",
+      "queryUS": "Govee Envisual TV Backlight T2 H605C"
+    },
+    {
+      "name": "Govee TV Backlight 3 Lite (H6099)",
+      "badge": "Mejor Calidad-Precio y Matter",
+      "bestFor": "Salones familiares, usuarios de Apple HomeKit/Matter y TVs OLED ultrafinas",
+      "powerAndLumens": "24W máx. (12V 2A) · 30 LEDs/m",
+      "kelvinAndCri": "RGBICW · Diodo blanco dedicado",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz + Bluetooth + Matter",
+      "priceRange": "70–90 € / $",
+      "keySpecs": [
+        "Chip RGBICW con LED blanco independiente para tonos piel y nieve reales",
+        "Cámara única con algoritmo de corrección de distorsión ojo de pez",
+        "Certificación Matter nativa para Alexa, Google Home y Apple Home",
+        "Apagado automático configurable al detectar pantalla negra prolongada"
+      ],
+      "pros": [
+        "Precio notablemente inferior manteniendo un seguimiento muy fiable",
+        "Blancos mucho más puros y cálidos gracias al canal W adicional",
+        "Brazo de cámara más compacto y liviano para paneles OLED de 4 mm"
+      ],
+      "cons": [
+        "Menor densidad (30 LEDs/m): si la TV está muy pegada a la pared se notan focos",
+        "Brillo máximo algo más contenido en habitaciones con luz diurna"
+      ],
+      "analysis": "La Govee TV Backlight 3 Lite (H6099) demuestra que el hardware óptico no lo es todo si el procesamiento de imagen y la química del LED evolucionan. Aunque recorta a una sola lente y baja a 30 LEDs por metro, Govee compensa ambas decisiones con dos mejoras clave en el uso diario: un chip RGBICW de cuatro canales y compatibilidad directa con Matter. El diodo blanco dedicado transforma la experiencia en series dramáticas, documentales o retransmisiones deportivas, donde el césped y los blancos de pantalla ya no sufren ese matiz violáceo típico de las tiras RGB puras. Además, la corrección de ojo de pez por software calibra con precisión las esquinas tras colocar los clásicos bloques naranjas de ajuste. Su brazo gravitacional pesa menos y presiona con suavidad sobre la parte superior del televisor, evitando flexiones en paneles OLED de grosor mínimo. Con un consumo tope de 24W (unos 0,04 kWh en una película de dos horas), es la opción más sensata para presupuestos ajustados.",
+      "queryES": "Govee TV Backlight 3 Lite H6099",
+      "queryUS": "Govee TV Backlight 3 Lite H6099"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Doble cámara (T2) vs cámara única con corrección ojo de pez (3 Lite)",
+      "level": 2,
+      "paragraphs": [
+        "El corazón de ambos sistemas es una cámara superior que lee los fotogramas del televisor sin pasar por HDMI, lo que permite que funcionen con apps internas de Smart TV (Netflix, Disney+, TDT) y contenido Dolby Vision o HDR10+ sin restricciones HDCP. La Govee T2 monta dos sensores ópticos inclinados que cubren respectivamente las mitades izquierda y derecha del panel. Esta geometría reduce la deformación angular en televisores grandes de 65 o 75 pulgadas y mejora la lectura en las esquinas inferiores.",
+        "Por su parte, la Govee 3 Lite recurre a una única lente gran angular combinada con un procesador nuevo que aplica corrección matemática de ojo de pez en tiempo real. En la práctica, tras calibrar los puntos de referencia en la app Govee Home, la precisión de tono en el 85 % de las escenas es casi idéntica, aunque la T2 reacciona con un punto extra de fidelidad cuando hay dos focos de color muy distintos en los extremos opuestos de la pantalla."
+      ],
+      "bullets": [
+        "Distancia de lectura ideal: la cámara de la 3 Lite sobresale unos 14 cm; la de la T2, unos 16 cm.",
+        "Evita reflejos directos de lámparas o ventanas sobre el cristal del televisor para que la cámara no confunda el brillo externo con color de escena."
+      ]
+    },
+    {
+      "heading": "Densidad de 60 LEDs/m frente a chip RGBICW: impacto en pared real",
+      "level": 2,
+      "paragraphs": [
+        "En iluminación indirecta detrás de un televisor importa tanto la calidad del color como la homogeneidad del halo luminoso. La T2 emplea una tira de 60 LEDs por metro a 24V, lo que equivale a unos 216 diodos repartidos en el perímetro de una TV de 55 a 65 pulgadas. Esa cercanía entre encapsulados difumina los puntos individuales incluso cuando el televisor está fijado con un soporte VESA ultraplano a menos de 6 cm de la pared.",
+        "La 3 Lite trabaja a 12V con 30 LEDs por metro (alrededor de 108 diodos). Si tu tele descansa sobre peana a 15–20 cm del tabique, la luz se expande y la diferencia visual se atenúa; en cambio, si está colgada muy pegada, puedes notar ligeras ondas entre diodos. A cambio, el cuarto diodo blanco (W) de la 3 Lite eleva la naturalidad de los tonos neutros y reduce el cansancio ocular en sesiones largas."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si tu pared detrás del televisor es gris oscuro, ladrillo visto o papel pintado con textura, prioriza los 36W y 60 LEDs/m de la T2 para compensar la baja reflectancia del fondo."
+      }
+    },
+    {
+      "heading": "Compatibilidad Matter, Apple Home y montaje en paneles OLED finos",
+      "level": 2,
+      "paragraphs": [
+        "Quienes ya tienen un ecosistema domótico unificado encontrarán un argumento decisivo en la conectividad. La Govee TV Backlight 3 Lite integra Matter de fábrica sobre Wi-Fi 2,4 GHz. Esto permite añadirla directamente a Apple Home, Google Home o Home Assistant para encenderla con rutinas de voz o escenas de cine sin depender exclusivamente de la nube de Govee. La T2 carece de Matter nativo y se limita a Alexa, Google Assistant y el protocolo local LAN de la marca.",
+        "Respecto al montaje físico, las pantallas OLED actuales tienen un chasis superior de apenas 3 a 5 mm de espesor. El contrapeso de la 3 Lite es más estrecho y ejerce menor palanca sobre el marco, mientras que el módulo dual de la T2 es más voluminoso y conviene apoyarlo con el adhesivo 3M incluido si la parte trasera del panel es curva."
+      ]
+    },
+    {
+      "heading": "Veredicto final: cuándo elegir Govee T2 y cuándo 3 Lite",
+      "level": 2,
+      "paragraphs": [
+        "Compra la Govee Envisual T2 (H605C) si tienes un televisor de 65 pulgadas o más, si el panel está colgado muy cerca de la pared y quieres un halo continuo sin puntos visibles, o si buscas exprimir la sincronización DreamView con barras laterales Govee Flow o bombillas en el resto del salón.",
+        "Elige la Govee TV Backlight 3 Lite (H6099) si buscas la mejor relación entre precio y prestaciones, si valoras blancos reales sin tintes rosados, si tienes un OLED ultrafino o si necesitas compatibilidad directa con Matter y Apple HomeKit. Para el 80 % de los usuarios domésticos, la 3 Lite ofrece una experiencia casi indistinguible ahorrando entre 35 y 50 euros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Claves para acertar con tu tira Ambilight antes de comprar",
+    "paragraphs": [
+      "Antes de añadir cualquiera de los dos kits al carrito, mide con exactitud la diagonal de tu televisor. Ambas versiones se comercializan en variante estándar para 55–65 pulgadas y en variante XL para 75–85 pulgadas. Nunca intentes estirar el kit de 55–65 pulgadas en un televisor de 75 pulgadas porque los cables de unión entre tramos no llegarán a las esquinas, ni cortes la tira LED: las tiras direccionables por cámara llevan un mapeo fijo por segmentos.",
+      "Limpia el reverso del televisor con alcohol isopropílico antes de pegar los clips de sujeción y la tira adhesiva; el calor disipado por la fuente interna del TV suele despegar los adhesivos si hay polvo acumulado. Por último, recuerda ajustar en la app la saturación entre el 30 % y el 50 % y el brillo en torno al 60 % para evitar que el color de la pared distraiga de la imagen principal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Govee 3 Lite funciona en televisores de 43 o 50 pulgadas?",
+      "answer": "El kit estándar está pensado para 55 a 65 pulgadas (tira de 3,6 metros en cuatro tramos). En un televisor de 50 pulgadas puede instalarse formando un pequeño bucle en las esquinas inferiores con las grapas, pero en 43 pulgadas sobrará demasiada tira y la cámara perderá precisión."
+    },
+    {
+      "question": "¿Se puede colocar la cámara abajo en lugar de arriba en T2 y 3 Lite?",
+      "answer": "Sí, ambas permiten montaje inferior sobre el mueble del televisor, configurando la orientación invertida dentro de la app Govee Home. Sin embargo, el montaje superior ofrece un ángulo más limpio y menos propenso a reflejos de la mesa."
+    },
+    {
+      "question": "¿Consumen electricidad cuando el televisor está apagado?",
+      "answer": "En reposo consumen menos de 1W para mantener el chip Wi-Fi conectado. Además, tanto la T2 como la 3 Lite cuentan con detección de pantalla negra (Blank Screen Settings) para apagar los LEDs automáticamente tras unos minutos sin señal en el TV."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiras-led-inteligentes-rgbic",
+    "mejores-tiras-led-cob-24v-sin-puntos",
+    "govee-envisual-t2-h605c-analisis-opiniones",
+    "tiras-led-12v-vs-24v-vs-220v-cuando-usar-cada-una"
+  ]
+}

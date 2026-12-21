@@ -1,0 +1,177 @@
+{
+  "id": 232,
+  "slug": "controlar-luces-inteligentes-con-botones-fisicos-invitados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Cómo Controlar Luces Inteligentes con Botones Físicos para Invitados y Niños",
+  "metaDescription": "Mantén la comodidad instantánea de pulsar un interruptor sin sacar el móvil usando mandos Zigbee/Matter programables por pulsación simple, doble o larga.",
+  "primaryKeyword": "botones inalambricos para luces inteligentes",
+  "secondaryKeywords": [
+    "botones inalambricos para luces inteligentes guia",
+    "botones inalambricos para luces inteligentes calculo",
+    "botones inalambricos para luces inteligentes consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips Hue Dimmer Switch V2 / Tapo S200B"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Botón inalámbrico Zigbee / Sub-1GHz / Matter",
+    "lumensRange": "Control 1%–100% + escenas de color/Kelvin",
+    "kelvinRange": "Cambio rápido 2200K–6500K por pulsación",
+    "criOrIp": "Pila CR2032/CR2450 (2 años) · Fijación magnética",
+    "keyAlert": "Si alguien apaga el interruptor de pared tradicional, la bombilla inteligente pierde corriente y deja de responder al móvil, la voz y los botones inalámbricos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1225,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor forma de que invitados, niños o personas mayores controlen luces inteligentes sin usar el móvil ni cortar la corriente es instalar botones o mandos inalámbricos magnéticos (Zigbee o Sub-1GHz) junto al interruptor original, bloqueando o puenteando el mecanismo de pared. Modelos como Philips Hue Dimmer Switch V2 o TP-Link Tapo S200B permiten encender con un toque, cambiar escenas con doble pulsación y regular el brillo girando o manteniendo pulsado.",
+  "comparisonTable": {
+    "caption": "Sistemas de control físico para bombillas inteligentes sin cortar su alimentación",
+    "headers": [
+      "Solución física",
+      "Protocolo y Hub",
+      "Tipos de pulsación",
+      "Instalación",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Philips Hue Dimmer Switch V2",
+        "Zigbee 3.0 (Hue Bridge)",
+        "Encendido/escenas, brillo +, brillo -, botón Hue",
+        "Placa magnética adhesiva o tornillos",
+        "Ecosistema Philips Hue y Apple Home"
+      ],
+      [
+        "TP-Link Tapo S200B / S200D",
+        "Sub-1GHz (Hub Tapo H100)",
+        "Toque simple, doble toque y giro (en S200D)",
+        "Adhesivo 3M o base magnética",
+        "Bombillas Tapo Wi-Fi/Matter con presupuesto bajo"
+      ],
+      [
+        "Aqara Wireless Mini Switch / Opple",
+        "Zigbee 3.0 (Hub Aqara o Home Assistant)",
+        "1 toque, 2 toques, pulsación larga",
+        "Adhesivo sobre pared o mesilla",
+        "Automatizaciones mixtas (luces + persianas)"
+      ],
+      [
+        "IKEA RODRET / SOMRIG",
+        "Zigbee (DIRIGERA o enlace directo Touchlink)",
+        "Encendido/apagado + regulación continua",
+        "Base magnética imantada",
+        "Control básico directo sin complicaciones"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue Dimmer Switch V2 (Mando Regulador Inalámbrico)",
+      "badge": "Más Intuitivo para Invitados",
+      "bestFor": "Salones y dormitorios con bombillas Philips Hue donde cualquiera debe entender el mando en un segundo",
+      "powerAndLumens": "1× CR2032 (~2 años de autonomía) · Controla hasta 10 luces o zonas",
+      "kelvinAndCri": "Cambia entre escenas (Lectura 4000K, Relax 2200K, Concentración)",
+      "protocolOrSocket": "Zigbee 3.0 · Hue Bridge (también enlace directo sin puente)",
+      "priceRange": "19–24 € / $",
+      "keySpecs": [
+        "Iconos grabados muy claros (Encendido/Apagado, + brillo, - brillo, botón Hue)",
+        "Placa base tamaño estándar europeo con imán para llevar el mando a la cama",
+        "Funciona en red local con latencia inferior a 300 ms",
+        "Configuración de hasta 5 escenas cíclicas o por franja horaria"
+      ],
+      "pros": [
+        "Cualquier visita sabe usarlo al instante sin explicaciones",
+        "El botón superior cicla automáticamente entre escenas según la hora del día",
+        "Se puede desmontar de la pared como mando a distancia de mesilla"
+      ],
+      "cons": [
+        "Precio superior al de botones simples Zigbee o Tapo",
+        "Exige Hue Bridge para programar escenas avanzadas y horarios"
+      ],
+      "analysis": "El Philips Hue Dimmer Switch V2 resuelve la mayor fricción de las bombillas inteligentes en hogares compartidos: la curva de aprendizaje para quien no vive en casa. Su estética recuerda a un interruptor rectangular tradicional con cuatro botones obvios y táctiles. Al montarlo justo al lado del interruptor de pared (o encima usando un adaptador plástico de recubrimiento), el invitado pulsa de forma natural el botón superior y obtiene luz cálida al instante en menos de 0,3 segundos. Si vuelve a pulsar el mismo botón, salta a una escena más brillante; si mantiene pulsado + o -, atenúa suavemente sin parpadeos.",
+      "queryES": "Philips Hue Dimmer Switch V2 mando",
+      "queryUS": "Philips Hue Smart Dimmer Switch V2"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El problema raíz: por qué el interruptor de pared arruina la domótica",
+      "level": 2,
+      "paragraphs": [
+        "Todas las bombillas inteligentes (Wi-Fi, Zigbee, Thread o Matter) necesitan recibir tensión constante de 220–240V o 110–127V para mantener su radio encendida y escuchar órdenes. En cuanto un invitado o un niño pulsa el interruptor mecánico clásico al salir del baño, la bombilla queda muerta eléctricamente.",
+        "A partir de ese momento, ni Alexa, ni Google Home, ni tus automatizaciones por sensor de movimiento volverán a encenderla hasta que alguien devuelva la tecla física a su posición original. Peor aún: en algunas marcas económicas, cortar y dar corriente tres veces seguidas restablece la bombilla a modo de fábrica y la desvincula del Wi-Fi."
+      ],
+      "bullets": [
+        "Un botón inalámbrico envía una señal digital de apagado suave (soft-off), dejando la bombilla alimentada con apenas 0,3W–0,5W en espera.",
+        "El encendido por radio mantiene la última escena o la que corresponda según la hora del día."
+      ]
+    },
+    {
+      "heading": "Cómo proteger el interruptor antiguo sin obras ni problemas",
+      "level": 2,
+      "paragraphs": [
+        "Tienes tres formas limpias de evitar que alguien corte la corriente por error. La más sencilla para pisos de alquiler es colocar un protector o tapa magnética sobre la tecla original (se venden impresos en 3D o moldeados para mecanismos estándar Simon, Legrand o Lutron) y pegar encima el mando inalámbrico.",
+        "La segunda opción, ideal en vivienda en propiedad, es instalar un relé inteligente en modo desconectado (detached relay mode) detrás del mecanismo existente, o directamente puentear la fase con una regleta Wago dentro de la caja y tapar el hueco con una placa ciega sobre la que atornillas el botón inalámbrico."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica",
+        "text": "Si decides puentear el interruptor dentro de la caja de pared, recuerda dejar accesible una llave de corte en el cuadro general (magnetotérmico de alumbrado) para cuando necesites cambiar la lámpara."
+      }
+    },
+    {
+      "heading": "Configuración inteligente: toque simple, doble toque y pulsación larga",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja de un botón inalámbrico frente a un interruptor convencional es que multiplica las acciones en un solo punto. Para que niños y abuelos no se líen, aplica siempre una regla universal de diseño doméstico: el toque simple (single press) debe encender o apagar la luz principal de la habitación de forma predecible.",
+        "Reserva la doble pulsación (double tap) para escenas secundarias, como encender solo la lámpara de pie para ver una película o apagar todas las luces de la planta al irte a dormir. Y asigna la pulsación larga (long press) o el giro del dial (como en el Tapo S200D) para regular la intensidad del 10 % al 100 % o cambiar de blanco frío a cálido."
+      ],
+      "bullets": [
+        "En habitaciones infantiles: programa 1 toque para luz normal (2700K al 80 %) y pulsación larga para luz quitamiedos nocturna al 5 % en tono ámbar.",
+        "En el recibidor: programa un doble toque al salir de casa para ejecutar la rutina 'Apagar todo'."
+      ]
+    },
+    {
+      "heading": "Alternativa sin hub: botones Matter sobre Thread o Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Si no quieres comprar un puente propietario, hoy existen botones compatibilizados vía Matter (sobre Thread con un Apple TV 4K, HomePod Mini o Echo reciente haciendo de Border Router) o botones Bluetooth/Wi-Fi locales como los Shelly BLU Button1. Eso sí, evita los botones puramente Wi-Fi de marcas desconocidas: para ahorrar batería tienen que reconectarse al router en cada pulsación y tardan entre 2 y 4 segundos en reaccionar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar botones inalámbricos",
+    "paragraphs": [
+      "Elige siempre el botón dentro del mismo protocolo o ecosistema que tus bombillas (Hue Dimmer para Hue, Tapo S200B/D para Tapo, Zigbee estándar si usas Home Assistant) para garantizar latencia instantánea y funcionamiento local incluso si se cae internet. Asegúrate de comprar pilas de repuesto CR2032 o CR2450 de marca, ya que las pilas incluidas de fábrica suelen durar menos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto gasta una bombilla inteligente apagada desde un botón inalámbrico?",
+      "answer": "En reposo (standby), una bombilla LED inteligente consume entre 0,3W y 0,5W para mantener el chip Zigbee o Wi-Fi a la escucha. Eso equivale a unos 3,5 kWh al año por bombilla, menos de 0,70 € anuales."
+    },
+    {
+      "question": "¿Funcionan los botones inalámbricos si se cae el Wi-Fi o internet?",
+      "answer": "Los botones Zigbee (Philips Hue, Aqara, IKEA) y Sub-1GHz (Tapo con Hub H100 en acciones locales) siguen funcionando con normalidad aunque se corte internet, porque la orden viaja en local del botón al puente y de ahí a la bombilla."
+    },
+    {
+      "question": "¿Puedo pegar un botón inalámbrico dentro del cuarto de baño?",
+      "answer": "Sí, en la zona seca junto a la puerta o el espejo, pero nunca dentro de la ducha ni donde reciba salpicaduras directas, ya que la mayoría de botones domésticos tienen protección IP20."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

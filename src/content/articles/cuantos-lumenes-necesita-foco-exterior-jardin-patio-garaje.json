@@ -1,0 +1,176 @@
+{
+  "id": 54,
+  "slug": "cuantos-lumenes-necesita-foco-exterior-jardin-patio-garaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-solares-y-exterior-jardin",
+  "title": "Cuántos Lúmenes Necesita un Foco Exterior para Patio, Entrada o Jardín",
+  "metaDescription": "Tabla práctica de lúmenes (500 a 5000 lm) y vatios LED según metros cuadrados y altura de fachada para iluminar con seguridad sin deslumbrar a los vecinos.",
+  "primaryKeyword": "cuantos lumenes necesita foco exterior jardin patio",
+  "secondaryKeywords": [
+    "cuantos lumenes necesita foco exterior jardin patio guia",
+    "cuantos lumenes necesita foco exterior jardin patio calculo",
+    "cuantos lumenes necesita foco exterior jardin patio consejos"
+  ],
+  "amazonBrandsModels": [
+    "Ledvance Endura Flood 30W/50W"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Proyector LED exterior / Foco con sensor",
+    "lumensRange": "500 – 5000 lm (5W a 50W LED reales)",
+    "kelvinRange": "3000K ambiente · 4000K seguridad",
+    "criOrIp": "IP65 / IP66 lluvia directa · IK06–IK08",
+    "keyAlert": "Un foco de 50W (5000 lm) colocado a menos de 2,5 metros de altura deslumbra al caminar y genera sombras duras muy incómodas."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1316,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para acertar con la potencia de un foco exterior LED, calcula entre 40 y 80 lúmenes por metro cuadrado en zonas de paso y entre 100 y 150 lm/m² en áreas de trabajo o aparcamiento. Una puerta de entrada o porche pequeño necesita 500–1000 lm (5–10W), un patio o terraza de 25 m² rinde bien con 1500–2500 lm (15–25W), y un garaje abierto o jardín amplio de 50–80 m² requiere 3000–5000 lm (30–50W) montado a 3–4 metros de altura.",
+  "comparisonTable": {
+    "caption": "Tabla orientativa de lúmenes, vatios LED y altura de montaje según zona exterior",
+    "headers": [
+      "Zona a iluminar",
+      "Superficie típica",
+      "Lúmenes recomendados",
+      "Potencia LED aprox.",
+      "Altura óptima de montaje"
+    ],
+    "rows": [
+      [
+        "Puerta de entrada / Buzón / Escalón",
+        "5 – 10 m²",
+        "500 – 1.000 lm",
+        "5W – 10W",
+        "2,0 – 2,5 metros"
+      ],
+      [
+        "Porche / Terraza de cena",
+        "15 – 25 m²",
+        "1.200 – 2.200 lm",
+        "12W – 20W",
+        "2,3 – 2,8 metros"
+      ],
+      [
+        "Patio trasero / Acceso garaje",
+        "25 – 45 m²",
+        "2.500 – 3.500 lm",
+        "25W – 35W",
+        "2,8 – 3,5 metros"
+      ],
+      [
+        "Jardín amplio / Zona de maniobra",
+        "50 – 80 m²",
+        "4.000 – 5.500 lm",
+        "40W – 50W",
+        "3,5 – 4,5 metros"
+      ],
+      [
+        "Finca / Nave / Aparcamiento grande",
+        "100+ m²",
+        "8.000 – 12.000 lm (2 focos)",
+        "80W – 100W",
+        "4,5 – 6,0 metros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ledvance Endura Flood 30W/50W",
+      "badge": "Referencia Cableada IP65",
+      "bestFor": "Patios, entradas de garaje y fachadas que requieren luz fiable durante todo el año sin baterías",
+      "powerAndLumens": "30W (2700 lm) o 50W (4500 lm) reales",
+      "kelvinAndCri": "3000K o 4000K · CRI ≥ 80",
+      "protocolOrSocket": "220–240V AC · IP65 estanco + vidrio templado mate",
+      "priceRange": "19–35 €",
+      "keySpecs": [
+        "Difusor de vidrio templado esmerilado que suaviza el deslumbramiento directo del chip LED",
+        "Carcasa de aluminio inyectado con disipación térmica trasera y grado IP65",
+        "Soporte orientable de hasta 180° con cable precableado de 1 metro para conexión en caja estanca",
+        "Disponible en versión estándar o con sensor de movimiento PIR integrado"
+      ],
+      "pros": [
+        "Eficacia real verificada de 90–100 lm/W sin inflar cifras comerciales",
+        "El cristal esmerilado evita el efecto cegador de los proyectores con lente transparente",
+        "Excelente durabilidad frente a lluvia, sol directo y cambios bruscos de temperatura"
+      ],
+      "cons": [
+        "Requiere conexión eléctrica en caja estanca IP65/IP68 (no incluye enchufe)",
+        "Su cable de 1 metro obliga a instalar caja de derivación cerca del punto de montaje"
+      ],
+      "analysis": "El Ledvance Endura Flood es el ejemplo perfecto de cómo debe dimensionarse un foco exterior serio. Mientras muchos proyectores sin marca prometen cifras imposibles de 10.000 lúmenes con apenas 20W, Ledvance declara sus 2700 lm en 30W y 4500 lm en 50W con exactitud fotométrica. Su mayor acierto ergonómico frente a los focos industriales baratos es el frontal de cristal templado ligeramente satinado: dispersa la luz con un haz amplio de 110°–120° y reduce la dureza de los reflejos cuando miras hacia la fachada al llegar en coche. Elige la variante de 30W (2700 lm) para patios y accesos de garaje medianos, o sube a 50W (4500 lm) solo si vas a fijarlo por encima de los 3,5 metros de altura.",
+      "queryES": "Ledvance Endura Flood 30W 50W",
+      "queryUS": "Ledvance Outdoor LED Floodlight 30W 50W IP65"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué más lúmenes no siempre significa ver mejor en el jardín",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido al comprar un proyector exterior es elegir directamente el modelo de 50W o 100W pensando que cuanto más brille, más seguro será el patio. En exteriores rodeados de oscuridad nocturna, el ojo humano se adapta a niveles de luz bajos (visión escotópica y mesópica). Si colocas un foco de 5000 lúmenes a solo dos metros del suelo apuntando hacia el camino de entrada, la pupila se contrae bruscamente al mirar hacia la fuente de luz y todo lo que queda fuera del cono central se vuelve completamente negro.",
+        "Además, los focos sobredimensionados instalados bajos proyectan sombras muy duras detrás de macetas, vehículos o setos y generan molestias graves a las ventanas de los vecinos. Es mucho más eficaz y confortable instalar dos focos moderados de 1500 lúmenes en puntos opuestos que un único cañón de 5000 lúmenes."
+      ],
+      "callout": {
+        "label": "Regla de altura e inclinación",
+        "text": "Inclina siempre el proyector hacia abajo formando un ángulo máximo de 45° respecto a la pared. Si lo orientas casi horizontal para llegar al fondo del jardín, cegarás a cualquiera que camine hacia la casa."
+      }
+    },
+    {
+      "heading": "Cálculo rápido en lux para acertar según el uso del espacio",
+      "level": 2,
+      "paragraphs": [
+        "En luminotecnia exterior se trabaja con niveles de iluminancia mucho más bajos que dentro de una oficina o cocina. Para caminar con seguridad sin tropezar con escalones basta con 15 a 30 lux sobre el suelo. Para cenar en un porche o aparcar un coche en el acceso al garaje se recomiendan entre 40 y 80 lux, y únicamente en zonas de bricolaje exterior o carga/descarga conviene subir a 100–150 lux.",
+        "Para obtener los lúmenes aproximados que necesitas, multiplica los metros cuadrados de la zona por los lux deseados y añade un 25 % extra por pérdidas de ángulo y absorción del suelo oscuro (el césped y el asfalto reflejan mucha menos luz que un pavimento de piedra clara)."
+      ],
+      "bullets": [
+        "Ejemplo terraza de 20 m² para cenar (50 lux): 20 × 50 × 1,25 = 1.250 lúmenes totales.",
+        "Ejemplo rampa de garaje de 35 m² (60 lux): 35 × 60 × 1,25 = 2.625 lúmenes (foco de 30W).",
+        "Ejemplo jardín oscuro de 60 m² (45 lux): 60 × 45 × 1,25 = 3.375 lúmenes (mejor 2 focos de 20W)."
+      ]
+    },
+    {
+      "heading": "Temperatura de color: 3000K para estar y 4000K para seguridad",
+      "level": 2,
+      "paragraphs": [
+        "El color de la luz cambia radicalmente la percepción del jardín. En porches, pérgolas y terrazas donde pasas tiempo cenando o charlando, la temperatura cálida de 3000K respeta el tono natural de la madera, la piedra y el follaje nocturno, además de atraer menos insectos voladores que las luces frías azuladas.",
+        "En entradas de garaje, vallas perimetrales, fachadas traseras o cámaras de videovigilancia, el blanco neutro de 4000K ofrece mayor contraste para distinguir rostros y matrículas sin resultar artificial. Evita los focos de 6000K–6500K en zonas residenciales salvo en naves industriales: producen un efecto hospitalario frío y aumentan la contaminación lumínica."
+      ]
+    },
+    {
+      "heading": "Grado de protección IP y cuidado con los lúmenes falsos en focos solares",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier foco instalado a la intemperie sin alero protector debe contar con certificación mínima IP65 (protección total contra polvo y chorros de agua de lluvia desde cualquier ángulo) o IP66 si está expuesto a viento y lluvia lateral intensa. En la caja de empalmes utiliza prensaestopas estancos o conectores rellenos de gel IP68.",
+        "Por último, desconfía al comparar focos solares baratos con focos cableados de red (220–240V en Europa/Cono Sur o 110–127V en México/Colombia/EE. UU.): muchos focos solares anuncian en la caja 3000 o 5000 lúmenes de pico teórico que solo mantienen durante 15 segundos o que directamente no son reales. Un foco cableado de 30W reales siempre iluminará más y de forma constante que un foco solar económico del mismo tamaño."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos vatios LED equivalen a un antiguo foco halógeno de jardín de 150W o 300W?",
+      "answer": "Un foco halógeno tradicional de 150W entregaba alrededor de 2100 a 2400 lúmenes, lo que hoy se consigue con un proyector LED de 20W a 25W reales. Un halógeno de 300W (unos 4500–5000 lúmenes) equivale a un foco LED de 45W a 50W, ahorrando más del 80 % de electricidad."
+    },
+    {
+      "question": "¿Es mejor poner un foco de 50W o dos focos de 20W–25W para el jardín?",
+      "answer": "Casi siempre es mejor repartir la luz con dos focos de 20W–25W colocados en ángulos distintos. Así eliminas las sombras alargadas que genera un solo foco muy potente, reduces el deslumbramiento directo y cubres un jardín en L o con árboles sin dejar zonas negras."
+    },
+    {
+      "question": "¿Qué temperatura Kelvin atrae menos mosquitos en verano en el patio?",
+      "answer": "Las luces cálidas de 2700K a 3000K atraen significativamente menos insectos voladores nocturnos que los focos blancos fríos de 5000K–6500K, ya que estos últimos emiten un mayor porcentaje de espectro azul cercano al ultravioleta que orienta a polillas y mosquitos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-focos-solares-exterior-sensor-movimiento",
+    "mejores-guirnaldas-luces-exterior-ip65-terraza",
+    "mejores-proyectores-led-exterior-cableados-ip66",
+    "mejores-luces-solares-jardin-caminos-vallas"
+  ]
+}

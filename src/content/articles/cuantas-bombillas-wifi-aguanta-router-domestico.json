@@ -1,0 +1,160 @@
+{
+  "id": 286,
+  "slug": "cuantas-bombillas-wifi-aguanta-router-domestico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Cuántas Bombillas Inteligentes Wi-Fi Soporta tu Router sin Saturarse",
+  "metaDescription": "Cuándo empezar a notar desconexiones en routers de operadora (20–30 dispositivos IoT) y cómo dar el salto a Zigbee, Thread o red Wi-Fi Mesh.",
+  "primaryKeyword": "cuantas bombillas wifi soporta un router",
+  "secondaryKeywords": [
+    "cuantas bombillas wifi soporta un router guia",
+    "cuantas bombillas wifi soporta un router calculo",
+    "cuantas bombillas wifi soporta un router consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips Hue Bridge / TP-Link Tapo"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Red Wi-Fi 2.4 GHz vs Zigbee / Thread",
+    "lumensRange": "No aplica (límite de red IoT)",
+    "kelvinRange": "Protocolo 802.11n / 802.15.4",
+    "criOrIp": "20–30 nodos Wi-Fi (router básico) vs 50–100+ Zigbee",
+    "keyAlert": "El cuello de botella no es la velocidad en Mbps, sino la tabla ARP, la RAM del router y la congestión en la banda de 2.4 GHz."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1242,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un router doméstico estándar proporcionado por operadora soporta de forma estable entre 20 y 30 dispositivos totales en la banda de 2.4 GHz antes de sufrir desconexiones aleatorias, latencia en los comandos de voz o caídas de DHCP. Si planeas instalar más de 15 bombillas inteligentes junto a móviles, enchufes y altavoces, conviene migrar a un protocolo de malla como Zigbee (con hub) o Thread, o bien desplegar un sistema Wi-Fi Mesh dedicado.",
+  "comparisonTable": {
+    "caption": "Capacidad práctica de dispositivos de iluminación según arquitectura de red doméstica",
+    "headers": [
+      "Arquitectura de red",
+      "Límite práctico estable",
+      "Frecuencia / Protocolo",
+      "Impacto en el router principal",
+      "Escenario recomendado"
+    ],
+    "rows": [
+      [
+        "Router básico de operadora",
+        "15–25 bombillas (30–40 equipos totales)",
+        "Wi-Fi 2.4 GHz (802.11n)",
+        "Alto: satura tabla NAT/ARP y CPU",
+        "Pisos pequeños con 4–12 bombillas"
+      ],
+      [
+        "Sistema Wi-Fi Mesh (2–3 nodos)",
+        "40–80 bombillas Wi-Fi",
+        "Wi-Fi 2.4 GHz + backhaul 5/6 GHz",
+        "Medio: reparte clientes entre nodos",
+        "Viviendas grandes con bombillas Tapo/WiZ"
+      ],
+      [
+        "Hub Zigbee 3.0 (ej. Hue Bridge)",
+        "50–64 luminarias por puente",
+        "2.4 GHz IEEE 802.15.4 (malla)",
+        "Mínimo: 1 sola IP Ethernet al router",
+        "Domótica completa de toda la vivienda"
+      ],
+      [
+        "Red Thread / Matter",
+        "100+ nodos (con Border Routers)",
+        "2.4 GHz IEEE 802.15.4 IPv6",
+        "Bajo: enrutamiento local distribuido",
+        "Instalaciones nuevas con Apple TV/HomePod"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue Bridge (Puente Zigbee 3.0)",
+      "badge": "Solución Definitiva Anti-Saturación",
+      "bestFor": "Viviendas con más de 15–20 puntos de luz que sufren caídas con bombillas Wi-Fi",
+      "powerAndLumens": "5W máx. (fuente 5V CC) · Controla hasta 50 bombillas y 12 accesorios",
+      "kelvinAndCri": "Compatible con toda la gama Hue White, Ambiance y Color + Zigbee 3.0",
+      "protocolOrSocket": "Ethernet RJ45 al router + Zigbee 2.4 GHz + Matter",
+      "priceRange": "50–60 € / $",
+      "keySpecs": [
+        "Libera el Wi-Fi del router ocupando una única dirección IP por cable Ethernet",
+        "Crea una red en malla autorreparable donde cada bombilla conectada repite señal",
+        "Respuesta local instantánea (< 50 ms) sin depender de servidores externos en la nube",
+        "Compatible con Apple Home, Alexa, Google Home y Matter tras actualización"
+      ],
+      "pros": [
+        "Elimina por completo las desconexiones de bombillas lejanas al router",
+        "Permite encender grupos de 15 focos a la vez sin efecto palomita (retardo escalonado)",
+        "Bajo consumo eléctrico continuo inferior a 2W en reposo"
+      ],
+      "cons": [
+        "Requiere usar bombillas Zigbee compatibles (Hue, Ikea Tradfri o Innr) en lugar de Wi-Fi",
+        "Necesita un puerto Ethernet libre en el router o switch"
+      ],
+      "analysis": "Cuando superas la veintena de bombillas Wi-Fi en casa, el problema rara vez es la velocidad contratada de fibra, sino la incapacidad del chip Wi-Fi del router para gestionar decenas de conexiones simultáneas de baja potencia que envían paquetes de estado cada pocos segundos. El Philips Hue Bridge resuelve este cuello de botella de raíz sacando toda la iluminación de la red Wi-Fi: se conecta por cable RJ45 al router usando una única IP y genera su propia red Zigbee en malla. Cada bombilla conectada a la corriente actúa como repetidor para la siguiente, llevando la señal hasta pasillos o terrazas donde el Wi-Fi llegaba con una raya. Además, al agrupar luminarias mediante comandos multicast Zigbee, todas las bombillas de una lámpara de techo se encienden al unísono en lugar de hacerlo una tras otra.",
+      "queryES": "Philips Hue Bridge puente Zigbee",
+      "queryUS": "Philips Hue Bridge Smart Hub"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué un router de 600 Mbps se colapsa con solo 25 bombillas LED",
+      "level": 2,
+      "paragraphs": [
+        "Existe la falsa creencia de que, como una bombilla inteligente apenas consume unos kilobits por segundo, un router de fibra óptica debería soportar cientos de ellas sin despeinarse. En la práctica, el límite no lo marca el ancho de banda en megabits, sino el hardware de radiofrecuencia y la memoria RAM del router doméstico. La inmensa mayoría de bombillas Wi-Fi económicas (como TP-Link Tapo, WiZ, Shelly o Tuya) trabajan exclusivamente en la banda de 2.4 GHz bajo el estándar 802.11n.",
+        "Cada bombilla mantiene abierta una sesión TCP/MQTT o UDP constante con el router y la nube del fabricante. Muchos routers básicos proporcionados por operadoras en España y Latinoamérica tienen un límite duro en su controlador Wi-Fi de 32 clientes simultáneos en 2.4 GHz. Si ya tienes 4 teléfonos, 2 televisores, una impresora, un robot aspirador y 3 altavoces inteligentes en casa, solo te quedan unas 20 plazas libres para iluminación antes de que el router empiece a expulsar dispositivos."
+      ],
+      "bullets": [
+        "Síntoma clásico de saturación: la bombilla aparece como 'Sin conexión' en la app tras un microcorte o tarda 4 segundos en responder a Alexa.",
+        "Efecto palomita: al apagar un salón con 6 focos Wi-Fi, se apagan de forma escalonada en lugar de al mismo tiempo."
+      ]
+    },
+    {
+      "heading": "Cómo calcular cuántos dispositivos reales soporta tu red actual",
+      "level": 2,
+      "paragraphs": [
+        "Para saber si estás cerca del límite, accede al panel de administración de tu router (habitualmente 192.168.1.1 o 192.168.0.1) y revisa la lista de clientes DHCP conectados en la banda de 2.4 GHz. Suma todos los electrodomésticos IoT, enchufes inteligentes, cámaras y bombillas que ya tienes en marcha. Si la cifra supera los 22 dispositivos en un router estándar de operadora, añadir otra tanda de 8 bombillas Wi-Fi provocará inestabilidad.",
+        "También influye la congestión del vecindario: en bloques de pisos densos, los canales 1, 6 y 11 de 2.4 GHz suelen estar saturados por docenas de redes vecinas. Fijar manualmente el canal menos ocupado y usar un ancho de canal de 20 MHz (nunca 40 MHz en 2.4 GHz) reduce drásticamente las retransmisiones de paquetes y mejora la estabilidad de las bombillas."
+      ],
+      "callout": {
+        "label": "Regla práctica de red",
+        "text": "Reserva siempre un margen de seguridad del 25 % sobre el límite teórico de tu router. Si el fabricante indica 32 clientes en 2.4 GHz, no superes los 24 dispositivos fijos en esa banda."
+      }
+    },
+    {
+      "heading": "Tres soluciones reales si ya sufres desconexiones",
+      "level": 2,
+      "paragraphs": [
+        "La primera alternativa sin cambiar tus bombillas actuales consiste en desactivar el Wi-Fi del router de la operadora y conectar un sistema Wi-Fi Mesh moderno de doble o triple banda (como TP-Link Deco o Asus ZenWiFi). Al distribuir la carga entre 2 o 3 nodos cableados o inalámbricos con procesadores multinúcleo, la capacidad real en 2.4 GHz sube a 60–100 dispositivos sin caídas.",
+        "La segunda opción, mucho más eficiente si estás diseñando la iluminación desde cero, es apostar por protocolos específicos de baja potencia como Zigbee 3.0 o Thread/Matter. Al operar en malla fuera de la red IP convencional (en el caso de Zigbee a través de un puente), puedes instalar 45 bombillas en un piso sin sobrecargar en absoluto la tabla de clientes Wi-Fi de tu router."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las bombillas inteligentes Wi-Fi ralentizan la velocidad de descarga de mi ordenador?",
+      "answer": "En consumo de datos puro no, porque envían paquetes diminutos de estado. Sin embargo, sí aumentan la latencia (ping) y el tiempo de espera en el aire de la banda de 2.4 GHz si tienes muchos dispositivos hablando a la vez. Pasar ordenadores y móviles a la banda de 5 GHz evita casi todo ese impacto."
+    },
+    {
+      "question": "¿Sirve un repetidor Wi-Fi barato de enchufe para ampliar el límite de bombillas?",
+      "answer": "Un repetidor simple mejora la cobertura en habitaciones alejadas, pero no suele ampliar la capacidad de gestión de clientes del router principal, ya que el DHCP y el enrutamiento siguen recayendo en el mismo equipo. Para aumentar capacidad real necesitas un punto de acceso independiente o un sistema Mesh."
+    },
+    {
+      "question": "¿Puedo mezclar bombillas Wi-Fi en una habitación y Zigbee en el resto de la casa?",
+      "answer": "Sí, es una estrategia muy habitual y económica. Puedes dejar 6 u 8 bombillas Wi-Fi económicas (como TP-Link Tapo) en dormitorios o lámparas auxiliares y concentrar el grueso de focos del salón, pasillo y cocina en un puente Zigbee para mantener la red doméstica despejada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

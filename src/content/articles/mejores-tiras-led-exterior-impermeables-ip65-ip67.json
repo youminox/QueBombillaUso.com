@@ -1,0 +1,246 @@
+{
+  "id": 113,
+  "slug": "mejores-tiras-led-exterior-impermeables-ip65-ip67",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "tiras-led-rgbic-y-ambilight-tv",
+  "title": "Mejores Tiras LED Impermeables IP65 e IP67 para Exterior y Baño",
+  "metaDescription": "Qué tiras LED resisten lluvia directa, sol y humedad en terrazas, pérgolas y duchas: Govee Outdoor Strip, Philips Hue Outdoor y 24V silicona IP67.",
+  "primaryKeyword": "mejores tiras led exterior impermeables ip65 ip67",
+  "secondaryKeywords": [
+    "mejores tiras led exterior impermeables ip65 ip67 amazon",
+    "mejores tiras led exterior impermeables ip65 ip67 opiniones",
+    "mejores tiras led exterior impermeables ip65 ip67 especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Govee Outdoor LED Strip Lights IP65",
+    "Philips Hue Lightstrip Outdoor IP67",
+    "BTF-Lighting COB IP67 24V",
+    "Novostella Tira LED Exterior IP65"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tira 24V DC (exterior seguro) · Funda silicona IP65/IP67",
+    "lumensRange": "600 – 1400 lm/metro (COB 24V) · 850 lm total (Hue 2m)",
+    "kelvinRange": "2700K–6500K + RGBIC según modelo",
+    "criOrIp": "IP65 (chorros/lluvia) · IP67 (inmersión temporal/duchas)",
+    "keyAlert": "Evita tiras de silicona barata IP65 pegadas con adhesivo 3M sin grapas: el sol y la humedad despegan el pegamento en semanas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "10 min de lectura",
+  "wordCount": 2097,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor tira LED impermeable para terrazas y jardines totalmente descubiertos es la Philips Hue Lightstrip Outdoor IP67 gracias a su difusor de silicona grueso sin puntos visibles y fuente IP67 real. Si buscas efectos RGBIC multicolores en pérgolas o fachadas a mejor precio, la Govee Outdoor LED Strip IP65 ofrece gran brillo y control Wi-Fi/Matter; y para foseados de ducha o muebles de obra a medida, la BTF-Lighting COB IP67 24V es la opción profesional sin puntos LED.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores tiras LED impermeables IP65 e IP67",
+    "headers": [
+      "Modelo",
+      "Grado IP real (tira / fuente)",
+      "Voltaje y tipo",
+      "Control / Ecosistema",
+      "Aplicación recomendada"
+    ],
+    "rows": [
+      [
+        "Govee Outdoor LED Strip IP65",
+        "IP65 tira / IP65 caja control / IP44 enchufe",
+        "24V DC · RGBIC",
+        "Wi-Fi + Bluetooth + Matter (según rev.)",
+        "Pérgolas, barandillas y aleros exteriores"
+      ],
+      [
+        "Philips Hue Lightstrip Outdoor",
+        "IP67 tira / IP67 fuente",
+        "24V DC · RGBW difuso",
+        "Zigbee (Hue Bridge) + Bluetooth",
+        "Jardines expuestos a lluvia directa"
+      ],
+      [
+        "BTF-Lighting COB IP67 24V",
+        "IP67 funda silicona (fuente aparte)",
+        "24V DC · COB continuo CRI 90+",
+        "Requiere controlador / fuente 24V",
+        "Hornacinas de ducha, escalones y obra"
+      ],
+      [
+        "Novostella Tira LED Exterior IP65",
+        "IP65 tira (fuente IP44/IP65)",
+        "24V DC · RGB o Blanco",
+        "App Smart Life (Tuya) / Mando RF",
+        "Tramos largos económicos (10–20 m)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue Lightstrip Outdoor IP67 (2m o 5m · Difusor Blanco Continuo)",
+      "badge": "Máxima Estanqueidad IP67",
+      "bestFor": "Jardines expuestos a lluvia intensa, bordes de estanques, jardineras y terrazas sin techo",
+      "powerAndLumens": "19W (2m) / 37,5W (5m) · 850 lm (2m) / 1650 lm (5m)",
+      "kelvinAndCri": "2000K–6500K + 16M colores · Blanco dedicado",
+      "protocolOrSocket": "24V DC · Zigbee + Bluetooth · Fuente IP67 incluida",
+      "priceRange": "110–190 € / $",
+      "keySpecs": [
+        "Protección IP67 integral tanto en la tira de silicona como en la fuente de alimentación",
+        "Difusor opal extruido: efecto neón continuo sin ver los chips individuales",
+        "Incluye clips y tornillos de fijación (no depende de adhesivo débil)",
+        "Vida útil estimada de 25.000 horas con resistencia UV"
+      ],
+      "pros": [
+        "Resiste lluvia directa, riego por aspersión y charcos temporales sin fallar",
+        "No requiere perfil de aluminio con difusor para ocultar los puntos LED",
+        "Blanco cálido de 2000K–2700K muy conseguido gracias a diodos dedicados"
+      ],
+      "cons": [
+        "No se puede cortar ni empalmar (longitud fija de 2 m o 5 m)",
+        "Precio elevado y exige Hue Bridge para automatizaciones fuera de casa"
+      ],
+      "analysis": "La Philips Hue Lightstrip Outdoor juega en otra liga frente a las tiras convencionales cubiertas de resina epoxi fina. En lugar de una cinta plana con pegamento trasero, viene encapsulada en un tubo rectangular de silicona gruesa con difusor lechoso integrado. Esto aporta dos ventajas críticas en exteriores: primero, oculta por completo los puntos LED generando un trazo de luz continuo similar al neón flexible; segundo, tanto la tira como su transformador de 24V cuentan con certificación IP67 real, soportando riego automático y tormentas sin necesidad de esconder el adaptador dentro de casa. Como contrapartida, no admite cortes a medida y su coste por metro es alto, por lo que conviene reservarla para zonas vistas donde la durabilidad y la estética uniforme importen.",
+      "queryES": "Philips Hue Lightstrip Outdoor IP67 5m",
+      "queryUS": "Philips Hue Outdoor Lightstrip 16ft"
+    },
+    {
+      "name": "Govee Outdoor LED Strip Lights IP65 (H6172 / H6173 · 10m o 20m RGBIC)",
+      "badge": "Mejor Calidad-Precio RGBIC",
+      "bestFor": "Pérgolas, bajo cornisas, terrazas cubiertas y fachadas que buscan efectos dinámicos",
+      "powerAndLumens": "24V DC · 36W–48W · Alto brillo RGBIC",
+      "kelvinAndCri": "RGBIC multicolor segmentado (mezcla de blanco)",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz + Bluetooth · Alexa y Google Home",
+      "priceRange": "45–75 € / $",
+      "keySpecs": [
+        "Tecnología RGBIC: muestra varios colores simultáneos a lo largo de la tira",
+        "Recubrimiento de silicona impermeable IP65 en tira y caja de control",
+        "Fijación reforzada con clips atornillables incluidos en la caja",
+        "Sincronización musical y más de 60 escenas predefinidas en app Govee"
+      ],
+      "pros": [
+        "Excelente relación longitud-precio para cubrir perímetros de 10 a 20 metros",
+        "Aplicación muy completa con temporizadores y control por voz",
+        "Los clips de montaje incluidos evitan que la tira se descuelgue en verano"
+      ],
+      "cons": [
+        "El adaptador de corriente es IP44 (solo salpicaduras; requiere enchufe cubierto o caja estanca)",
+        "No tiene diodos blancos dedicados: el blanco es mezcla RGB algo fría"
+      ],
+      "analysis": "Si quieres rodear una pérgola de madera, el perímetro de una terraza o la cornisa de un patio con iluminación inteligente de colores sin gastar cientos de euros, la Govee Outdoor LED Strip IP65 es la referencia más popular por su equilibrio entre prestaciones y precio. Su recubrimiento de goma protege eficazmente los diodos frente a lluvia y humedad ambiental, mientras que los chips IC independientes permiten crear degradados cálidos o animaciones suaves imposibles en tiras RGB básicas. Eso sí, presta atención a un detalle de instalador: aunque la tira y el controlador son IP65, el enchufe transformador suele ser IP44, por lo que si va a la intemperie directa deberás alojarlo en una caja estanca IP65.",
+      "queryES": "Govee Outdoor LED Strip IP65 10m",
+      "queryUS": "Govee Outdoor LED Strip Lights IP65"
+    },
+    {
+      "name": "BTF-Lighting Tira LED COB IP67 24V (5m · 480 LED/m · CRI 90+)",
+      "badge": "Mejor para Duchas y Obra a Medida",
+      "bestFor": "Hornacinas de ducha, foseados de baño, escalones exteriores y proyectos con perfil de aluminio",
+      "powerAndLumens": "10W–14W/m · ~1000 lm/m · 24V DC",
+      "kelvinAndCri": "2700K / 3000K / 4000K fijo · CRI ≥ 90",
+      "protocolOrSocket": "24V DC · Cableado libre · Requiere fuente 24V y perfil aluminio",
+      "priceRange": "25–38 € (solo tira 5m)",
+      "keySpecs": [
+        "Tecnología COB (480 chips/m): línea de luz 100 % continua sin puntos",
+        "Funda tubular de silicona IP67 resistente al vapor caliente y salpicaduras de ducha",
+        "CRI ≥ 90 para reproducir con fidelidad azulejos, piedra y tonos de piel",
+        "Cortable cada 5 cm (sellando el extremo con tapón y silicona neutra)"
+      ],
+      "pros": [
+        "Luz continua impecable incluso sin difusor profundo en hornacinas pequeñas",
+        "Al trabajar a 24V DC (Muy Baja Tensión de Seguridad) es segura en zonas húmedas de baño",
+        "Calidad de blanco fijo CRI 90 muy superior a cualquier tira RGB"
+      ],
+      "cons": [
+        "No incluye transformador ni controlador: se compran aparte según tu instalación",
+        "Si la cortas debes sellar bien el tapón final con silicona neutra para mantener el IP67"
+      ],
+      "analysis": "Para iluminar una hornacina dentro de la ducha o unos peldaños exteriores de piedra con luz blanca arquitectónica, las tiras inteligentes de colores suelen quedar mal porque se notan los puntos LED reflejados en el azulejo y su CRI es bajo. La BTF-Lighting COB IP67 de 24V soluciona ambos aspectos: empaqueta cientos de microdiodos por metro bajo una capa continua de fósforo y los encierra en una funda de silicona IP67. Al alimentarse a 24V DC desde un transformador situado fuera de la zona húmeda (por ejemplo, en el falso techo del baño), cumple con la seguridad eléctrica en zonas 1 y 2 de cuartos de baño. Requiere instalarla sobre perfil de aluminio para disipar calor y comprar aparte la fuente de 24V.",
+      "queryES": "BTF-Lighting COB IP67 24V 3000K",
+      "queryUS": "BTF-Lighting COB LED strip IP67 24V"
+    },
+    {
+      "name": "Novostella Tira LED Exterior IP65 (10m / 20m · Wi-Fi Smart Life)",
+      "badge": "Mejor para Tramos Muy Largos",
+      "bestFor": "Vallas largas, muros perimetrales y terrazas amplias con presupuesto ajustado",
+      "powerAndLumens": "24V DC · 24W–36W",
+      "kelvinAndCri": "RGB + Blanco (según versión RGBW o RGB) · CRI 80",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz (App Smart Life / Tuya) + Mando IR/RF",
+      "priceRange": "30–50 € / $",
+      "keySpecs": [
+        "Disponible en kits largos de 10 y 20 metros con fuente dimensionada",
+        "Control mediante ecosistema estándar Tuya / Smart Life, Alexa y Google",
+        "Incluye abrazaderas de nylon y tornillos para fijación mecánica",
+        "Temporizadores astronómicos sencillos desde la app Smart Life"
+      ],
+      "pros": [
+        "Muy económica por metro lineal en formatos de 10 a 20 metros",
+        "Fácil integración si ya usas enchufes o interruptores Tuya/Smart Life",
+        "Funciona a 24V DC reduciendo la caída de tensión frente a tiras de 12V"
+      ],
+      "cons": [
+        "Los puntos LED son visibles a corta distancia (30–60 LEDs/m)",
+        "La silicona transparente puede amarillear ligeramente tras varios años de sol directo"
+      ],
+      "analysis": "Cuando el objetivo es balizar un muro largo de jardín, una valla de madera o el contorno inferior de una tarima exterior donde la tira queda oculta a la vista directa, no necesitas pagar por la densidad COB ni por la marca Philips Hue. La Novostella IP65 ofrece kits largos de 10 y 20 metros a 24V DC con un coste por metro muy contenido y compatibilidad directa con la plataforma Smart Life (Tuya). Aunque su densidad de diodos es estándar y conviene montarla de forma indirecta para no ver los puntos reflejados, su funda impermeable aguanta bien la intemperie si se fija con las grapas atornillables incluidas.",
+      "queryES": "Novostella tira LED exterior IP65 10m",
+      "queryUS": "Novostella outdoor LED strip lights waterproof"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia real entre IP65, IP67 e IP68 (y el engaño de la fuente de alimentación)",
+      "level": 2,
+      "paragraphs": [
+        "El primer dígito (6) indica protección total contra el polvo; el segundo marca la resistencia al agua. Una tira IP65 lleva una fina capa de silicona o poliuretano por la cara superior que resiste lluvia y salpicaduras, pero no puede quedar sumergida en un charco ni recibir agua a presión continua. Una tira IP67 va encapsulada dentro de un tubo cerrado de silicona por los cuatro lados, resistiendo inmersión temporal hasta 1 metro durante 30 minutos (ideal para duchas, suelos exteriores o bordes de piscina sin sumergir). El grado IP68 es obligatorio solo si la tira va sumergida permanentemente dentro de un estanque o piscina.",
+        "El fallo más frecuente al comprar en internet es fijarse únicamente en el IP65 de la tira e ignorar el adaptador de corriente. Muchas tiras económicas venden un transformador IP20 o IP44 pensado para enchufar dentro de casa; si lo dejas en la terraza bajo la lluvia, entrará agua en el primer aguacero y saltará el diferencial."
+      ],
+      "callout": {
+        "label": "Regla de seguridad en baños y exteriores",
+        "text": "Usa siempre tiras de 24V DC (o 12V DC) en zonas húmedas como duchas o barandillas metálicas. Evita las tiras directas a 220V/120V AC al alcance de la mano por riesgo eléctrico grave si se fisura la funda."
+      }
+    },
+    {
+      "heading": "Por qué las tiras IP65/IP67 se despegan y cómo fijarlas para que duren años",
+      "level": 2,
+      "paragraphs": [
+        "El peso de la funda de silicona impermeable hace que una tira IP65 o IP67 pese el doble o el triple que una tira de interior IP20. Además, la propia silicona repele los adhesivos convencionales y los ciclos térmicos del sol (de 5 °C por la noche a 50 °C al mediodía) degradan cualquier cinta doble cara 3M en cuestión de semanas.",
+        "Si vas a instalar la tira en madera, hormigón o metal exterior, olvídate del adhesivo trasero como único soporte. Utiliza siempre grapas de fijación de silicona o PVC atornilladas cada 25–30 cm, o aloja la tira dentro de un perfil de aluminio anodizado atornillado a la pared, que además ayuda a disipar el calor y alarga la vida útil de los LED."
+      ]
+    },
+    {
+      "heading": "Qué pasa si cortas una tira impermeable y cómo volver a sellarla",
+      "level": 2,
+      "paragraphs": [
+        "En las tiras monocolor COB o SMD a 24V que sí permiten corte (por las marcas de tijera cada 5 o 10 cm), cortar la funda de silicona abre la puerta a la humedad y la oxidación del cobre en pocos días. Para recuperar el grado IP67 tras el corte, debes rellenar un tapón final de silicona con silicona neutra transparente (nunca silicona ácida con olor a vinagre, que corroe las pistas de cobre y daña los LEDs) e introducir el extremo cortado dejando que cure 24 horas antes de encender."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu tira LED de exterior o baño",
+    "paragraphs": [
+      "Elige 24V DC en lugar de 12V DC siempre que vayas a cubrir más de 5 metros: sufrirás menos caída de tensión y la luz del final de la tira tendrá el mismo brillo que al principio. Si es para una ducha o un baño, prioriza modelos COB de blanco cálido (2700K–3000K) con CRI ≥ 90 e IP67.",
+      "Para terrazas y jardines, decide primero si quieres luz arquitectónica continua y ultra resistente (Philips Hue Outdoor IP67) o efectos decorativos de colores largos a precio contenido (Govee Outdoor IP65), asegurando siempre que el transformador quede en zona seca o dentro de una caja estanca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo meter una tira LED IP65 dentro de la zona de ducha?",
+      "answer": "En la pared interior de la ducha donde cae agua directa y vapor caliente es mucho más seguro utilizar una tira IP67 de 24V DC alojada en perfil de aluminio con difusor, manteniendo la fuente de alimentación de 24V fuera de la zona húmeda (en el falso techo o caja estanca)."
+    },
+    {
+      "question": "¿Las tiras LED de exterior se estropean con el sol directo?",
+      "answer": "Las fundas de resina epoxi baratas (típicas de kits de 15 euros) tienden a ponerse amarillas y quebradizas tras un verano al sol directo. Las tiras con funda de silicona extruida resistente a UV (como Philips Hue Outdoor o tiras COB IP67 de calidad) mantienen la flexibilidad y el color mucho más tiempo."
+    },
+    {
+      "question": "¿Qué perfil de aluminio necesito para una tira IP67?",
+      "answer": "Al llevar funda tubular de silicona, las tiras IP67 son más anchas (habitualmente 10–12 mm de ancho por 4–5 mm de alto) que las tiras desnudas IP20 (8 mm). Comprueba el ancho interior del perfil de aluminio antes de comprarlo para asegurarte de que la funda entra sin forzar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiras-led-inteligentes-rgbic",
+    "mejores-tiras-led-cob-24v-sin-puntos",
+    "govee-envisual-t2-h605c-analisis-opiniones",
+    "tiras-led-12v-vs-24v-vs-220v-cuando-usar-cada-una"
+  ]
+}

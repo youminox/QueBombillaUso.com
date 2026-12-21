@@ -1,0 +1,169 @@
+{
+  "id": 74,
+  "slug": "que-es-caida-de-tension-tiras-led-como-evitarla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiras-led-rgbic-y-ambilight-tv",
+  "title": "Qué es la Caída de Tensión en Tiras LED y Cómo Inyectar Corriente",
+  "metaDescription": "Por qué una tira de 10 metros brilla menos o se vuelve amarillenta al final del rollo y cómo cablear alimentación por ambos extremos o en paralelo.",
+  "primaryKeyword": "caida de tension tiras led solucion",
+  "secondaryKeywords": [
+    "caida de tension tiras led solucion guia",
+    "caida de tension tiras led solucion calculo",
+    "caida de tension tiras led solucion consejos"
+  ],
+  "amazonBrandsModels": [
+    "BTF-Lighting FCOB 24V CRI 90+"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tiras LED 5V / 12V / 24V DC",
+    "lumensRange": "800 – 1400 lm/m (COB / SMD)",
+    "kelvinRange": "2700K – 6500K · RGB / RGBIC",
+    "criOrIp": "CRI ≥ 90 · PCB 2 oz – 3 oz cobre",
+    "keyAlert": "Nunca alimentes en serie más de 5 m en tiras de 12V ni más de 10 m en tiras de 24V desde un único extremo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1444,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La caída de tensión es la pérdida progresiva de voltaje a lo largo de las pistas de cobre de una tira LED debido a su resistencia eléctrica. Provoca que el final del rollo pierda brillo o muestre un tono rojizo/amarillento en blanco puro. Se evita eligiendo tiras de 24V en lugar de 12V, cableando en paralelo desde la fuente o inyectando corriente por ambos extremos y puntos intermedios.",
+  "comparisonTable": {
+    "caption": "Longitud máxima recomendada sin inyección de corriente adicional según voltaje de la tira",
+    "headers": [
+      "Voltaje de la tira",
+      "Corriente por cada 10W/m",
+      "Tirada máxima sin caída visible",
+      "Aplicación ideal"
+    ],
+    "rows": [
+      [
+        "5V DC (USB / WS2812B)",
+        "2,0 A/m",
+        "1,5 – 2 metros",
+        "Trasera de monitor o TV (Ambilight)"
+      ],
+      [
+        "12V DC (SMD 5050 / 2835)",
+        "0,83 A/m",
+        "5 metros",
+        "Vitrinas, muebles cortos, vehículos"
+      ],
+      [
+        "24V DC (COB / Alta densidad)",
+        "0,42 A/m",
+        "10 metros (según PCB)",
+        "Foseados de techo, cocinas, pasillos largos"
+      ],
+      [
+        "48V DC (Profesional)",
+        "0,21 A/m",
+        "20 – 30 metros",
+        "Arquitectura comercial y grandes salones"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BTF-Lighting FCOB 24V CRI 90+ (528 LEDs/m)",
+      "badge": "Referencia sin caída en 5–10 m",
+      "bestFor": "Foseados de techo, bajo muebles de cocina y molduras lineales donde se busca luz continua sin puntos",
+      "powerAndLumens": "10–14 W/m · ~1100 lm/m",
+      "kelvinAndCri": "2700K, 3000K, 4000K o CCT ajustable · CRI ≥ 90",
+      "protocolOrSocket": "24V DC (requiere fuente 24V constante no incluida) · PCB doble capa",
+      "priceRange": "18 – 28 € / $ (rollo de 5 metros)",
+      "keySpecs": [
+        "Arquitectura de 24V DC que reduce a la mitad la intensidad respecto a 12V",
+        "Tecnología FCOB con 528 chips/m para una línea de luz uniforme sin puntos",
+        "PCB grueso de doble capa (2 oz de cobre) para menor resistencia lineal",
+        "Corte cada 45–50 mm con puntos de soldadura estañados para inyección fácil"
+      ],
+      "pros": [
+        "Prácticamente nula caída de tensión en tiradas completas de 5 metros",
+        "Admite hasta 10 metros alimentando por ambos extremos en un solo circuito",
+        "Reproducción cromática CRI 90+ muy superior a tiras genéricas de 12V"
+      ],
+      "cons": [
+        "No incluye fuente de alimentación de 24V ni controlador en el paquete básico",
+        "Requiere perfil de aluminio para disipar calor si se usa al 100 % durante horas"
+      ],
+      "analysis": "La tira BTF-Lighting FCOB de 24V ilustra perfectamente cómo la ingeniería de voltaje resuelve la caída de tensión antes incluso de tirar cable extra. Al trabajar a 24V en vez de 12V, un tramo de 5 metros a 12W/m (60W totales) solo demanda 2,5 amperios por las pistas de cobre en lugar de 5 amperios. Sumado a un sustrato PCB de doble capa de 2 onzas de cobre, la diferencia de brillo entre el primer metro y el quinto metro es imperceptible al ojo humano. Además, si necesitas cubrir 10 o 15 metros en un falso techo, basta con llevar un cable paralelo de 2×1,5 mm² oculto en la moldura e inyectar positivo y negativo al inicio y al final.",
+      "queryES": "BTF-LIGHTING FCOB 24V CRI 90 5m",
+      "queryUS": "BTF-LIGHTING FCOB 24V CRI 90 LED Strip 16.4ft"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se vuelve amarilla o pierde fuerza la tira al final del rollo",
+      "level": 2,
+      "paragraphs": [
+        "Las pistas de cobre impresas en una tira LED flexible son extremadamente finas: suelen medir apenas 0,035 mm a 0,07 mm de espesor (1 a 2 onzas por pie cuadrado). Aunque el cobre es buen conductor, esa sección minúscula opone resistencia al paso de la corriente continua, transformando parte de la energía en calor y provocando una caída de voltaje (ley de Ohm: V = I × R) conforme avanzas metro a metro.",
+        "En una tira de 12V, si al inicio llegan 12,0V exactos, al llegar al metro 7 u 8 la tensión puede haber caído a 9,8V o 10,2V. Como los diodos LED blancos y azules requieren un voltaje umbral más alto (~3,0V–3,2V por chip) que los diodos rojos (~2,0V), en las tiras RGB el canal azul y el verde se apagan antes que el rojo. El resultado visual es inconfundible: el blanco puro del principio se vuelve rosado, anaranjado o amarillento al final."
+      ],
+      "bullets": [
+        "Síntoma en tiras monocolor: el último metro brilla entre un 25 % y un 45 % menos que el primero.",
+        "Síntoma en tiras RGB: el color blanco deriva a rojo o naranja al alejarse de la fuente.",
+        "Riesgo oculto: si el inicio de la tira concentra demasiados amperios en un PCB fino, el primer metro se calienta en exceso y degrada el fósforo."
+      ]
+    },
+    {
+      "heading": "12V vs 24V: la física que reduce la pérdida a la cuarta parte",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran tiras de 12V por costumbre, pero para cualquier instalación doméstica de más de 4 metros el estándar correcto es 24V DC. Según la fórmula eléctrica P = V × I, para entregar la misma potencia luminosa (por ejemplo, 72W en 5 metros), una tira de 12V necesita circular 6 amperios por sus pistas, mientras que una de 24V solo necesita 3 amperios.",
+        "Lo decisivo es que las pérdidas de potencia y calor en el conductor aumentan con el cuadrado de la intensidad (P_pérdida = I² × R). Al reducir la corriente a la mitad subiendo de 12V a 24V, las pérdidas resistivas en las pistas de cobre caen a una cuarta parte (25 %), permitiendo tiradas del doble de longitud con la misma uniformidad lumínica."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de comprar",
+        "text": "Reserva los 5V para tiras cortas tras el televisor, los 12V para tramos de menos de 5 metros y elige siempre 24V para cocinas, foseados y habitaciones completas."
+      }
+    },
+    {
+      "heading": "Cómo inyectar corriente paso a paso en tiradas de 10 o 15 metros",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes una instalación de más de 5 metros (en 12V) o más de 10 metros (en 24V), nunca conectes un rollo tras otro en cadena esperando que la corriente viaje por la propia tira. La solución profesional es el cableado en paralelo o la inyección de corriente (power injection), que consiste en llevar un cable de cobre grueso (1,5 mm² o 16 AWG) paralelo a la tira y conectarlo cada 5 metros.",
+        "Para un foseado perimetral de 10 metros en 24V que forma un rectángulo cerrado alrededor del techo, el método más limpio es la alimentación por ambos extremos: el inicio y el final de la tira terminan justo en la misma esquina donde está la fuente de alimentación, por lo que basta con conectar tanto el principio como el final del rollo a la salida del controlador o fuente."
+      ],
+      "bullets": [
+        "Alimentación en T (centro): en una línea recta de 10 m, conecta la fuente justo en el punto medio (metro 5) para tener 5 m a izquierda y 5 m a derecha.",
+        "Alimentación por ambos extremos: lleva un cable de 2 hilos de 1,5 mm² desde la fuente hasta el final del rollo y suelda + con + y - con -.",
+        "Tiras RGBIC / direccionables (WS2812B, SK6812): inyecta solo +V y GND (masa); la línea de datos (DI/DO) debe seguir un único sentido en serie sin puentearse."
+      ]
+    },
+    {
+      "heading": "Sección de cable recomendada desde la fuente hasta la tira",
+      "level": 2,
+      "paragraphs": [
+        "La caída de tensión no ocurre solo dentro de la tira LED, sino también en el cable que une el transformador (situado por ejemplo en el cuadro o en un armario alto) con el inicio de la moldura. Usar cables finos de 0,5 mm² para llevar 6 o 10 amperios a lo largo de 8 metros provoca que ya lleguen 10,8V al primer LED.",
+        "Para tiradas de hasta 5 metros desde la fuente con consumos de hasta 5A (60W en 12V o 120W en 24V), emplea cable bipolar de 1,5 mm² (16 AWG). Si la distancia entre la fuente y la tira supera los 8–10 metros o la potencia rebasa los 150W, sube a 2,5 mm² (14 AWG) o ajusta ligeramente el potenciómetro 'V-ADJ' de la fuente Mean Well si dispone de él (máximo +0,5V medido con carga)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar dos tiras LED de 5 metros seguidas con una sola fuente?",
+      "answer": "Sí puedes usar una única fuente (siempre que su potencia en vatios sea al menos un 20 % superior a la suma de ambas tiras), pero debes cablearlas en paralelo desde la fuente, no una a continuación de la otra en serie, para evitar la caída de tensión en la segunda tira."
+    },
+    {
+      "question": "¿Qué pasa si uso un amplificador RGB o repetidor de señal?",
+      "answer": "En tiras RGB o RGBW reguladas, un amplificador de señal conectado a una fuente local toma la orden PWM del final del primer tramo e inyecta energía fresca desde un segundo punto de alimentación, evitando que el controlador principal se sobrecargue o que los colores se desvíen."
+    },
+    {
+      "question": "¿Se puede inyectar corriente en tiras inteligentes Govee o Philips Hue?",
+      "answer": "No se recomienda manipular tiras comerciales selladas en garantía porque suelen llevar controladores propietarios calibrados por longitud. Si necesitas cubrir 10 metros sin pérdida, es mejor usar dos kits independientes sincronizados por app o una tira 24V COB con controlador Zigbee/WLED."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiras-led-inteligentes-rgbic",
+    "mejores-tiras-led-cob-24v-sin-puntos",
+    "govee-envisual-t2-h605c-analisis-opiniones",
+    "mejores-sistemas-ambilight-tv-cualquier-televisor"
+  ]
+}

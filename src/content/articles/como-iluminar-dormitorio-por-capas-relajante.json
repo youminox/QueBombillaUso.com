@@ -1,0 +1,180 @@
+{
+  "id": 92,
+  "slug": "como-iluminar-dormitorio-por-capas-relajante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Cómo Iluminar un Dormitorio por Capas (Techo, Cabecero y Cortesía)",
+  "metaDescription": "Evita el error de depender solo de una lámpara central sobre la cama: diseña iluminación de lectura independiente, luz indirecta y balizas nocturnas.",
+  "primaryKeyword": "como iluminar un dormitorio moderno relajante",
+  "secondaryKeywords": [
+    "como iluminar un dormitorio moderno relajante guia",
+    "como iluminar un dormitorio moderno relajante calculo",
+    "como iluminar un dormitorio moderno relajante consejos"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Mi Bedside Lamp 2"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / GU10 / Tira 24V COB",
+    "lumensRange": "150 – 1500 lm por capa",
+    "kelvinRange": "2200K – 3000K (Ámbar a Cálido)",
+    "criOrIp": "CRI ≥ 85 · UGR < 19",
+    "keyAlert": "Evita focos empotrados justo encima de la almohada para no sufrir deslumbramiento directo al tumbarte."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1487,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminar un dormitorio moderno y relajante debes dividir la estancia en tres capas independientes: luz ambiental cálida (2700K) con un flujo de 100 a 150 lm/m², luz focal de lectura en el cabecero (300–450 lm con haz estrecho de 30°–45°) y luz de cortesía nocturna (2200K o ámbar bajo cama) para desplazarte sin inhibir la melatonina.",
+  "comparisonTable": {
+    "caption": "Distribución fotométrica recomendada por capa en un dormitorio de 12–15 m²",
+    "headers": [
+      "Capa de iluminación",
+      "Nivel objetivo",
+      "Temperatura (K)",
+      "Ubicación recomendada",
+      "Control ideal"
+    ],
+    "rows": [
+      [
+        "1. Luz ambiental / general",
+        "100–150 lux (1.200–2.000 lm totales)",
+        "2700K – 3000K",
+        "Plafón difuso o foseado perimetral",
+        "Conmutado puerta + cabecero / regulador"
+      ],
+      [
+        "2. Luz de tarea (lectura / vestidor)",
+        "300–450 lux en plano de libro/espejo",
+        "2700K – 4000K (según uso)",
+        "Apliques de brazo o lámpara de mesita",
+        "Interruptor independiente por lado de cama"
+      ],
+      [
+        "3. Luz de acento y cortesía nocturna",
+        "10–50 lux (50–150 lm suaves)",
+        "1800K – 2400K",
+        "Bajo somier, tras cabecero o enchufe bajo",
+        "Sensor PIR crepuscular o escena nocturna"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Mi Bedside Lamp 2",
+      "badge": "Referencia en Luz de Mesita Regulable",
+      "bestFor": "Dormitorios que buscan luz ambiental de 360° y modo nocturno ultratenue desde 2 lúmenes",
+      "powerAndLumens": "9W · 400 lm (máx.) / 2 lm (mín.)",
+      "kelvinAndCri": "1700K–6500K + RGB · CRI ≥ 80",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth · Enchufe EU/US según región",
+      "priceRange": "35–45 € / $",
+      "keySpecs": [
+        "Cuerpo difusor cilíndrico de doble inyección sin deslumbramiento",
+        "Regulación continua táctil de brillo y temperatura de color",
+        "Modo noche de 2 lm para levantarse sin despertar a la pareja",
+        "Compatible con Apple HomeKit, Google Home y Alexa"
+      ],
+      "pros": [
+        "Brillo mínimo real de 2 lúmenes, muy por debajo de bombillas estándar",
+        "Transición suave entre blanco cálido 2700K y ámbar relajante",
+        "No requiere hub adicional para automatizaciones por horario"
+      ],
+      "cons": [
+        "No concentra el haz para lectura técnica prolongada como un foco orientable",
+        "Fuente de alimentación propietaria de 12V incluida"
+      ],
+      "analysis": "La Xiaomi Mi Bedside Lamp 2 resuelve en un único cuerpo el problema más común en las mesitas de noche: las bombillas convencionales regulables rara vez bajan del 10 % de flujo luminoso (unos 80 lm), lo que sigue resultando molesto en plena oscuridad. Su difusor uniforme reparte hasta 400 lm para iluminar la zona próxima a la cama y desciende hasta unos reales 2 lm en modo nocturno. Además, permite fijar escenas de 2200K tras las 22:00 horas desde la app Mi Home o HomeKit, funcionando en redes de 100–240V mediante su adaptador externo.",
+      "queryES": "Xiaomi Mi Bedside Lamp 2",
+      "queryUS": "Xiaomi Mi Bedside Lamp 2"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué falla la lámpara única en el centro del techo",
+      "level": 2,
+      "paragraphs": [
+        "Instalar un único punto de luz en el centro geométrico del dormitorio, justo encima de la cama, provoca dos problemas fotométricos inmediatos. El primero es el deslumbramiento directo (UGR elevado): al estar tumbado boca arriba mirando hacia el techo, cualquier bombilla expuesta o downlight con ángulo amplio incide directamente sobre la retina. El segundo problema es funcional: la luz proyectada desde el centro genera sombras duras frente al armario porque tu propio cuerpo bloquea el haz al abrir las puertas.",
+        "En viviendas de España y Latinoamérica con techos de 2,40 a 2,60 metros, la iluminación por capas corrige este fallo repartiendo los lúmenes donde realmente se necesitan. En lugar de concentrar 1.500 lm en un solo casquillo E27 o E26 central, se reduce la potencia de la luz general y se delega la tarea visual a luminarias periféricas y de cabecero."
+      ],
+      "bullets": [
+        "Nunca coloques downlights GU10 empotrados en el eje vertical de las almohadas; despázalos hacia los pies de la cama o el perímetro.",
+        "Si mantienes lámpara central colgante, usa difusor textil o cristal opal cerrado y altura mínima de 2,10 m sobre el suelo."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si el dormitorio mide 12 m², calcula 1.400 lm para la capa general (plafón difuso de 12–14W) y nunca superes los 2700K si buscas sensación de descanso."
+      }
+    },
+    {
+      "heading": "Capa 1: Luz ambiental indirecta y cálculo de lúmenes",
+      "level": 2,
+      "paragraphs": [
+        "La capa ambiental sirve únicamente para orientarse, hacer la cama y limpiar, por lo que no debe superar los 100 a 150 lux de iluminancia media. Multiplica los metros cuadrados del dormitorio por 120 lúmenes para obtener el flujo total recomendado: una habitación de 14 m² necesita alrededor de 1.680 lm, equivalentes a dos bombillas LED de 8,5W (806 lm cada una) dentro de un plafón opal o a una tira LED COB de 24V oculta en un foseado perimetral.",
+        "La luz indirecta rebotada en techo o pared mediante candilejas (foseado) elimina por completo las sombras agresivas. Para que el efecto sea uniforme sin puntos visibles de diodos, conviene utilizar tiras LED de al menos 320 a 480 LEDs/m instaladas en perfil de aluminio, conectadas a una fuente regulable de 24V DC y controladas desde el conmutador de la entrada y del cabecero."
+      ],
+      "bullets": [
+        "Temperatura recomendada: 2700K para dormitorios principales; 3000K solo si el dormitorio integra zona de estudio diurno.",
+        "Consumo estimado: un foseado de 10 metros a 9W/m encendido 2 horas al día consume apenas 5,4 kWh al mes."
+      ]
+    },
+    {
+      "heading": "Capa 2: Iluminación de lectura y zona de armarios",
+      "level": 2,
+      "paragraphs": [
+        "La luz de lectura en el cabecero debe ser estrictamente individual y asimétrica para no invadir el lado de la pareja. Un aplique de pared articulado o un foco orientable con haz cerrado (24° a 36°) y entre 300 y 450 lm proporciona unos 350 lux sobre las páginas del libro sin iluminar el resto de la habitación. La altura ideal de montaje para apliques de cabecero es de 110 a 125 cm desde el suelo, o unos 45–50 cm por encima del colchón.",
+        "En el frente del armario o vestidor cambia el criterio: aquí necesitas fidelidad cromática (CRI ≥ 90) para distinguir azul marino de negro o tonos de maquillaje. Instala una línea de 2 o 3 focos orientables separados entre 50 y 60 cm de las puertas del armario, apuntando ligeramente hacia el interior de los estantes, con temperatura entre 3000K y 4000K."
+      ],
+      "bullets": [
+        "En cabecero, evita pantallas translúcidas blancas si tu pareja duerme: dispersan luz en 360° por toda la pared.",
+        "En Latinoamérica (110–127V) verifica que las bombillas regulables elegidas indiquen compatibilidad con tu dimmer local TRIAC; en España (230V) evita mezclar cargas LED mínimas por debajo de la carga mínima del regulador."
+      ]
+    },
+    {
+      "heading": "Capa 3: Luz de cortesía nocturna y ritmo circadiano",
+      "level": 2,
+      "paragraphs": [
+        "Encender la luz del techo a las tres de la madrugada para ir al baño suprime de inmediato la secreción de melatonina debido a la exposición súbita a longitudes de onda azul (460–480 nm) y al alto contraste pupilar. La tercera capa soluciona este problema con luminarias de muy bajo flujo (entre 10 y 60 lúmenes) situadas por debajo del nivel del colchón.",
+        "La solución más limpia es adherir una tira LED de 24V en tono cálido extremo (2200K) o ámbar bajo el bastidor de la cama, vinculada a un pequeño sensor de movimiento PIR orientado hacia el suelo. Al poner los pies fuera de la cama, el suelo queda suavemente bañado durante 45 segundos sin iluminar el rostro de quien sigue durmiendo."
+      ],
+      "callout": {
+        "label": "Dato fotobiológico",
+        "text": "Mantener las escenas nocturnas por debajo de 2400K y 50 lux antes de dormir reduce el tiempo de conciliación del sueño frente a bombillas de 4000K."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido de cableado y casquillos antes de comprar",
+    "paragraphs": [
+      "Antes de adquirir luminarias para tu dormitorio, comprueba si dispones de interruptores conmutados en ambos lados de la cama o si dependerás de bombillas inteligentes Wi-Fi/Zigbee con pulsadores inalámbricos pegados en el cabecero. Si el interruptor de pared corta la corriente física de una bombilla inteligente, esta dejará de responder por app o voz hasta que vuelvas a accionarlo.",
+      "Verifica también la tensión y rosca de tu país: en España, Argentina, Chile y Perú el estándar doméstico es E27 a 220–240V, mientras que en México y Colombia predomina la rosca E26 a 110–127V. Aunque las roscas E26 y E27 comparten diámetro de 27 mm, el paso de rosca y la electrónica interna del driver cambian según el voltaje de red."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos lúmenes necesito en total para un dormitorio de 15 m²?",
+      "answer": "Para un dormitorio de 15 m² necesitas entre 1.500 y 2.200 lúmenes repartidos entre todas las capas. Lo recomendable es destinar unos 1.500 lm a la luz general de techo, 350–400 lm a cada lámpara de lectura y 50–100 lm a la luz nocturna de cortesía."
+    },
+    {
+      "question": "¿Qué temperatura de color es mejor en el dormitorio: 2700K o 3000K?",
+      "answer": "Para uso exclusivamente de descanso y lectura nocturna, 2700K es la mejor opción porque aporta calidez acogedora y menor estímulo de luz azul. Elige 3000K únicamente si el dormitorio incluye un escritorio de trabajo o vestidor donde necesites algo más de claridad cromática durante el día."
+    },
+    {
+      "question": "¿A qué altura deben colocarse los apliques de lectura junto a la cama?",
+      "answer": "La altura estándar ergonómica es entre 110 y 125 cm desde el suelo hasta el punto de salida de luz, o unos 45 cm por encima del borde superior del colchón. Si se colocan más altos proyectarán sombra con tu propia cabeza al incorporarte."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "mejores-lamparas-mesita-noche-tactiles-inteligentes"
+  ]
+}

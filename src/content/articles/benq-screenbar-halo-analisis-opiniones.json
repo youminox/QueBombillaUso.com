@@ -1,0 +1,225 @@
+{
+  "id": 195,
+  "slug": "benq-screenbar-halo-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "BenQ ScreenBar Halo: Análisis de la Barra de Monitor con Luz Trasera",
+  "metaDescription": "¿Merece la pena pagar el triple que por Xiaomi? Probamos la luz de sesgo trasera, el controlador táctil sin cables y el encaje en pantallas curvas.",
+  "primaryKeyword": "benq screenbar halo opiniones analisis",
+  "secondaryKeywords": [
+    "benq screenbar halo opiniones analisis amazon",
+    "benq screenbar halo opiniones analisis opiniones",
+    "benq screenbar halo opiniones analisis especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "BenQ ScreenBar Halo",
+    "BenQ ScreenBar Pro",
+    "Xiaomi Mi Computer Monitor Light Bar"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Barra de monitor USB 5V/1.3A (luz frontal + trasera)",
+    "lumensRange": "500 lux centrales / ~800 lm sistema",
+    "kelvinRange": "2700K – 6500K (regulación continua)",
+    "criOrIp": "CRI > 95 (Ra) · Óptica asimétrica cero reflejos",
+    "keyAlert": "Consume hasta 6.5W (5V / 1.3A); conéctala a un puerto USB 3.0 o cargador de pared de al menos 1.5A para evitar parpadeos al encender ambas luces."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "9 min de lectura",
+  "wordCount": 1753,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La BenQ ScreenBar Halo merece la pena frente a alternativas de 40 € si trabajas de noche con la habitación a oscuras y buscas reducir la fatiga visual al mínimo: combina una óptica asimétrica de CRI > 95 sin reflejos en pantalla con una luz trasera de sesgo (bias lighting) y un dial inalámbrico muy preciso, además de incluir adaptador para monitores curvos.",
+  "comparisonTable": {
+    "caption": "Comparativa de la BenQ ScreenBar Halo frente a BenQ ScreenBar Pro y Xiaomi Light Bar",
+    "headers": [
+      "Modelo",
+      "Iluminación",
+      "Controlador",
+      "CRI y Kelvin",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "BenQ ScreenBar Halo",
+        "Frontal asimétrica + Trasera (sesgo)",
+        "Dial inalámbrico táctil (3 pilas AAA)",
+        "CRI > 95 · 2700K–6500K",
+        "165–180 € / $"
+      ],
+      [
+        "BenQ ScreenBar Pro",
+        "Solo frontal (alta iluminancia 1000 lux)",
+        "Controles integrados + sensor ultrasónico",
+        "CRI > 95 · 2700K–6500K",
+        "135–145 € / $"
+      ],
+      [
+        "Xiaomi Mi Computer Monitor Light Bar",
+        "Solo frontal asimétrica",
+        "Dial inalámbrico rotatorio (2 pilas AAA)",
+        "CRI > 95 · 2700K–6500K",
+        "40–55 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BenQ ScreenBar Halo",
+      "badge": "Producto analizado",
+      "bestFor": "Teletrabajadores nocturnos, editores de foto/vídeo y usuarios de monitores curvos",
+      "powerAndLumens": "6.5W (5V / 1.3A USB) · > 800 lux en escritorio (zona central)",
+      "kelvinAndCri": "2700K–6500K · CRI > 95 (Ra)",
+      "protocolOrIp": "Alimentación USB-A · Dial inalámbrico RF 2.4 GHz",
+      "priceRange": "165–180 € / $",
+      "keySpecs": [
+        "Doble fuente: barra frontal asimétrica + módulo trasero ambiental hacia la pared",
+        "Pinza contrapesada compatible con monitores planos y curvos (1000R–1800R)",
+        "Sensor de luz ambiental integrado con ajuste automático a 500 lux",
+        "Modo Favorito programable en el controlador inalámbrico"
+      ],
+      "pros": [
+        "La luz trasera suaviza drásticamente el contraste entre el monitor y la pared oscura",
+        "Cero reflejos sobre paneles mate o brillantes y reproducción cromática CRI > 95",
+        "Incluye accesorio específico para encajar sin holguras en pantallas curvas gruesas"
+      ],
+      "cons": [
+        "Precio elevado (~3 veces más que la barra de Xiaomi)",
+        "El dial inalámbrico usa 3 pilas AAA y superficie táctil que se activa al limpiarlo",
+        "Si el monitor está muy separado de la pared (> 50 cm), la luz trasera pierde efecto"
+      ],
+      "analysis": "La BenQ ScreenBar Halo juega en una liga distinta a las barras de monitor convencionales por un elemento concreto: su módulo LED trasero. Cuando trabajas o juegas de noche con la lámpara de techo apagada, la pupila sufre constantemente el contraste extremo entre un monitor brillante y una pared trasera en penumbra. Al proyectar un halo suave sobre la pared posterior al mismo tiempo que ilumina el teclado y los documentos sin tocar la pantalla, la fatiga ocular se reduce de forma tangible tras varias horas frente al ordenador. Su óptica asimétrica de aluminio anodizado logra un corte muy limpio por delante del panel (sin velar los negros del monitor) con un CRI superior a 95 y una transición continua de 2700K a 6500K. El controlador inalámbrico es pesado, estable y permite conmutar entre luz frontal, trasera o ambas a la vez, además de contar con sensor automático de luz ambiental y un accesorio en caja para fijarse con firmeza en monitores curvos de hasta 1000R.",
+      "queryES": "BenQ ScreenBar Halo",
+      "queryUS": "BenQ ScreenBar Halo LED Monitor Light Bar"
+    },
+    {
+      "name": "BenQ ScreenBar Pro",
+      "badge": "Más potencia frontal y sensor presencia",
+      "bestFor": "Escritorios amplios bien iluminados que priorizan lux altos y encendido automático sin dial",
+      "powerAndLumens": "USB-C (5V/1.7A) · > 1000 lux centrales",
+      "kelvinAndCri": "2700K–6500K · CRI > 95 (Rf > 96)",
+      "protocolOrIp": "USB-C (incluye adaptador USB-A) · Sensor ultrasónico integrado",
+      "priceRange": "135–145 € / $",
+      "keySpecs": [
+        "Iluminancia central superior de hasta 1000 lux en un área más ancha",
+        "Sensor ultrasónico de presencia que enciende y apaga la barra al sentarte",
+        "Pinza rediseñada que no tapa webcams ni bordes ultrafinísimos",
+        "Sin módulo trasero ni dial inalámbrico sobre la mesa"
+      ],
+      "pros": [
+        "Más barata y luminosa sobre la mesa que la Halo (ideal para dibujo o lectura)",
+        "Se enciende sola al acercarte y se apaga tras 5 minutos de ausencia",
+        "No ocupa espacio en el escritorio ni gasta pilas en un mando externo"
+      ],
+      "cons": [
+        "Carece de luz trasera ambiental para sesiones nocturnas a oscuras",
+        "Al tener botones en la propia barra exige estirar el brazo en monitores altos"
+      ],
+      "analysis": "La BenQ ScreenBar Pro representa la evolución más reciente de BenQ para quienes no necesitan luz trasera (porque ya tienen una tira LED tras el monitor o una lámpara de ambiente en la habitación) pero quieren máxima claridad sobre el escritorio. Entrega más de 1000 lux en el centro de la mesa con una cobertura más ancha y añade un sensor ultrasónico que detecta cuándo te sientas para encender la barra automáticamente. Si buscas el escritorio lo más despejado posible sin un dial inalámbrico encima, la Pro es incluso más práctica que la Halo.",
+      "queryES": "BenQ ScreenBar Pro",
+      "queryUS": "BenQ ScreenBar Pro Monitor Light"
+    },
+    {
+      "name": "Xiaomi Mi Computer Monitor Light Bar",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Presupuestos ajustados con monitor plano y luz ambiental ya resuelta en la sala",
+      "powerAndLumens": "5W (USB-C) · ~270 lm / ~400–500 lux",
+      "kelvinAndCri": "2700K–6500K · CRI > 95",
+      "protocolOrIp": "USB-C · Dial inalámbrico rotatorio RF 2.4 GHz",
+      "priceRange": "40–55 € / $",
+      "keySpecs": [
+        "Cuerpo metálico minimalista con fijación magnética orientable 25°",
+        "Dial inalámbrico mecánico muy agradable al tacto (gira y pulsa)",
+        "Buen corte óptico asimétrico sin reflejos molestos en pantalla",
+        "CRI > 95 en rango de 2700K a 6500K"
+      ],
+      "pros": [
+        "Cuesta menos de un tercio que la BenQ ScreenBar Halo",
+        "El dial rotatorio físico de Xiaomi es más intuitivo que la rueda táctil de Halo",
+        "Calidad de construcción y fidelidad cromática sorprendentes por su precio"
+      ],
+      "cons": [
+        "Sin luz trasera de sesgo ni sensor de luz ambiental automático",
+        "La pinza magnética encaja peor en monitores curvos muy gruesos o con relieve"
+      ],
+      "analysis": "La Xiaomi Mi Computer Monitor Light Bar es el rival que todo el mundo compara con la Halo. Por unos 45 €, ofrece una barra de aluminio bien construida, un CRI > 95 y un mando inalámbrico mecánico que, paradójicamente, resulta más cómodo de girar sin mirar que el panel táctil capacitivo de la BenQ Halo. Su límite está en que entrega algo menos de flujo luminoso sobre mesas muy anchas, no tiene ajuste automático por sensor ambiental, carece de luz trasera y su pinza no se adapta con la misma solidez a pantallas curvas agresivas.",
+      "queryES": "Xiaomi Mi Computer Monitor Light Bar",
+      "queryUS": "Xiaomi Mi Computer Monitor Light Bar"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diseño, pinza contrapesada y encaje en monitores curvos",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos fuertes de la BenQ ScreenBar Halo es su sistema de sujeción por contrapeso sin muelles agresivos que aprieten el panel LCD u OLED. La pinza descansa suavemente sobre el borde superior del monitor (admite grosores de 0.7 cm a 6 cm) y su peso trasero equilibra la barra frontal sin dañar marcos ultrafinos sin bisel.",
+        "Para quienes usan pantallas ultrawide o monitores gaming curvos (1000R–1800R), BenQ incluye en la caja un pequeño accesorio adaptador que se acopla a la pinza y evita que el módulo trasero choque con la curvatura o deje la barra inclinada. El acabado en gris espacial cepillado transmite solidez desde el primer contacto."
+      ],
+      "bullets": [
+        "Admite monitores planos de 0.7 a 6 cm y curvos de 1.6 a 3.8 cm de grosor.",
+        "Si usas webcam sobre el monitor, puedes colocarla encima del soporte plano de la Halo o a un lado."
+      ]
+    },
+    {
+      "heading": "Fotometría real: luz asimétrica frontal + luz de sesgo trasera",
+      "level": 2,
+      "paragraphs": [
+        "La óptica asimétrica de la Halo dirige los haces exclusivamente hacia el teclado, el ratón y la libreta frente a ti, logrando más de 800 lux en el centro del escritorio sin lanzar luz directa sobre el cristal del monitor. Con un CRI superior a 95, los colores de impresiones, bocetos o componentes electrónicos se ven fieles sin dominantes verdosas.",
+        "La diferencia real al trabajar de noche llega al encender la luz trasera. Ese halo difuso baña la pared detrás del monitor y reduce el contraste entre la pantalla y la oscuridad de la habitación, evitando que la pupila tenga que reajustarse continuamente. En términos de consumo, 6.5W durante 6 horas al día equivalen a apenas 1.17 kWh mensuales."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Evita enchufar la BenQ ScreenBar Halo al puerto USB básico del propio monitor si este solo entrega 0.5A (2.5W); usa un cargador USB de pared de 5V/2A o un puerto USB 3.0 del PC para que no parpadee al máximo brillo."
+      }
+    },
+    {
+      "heading": "El controlador inalámbrico: luces y sombras en el uso diario",
+      "level": 2,
+      "paragraphs": [
+        "El puck inalámbrico de la BenQ ScreenBar Halo se comunica por radiofrecuencia sin cables sobre la mesa y permite girar su anillo exterior para regular brillo o temperatura (2700K–6500K). Sin embargo, los botones centrales son táctiles capacitivos sin relieve físico: para cambiar de modo o activar la luz trasera a oscuras, primero debes pasar la mano cerca para despertar el panel.",
+        "Aunque su estética es muy limpia y permite guardar un modo favorito con un toque, muchos usuarios echan en falta un clic mecánico como el del mando de Xiaomi para operarlo sin apartar la vista de la pantalla."
+      ]
+    },
+    {
+      "heading": "Veredicto: para quién sí y para quién no merece la pena",
+      "level": 2,
+      "paragraphs": [
+        "Compra la BenQ ScreenBar Halo si pasas muchas horas frente al ordenador por la noche sin otra lámpara encendida, si tienes un monitor curvo donde otras barras bailan, o si valoras el ajuste automático constante a 500 lux y la doble iluminación frontal + trasera.",
+        "En cambio, si trabajas siempre de día o con la luz de la habitación encendida y tienes un monitor plano estándar, la Xiaomi Mi Computer Monitor Light Bar ofrece el 80% de la experiencia frontal por menos de un tercio del precio, o puedes optar por la BenQ ScreenBar Pro si buscas mayor potencia sobre la mesa y sensor de presencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar la BenQ ScreenBar Halo",
+    "paragraphs": [
+      "Mide la distancia entre la parte trasera de tu monitor y la pared: la luz trasera de sesgo luce y alivia la vista al máximo cuando el monitor está a entre 15 y 45 cm de una pared clara o neutra. Si tu escritorio está en medio de la habitación sin pared detrás, pagarás por una función trasera que apenas aprovecharás y te convendrá más la BenQ ScreenBar Pro.",
+      "Comprueba también que cuentas con un puerto USB capaz de suministrar al menos 1.3A a 5V (o un cargador de móvil antiguo de 5V/2A libre en la regleta bajo la mesa) para alimentar la barra con estabilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La BenQ ScreenBar Halo sirve para monitores curvos 1000R?",
+      "answer": "Sí. Incluye un adaptador específico para pantallas curvas que se acopla en la pinza trasera, permitiendo fijar la barra con estabilidad en monitores curvos de 1000R a 1800R sin dañar el marco."
+    },
+    {
+      "question": "¿Cuánto duran las pilas del controlador inalámbrico de la ScreenBar Halo?",
+      "answer": "Utiliza 3 pilas AAA (incluidas). Con un uso diario normal de teletrabajo suelen durar entre 6 y 10 meses, aunque si dejas el dial en una zona donde se despierta con frecuencia la retroiluminación táctil conviene usar pilas recargables NiMH."
+    },
+    {
+      "question": "¿Se puede usar la luz trasera sola sin encender la luz delantera?",
+      "answer": "Sí. El controlador táctil permite alternar entre tres modos independientes: solo luz frontal sobre el escritorio, solo luz trasera ambiental hacia la pared, o ambas encendidas al mismo tiempo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "tabla-temperatura-color-kelvin-1800k-a-6500k"
+  ]
+}

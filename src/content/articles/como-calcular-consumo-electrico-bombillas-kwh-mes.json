@@ -1,0 +1,175 @@
+{
+  "id": 102,
+  "slug": "como-calcular-consumo-electrico-bombillas-kwh-mes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Cómo Calcular el Consumo Eléctrico de tus Bombillas al Mes en kWh",
+  "metaDescription": "Fórmula simple para saber cuánto cuesta cada bombilla en tu factura en España (€) y Latinoamérica ($ USD) y cuánto ahorras al pasar a LED Clase A.",
+  "primaryKeyword": "como calcular consumo electrico bombillas kwh",
+  "secondaryKeywords": [
+    "como calcular consumo electrico bombillas kwh guia",
+    "como calcular consumo electrico bombillas kwh calculo",
+    "como calcular consumo electrico bombillas kwh consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips LED Ultra Efficient E27 Clase A"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / E26 / GU10 · 220-240V o 110-127V",
+    "lumensRange": "470 – 1.521 lm",
+    "kelvinRange": "2700K – 4000K",
+    "criOrIp": "Eficiencia 100 – 210 lm/W (Clase A a F)",
+    "keyAlert": "Una bombilla de 4W Clase A entrega los mismos 840 lúmenes que una LED estándar de 8,5W o una incandescente de 60W, reduciendo el consumo a menos de la mitad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1243,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular el consumo mensual de una bombilla en kWh multiplica su potencia en vatios (W) por las horas de uso diarias, multiplica por 30 días y divide entre 1.000: (W × Horas × 30) / 1.000. Después, multiplica esos kWh por el precio de tu tarifa eléctrica (€/kWh o USD/kWh) para conocer el gasto exacto en tu factura.",
+  "comparisonTable": {
+    "caption": "Comparativa de consumo y coste mensual para 1 bombilla de ~800 lúmenes encendida 5 horas al día (30 días)",
+    "headers": [
+      "Tecnología (equivalente 60W)",
+      "Potencia Real",
+      "Consumo Mensual",
+      "Coste Mes España (0,16 €/kWh)",
+      "Coste Mes Latam/USA (0,12 $/kWh)"
+    ],
+    "rows": [
+      [
+        "Incandescente clásica",
+        "60 W",
+        "9,00 kWh",
+        "1,44 €",
+        "1,08 $"
+      ],
+      [
+        "Halógena eco",
+        "42 W",
+        "6,30 kWh",
+        "1,01 €",
+        "0,76 $"
+      ],
+      [
+        "Bajo consumo CFL",
+        "15 W",
+        "2,25 kWh",
+        "0,36 €",
+        "0,27 $"
+      ],
+      [
+        "LED estándar (Clase E/F)",
+        "8,5 W",
+        "1,28 kWh",
+        "0,20 €",
+        "0,15 $"
+      ],
+      [
+        "LED Ultra Efficient (Clase A)",
+        "4,0 W",
+        "0,60 kWh",
+        "0,10 €",
+        "0,07 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips LED Ultra Efficient E27 4W (840 lm) Clase A",
+      "badge": "Máxima Eficiencia 210 lm/W",
+      "bestFor": "Salones, pasillos y comercios con luces encendidas muchas horas al día",
+      "powerAndLumens": "4W · 840 lm (210 lm/W)",
+      "kelvinAndCri": "2700K Cálida o 4000K Neutra · CRI 80",
+      "protocolOrSocket": "E27 (220-240V) · No regulable",
+      "priceRange": "8–12 €",
+      "keySpecs": [
+        "Etiqueta energética europea Clase A real (210 lm/W)",
+        "Vida útil de 50.000 horas (hasta 50 años de uso doméstico)",
+        "Cuerpo de vidrio transparente tipo filamento clásico",
+        "Consumo anual ponderado de solo 4 kWh por cada 1.000 horas"
+      ],
+      "pros": [
+        "Reduce más del 50 % el consumo frente a bombillas LED convencionales de 8,5W",
+        "Triplica la vida útil media de una bombilla económica (50.000 h vs 15.000 h)",
+        "Encendido instantáneo sin parpadeo perceptible (EyeComfort)"
+      ],
+      "cons": [
+        "No es compatible con reguladores de intensidad (dimmers)",
+        "Precio inicial superior al de un pack básico, amortizable en luces de uso intensivo"
+      ],
+      "analysis": "La serie Philips Ultra Efficient demuestra por qué fijarse solo en los vatios o en el precio del paquete sale caro a medio plazo. Mientras una bombilla LED económica de supermercado necesita entre 8,5W y 10W para entregar 806 lúmenes (alrededor de 90 lm/W), este modelo alcanza los 210 lm/W: genera 840 lúmenes consumiendo únicamente 4 vatios. En una cocina o salón donde la luz permanece encendida 6 horas diarias, ahorra unos 10 kWh al año por cada punto de luz respecto a un LED común, además de ofrecer 50.000 horas de vida útil que evitan reemplazos frecuentes en techos altos.",
+      "queryES": "Philips LED Ultra Efficient E27 4W 840 lm Clase A",
+      "queryUS": "Philips Ultra Efficient A19 LED bulb E26"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La fórmula exacta paso a paso para pasar de vatios a euros o dólares",
+      "level": 2,
+      "paragraphs": [
+        "Todas las compañías eléctricas facturan la energía consumida en kilovatios-hora (kWh), no en vatios (W). Un kilovatio equivale a 1.000 vatios, de modo que si conoces la potencia real de la bombilla —impresa en el casquillo o en la caja como W, nunca la potencia equivalente— puedes calcular su gasto exacto en treinta segundos.",
+        "La fórmula es: Consumo mensual (kWh) = (Potencia en W × Horas diarias × 30) / 1.000. Por ejemplo, si tienes cuatro focos halógenos GU10 de 50W en el pasillo encendidos 4 horas al día, la potencia total es de 200W. Multiplicado por 4 horas y por 30 días da 24.000 Wh, que al dividir entre 1.000 supone 24 kWh al mes. A 0,16 €/kWh (impuestos incluidos aparte o en tarifa media) son 3,84 € al mes solo en el pasillo; cambiando esos cuatro focos por LED GU10 de 4,5W (18W totales), el gasto cae a 2,16 kWh, es decir, 0,35 € al mes."
+      ],
+      "bullets": [
+        "No confundas 'equivalente a 60W' con el consumo real: busca siempre la cifra pequeña en vatios (ej. 4W, 7W, 8,5W).",
+        "En lámparas de techo con varias bombillas, suma los vatios de todas las unidades que enciende el mismo interruptor."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "El voltaje de red (230V en España, Argentina, Chile o Perú frente a 120V en México, Colombia o EE. UU.) no altera los kWh consumidos: una bombilla de 8W consume los mismos 8 vatios independientemente de la tensión."
+      }
+    },
+    {
+      "heading": "Qué significa el número de la etiqueta energética (kWh/1000h)",
+      "level": 2,
+      "paragraphs": [
+        "Desde la reforma del etiquetado energético europeo, todas las cajas de bombillas muestran en la parte inferior derecha una cifra acompañada de 'kWh/1000h'. Ese valor simplifica el cálculo: indica cuántos kilovatios-hora consumirá esa bombilla tras funcionar durante 1.000 horas acumuladas, que equivale aproximadamente a un año de uso doméstico moderado (unas 2,7 horas al día).",
+        "Este dato coincide numéricamente con la potencia en vatios: una bombilla de 7W marca '7 kWh/1000h' y una de 4W marca '4 kWh/1000h'. Si en tu vivienda hay 20 bombillas LED de 9W encendidas una media de 3 horas diarias, consumirán 16,2 kWh al mes (unos 194 kWh al año). Sustituir únicamente las 8 bombillas de las estancias principales por modelos Clase A de 4W recorta ese consumo anual casi a la mitad sin perder ni un lumen."
+      ]
+    },
+    {
+      "heading": "Factor de potencia y consumo fantasma: cuándo importa de verdad",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas particulares el contador eléctrico factura energía activa (kWh), por lo que el factor de potencia (FP o cos φ) de una bombilla LED doméstica (habitualmente entre 0,5 y 0,7) no encarece tu recibo mensual. Sin embargo, en comercios, oficinas o naves industriales con tarifas que penalizan la energía reactiva, sí conviene exigir drivers con factor de potencia superior a 0,90.",
+        "Lo que sí suma vatios reales las 24 horas del día son las bombillas inteligentes Wi-Fi o Zigbee y los transformadores electrónicos antiguos de focos halógenos de 12V. Un transformador ferromagnético o electrónico viejo conectado sin carga o alimentando un LED mal adaptado puede desperdiciar entre 2W y 5W constantes, además de provocar parpadeos cuando apagas el interruptor."
+      ]
+    },
+    {
+      "heading": "Cómo calcular el retorno de inversión al cambiar bombillas antiguas",
+      "level": 2,
+      "paragraphs": [
+        "Para saber en cuántos meses amortizas una bombilla nueva, divide su precio de compra entre el ahorro mensual que genera. Si reemplazas una halógena de 50W por un foco LED GU10 de 4,5W que cuesta 4 € y está encendido 3 horas diarias, ahorras 4,1 kWh al mes (alrededor de 0,65 € o 0,50 USD mensuales). En poco más de seis meses la bombilla se ha pagado sola y a partir de ahí todo es ahorro neto.",
+        "En cambio, sustituir una bombilla LED estándar de 8W que funciona bien en un trastero encendido 5 minutos al día por una Clase A de 4W tardaría más de diez años en amortizarse. Prioriza siempre el cambio en cocina, salón, pasillos, despacho y luces de cortesía nocturna."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos kWh consume una bombilla LED de 10W en un mes?",
+      "answer": "Si la mantienes encendida 4 horas diarias durante 30 días, consume (10 × 4 × 30) / 1.000 = 1,2 kWh al mes. Con una tarifa de 0,16 €/kWh equivale a 0,19 € mensuales (o unos 0,14 USD al mes con tarifa de 0,12 USD/kWh)."
+    },
+    {
+      "question": "¿Gasta más electricidad una bombilla LED de luz fría (6500K) que una cálida (2700K)?",
+      "answer": "No a igualdad de vatios: si ambas indican 8W en la caja, consumen exactamente lo mismo. De hecho, los fósforos utilizados en los LED de luz neutra o fría suelen ser ligeramente más eficientes (entre un 5 % y un 10 % más de lúmenes por vatio) que los LED muy cálidos de 2200K."
+    },
+    {
+      "question": "¿Qué consume más: encender y apagar una bombilla LED o dejarla encendida?",
+      "answer": "Siempre consume más dejarla encendida. A diferencia de los antiguos tubos fluorescentes que sufrían desgaste en el cebador al arrancar, los LED no tienen pico de consumo significativo al encenderse: si vas a salir de la habitación más de un minuto, apaga la luz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

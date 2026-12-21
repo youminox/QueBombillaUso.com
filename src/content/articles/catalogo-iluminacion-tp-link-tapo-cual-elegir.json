@@ -1,0 +1,287 @@
+{
+  "id": 95,
+  "slug": "catalogo-iluminacion-tp-link-tapo-cual-elegir",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Iluminación TP-Link Tapo: Comparativa de Modelos L510E a L930-5",
+  "metaDescription": "Guía definitiva del catálogo Tapo en Amazon: diferencias entre L510E, L530E, L535E Matter, L630 GU10, tiras L920/L930 e interruptor dimmer S505D.",
+  "primaryKeyword": "bombillas tp-link tapo comparativa modelos",
+  "secondaryKeywords": [
+    "bombillas tp-link tapo comparativa modelos amazon",
+    "bombillas tp-link tapo comparativa modelos opiniones",
+    "bombillas tp-link tapo comparativa modelos especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo L510E",
+    "TP-Link Tapo L530E",
+    "TP-Link Tapo L535E Matter",
+    "TP-Link Tapo L630 GU10",
+    "TP-Link Tapo S505D"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / GU10 / Tira Wi-Fi / Dimmer",
+    "lumensRange": "350 – 1055 lm",
+    "kelvinRange": "2500K – 6500K + RGB",
+    "criOrIp": "CRI ≥ 80 · IP20 / IP44 (tira L920)",
+    "keyAlert": "La Tapo L530E no es compatible con Matter ni alcanza los 1055 lm; para eso debes elegir exactamente la Tapo L535E."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "9 min de lectura",
+  "wordCount": 1871,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo TP-Link Tapo, la L535E es la mejor compra general gracias a sus 1.055 lúmenes y compatibilidad nativa con Matter; la L510E es la opción básica regulable solo en blanco cálido; la L630 cubre focos empotrables GU10; y el interruptor dimmer S505D (o tira L930-5 con HomeKit/Matter) completa la instalación en pared o foseados.",
+  "comparisonTable": {
+    "caption": "Comparativa completa de modelos de iluminación TP-Link Tapo en Amazon",
+    "headers": [
+      "Modelo Tapo",
+      "Tipo / Casquillo",
+      "Flujo y Potencia",
+      "Color / Kelvin",
+      "Matter / Apple Home"
+    ],
+    "rows": [
+      [
+        "Tapo L510E",
+        "Bombilla E27",
+        "806 lm · 8.7W",
+        "Solo 2700K regulable",
+        "No (solo Wi-Fi Tapo/Alexa/Google)"
+      ],
+      [
+        "Tapo L530E",
+        "Bombilla E27",
+        "806 lm · 8.7W",
+        "2500K–6500K + RGB",
+        "No (solo Wi-Fi Tapo/Alexa/Google)"
+      ],
+      [
+        "Tapo L535E",
+        "Bombilla E27",
+        "1055 lm · 8.6W",
+        "2500K–6500K + RGB",
+        "Sí (Matter certificado)"
+      ],
+      [
+        "Tapo L630",
+        "Foco GU10 (40°)",
+        "350 lm · 3.7W",
+        "2200K–6500K + RGB",
+        "No (Wi-Fi 2.4 GHz)"
+      ],
+      [
+        "Tapo S505D",
+        "Interruptor Dimmer pared",
+        "Hasta 150W LED (requiere neutro)",
+        "Depende de bombilla dimmable",
+        "Sí (Matter certificado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo L535E (Bombilla Inteligente Matter)",
+      "badge": "Mejor Bombilla Tapo Global",
+      "bestFor": "Salones, despachos y usuarios de Apple Home, Alexa, Google o Home Assistant",
+      "powerAndLumens": "8.6W · 1055 lm (122 lm/W)",
+      "kelvinAndCri": "2500K–6500K + 16M colores RGB · CRI ≥ 80",
+      "protocolOrSocket": "E27 · Wi-Fi 2.4 GHz + Matter",
+      "priceRange": "12–16 € / $",
+      "keySpecs": [
+        "1055 lúmenes reales (equivalente a 75W incandescentes)",
+        "Certificación Matter para control local multi-plataforma",
+        "Regulación de brillo continua del 1 % al 100 %",
+        "Monitorización de consumo energético desde la app Tapo"
+      ],
+      "pros": [
+        "Un 30 % más luminosa que la L530E consumiendo prácticamente lo mismo",
+        "Control local vía Matter sin depender únicamente de la nube",
+        "Integración nativa en Apple HomeKit sin puentes propietarios"
+      ],
+      "cons": [
+        "Requiere un controlador Matter en casa si quieres automatizarla fuera de Tapo",
+        "No funciona en redes Wi-Fi de 5 GHz (solo 2.4 GHz)"
+      ],
+      "analysis": "La Tapo L535E corrige las dos limitaciones históricas de la superventas L530E: sube el flujo luminoso de 806 lm a 1.055 lm con apenas 8,6W (alcanzando unos notables 122 lm/W) e incorpora compatibilidad nativa con Matter. Para quien usa iPhone (Apple Home) o planea combinar marcas en Home Assistant, supone dar el salto a control local con latencia mínima al encender desde escena o automatización. Mantiene además el seguimiento de consumo en kWh y el modo 'Ausente' directamente en la app Tapo.",
+      "queryES": "TP-Link Tapo L535E Matter",
+      "queryUS": "TP-Link Tapo L535E Matter"
+    },
+    {
+      "name": "TP-Link Tapo L530E (Bombilla E27 Multicolor)",
+      "badge": "Más Vendida Calidad-Precio",
+      "bestFor": "Dormitorios, habitaciones juveniles y lámparas de pie secundarias",
+      "powerAndLumens": "8.7W · 806 lm (92 lm/W)",
+      "kelvinAndCri": "2500K–6500K + RGB · CRI ≥ 80",
+      "protocolOrSocket": "E27 · Wi-Fi 2.4 GHz",
+      "priceRange": "9–13 € / $ (packs frecuentes)",
+      "keySpecs": [
+        "806 lúmenes equivalentes a bombilla clásica de 60W",
+        "Sin necesidad de hub ni puente Zigbee adicional",
+        "Programación horaria, amanecer/atardecer y memoria de último estado",
+        "Control de consumo eléctrico estimado en app"
+      ],
+      "pros": [
+        "Muy económica en packs de 2 o 4 unidades",
+        "Configuración rápida por Bluetooth/Wi-Fi en menos de un minuto",
+        "Estable con Alexa y Google Home"
+      ],
+      "cons": [
+        "Sin soporte Matter ni Apple HomeKit nativo",
+        "Algo justa de lúmenes si va sola en un salón de más de 15 m²"
+      ],
+      "analysis": "La L530E sigue siendo la puerta de entrada más popular de TP-Link en Amazon por su equilibrio en packs multipack. Con 806 lm y rango completo de blancos (2500K a 6500K) más RGB, cumple sobradamente en dormitorios, lámparas de mesa o recibidores. Si no utilizas Apple HomeKit ni necesitas los 250 lm adicionales de la L535E, su precio por unidad en pack de 4 la convierte en una alternativa muy rentable para llenar varios casquillos E27.",
+      "queryES": "TP-Link Tapo L530E",
+      "queryUS": "TP-Link Tapo L530E"
+    },
+    {
+      "name": "TP-Link Tapo L510E (Blanco Cálido Regulable)",
+      "badge": "Opción Básica Sin RGB",
+      "bestFor": "Pasillos, lámparas de mesita y usuarios que solo usan luz cálida 2700K",
+      "powerAndLumens": "8.7W · 806 lm (92 lm/W)",
+      "kelvinAndCri": "2700K fijo (regulable 1–100 %) · CRI ≥ 80",
+      "protocolOrSocket": "E27 · Wi-Fi 2.4 GHz",
+      "priceRange": "7–10 € / $",
+      "keySpecs": [
+        "Temperatura fija en 2700K acogedor sin modo multicolor",
+        "Regulación de intensidad del 1 % al 100 % desde app o voz",
+        "Temporizadores y programación astronómica",
+        "Consumo en espera inferior a 0,2W"
+      ],
+      "pros": [
+        "La más barata del catálogo E27 de Tapo",
+        "Evita cambios accidentales de color por parte de niños o invitados",
+        "Configuración idéntica al resto del ecosistema Tapo"
+      ],
+      "cons": [
+        "No permite enfriar la luz a 4000K para trabajar o limpiar",
+        "Sin compatibilidad Matter"
+      ],
+      "analysis": "No todo el mundo necesita 16 millones de colores en el pasillo o en la mesita de noche. La Tapo L510E elimina los diodos RGB y el blanco frío para centrarse en un único tono cálido de 2700K con regulación de intensidad. Esto no solo reduce el precio por unidad, sino que simplifica la interfaz de uso diario con Alexa o Google Assistant. Es la elección lógica cuando quieres automatizar horarios de encendido y atenuación nocturna manteniendo exactamente la estética de una bombilla tradicional.",
+      "queryES": "TP-Link Tapo L510E",
+      "queryUS": "TP-Link Tapo L510E"
+    },
+    {
+      "name": "TP-Link Tapo L630 (Foco Inteligente GU10)",
+      "badge": "Mejor para Empotrables GU10",
+      "bestFor": "Ojos de buey en techos de pladur, rieles de cocina y vitrinas",
+      "powerAndLumens": "3.7W · 350 lm (95 lm/W)",
+      "kelvinAndCri": "2200K–6500K + RGB · CRI ≥ 80",
+      "protocolOrSocket": "GU10 · Wi-Fi 2.4 GHz · Haz 40°",
+      "priceRange": "11–14 € / $",
+      "keySpecs": [
+        "Ángulo de haz focalizado de 40° para iluminación de acento o trabajo",
+        "Tamaño estándar GU10 (50 mm diámetro x 55,2 mm alto)",
+        "Consumo muy bajo de 3,7W con 350 lúmenes reales",
+        "Agrupación en app para controlar varios focos del mismo techo a la vez"
+      ],
+      "pros": [
+        "Encaja sin problemas en aros empotrables estándar",
+        "Permite bajar hasta 2200K muy cálidos para crear ambiente en el salón",
+        "Control grupal sincronizado desde la app Tapo"
+      ],
+      "cons": [
+        "350 lm por foco requiere instalar varias unidades en habitaciones amplias",
+        "Si el techo tiene muchos focos Wi-Fi, satura ligeramente routers básicos"
+      ],
+      "analysis": "La Tapo L630 traslada las funciones de la serie L530E al formato dicroico GU10 con un haz de 40°. Al emitir 350 lm con solo 3,7W, resulta ideal para sustituir focos halógenos antiguos de 35W–50W en pasillos, muebles de televisión o barras de cocina. Su punto fuerte es la posibilidad de agrupar 4 o 6 focos en la app para cambiar toda la estancia de 4000K (cocinar) a 2200K (ver cine) con un toque, aunque conviene asegurarse de tener buena cobertura Wi-Fi de 2,4 GHz en el techo.",
+      "queryES": "TP-Link Tapo L630 GU10",
+      "queryUS": "TP-Link Tapo L630 GU10"
+    },
+    {
+      "name": "TP-Link Tapo S505D (Interruptor Dimmer Matter)",
+      "badge": "Control de Pared Sin Quedarse Offline",
+      "bestFor": "Lámparas con muchas bombillas G9/E14 o plafones LED regulables",
+      "powerAndLumens": "Controla hasta 150W LED o 300W incandescentes",
+      "kelvinAndCri": "Depende de la bombilla instalada (regulación TRIAC)",
+      "protocolOrSocket": "Interruptor empotrable · Wi-Fi + Matter (Requiere Neutro)",
+      "priceRange": "22–28 € / $",
+      "keySpecs": [
+        "Regulación física mediante pulsadores frontales con indicador LED",
+        "Certificación Matter compatible con Apple Home, Alexa y Google",
+        "Calibración de nivel mínimo desde la app para evitar parpadeos",
+        "Diseñado en formato estándar americano/europeo según región (verificar caja)"
+      ],
+      "pros": [
+        "Permite usar bombillas LED convencionales de alta calidad (CRI 90+)",
+        "Nunca pierde conexión por cortes accidentales del interruptor",
+        "Un solo mecanismo controla todo un grupo de focos a la vez"
+      ],
+      "cons": [
+        "Exige cable neutro en la caja del interruptor",
+        "La versión S505D estándar sigue formato rectangular US; verifica compatibilidad en cajas europeas redondas"
+      ],
+      "analysis": "Cuando tienes una lámpara con 8 bombillas o focos empotrados regulables, instalar 8 bombillas Wi-Fi sale caro y recarga el router. El interruptor regulador Tapo S505D resuelve el problema desde la pared: controlas toda la línea con un único dispositivo Matter que admite hasta 150W de carga LED regulable. Eso sí, es imprescindible contar con cable neutro en la caja de mecanismos y verificar antes de comprar las dimensiones de tu cajetín (en España y gran parte de Sudamérica las cajas son cuadradas/redondas de 60 mm, mientras que en México y EE. UU. se usa caja rectangular NEMA 1-gang).",
+      "queryES": "TP-Link Tapo S505D Matter",
+      "queryUS": "TP-Link Tapo S505D Matter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencias entre las tiras LED Tapo L900, L920 y L930-5",
+      "level": 2,
+      "paragraphs": [
+        "El catálogo de iluminación Tapo incluye además tres tiras LED de 5 metros que suelen generar confusión al comprarlas en Amazon. La Tapo L900-5 es una tira RGB estándar (sin blanco dedicado) de un solo color simultáneo en toda la longitud, pensada para decoración básica tras un escritorio o mueble.",
+        "La Tapo L920-5 da el salto a tecnología direccionable RGBIC con 50 zonas de color independientes y recubrimiento PU (IP44), lo que permite efectos multicolor fluidos y mayor resistencia al polvo. Finalmente, la Tapo L930-5 añade diodos blancos dedicados (1.000 lm de luz blanca pura) además de las 50 zonas RGBIC y compatibilidad oficial con Apple HomeKit, siendo la única recomendada si buscas iluminación ambiental útil además de efectos de color."
+      ],
+      "bullets": [
+        "L900-5: RGB simple, uso decorativo económico en interiores secos.",
+        "L920-5: RGBIC (50 zonas), protección PU resistente a salpicaduras leves.",
+        "L930-5: RGBIC + LED blanco puro (1000 lm) + Apple HomeKit."
+      ]
+    },
+    {
+      "heading": "L530E vs L535E: por qué merece la pena el salto a Matter",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, la L530E y la L535E comparten diseño y casquillo E27, pero su comportamiento en el día a día es distinto. La L535E aporta 249 lúmenes adicionales (1.055 lm frente a 806 lm), una diferencia muy visible en salones o dormitorios donde solo hay un punto de luz en el techo.",
+        "Además, la integración de Matter en la L535E evita quedar atado a una única nube. Si mañana cambias de altavoz inteligente o integras tus luces en Apple Home o Home Assistant local, la bombilla responde directamente dentro de tu red doméstica aunque se caiga la conexión a internet."
+      ],
+      "callout": {
+        "label": "Dato de compatibilidad eléctrica",
+        "text": "En Amazon.es las referencias terminadas en 'E' (L510E, L530E, L535E) son E27 a 220–240V. En México/USA busca las versiones sin 'E' o con código regional (L530E/L535) verificando 120V y rosca E26."
+      }
+    },
+    {
+      "heading": "Cómo evitar el problema clásico de las bombillas Wi-Fi en casa",
+      "level": 2,
+      "paragraphs": [
+        "El mayor inconveniente de cualquier bombilla inteligente (incluida toda la gama Tapo L510E, L530E, L535E y L630) ocurre cuando alguien apaga el interruptor tradicional de la pared: la bombilla se queda sin corriente y deja de responder en la app y en Alexa.",
+        "Para solucionarlo sin obras complejas, TP-Link ofrece el botón inteligente Tapo S200B/S200D (requiere un pequeño hub Tapo H100), que puedes pegar junto al marco de la puerta mientras mantienes puenteado o bloqueado el interruptor original, o bien optar por interruptores inteligentes cableados como la gama Tapo S505/S505D si tu caja eléctrica tiene cable neutro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo Tapo comprar según cada habitación",
+    "paragraphs": [
+      "Para el salón principal o despacho donde necesites potencia real y futuro domótico, compra directamente la Tapo L535E Matter (1.055 lm). Para habitaciones secundarias, lámparas de pie o pasillos, los packs múltiples de la Tapo L530E (o la L510E si solo quieres blanco cálido 2700K) ofrecen un ahorro notable.",
+      "Si tu techo tiene ojos de buey, elige la L630 GU10 sabiendo que necesitarás varios focos para iluminar superficies grandes. Y si vas a instalar iluminación indirecta en el televisor o foseado del cabecero, la tira L930-5 ofrece luz blanca aprovechable gracias a sus diodos dedicados, a diferencia de la L900."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las bombillas TP-Link Tapo necesitan hub para funcionar?",
+      "answer": "No. Todas las bombillas (L510E, L530E, L535E, L630) y tiras LED (L900, L920, L930) se conectan directamente al router Wi-Fi de 2,4 GHz sin necesidad de comprar ningún puente adicional. Solo los sensores y botones a pila de Tapo (como el S200B) requieren el hub H100."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Tapo L530E y la Tapo L535E?",
+      "answer": "La Tapo L535E ofrece más brillo (1.055 lúmenes frente a 806 lúmenes de la L530E), mayor eficiencia energética (122 lm/W) y certificación nativa Matter compatible con Apple HomeKit, manteniendo prácticamente el mismo consumo de 8,6W."
+    },
+    {
+      "question": "¿Puedo usar bombillas Tapo con un regulador de pared antiguo?",
+      "answer": "No. Las bombillas inteligentes Wi-Fi regulan su brillo internamente de forma digital; si las conectas a un dimmer giratorio o regulador TRIAC de pared, el circuito electrónico fallará, parpadeará o acabará dañándose."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

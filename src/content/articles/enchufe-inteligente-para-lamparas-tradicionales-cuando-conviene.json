@@ -1,0 +1,161 @@
+{
+  "id": 264,
+  "slug": "enchufe-inteligente-para-lamparas-tradicionales-cuando-conviene",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Cuándo Usar un Enchufe Inteligente para Automatizar Lámparas Clásicas",
+  "metaDescription": "Ideal para lámparas de filamento múltiples, guirnaldas o flexos con bombilla integrada: límites de carga y medición real con Tapo P110.",
+  "primaryKeyword": "enchufe inteligente para lampara de pie o mesa",
+  "secondaryKeywords": [
+    "enchufe inteligente para lampara de pie o mesa guia",
+    "enchufe inteligente para lampara de pie o mesa calculo",
+    "enchufe inteligente para lampara de pie o mesa consejos"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo P110 Medidor Energía"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Enchufe Smart Wi-Fi / Matter (Relé 10A–16A)",
+    "lumensRange": "Compatible con cualquier flujo luminoso",
+    "kelvinRange": "Mantiene la temperatura fija de tu bombilla",
+    "criOrIp": "IP20 interior · Medición de consumo kWh",
+    "keyAlert": "Un enchufe inteligente estándar solo enciende y apaga (ON/OFF); nunca regula la intensidad ni el color como una bombilla smart."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1165,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Usar un enchufe inteligente conviene más que comprar bombillas inteligentes cuando automatizas lámparas con múltiples casquillos (arañas o pie con 3–5 focos), luminarias LED integradas no reemplazables, flexos antiguos con bombillas especiales o guirnaldas decorativas. Con un solo enchufe de 10–15 euros controlas todo el conjunto por voz y horarios, evitando además el consumo en espera de bombillas Wi-Fi individuales.",
+  "comparisonTable": {
+    "caption": "Enchufe inteligente vs Bombilla inteligente: qué elegir según el tipo de lámpara",
+    "headers": [
+      "Escenario de Iluminación",
+      "Mejor Solución",
+      "Coste Aproximado",
+      "Ventaja Principal",
+      "Limitación a Considerar"
+    ],
+    "rows": [
+      [
+        "Lámpara de pie con 1 casquillo E27/E26",
+        "Bombilla inteligente (si quieres regular)",
+        "10–15 € / $",
+        "Regulación de brillo y cambio de Kelvin/color",
+        "Consume ~0,4W en standby aunque esté apagada"
+      ],
+      [
+        "Lámpara de pie o mesa con 3 a 6 bombillas",
+        "Enchufe inteligente (ej. Tapo P110)",
+        "10–14 € / $ (total)",
+        "Ahorro del 70 % frente a 4–6 bombillas smart",
+        "Solo encendido/apagado (sin atenuación)"
+      ],
+      [
+        "Lámpara LED integrada o tubo antiguo",
+        "Enchufe inteligente",
+        "10–14 € / $",
+        "Única forma de automatizar sin cambiar la lámpara",
+        "El interruptor físico de la lámpara debe quedar en ON"
+      ],
+      [
+        "Guirnalda exterior o árbol de Navidad",
+        "Enchufe inteligente (IP44 en exterior)",
+        "12–20 € / $",
+        "Programación astronómica al atardecer",
+        "Verificar potencia máxima en guirnaldas incandescentes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo P110 (con Medidor de Energía)",
+      "badge": "Referencia Calidad-Precio para Lámparas",
+      "bestFor": "Automatizar lámparas de pie, flexos LED integrados y controlar el gasto eléctrico real",
+      "powerAndLumens": "Soporta hasta 3680W / 16A (230V) · 15A/1800W versión US (Tapo P115/P110M)",
+      "kelvinAndCri": "N/A (mantiene las características de tu bombilla)",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz · Alexa, Google, Tapo (versión P110M con Matter)",
+      "priceRange": "11–15 € / $",
+      "keySpecs": [
+        "Formato compacto que no bloquea la toma contigua",
+        "Monitorización de consumo instantáneo (W) y acumulado (kWh)",
+        "Programación por amanecer/atardecer y modo ausencia",
+        "Material ignífugo UL94-V0 y protección infantil en tomas"
+      ],
+      "pros": [
+        "Precio inferior al de una sola bombilla inteligente de gama media",
+        "Corta físicamente la corriente por relé (0W de consumo en la lámpara al apagar)",
+        "Permite comprobar cuánto gasta realmente una lámpara halógena o LED antigua"
+      ],
+      "cons": [
+        "No atenúa la luz ni cambia la temperatura de color",
+        "Produce un ligero clic mecánico de relé al encender y apagar"
+      ],
+      "analysis": "El TP-Link Tapo P110 es la herramienta más práctica para dar inteligencia a lámparas clásicas que no admiten bombillas estándar o que montan varios casquillos de filamento decorativo. Su chasis compacto encaja en regletas y enchufes dobles sin inutilizar la toma vecina, y su relé de 16A (en versión europea 230V) va sobrado para cualquier lámpara doméstica, cuyo consumo LED rara vez supera los 40W. El plus frente al Tapo P100 básico es el chip de medición energética: te permite ver en tiempo real cuántos vatios consume esa lámpara de pie antigua —muy útil si aún conserva transformadores halógenos que gastan en vacío— y crear rutinas de apagado automático si supera cierto tiempo encendida.",
+      "queryES": "TP-Link Tapo P110 enchufe inteligente",
+      "queryUS": "TP-Link Tapo Smart Plug Energy Monitoring Matter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "4 casos donde el enchufe inteligente gana por goleada",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las bombillas inteligentes se han abaratado mucho, sustituir cada punto de luz por una bombilla Wi-Fi o Zigbee no siempre es la decisión técnica ni económica más inteligente. El primer escenario claro a favor del enchufe es cualquier luminaria con múltiples bombillas de filamento decorativo (por ejemplo, una lámpara de salón con cuatro globos G95 E27 o seis velas E14): comprar seis bombillas inteligentes puede costar 70 euros, mientras que un solo enchufe inteligente de 12 euros automatiza todas a la vez conservando la estética vintage.",
+        "El segundo caso son las lámparas con LED integrado (flexos de arquitecto, lámparas de pie con aro LED o barras de estudio) donde no existe casquillo intercambiable. El tercero lo forman las lámparas con bombillas especiales de bajo voltaje o casquillos raros (G4, G9, R7s halógenas) que apenas tienen oferta inteligente fiable. Y el cuarto son las guirnaldas decorativas y lámparas de sal."
+      ],
+      "bullets": [
+        "Lámparas de lectura o escritorio con transformador externo: el enchufe corta también el consumo fantasma del adaptador.",
+        "Lámparas de filamento visto: evitas el plástico blanco de la base electrónica que afea las bombillas inteligentes.",
+        "Hogares con niños o invitados: el interruptor de la pared o el botón físico del propio enchufe sigue funcionando de forma intuitiva."
+      ]
+    },
+    {
+      "heading": "Consumo fantasma: bombilla smart vs enchufe con relé",
+      "level": 2,
+      "paragraphs": [
+        "Toda bombilla inteligente Wi-Fi necesita mantener su radio conectada al router las 24 horas para responder a tus comandos aunque la luz esté apagada. Ese consumo en espera oscila entre 0,3W y 0,6W por bombilla. En una lámpara de cuatro bombillas, eso supone unos 2W constantes las 24 horas (17,5 kWh al año sin dar nada de luz).",
+        "Un enchufe inteligente como el Tapo P110 también consume alrededor de 0,4W–0,7W para mantener su propia antena Wi-Fi activa, pero corta físicamente la alimentación eléctrica hacia la lámpara mediante un relé mecánico. Si automatizas una lámpara con transformador antiguo o cuatro bombillas, concentras el consumo de espera en un único dispositivo y garantizas cero gasto en el resto."
+      ],
+      "callout": {
+        "label": "Regla de oro de instalación",
+        "text": "Después de conectar la lámpara al enchufe inteligente, deja el interruptor manual del cable (el de pie o perilla) siempre en posición de encendido (ON). Si alguien lo apaga manualmente, el enchufe no podrá encender la lámpara a distancia."
+      }
+    },
+    {
+      "heading": "Límites de carga eléctrica y precauciones con lámparas antiguas",
+      "level": 2,
+      "paragraphs": [
+        "En iluminación LED residencial, la potencia es tan baja que prácticamente cualquier enchufe certificado de 10A o 16A (2300W–3680W en Europa a 230V; 1500W–1800W en América a 120V) trabajará al 1 % de su capacidad. Sin embargo, conviene tener cuidado si conectas antiguos focos halógenos de pie de 300W o regletas donde además enchufes un calefactor o plancha.",
+        "Otro detalle importante ocurre con lámparas táctiles o lámparas LED modernas con botón electrónico digital (las que tienen varios niveles de brillo por pulsación): cuando el enchufe inteligente devuelve la corriente, muchas de estas lámparas permanecen apagadas esperando un toque humano en su sensor capacitivo. Antes de comprar el enchufe, haz una prueba sencilla: desenchufa tu lámpara encendida de la pared y vuelve a enchufarla. Si se enciende sola al instante, es 100 % compatible con un enchufe inteligente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo atenuar el brillo de una lámpara tradicional usando un enchufe inteligente?",
+      "answer": "No con un enchufe inteligente convencional, ya que funcionan mediante un relé todo/nada (ON/OFF). Existen enchufes atenuadores específicos (dimmer plugs) de protocolo Zigbee, Z-Wave o Wi-Fi, pero solo funcionan con bombillas expresamente marcadas como regulables (dimmable)."
+    },
+    {
+      "question": "¿Funciona un enchufe inteligente si mi lámpara tiene interruptor táctil?",
+      "answer": "En la mayoría de casos no. Las lámparas táctiles o con memoria electrónica digital suelen quedarse en estado apagado tras un corte de corriente. Puedes comprobarlo desenchufando la lámpara mientras está encendida y volviéndola a conectar: si no vuelve a iluminarse sola, necesitarás una bombilla inteligente o una lámpara con interruptor mecánico."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Tapo P100 y el Tapo P110 para una lámpara?",
+      "answer": "Ambos encienden y apagan la lámpara por Wi-Fi con el mismo tamaño y potencia máxima, pero el P110 añade medidor de consumo eléctrico en tiempo real y estadísticas diarias en kWh, algo muy útil si conectas lámparas antiguas o varios dispositivos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

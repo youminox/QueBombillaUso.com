@@ -1,0 +1,283 @@
+{
+  "id": 79,
+  "slug": "mejores-bombillas-luces-philips-hue-guia-gama",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Mejores Bombillas y Luces Philips Hue: Guía de Toda la Gama",
+  "metaDescription": "Diferencias exactas entre Philips Hue White, White Ambiance y White & Color (800 vs 1100 vs 1600 lm), Bluetooth vs Bridge y modelos estrella en Amazon.",
+  "primaryKeyword": "mejores bombillas philips hue",
+  "secondaryKeywords": [
+    "mejores bombillas philips hue amazon",
+    "mejores bombillas philips hue opiniones",
+    "mejores bombillas philips hue especificaciones"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / E26 / GU10 / Lámpara portátil",
+    "lumensRange": "350 – 1600 lm (según modelo)",
+    "kelvinRange": "2000K – 6500K + 16M colores",
+    "criOrIp": "CRI ≥ 80 (hasta CRI 90 en últimas gen)",
+    "keyAlert": "Bluetooth limita a 10 luces sin control fuera de casa; para automatizaciones reales, sincronización TV y >10 bombillas necesitas el Hue Bridge."
+  },
+  "amazonBrandsModels": [
+    "Philips Hue White & Color E27 1100lm",
+    "Philips Hue White Ambiance E27",
+    "Philips Hue GU10 Color",
+    "Philips Hue Bridge",
+    "Philips Hue Go V2"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "11 min de lectura",
+  "wordCount": 2195,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ecosistema Philips Hue se divide en tres líneas de espectro: White (solo 2700K regulable), White Ambiance (blancos de 2200K a 6500K ideales para trabajar y descansar) y White & Color Ambiance (16 millones de colores en 800, 1100 o 1600 lúmenes). Todas funcionan por Bluetooth hasta 10 unidades, pero el Hue Bridge Zigbee/Matter desbloquea hasta 50 luces, control remoto y latencia instantánea.",
+  "comparisonTable": {
+    "caption": "Comparativa de los modelos estrella de Philips Hue en Amazon",
+    "headers": [
+      "Producto Philips Hue",
+      "Espectro / Función",
+      "Flujo y Potencia",
+      "Casquillo / Conectividad",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Hue White & Color E27 1100lm",
+        "2000K–6500K + RGB",
+        "1100 lm · 9W (equiv. 75W)",
+        "E27/E26 · Zigbee + BT",
+        "Salón principal y escenas de cine"
+      ],
+      [
+        "Hue White Ambiance E27",
+        "2200K–6500K (sin RGB)",
+        "800 / 1100 lm · 6W–8W",
+        "E27/E26 · Zigbee + BT",
+        "Despacho, cocina y dormitorio"
+      ],
+      [
+        "Hue GU10 White & Color",
+        "2000K–6500K + RGB",
+        "350–400 lm · 4.2W–5.7W",
+        "GU10 · Zigbee + BT",
+        "Focos empotrables de techo"
+      ],
+      [
+        "Philips Hue Bridge (V2)",
+        "Concentrador Zigbee/Matter",
+        "Hasta 50 luces + 12 acces.",
+        "Ethernet RJ45 al router",
+        "Indispensable para domótica completa"
+      ],
+      [
+        "Philips Hue Go V2",
+        "Lámpara portátil RGB+W",
+        "520 lm · 6W (batería 18h)",
+        "Portátil · Zigbee + BT",
+        "Mesita, terraza y luz ambiental"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue White & Color E27 1100lm",
+      "badge": "Estrella del Catálogo",
+      "bestFor": "Salones, cuartos de juegos y lámparas principales donde buscas potencia en blanco y color saturado",
+      "powerAndLumens": "9W · 1100 lm a 4000K (122 lm/W)",
+      "kelvinAndCri": "2000K–6500K + 16M colores · CRI ≥ 80",
+      "protocolOrSocket": "E27 (EU) / E26 (US) · Zigbee 3.0 + Bluetooth",
+      "priceRange": "45 – 55 € (unidad) / packs más económicos",
+      "keySpecs": [
+        "Salto de brillo frente al modelo antiguo de 800 lm (equivalente real a 75W)",
+        "Regulación profunda hasta el 0.2 % sin parpadeo perceptible",
+        "Calibración cromática idéntica entre todas las luminarias Hue",
+        "25.000 horas de vida útil con consumo en espera de solo 0.5W"
+      ],
+      "pros": [
+        "Potencia suficiente para iluminar estancias medianas con una sola bombilla",
+        "Transiciones suaves y colores pastel/saturados muy precisos",
+        "Compatible con Hue Sync para PC, consolas y televisores"
+      ],
+      "cons": [
+        "Precio muy superior frente a alternativas Wi-Fi como Tapo o Wiz",
+        "Los 1100 lm se alcanzan en 4000K; en 2700K y en colores puros el flujo baja"
+      ],
+      "analysis": "La Philips Hue White & Color E27 de 1100 lúmenes corrigió la mayor limitación de las primeras generaciones: quedarse corta de potencia en salones grandes. Con 9W de consumo entrega 1100 lm en blanco neutro (4000K) y alrededor de 800 lm reales en blanco cálido (2700K), superando claramente a la variante básica de 800 lm. Donde realmente justifica su coste frente a bombillas Wi-Fi económicas es en la atenuación mínima (baja casi a un resplandor nocturno sin apagarse de golpe) y en la fiabilidad de su red mallada Zigbee cuando se combina con el Bridge. Si necesitas iluminar un salón muy amplio o techo alto, existe además la versión de 1600 lm (equiv. 100W), aunque su bulbo A67 es más voluminoso.",
+      "queryES": "Philips Hue White and Color E27 1100",
+      "queryUS": "Philips Hue White and Color Ambiance E26 1100"
+    },
+    {
+      "name": "Philips Hue White Ambiance E27",
+      "badge": "Mejor Calidad-Precio Hue",
+      "bestFor": "Estudios, cocinas y dormitorios donde no necesitas luces de colores pero sí blancos regulables",
+      "powerAndLumens": "6W – 8W · 800 / 1100 lm",
+      "kelvinAndCri": "2200K a 6500K · CRI ≥ 80",
+      "protocolOrSocket": "E27 / E26 · Zigbee 3.0 + Bluetooth",
+      "priceRange": "24 – 32 € por unidad",
+      "keySpecs": [
+        "Ajuste continuo desde tono vela 2200K hasta luz fría de concentración 6500K",
+        "Escenas predefinidas en app: Energizar, Concentrar, Leer y Relajar",
+        "Soporte nativo para automatización solar (despertar progresivo)",
+        "Disponible en versión estándar esmerilada y filamento decorativo"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que la versión de color manteniendo la misma electrónica",
+        "Perfecta para adaptar el ciclo circadiano a lo largo del día",
+        "Menor consumo y excelente estabilidad cromática en tonos cálidos"
+      ],
+      "cons": [
+        "No reproduce colores RGB para cine o ambiente festivo",
+        "Sigue siendo cara frente a bombillas Tunable White sin Zigbee"
+      ],
+      "analysis": "Muchos usuarios compran bombillas RGB y terminan usando el 95 % del tiempo tonos blancos cálidos o neutros. Para ese perfil, la Philips Hue White Ambiance E27 es la compra más inteligente dentro de la marca. Ofrece exactamente la misma calidad de regulación suave, idéntica integración con interruptores Hue Dimmer Switch y la misma fiabilidad Zigbee que la gama superior, pero prescinde de los diodos RGB para reducir el precio casi a la mitad. Poder pasar de 4500K–5000K durante la mañana de teletrabajo a 2200K al 20 % de brillo antes de dormir aporta un beneficio diario mucho mayor que encender la habitación en azul o morado.",
+      "queryES": "Philips Hue White Ambiance E27",
+      "queryUS": "Philips Hue White Ambiance E26"
+    },
+    {
+      "name": "Philips Hue GU10 Color",
+      "badge": "Mejor Empotrables Smart",
+      "bestFor": "Focos empotrables en techos de pladur de salones, pasillos y zonas de televisión",
+      "powerAndLumens": "4.2W – 5.7W · 350 – 400 lm",
+      "kelvinAndCri": "2000K–6500K + 16M colores · CRI ≥ 80",
+      "protocolOrSocket": "GU10 · 220–240V AC · Haz 45°",
+      "priceRange": "48 – 60 € (unidad) / packs de 2 y 3",
+      "keySpecs": [
+        "Formato compacto de 58 mm de alto (generación reciente más corta)",
+        "Ángulo de apertura de 45° ideal para bañar paredes o mesas",
+        "Sincronización milimétrica por zonas en salas de cine doméstico",
+        "Consumo muy contenido inferior a 6W por foco"
+      ],
+      "pros": [
+        "Las nuevas revisiones de 58 mm encajan bien en la mayoría de aros GU10",
+        "Permiten crear zonas independientes dentro de un mismo techo cableado",
+        "Repiten señal Zigbee mejorando la cobertura de toda la casa"
+      ],
+      "cons": [
+        "Flujo de 350–400 lm modesto: en techos altos exige colocar varios focos juntos",
+        "Equipar un techo con 8 focos Hue GU10 Color supone una inversión elevada"
+      ],
+      "analysis": "La Philips Hue GU10 White & Color es la referencia en focos empotrables inteligentes, aunque conviene analizar bien su flujo luminoso antes de comprar. Entrega 350 a 400 lúmenes por foco (en la línea de un halógeno de 35W–40W), suficiente para pasillos, baños o salones con al menos un foco cada 1.2 metros, pero justa si tienes techos superiores a 2.80 metros o pocos huecos en el pladur. Su gran baza frente a focos Wi-Fi baratos es que las versiones modernas miden 58 mm de largo (las antiguas superaban los 70 mm y sobresalían del aro) y permiten agrupar individualmente cada punto de luz sin tocar el cableado eléctrico de la vivienda.",
+      "queryES": "Philips Hue GU10 White and Color",
+      "queryUS": "Philips Hue GU10 Color Ambiance"
+    },
+    {
+      "name": "Philips Hue Bridge",
+      "badge": "Cerebro del Sistema",
+      "bestFor": "Cualquier instalación con más de 3–4 luces Hue o uso de Apple Home, Matter y sensores",
+      "powerAndLumens": "Concentrador Zigbee 3.0 · 2.5W consumo continuo",
+      "kelvinAndCri": "N/A (Puente de red y automatizaciones)",
+      "protocolOrSocket": "Ethernet RJ45 al router + Zigbee + Matter",
+      "priceRange": "45 – 60 € (o incluido en Starter Kits)",
+      "keySpecs": [
+        "Soporta hasta 50 bombillas/lámparas y 12 accesorios por puente",
+        "Compatible con Matter, Apple HomeKit, Alexa y Google Home",
+        "Control fuera de casa, rutinas locales sin depender de la nube e interruptores físicos",
+        "Habilita zonas de entretenimiento para sincronizar luces con TV o PC"
+      ],
+      "pros": [
+        "Respuesta instantánea (< 50 ms) al pulsar interruptores físicos Hue",
+        "No satura el router Wi-Fi aunque tengas 30 bombillas conectadas",
+        "Las rutinas siguen funcionando aunque se caiga la conexión a internet"
+      ],
+      "cons": [
+        "Requiere conexión por cable Ethernet físico al router",
+        "Límite de 50 luces por Bridge (en casas enormes hace falta un segundo puente)"
+      ],
+      "analysis": "Aunque Philips Hue permite empezar conectando bombillas directamente al móvil por Bluetooth, la experiencia completa solo llega al añadir el Philips Hue Bridge. Al crear una red mallada Zigbee dedicada en lugar de usar el Wi-Fi doméstico, cada bombilla conectada a la corriente actúa como repetidor para las demás, eliminando desconexiones en plantas superiores o jardines cercanos. Además, el Bridge desbloquea el control remoto cuando estás de viaje, la compatibilidad certificada con Matter y Apple HomeKit, y las áreas de entretenimiento de baja latencia. Comprarlo suelto cuesta unos 55 €, pero suele salir mucho más rentable dentro de un Starter Kit junto a dos o tres bombillas.",
+      "queryES": "Philips Hue Bridge puente de conexion",
+      "queryUS": "Philips Hue Bridge smart hub"
+    },
+    {
+      "name": "Philips Hue Go V2",
+      "badge": "Mejor Lámpara Portátil",
+      "bestFor": "Mesita de noche, mesa de terraza en verano o luz de acento sin cables",
+      "powerAndLumens": "6W · 520 lm (hasta 18 h de batería en modo vela)",
+      "kelvinAndCri": "2000K–6500K + 16M colores · CRI ≥ 80",
+      "protocolOrSocket": "Portátil con base de carga · Zigbee + Bluetooth",
+      "priceRange": "75 – 90 € / $",
+      "keySpecs": [
+        "Diseño semiesférico de policarbonato translúcido orientable a 45°",
+        "Botón físico trasero para cambiar escenas dinámicas sin usar el móvil",
+        "Autonomía de 2.5 h al máximo brillo y hasta 18 h en efecto vela tenue",
+        "Base de carga independiente para llevarla de una habitación a otra"
+      ],
+      "pros": [
+        "Versatilidad total: funciona enchufada como lámpara fija o portátil en exteriores secos",
+        "Efectos dinámicos integrados (luz de vela, hoguera, meditación)",
+        "Los 520 lúmenes reales iluminan mucho más que otras lámparas portátiles"
+      ],
+      "cons": [
+        "No es sumergible ni IP65 (solo resiste humedad ligera, no lluvia directa)",
+        "Precio elevado para una lámpara auxiliar compacta"
+      ],
+      "analysis": "La Philips Hue Go V2 es una de las luminarias más versátiles de la marca para quienes buscan algo más que una bombilla de rosca. Con 520 lúmenes máximos, sirve perfectamente como luz de mesita o foco ambiental detrás de un televisor o estantería mientras descansa sobre su cargador. Cuando quieres cenar en la terraza o crear ambiente en el jardín, la levantas de la base y dispones de entre 2.5 horas a plena potencia y hasta 18 horas en modos relajados. La segunda generación incorporó conectividad Bluetooth y mejoró la autonomía respecto a la primera versión, manteniendo un botón trasero muy práctico para alternar escenas si no tienes el teléfono a mano.",
+      "queryES": "Philips Hue Go V2 lampara portatil",
+      "queryUS": "Philips Hue Go portable smart light V2"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "White vs White Ambiance vs White & Color: qué línea necesitas",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al entrar en el catálogo de Philips Hue es comprar todas las bombillas de la casa en versión White & Color sin necesitarlo. Philips estructura su gama en tres niveles claros de espectro luminoso. La serie Hue White emite únicamente un blanco cálido fijo de 2700K con regulación de brillo; es perfecta para trasteros, pasillos, garajes o apliques exteriores donde nunca cambiarás de tono.",
+        "La serie intermedia Hue White Ambiance abarca todo el rango de blancos desde 2200K hasta 6500K. Es la más recomendable para dormitorios, baños y zonas de teletrabajo porque permite luz neutra estimulante por la mañana y tonos muy cálidos por la noche. Por último, Hue White & Color Ambiance añade el espectro RGB completo (16 millones de colores) sobre esa misma base de blancos regulables, pensada para salones, zonas de TV y setups gaming."
+      ],
+      "bullets": [
+        "Hue White (2700K fijo): ~15–20 €/unidad. Uso funcional básico.",
+        "Hue White Ambiance (2200K–6500K): ~25–32 €/unidad. Uso circadiano y diario.",
+        "Hue White & Color (RGB + 2000K–6500K): ~45–55 €/unidad. Ocio, cine y acento."
+      ]
+    },
+    {
+      "heading": "800 lm vs 1100 lm vs 1600 lm: equivalencias reales",
+      "level": 2,
+      "paragraphs": [
+        "Philips comercializa sus bombillas E27/E26 en tres escalones de potencia luminosa que conviene dimensionar según los metros cuadrados de la habitación y el tipo de pantalla de la lámpara. El modelo de 800 lúmenes equivale a una bombilla tradicional de 60W y resulta adecuado para lámparas de mesita, flexos o habitaciones pequeñas de hasta 10 m².",
+        "La versión de 1100 lúmenes (equivalente a 75W) es el estándar actual más equilibrado para salones de 15 a 22 m² o lámparas con pantallas de tela que absorben parte de la luz. Si necesitas iluminar un techo alto o una estancia diáfana con un único punto de luz central, el modelo de 1600 lúmenes (equivalente a 100W) ofrece un flujo contundente, aunque recuerda comprobar que su ampolla más ancha quepa dentro de tu tulipa."
+      ]
+    },
+    {
+      "heading": "Bluetooth frente a Hue Bridge: cuándo dar el salto",
+      "level": 2,
+      "paragraphs": [
+        "Todas las bombillas recientes de Philips Hue integran doble radio: Bluetooth Low Energy y Zigbee 3.0. Esto permite comprar una sola bombilla, enroscarla y controlarla desde el móvil en un minuto sin comprar ningún concentrador adicional. Sin embargo, el modo Bluetooth tiene límites claros: máximo 10 luces, alcance reducido a la habitación donde estás y ausencia de control cuando sales de casa.",
+        "En cuanto superas las 3 o 4 bombillas, añades un interruptor físico Hue Dimmer Switch o quieres automatizaciones por ubicación y horario solar fiables, el Hue Bridge se vuelve imprescindible. Al funcionar por Zigbee y conectarse por cable al router, libera tu red Wi-Fi y mantiene la casa operativa incluso si se cae internet."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo montar tu primer sistema Philips Hue sin gastar de más",
+    "paragraphs": [
+      "La forma más económica de empezar consiste en adquirir un Starter Kit que incluya el Hue Bridge, dos o tres bombillas E27 (White Ambiance o Color) y un interruptor inalámbrico Dimmer Switch; suele costar entre un 25 % y un 35 % menos que comprar los componentes por separado.",
+      "Combina gamas según la estancia: pon Color solo en el salón o detrás del televisor, White Ambiance en dormitorio y estudio, y Hue White sencilla en el recibidor. De este modo optimizas el presupuesto manteniendo toda la vivienda unificada bajo una única aplicación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funcionan las bombillas Philips Hue si apago el interruptor tradicional de la pared?",
+      "answer": "No. Al cortar la corriente desde el interruptor mecánico de pared, la bombilla queda sin alimentación y no responderá a la app ni a la voz hasta que vuelvas a encenderlo. Para evitarlo, se suelen usar interruptores inalámbricos Hue sobre la pared o módulos empotrables Hue Wall Switch Module detrás del mecanismo existente."
+    },
+    {
+      "question": "¿Se puede usar Philips Hue sin Bridge con Alexa o Google Home?",
+      "answer": "Sí, mediante Bluetooth puedes vincular hasta 10 bombillas directamente con altavoces Echo compatibles (con Zigbee o Bluetooth) y Google Nest. No obstante, pierdes funciones avanzadas como escenas dinámicas sincronizadas, actualizaciones rápidas y rutinas complejas."
+    },
+    {
+      "question": "¿Las bombillas Hue europeas E27 sirven en México o Estados Unidos?",
+      "answer": "No. Las versiones vendidas en Amazon España son E27 a 220–240V, mientras que en México, Colombia o EE. UU. debes comprar el modelo E26 de 110–127V en Amazon.com o Amazon.com.mx. El Hue Bridge sí suele incluir fuente multivoltaje intercambiable según región."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

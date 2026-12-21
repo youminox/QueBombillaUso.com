@@ -1,0 +1,216 @@
+{
+  "id": 155,
+  "slug": "logitech-litra-glow-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Logitech Litra Glow: Análisis de la Luz Compacta TrueSoft para Monitor",
+  "metaDescription": "Reseña completa del foco USB-C económico de Logitech para Zoom, Teams y YouTube: difusión TrueSoft, sujeción en pantalla y frente a Elgato Key Light Air.",
+  "primaryKeyword": "logitech litra glow opiniones analisis",
+  "secondaryKeywords": [
+    "logitech litra glow opiniones analisis amazon",
+    "logitech litra glow opiniones analisis opiniones",
+    "logitech litra glow opiniones analisis especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Logitech Litra Glow",
+    "Logitech Litra Beam LX",
+    "Elgato Key Light Air"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Foco LED USB-C de sobremesa/monitor",
+    "lumensRange": "250 lm reales con óptica TrueSoft",
+    "kelvinRange": "2700K – 6500K (5 pasos o continuo por app)",
+    "criOrIp": "CRI 93 · Sin parpadeo · Alimentación USB 5V",
+    "keyAlert": "Sus 250 lúmenes son excelentes para iluminar el rostro a 50–80 cm en videollamadas, pero no sustituyen a un foco de estudio si grabas a más de 1,5 metros."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1542,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Logitech Litra Glow es una luz LED USB-C compacta de gama accesible diseñada para mejorar de inmediato la calidad de videollamadas en Zoom, Teams o streaming cercano. Destaca por su difusor TrueSoft sin marco con CRI 93 que suaviza sombras sin deslumbrar frente al monitor, su pinza extensible de monitor sin ocupar mesa y control tanto físico como por software G Hub.",
+  "comparisonTable": {
+    "caption": "Logitech Litra Glow frente a Litra Beam LX y Elgato Key Light Air",
+    "headers": [
+      "Modelo",
+      "Flujo luminoso",
+      "Temperatura y CRI",
+      "Alimentación y montaje",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Logitech Litra Glow",
+        "250 lm",
+        "2700K–6500K · CRI 93",
+        "USB-C a USB-A · Pinza monitor + rosca 1/4\"",
+        "55–69 € / $"
+      ],
+      [
+        "Logitech Litra Beam LX",
+        "400 lm (+ RGB trasero)",
+        "2700K–6500K · CRI 93",
+        "Adaptador pared AC · Peana articulada",
+        "140–160 € / $"
+      ],
+      [
+        "Elgato Key Light Air",
+        "1400 lm",
+        "2900K–7000K · CRI 94",
+        "Adaptador pared AC · Base mesa pesada",
+        "120–140 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Logitech Litra Glow (Tecnología TrueSoft)",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Teletrabajo, videollamadas diarias, portátiles y escritorios pequeños",
+      "powerAndLumens": "5V USB (máx. ~7.5W) · 250 lm",
+      "kelvinAndCri": "2700K–6500K · CRI 93",
+      "protocolOrSocket": "USB-C a USB-A (control por botones o Logitech G Hub)",
+      "priceRange": "55–69 € / $",
+      "keySpecs": [
+        "Difusor TrueSoft sin bordes rígidos que envuelve el rostro",
+        "Soporte telescópico para monitor con guía de cable integrada",
+        "Botones físicos traseros de encendido, brillo (5 niveles) y Kelvin (5 niveles)",
+        "Rosca estándar de 1/4\" para usar en trípode si se desmonta la pinza"
+      ],
+      "pros": [
+        "No ocupa absolutamente nada de espacio sobre el escritorio",
+        "Luz muy suave con CRI 93 que no fatiga la vista tras horas de reuniones",
+        "Botones físicos accesibles sin depender de abrir ninguna app"
+      ],
+      "cons": [
+        "250 lúmenes se quedan cortos si la habitación tiene mucha luz solar detrás",
+        "No tiene Wi-Fi; requiere estar conectada al PC/Mac para control por software"
+      ],
+      "analysis": "La Logitech Litra Glow resuelve un problema concreto con una ejecución brillante: cómo conseguir una iluminación de rostro digna de estudio en un escritorio pequeño sin montar grandes trípodes ni gastar más de 130 euros. Su secreto no está en la potencia bruta —250 lúmenes es una cifra modesta—, sino en la óptica TrueSoft sin marco, que difumina la luz de borde a borde a apenas 60–70 cm de tu cara. Al situarse justo encima del monitor con su ingeniosa pinza con contrapeso, rellena las ojeras y suaviza las líneas de expresión sin generar ese molesto reflejo circular de los aros de luz baratos en las gafas. Además, su CRI 93 reproduce los tonos de piel con naturalidad en webcams exigentes, y permite encenderla automáticamente al abrir la cámara desde Logitech G Hub.",
+      "queryES": "Logitech Litra Glow luz streaming",
+      "queryUS": "Logitech Litra Glow streaming light"
+    },
+    {
+      "name": "Logitech Litra Beam LX",
+      "badge": "Hermana Mayor Dual (Frontal + RGB)",
+      "bestFor": "Creadores de contenido y setups gaming que buscan luz frontal más potente y ambiente trasero",
+      "powerAndLumens": "Adaptador AC · 400 lm frontales + RGB trasero",
+      "kelvinAndCri": "2700K–6500K · CRI 93",
+      "protocolOrSocket": "Bluetooth / USB / Logitech G Hub + Lightsync",
+      "priceRange": "140–160 € / $",
+      "keySpecs": [
+        "Doble cara: luz TrueSoft frontal + barra RGB trasera Lightsync",
+        "Brazo metálico delgado articulado en 3 ejes",
+        "Certificación UL para uso continuo seguro todo el día",
+        "Bluetooth integrado para control sin ocupar puertos USB"
+      ],
+      "pros": [
+        "Casi el doble de flujo frontal (400 lm) en formato barra estilizada",
+        "Iluminación trasera RGB para separar el sujeto del fondo",
+        "Brazo articulado muy estable y elegante"
+      ],
+      "cons": [
+        "Cuesta más del doble que la Litra Glow",
+        "Requiere enchufe de pared y ocupa algo de base en la mesa"
+      ],
+      "analysis": "La Litra Beam LX duplica la apuesta de Logitech con un formato barra vertical/horizontal capaz de entregar 400 lúmenes frontales con la misma suavidad TrueSoft y CRI 93, añadiendo una tira LED RGB trasera para bañar la pared detrás del monitor. Es una pieza mucho más ambiciosa para creadores de YouTube o Twitch que graban en habitaciones oscuras, aunque para reuniones corporativas en Teams o Zoom su precio resulta difícil de justificar frente a la Litra Glow.",
+      "queryES": "Logitech Litra Beam LX",
+      "queryUS": "Logitech Litra Beam LX"
+    },
+    {
+      "name": "Elgato Key Light Air",
+      "badge": "Alternativa de Estudio Potente",
+      "bestFor": "Streamers con cámara réflex/mirrorless o habitaciones muy iluminadas",
+      "powerAndLumens": "20W (adaptador AC) · 1400 lm",
+      "kelvinAndCri": "2900K–7000K · CRI 94",
+      "protocolOrSocket": "Wi-Fi (Control Center en PC, Mac, iOS, Android y Stream Deck)",
+      "priceRange": "120–140 € / $",
+      "keySpecs": [
+        "1400 lúmenes reales con difusión multicapa de estudio",
+        "Control inalámbrico Wi-Fi compatible con Elgato Stream Deck",
+        "Base de sobremesa pesada con mástil telescópico",
+        "Arquitectura de LEDs perimetrales indirectos"
+      ],
+      "pros": [
+        "Más de cinco veces la potencia luminosa de la Litra Glow",
+        "Integración perfecta en ecosistemas Elgato y Stream Deck",
+        "Permite alejar el foco a 1–1,5 metros o usarlo a bajo brillo sin esfuerzo"
+      ],
+      "cons": [
+        "Requiere enchufe de corriente y espacio en la mesa para su base",
+        "No tiene botones físicos cómodos en el panel para ajustes rápidos sin app"
+      ],
+      "analysis": "La Elgato Key Light Air juega en otra liga de potencia: sus 1400 lúmenes permiten iluminar planos medios con cámaras DSLR o compensar un ventanal lateral a plena luz del día, algo donde la Litra Glow de 250 lúmenes se queda justa. Si haces streaming profesional o grabas vídeos de YouTube sentado a cierta distancia de la cámara, Elgato es la herramienta superior; si trabajas con un portátil en un escritorio compacto, la comodidad USB de Logitech gana por goleada.",
+      "queryES": "Elgato Key Light Air",
+      "queryUS": "Elgato Key Light Air"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tecnología TrueSoft y calidad cromática CRI 93 frente a aros LED baratos",
+      "level": 2,
+      "paragraphs": [
+        "Quien ha probado un aro de luz económico de 20 euros sabe lo incómodo que resulta tener decenas de diodos brillantes apuntando directo a los ojos durante una reunión de una hora. Además, esos focos suelen tener un CRI inferior a 80, dejando un tono verdoso o apagado en la cámara web.",
+        "Logitech emplea en la Litra Glow un difusor translúcido biselado sin marco (tecnología TrueSoft) que dispersa la luz de manera envolvente. Con un índice CRI 93 certificado, los tonos de piel lucen naturales y saludables sin necesidad de aplicar filtros de corrección agresivos en OBS o Zoom. Otro punto clave para usuarios de gafas es que, al colocarla ligeramente elevada por encima del marco del monitor e inclinada hacia abajo, el reflejo desaparece casi por completo de los cristales."
+      ],
+      "bullets": [
+        "5 niveles de brillo físico (del 20% al 100%) o ajuste al 1% desde G Hub.",
+        "5 temperaturas de color fijas (2700K, 3200K, 4000K, 5000K, 6500K) o ajuste fino continuo."
+      ]
+    },
+    {
+      "heading": "Sistema de sujeción en monitor, cableado USB-C y uso en portátil",
+      "level": 2,
+      "paragraphs": [
+        "La pinza integrada es uno de los mayores aciertos de diseño del producto. Se apoya sobre el borde superior de cualquier monitor plano o curvo (y en pantallas finas de portátil con cuidado) sin tapar la webcam si la colocas justo al lado, e incluye una guía trasera para pasar el cable USB-C hacia abajo sin que tire del foco.",
+        "Al alimentarse por USB estándar (5V), puedes conectarla directamente a un puerto USB-A del ordenador o monitor, o incluso a una batería externa (power bank) si necesitas grabar fuera de casa. Eso sí: si la conectas a un puerto USB 2.0 antiguo con poca entrega de corriente (500 mA), el brillo máximo puede verse ligeramente limitado frente a un puerto USB 3.0 o cargador de 5V/1.5A."
+      ],
+      "callout": {
+        "label": "Automatización con Logitech G Hub",
+        "text": "Si conectas la Litra Glow al PC o Mac e instalas el software gratuito Logitech G Hub, puedes configurar que la luz se encienda y apague automáticamente cada vez que una aplicación active tu cámara web."
+      }
+    },
+    {
+      "heading": "Limitaciones reales: cuándo se quedan cortos los 250 lúmenes",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ser honestos con su límite físico: 250 lúmenes funcionan de maravilla en habitaciones con iluminación interior normal o moderada cuando tienes la luz a entre 45 y 80 centímetros de la cara. Sin embargo, si tu escritorio está justo frente a una ventana muy luminosa a mediodía o quieres colocarte a más de metro y medio de distancia para grabar de pie, la Litra Glow apenas logrará rellenar las sombras.",
+        "En ese escenario, necesitarás subir a un panel alimentado por corriente alterna como la Elgato Key Light Air (1400 lm) o combinar dos Litra Glow a izquierda y derecha del monitor para equilibrar ambos lados del rostro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿merece la pena la Logitech Litra Glow?",
+    "paragraphs": [
+      "Si teletrabajas, das clases online o grabas vídeos sentado frente al ordenador y buscas una solución limpia, rápida y sin cables de alimentación adicionales en la regleta, la Logitech Litra Glow ofrece la mejor relación comodidad-calidad del mercado por debajo de 70 euros.",
+      "Solo deberías descartarla y ahorrar para una Elgato Key Light Air o una Litra Beam LX si grabas con cámara profesional a más de un metro de distancia o si necesitas contrarrestar luz solar directa muy fuerte en tu despacho."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona la Logitech Litra Glow sin instalar el programa G Hub?",
+      "answer": "Sí, funciona de forma totalmente independiente nada más conectarla a cualquier puerto USB o cargador de móvil, controlando encendido, brillo y temperatura de color mediante los botones físicos traseros."
+    },
+    {
+      "question": "¿Sirve para pantallas de portátil muy finas como un MacBook?",
+      "answer": "Sí, la pinza tiene almohadillas de goma suave y un brazo extensible que se adapta a biseles muy finos, aunque debido al peso del foco conviene abrir la pantalla del portátil en un ángulo estable para que no venza hacia atrás."
+    },
+    {
+      "question": "¿Qué temperatura de color recomiendan para videollamadas en Zoom o Teams?",
+      "answer": "Entre 4000K y 4500K es el punto ideal para la mayoría de oficinas en casa, ya que combina bien con la luz natural de una ventana sin dar aspecto amarillento ni demasiado frío y cadavérico en la webcam."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "que-es-deslumbramiento-ugr-19-oficinas-y-estudios",
+    "normativa-iluminacion-oficinas-comercios-talleres-lux",
+    "que-son-par-ppfd-dli-lamparas-led-plantas-interior"
+  ]
+}

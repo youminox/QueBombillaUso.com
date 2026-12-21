@@ -1,0 +1,155 @@
+{
+  "id": 276,
+  "slug": "como-cambiar-driver-quemado-downlight-panel-led",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Cómo Cambiar el Driver Quemado de un Downlight o Panel LED Paso a Paso",
+  "metaDescription": "Aprende a leer miliamperios constantes (300 mA / 600 mA) y rango de voltios DC en la etiqueta del driver averiado para no comprar un repuesto incompatible.",
+  "primaryKeyword": "como cambiar driver transformador downlight led",
+  "secondaryKeywords": [
+    "como cambiar driver transformador downlight led guia",
+    "como cambiar driver transformador downlight led calculo",
+    "como cambiar driver transformador downlight led consejos"
+  ],
+  "amazonBrandsModels": [
+    "Driver LED Corriente Constante / Philips Meson"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Driver Corriente Constante (CC) mA",
+    "lumensRange": "Compatible con paneles 6W – 40W",
+    "kelvinRange": "No afecta al Kelvin (solo corriente DC)",
+    "criOrIp": "Salida típica 300 mA / 600 mA · IP20",
+    "keyAlert": "NUNCA uses un transformador de tira LED 12V/24V (tensión constante) en un downlight o panel de corriente constante (mA)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1180,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar el driver quemado de un downlight o panel LED, desconecta primero la corriente y lee dos datos clave en la etiqueta del driver viejo: la corriente constante de salida en miliamperios (habitualmente 300 mA o 600 mA) y el rango de voltaje DC (por ejemplo, DC 24–42V). Compra un driver con los mismos miliamperios exactos y un rango de voltios que cubra al anterior, y respeta el conector rápido.",
+  "comparisonTable": {
+    "caption": "Tabla de lectura rápida para identificar el driver LED de repuesto",
+    "headers": [
+      "Parámetro en etiqueta",
+      "Ejemplo típico (Downlight 18W)",
+      "Ejemplo típico (Panel 60×60 40W)",
+      "Regla de sustitución"
+    ],
+    "rows": [
+      [
+        "INPUT (Entrada AC)",
+        "AC 220–240V 50/60Hz (o 100–240V)",
+        "AC 100–240V 50/60Hz",
+        "Debe coincidir con la red eléctrica de tu país"
+      ],
+      [
+        "OUTPUT Current (Corriente)",
+        "300 mA ±5% (Corriente Constante)",
+        "900 mA – 1050 mA",
+        "OBLIGATORIO que sea idéntica (mismos mA)"
+      ],
+      [
+        "OUTPUT Voltage (Rango DC)",
+        "DC 36–62V",
+        "DC 27–42V",
+        "El nuevo driver debe abarcar este rango de voltios"
+      ],
+      [
+        "Power (Potencia máx.)",
+        "12–18W",
+        "36–40W",
+        "Igual o ligeramente superior (si mantiene los mA)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Driver LED Corriente Constante 300mA (12–18W / 18–24W) con conector rápido",
+      "badge": "Repuesto Estándar Downlights",
+      "bestFor": "Reparar downlights redondos o cuadrados empotrados de 12W, 18W o 20W que parpadean o han dejado de encender.",
+      "powerAndLumens": "12–18W o 18–24W según modelo · Alimenta la placa LED existente",
+      "kelvinAndCri": "Mantiene el color y CRI originales del downlight",
+      "protocolOrSocket": "Entrada cable pelado AC · Salida conector rápido DC macho/hembra",
+      "priceRange": "6–11 € / $",
+      "keySpecs": [
+        "Salida estabilizada a 300 mA constantes sin parpadeo (No-Flicker)",
+        "Rango amplio de entrada 100–240V o 220–240V AC",
+        "Protección integrada contra cortocircuitos y sobrecalentamiento"
+      ],
+      "pros": [
+        "Repara el foco por menos de 10 euros sin tirar el aro ni la placa LED",
+        "Evita tener que agrandar el agujero del falso techo si el modelo ya no se fabrica",
+        "Sustitución limpia mediante ficha de empalme y conector plug-and-play"
+      ],
+      "cons": [
+        "Si el conector rápido de plástico no coincide, hay que empalmar respetando + y −",
+        "Si los propios chips LED del foco están quemados, el driver nuevo no lo revivirá"
+      ],
+      "analysis": "En el 80% de las averías de downlights y paneles LED empotrados, los diodos de la placa siguen intactos: lo que falla tras 3 o 5 años de calor dentro del falso techo son los condensadores electrolíticos del driver. Un driver universal de corriente constante a 300 mA con rango de salida amplio (por ejemplo, DC 24–72V para cubrir focos de 8W a 22W) permite devolver a la vida luminarias ya descatalogadas sin tener que pintar ni recortar el pladur. Al comprarlo, fíjate en que indique 'Flicker-Free' (sin parpadeo) y comprueba la polaridad de la clavija DC respecto a tu driver averiado antes de enchufarlo.",
+      "queryES": "driver led corriente constante 300mA 18W",
+      "queryUS": "constant current LED driver 300mA 18W"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se quema el driver antes que los LEDs (y cómo comprobar si el foco sirve)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un downlight o panel LED empieza a parpadear como una discoteca al encenderse, tarda varios segundos en dar luz o se apaga de golpe, casi siempre el culpable es el driver (la pequeña cajita blanca de plástico que queda oculta sobre el falso techo). Los condensadores internos sufren el calor acumulado en el hueco del techo y pierden capacidad de filtrado.",
+        "Antes de pedir un repuesto, saca el foco bajando las pinzas de resorte con cuidado (suelen tener mucha fuerza) y observa la cara luminosa o las tiras internas si es un panel. Si ves puntos negros quemados en los chips LED amarillos, la placa está dañada y conviene sustituir el foco completo. Si otro downlight idéntico de la misma habitación funciona bien, puedes intercambiar temporalmente su driver (con la luz apagada) para confirmar al 100% que la placa LED enciende."
+      ]
+    },
+    {
+      "heading": "Cómo leer los miliamperios (mA) y voltios DC sin quemar la placa",
+      "level": 2,
+      "paragraphs": [
+        "La regla de oro al buscar un repuesto es entender que los downlights y paneles empotrados trabajan a Corriente Constante (CC), medida en miliamperios (mA), y NO a voltaje constante de 12V o 24V como las tiras LED. Si conectas una fuente de 12V o 24V fija a un downlight que pide 300 mA, el foco no encenderá o se quemará al instante.",
+        "Mira la línea OUTPUT (SEC / Salida) de tu driver viejo. Verás dos cifras: la corriente fija (por ejemplo, 300 mA, 450 mA, 600 mA o 900 mA) y un rango de tensión en corriente continua (por ejemplo, DC 27–42V o DC 54–75V). El driver nuevo debe tener exactamente los mismos miliamperios (o una tolerancia máxima de ±20 mA) y un rango de voltios DC que envuelva por arriba y por abajo al rango original."
+      ],
+      "bullets": [
+        "Ejemplo válido: tu driver viejo dice '300 mA · DC 36–60V (18W)'. Puedes poner un driver nuevo que diga '300 mA · DC 24–72V (8–22W)'.",
+        "Ejemplo INCORRECTO: poner un driver de 600 mA en una placa de 300 mA duplicará la corriente y fundirá los LEDs en segundos.",
+        "Comprueba la entrada AC: 220–240V en España/Cono Sur/Perú o 100–240V / 120V en México, Colombia y EE. UU."
+      ],
+      "callout": {
+        "label": "Cuidado con la polaridad DC",
+        "text": "Si cortas el conector rápido del driver viejo para empalmarlo al nuevo porque las clavijas no encajan, respeta estrictamente el positivo (+ rojo) y el negativo (− negro o blanco). Invertirlos impide que encienda y puede dañar el circuito."
+      }
+    },
+    {
+      "heading": "Pasos seguros para sustituir el driver en 10 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Paso 1: Baja el interruptor automático general de alumbrado en el cuadro eléctrico y comprueba que el foco no enciende aunque pulses el interruptor de la pared. Paso 2: Tira suavemente hacia abajo del aro del downlight sujetando las pinzas metálicas con los dedos para que no golpeen ni rompan el borde del pladur o escayola.",
+        "Paso 3: Desconecta la clavija rápida blanca que une el driver con el cuerpo del foco, y abre la pequeña tapa de la regleta de entrada del driver (cable marrón/negro de fase y azul de neutro). Paso 4: Conecta los cables de red al nuevo driver apretando bien los bornes, enchufa la clavija DC hacia el foco, apoya el driver sobre el falso techo lejos de tubos calientes y vuelve a subir las pinzas del downlight."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué parpadea mi downlight LED cuando lo enciendo?",
+      "answer": "El parpadeo rápido o intermitente al encender es el síntoma clásico de un condensador seco o hinchado dentro del driver LED. También puede ocurrir si alguien instaló un regulador (dimmer) de pared tradicional incompatible con un driver no regulable."
+    },
+    {
+      "question": "¿Puedo poner un driver de más vatios (W) si mi foco es de 15W?",
+      "answer": "Sí, siempre y cuando mantenga exactamente la misma corriente en miliamperios (por ejemplo, 300 mA) y su rango mínimo de voltios DC sea igual o inferior al que necesita tu placa. Un driver de 300 mA capaz de dar 12–24W funcionará perfecto y más fresco en un foco de 15W."
+    },
+    {
+      "question": "¿Cuándo conviene cambiar el downlight entero en vez de solo el driver?",
+      "answer": "Si el foco es muy económico (menos de 8–10 €/$), tiene más de 6–7 años con el difusor amarillento o ves puntos LED negros quemados en su interior, es más rentable cambiar el downlight completo por uno nuevo de igual diámetro de corte."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

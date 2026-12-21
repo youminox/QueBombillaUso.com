@@ -1,0 +1,225 @@
+{
+  "id": 183,
+  "slug": "steinel-is-140-2-detector-movimiento-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Steinel IS 140-2: Análisis del Detector de Movimiento Exterior IP54",
+  "metaDescription": "Analizamos uno de los sensores cableados más fiables del mercado: alcance de 14 m, cabezal orientable, ajuste TIME/LUX y compatibilidad con proyectores LED.",
+  "primaryKeyword": "steinel is 140-2 opiniones instalacion",
+  "secondaryKeywords": [
+    "steinel is 140-2 opiniones instalacion amazon",
+    "steinel is 140-2 opiniones instalacion opiniones",
+    "steinel is 140-2 opiniones instalacion especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Steinel IS 140-2",
+    "Steinel IS 1",
+    "Garza Detector Pared IP44"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Sensor PIR Cableado 230V",
+    "lumensRange": "Carga LED hasta 300W (6x58W)",
+    "kelvinRange": "Umbral crepuscular 2 – 2000 lx",
+    "criOrIp": "IP54 · Alcance 14 m · 140°",
+    "keyAlert": "Requiere cable neutro en la caja de conexión (3 hilos: Fase L, Neutro N y Vuelta L'). No es compatible con instalaciones antiguas de solo 2 hilos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "10 min de lectura",
+  "wordCount": 1957,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Steinel IS 140-2 es uno de los detectores de movimiento infrarrojos (PIR) cableados más fiables para fachadas, garajes y accesos exteriores. Ofrece un ángulo de detección de 140°, alcance real de hasta 14 metros, cabezal orientable en dos ejes, protección IP54 y relé robusto apto para cargas LED de hasta 300W sin sufrir falsos disparos con el viento o la lluvia.",
+  "comparisonTable": {
+    "caption": "Steinel IS 140-2 frente a su hermano compacto IS 1 y una alternativa económica de pared",
+    "headers": [
+      "Modelo",
+      "Ángulo y alcance",
+      "Protección IP / Cabezal",
+      "Carga LED máxima",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Steinel IS 140-2",
+        "140° · hasta 14 m",
+        "IP54 · Giro 180° H / 90° V",
+        "300W LED (máx. 6–8 drivers)",
+        "26–36 € / $"
+      ],
+      [
+        "Steinel IS 1",
+        "120° · hasta 10 m",
+        "IP54 · Giro 30° H / 180° V",
+        "300W LED (500W halógeno)",
+        "16–22 € / $"
+      ],
+      [
+        "Garza Detector Pared IP44",
+        "180° · hasta 12 m",
+        "IP44 · Basculante vertical",
+        "300W LED (1200W incand.)",
+        "12–17 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinel IS 140-2",
+      "badge": "Modelo Analizado",
+      "bestFor": "Fachadas, entradas de garaje, patios y jardines que requieren alcance largo y ajuste preciso",
+      "powerAndLumens": "Consumo reposo 0,5W · Conmuta hasta 300W LED (1000W óhmica)",
+      "kelvinAndCri": "Sensor crepuscular regulable de 2 a 2000 lux · Temporizador 8 s a 35 min",
+      "protocolOrSocket": "Cableado 220–240V 50/60 Hz (requiere Neutro) · Montaje pared o esquina",
+      "priceRange": "26–36 € / $",
+      "keySpecs": [
+        "Cabezal óptico orientable 180° en horizontal y 90° en vertical",
+        "Ángulo de detección de 140° con protección antiarrastre inferior",
+        "Incluye láminas adhesivas/recortables para enmascarar zonas de paso",
+        "Carcasa resistente a UV con grado IP54 para intemperie"
+      ],
+      "pros": [
+        "Cabezal esférico orientable en dos ejes para apuntar exactamente al acceso evitando la acera",
+        "Relé mecánico con cruce por cero que aguanta picos de arranque de proyectores LED sin quedarse pegado",
+        "Dial de tiempo ampliable hasta 35 minutos y sensor LUX muy preciso en crepúsculo",
+        "Plástico estabilizado frente a rayos UV que no amarillea ni se agrieta tras años al sol"
+      ],
+      "cons": [
+        "Necesita cable neutro en el punto de instalación (3 cables)",
+        "No incluye soporte de esquina exterior en todas las variantes (verificar versión)",
+        "Estética funcional algo voluminosa frente a sensores empotrados"
+      ],
+      "analysis": "El Steinel IS 140-2 se ha convertido en el estándar de facto entre electricistas para automatizar luminarias exteriores sin complicaciones electrónicas. Su principal virtud frente a detectores de 12 euros reside en dos puntos críticos: la calidad de la lente Fresnel con 140° de apertura y el diseño del relé interno. Mientras los sensores económicos sufren falsos encendidos cuando pasan ráfagas de aire caliente o sus contactos se sueldan tras conectar dos proyectores LED con alta corriente capacitiva de arranque, el IS 140-2 soporta hasta 300W de carga LED (con límite recomendado de 6 a 8 luminarias) gracias a su conmutación optimizada. Además, su rótula permite girar el cabezal 180° en horizontal y 90° en vertical, algo imprescindible cuando el punto de luz está en una esquina o cerca de la calle y necesitas recortar la zona de paso público usando las pestañas de ocultación incluidas.",
+      "queryES": "Steinel IS 140-2 detector movimiento",
+      "queryUS": "Steinel IS 140-2 motion detector"
+    },
+    {
+      "name": "Steinel IS 1",
+      "badge": "Más compacto y económico",
+      "bestFor": "Porches pequeños, balcones, portales y zonas cubiertas de hasta 8–10 metros",
+      "powerAndLumens": "Consumo reposo 0,5W · Conmuta hasta 300W LED (500W óhmica)",
+      "kelvinAndCri": "Crepuscular 2–2000 lux · Temporizador 8 s a 35 min",
+      "protocolOrSocket": "Cableado 220–240V (requiere Neutro) · Pared o techo",
+      "priceRange": "16–22 € / $",
+      "keySpecs": [
+        "Ángulo de detección de 120° y alcance máximo de 10 m",
+        "Grado de protección IP54",
+        "Dimensiones muy reducidas (80 x 50 x 120 mm)",
+        "Misma electrónica fiable de Steinel en formato plano"
+      ],
+      "pros": [
+        "Cuesta alrededor de 10 € menos manteniendo la fiabilidad de Steinel",
+        "Se integra de forma más discreta en marcos de puertas o paredes estrechas",
+        "Permite montaje tanto en pared como en techo"
+      ],
+      "cons": [
+        "Giro horizontal limitado a solo 30°, menos flexible que el cabezal del IS 140-2",
+        "Menor alcance efectivo (10 m frente a 14 m)"
+      ],
+      "analysis": "El Steinel IS 1 comparte prácticamente la misma electrónica de control TIME/LUX y tolerancia a cargas LED de 300W que el IS 140-2, pero en un cuerpo más pequeño y discreto. Si vas a vigilar una puerta de entrada o un porche de menos de 8 metros donde el sensor apunta de frente, te ahorras dinero y espacio visual. Pierde sentido únicamente si necesitas orientar el haz lateralmente más de 30° o cubrir un camino largo de acceso.",
+      "queryES": "Steinel IS 1 detector movimiento",
+      "queryUS": "Steinel IS 1 motion sensor"
+    },
+    {
+      "name": "Garza Detector Pared IP44",
+      "badge": "Alternativa 180° económica",
+      "bestFor": "Zonas resguardadas bajo alero que buscan ángulo amplio de 180° al menor precio",
+      "powerAndLumens": "Consumo reposo 0,5W · Hasta 300W LED",
+      "kelvinAndCri": "Crepuscular 3–2000 lux · Temporizador 10 s a 7 min",
+      "protocolOrSocket": "Cableado 220–240V (requiere Neutro)",
+      "priceRange": "12–17 € / $",
+      "keySpecs": [
+        "Ángulo frontal amplio de 180° hasta 12 metros",
+        "Grado IP44 (salpicaduras, mejor bajo techo)",
+        "Cabezal abatible verticalmente",
+        "Disponible en blanco y negro"
+      ],
+      "pros": [
+        "Precio muy accesible y fácil de encontrar",
+        "Ángulo de 180° útil para cubrir dos flancos de una pared plana"
+      ],
+      "cons": [
+        "Temporizador máximo de solo 7 minutos frente a 35 minutos del Steinel",
+        "IP44 y plásticos menos resistentes a exposición solar directa prolongada"
+      ],
+      "analysis": "El detector de pared Garza IP44 cumple correctamente en patios cubiertos o garajes interiores donde no recibe lluvia directa ni sol abrasador. Su apertura de 180° supera los 140° del Steinel IS 140-2 sobre papel, aunque su lente es menos selectiva frente a mascotas pequeñas y su temporizador máximo se queda en 7 minutos. Para intemperie real sin alero protector, el IP54 y el policarbonato UV de Steinel envejecen mucho mejor.",
+      "queryES": "Garza detector movimiento pared IP44",
+      "queryUS": "outdoor PIR motion sensor switch IP54 120V"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Construcción IP54, óptica Fresnel y orientación en dos ejes",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los sensores económicos que se resecan y agrietan tras dos veranos al sol, el Steinel IS 140-2 utiliza una carcasa de plástico técnico resistente a los rayos UV con grado de protección IP54 (protegido contra polvo y salpicaduras de agua desde cualquier ángulo). El secreto de su estabilidad en exteriores está en la lente Fresnel segmentada en 6 niveles y 242 zonas de conmutación, diseñada para detectar desplazamientos tangenciales de calor corporal sin dispararse por ramas lejanas o cambios suaves de nubosidad.",
+        "Su cabezal esférico permite girar la óptica 180° en horizontal y bascularla 90° en vertical. Además, incluye dos tapas recortables que se encajan directamente sobre la lente para anular sectores concretos: por ejemplo, si tu fachada da a una acera pública con peatones o coches, puedes tapar la mitad superior o lateral del campo visual para que el foco solo se encienda cuando alguien cruce la verja de tu jardín."
+      ],
+      "bullets": [
+        "Altura de montaje recomendada por el fabricante: 2,0 metros (rango válido entre 1,8 m y 2,5 m).",
+        "Evita instalarlo justo encima de salidas de calderas, unidades exteriores de aire acondicionado o reflectores halógenos que emitan aire caliente hacia la lente."
+      ]
+    },
+    {
+      "heading": "Instalación eléctrica y compatibilidad real con proyectores LED",
+      "level": 2,
+      "paragraphs": [
+        "El Steinel IS 140-2 es un interruptor automático a 220–240V (50/60 Hz) que requiere obligatoriamente tres conductores en el punto de montaje: Fase permanente (L, marrón o negro), Neutro (N, azul) y Fase conmutada de salida hacia las lámparas (L', habitualmente gris o negro). No puede instalarse en cajas de mecanismo antiguo donde solo bajen dos cables sin neutro; en esos casos habría que pasar un hilo azul desde la caja de registro más cercana.",
+        "Un aspecto técnico donde este modelo marca diferencias es la capacidad de conmutación con luminarias LED. Aunque admite hasta 1000W en carga óhmica tradicional, para LED fija un límite de 300W (y un máximo recomendado de 6 a 8 drivers electrónicos en paralelo, con corriente de pico soportada). Esto evita el fallo típico de los sensores baratos cuyo relé acaba soldado y deja los focos encendidos permanentemente por culpa del pico capacitativo al encender."
+      ],
+      "callout": {
+        "label": "Consejo de instalador en exteriores",
+        "text": "Si pasas la manguera eléctrica por debajo del sensor, haz siempre un bucle de goteo ('cuello de cisne') antes de entrar por la goma pasacables inferior para que el agua de lluvia no escurra hacia la regleta interna."
+      }
+    },
+    {
+      "heading": "Cómo regular los diales TIME y LUX paso a paso sin volver loco al sensor",
+      "level": 2,
+      "paragraphs": [
+        "En la parte inferior del cabezal giratorio se esconden dos pequeños potenciómetros protegidos de la lluvia: TIME (tiempo de encendido tras dejar de detectar movimiento) y LUX (umbral crepuscular). Muchos usuarios piensan que el sensor falla de día porque viene regulado de fábrica en posición 'Sol' (2000 lx), lo que hace que se active incluso a pleno mediodía para facilitar las pruebas de montaje.",
+        "Para calibrarlo correctamente, gira primero TIME al mínimo (8 segundos) y deja LUX en el símbolo del Sol mientras caminas por la zona de acceso para ajustar el ángulo del cabezal y verificar hasta dónde llega la detección (hasta 14 metros en cruce tangencial). Una vez delimitado el alcance, espera al anochecer —justo al nivel de oscuridad en que deseas que empiece a funcionar la luz— y gira lentamente el dial LUX hacia el símbolo de la Luna hasta que el piloto se apague o deje de dispararse con luz natural. Por último, fija TIME entre 1 y 3 minutos para pasillos o 5–10 minutos para zonas de descarga del coche."
+      ]
+    },
+    {
+      "heading": "Cuándo elegir el Steinel IS 140-2 y cuándo apostar por radar o smart",
+      "level": 2,
+      "paragraphs": [
+        "El Steinel IS 140-2 es la elección acertada si buscas un sensor 'instalar y olvidar' para conectar proyectores LED exteriores, apliques de fachada o luces de garaje con fiabilidad industrial de más de 10 años, sin depender del Wi-Fi del jardín ni de pilas que se agotan en invierno. Su alcance de 14 metros y la orientación en dos ejes lo hacen muy superior al IS 1 en fachadas abiertas y rampas de garaje.",
+        "Por el contrario, si necesitas detectar presencia estática (por ejemplo, alguien sentado leyendo en un porche sin moverse durante diez minutos), un sensor PIR infrarrojo apagará la luz al agotarse el temporizador; para ese uso conviene un sensor de presencia radar/mmWave o alta frecuencia (HF). Tampoco es la opción adecuada si quieres recibir notificaciones en el móvil al detectar movimiento, donde un sensor domótico Zigbee o cámara con proyector encaja mejor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Claves para acertar con la compra e instalación del Steinel IS 140-2",
+    "paragraphs": [
+      "Antes de pedirlo, comprueba dos detalles físicos de tu instalación: primero, abre la caja o punto de luz existente y confirma que dispones de cable Neutro (azul) además de la Fase; segundo, verifica si necesitas montaje plano en pared o en esquina exterior a 90°, ya que algunos vendedores en Amazon incluyen el soporte angular y otros lo venden por separado.",
+      "Recuerda también la regla de oro de los sensores PIR: detectan mucho mejor cuando la persona cruza perpendicularmente frente a la lente que cuando camina en línea recta hacia el sensor. Si vas a instalarlo al final de un pasillo largo de 12 metros, colócalo ligeramente ladeado en una pared lateral aprovechando su giro horizontal de 180°."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede encender la luz de forma fija con un interruptor anulando el Steinel IS 140-2?",
+      "answer": "Sí, cableando un interruptor conmutado o un puente en paralelo que lleve la Fase directamente al cable L' de la lámpara. De ese modo, si celebras una cena en el jardín, puedes forzar el encendido continuo desde dentro de casa y devolverlo al modo automático cuando termines."
+    },
+    {
+      "question": "¿Por qué se queda encendida la luz todo el tiempo tras instalar el Steinel IS 140-2?",
+      "answer": "Las tres causas más habituales son: haber intercambiado en la regleta los cables L (entrada) y L' (salida hacia el foco), tener el dial TIME girado al máximo (35 minutos) pensando que eran segundos, o que la propia luz del foco refleje calor o movimiento cercano justo delante del cabezal."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la versión estándar del IS 140-2 y el IS 140-2 Z-Wave?",
+      "answer": "El IS 140-2 estándar es un detector autónomo cableado que conmuta directamente la carga conectada mediante sus diales físicos TIME y LUX. La variante Z-Wave (Smart Friends) añade radio domótica para integrarse en centrales Z-Wave, aunque resulta bastante más cara y menos necesaria para un simple proyector exterior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "sensor-pir-vs-radar-microondas-hf-vs-presencia-mmwave",
+    "como-regular-sensor-movimiento-time-lux-sens"
+  ]
+}

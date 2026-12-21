@@ -1,0 +1,225 @@
+{
+  "id": 247,
+  "slug": "philips-hue-go-v2-portatil-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Philips Hue Go V2 Portátil: Análisis de Batería, Brillo y Usos Reales",
+  "metaDescription": "Evaluamos la lámpara portátil con batería integrada de Philips Hue (520 lm, Bluetooth y Zigbee): autonomía real por escena, uso en terraza y rivales.",
+  "primaryKeyword": "philips hue go v2 opiniones analisis",
+  "secondaryKeywords": [
+    "philips hue go v2 opiniones analisis amazon",
+    "philips hue go v2 opiniones analisis opiniones",
+    "philips hue go v2 opiniones analisis especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Philips Hue Go V2",
+    "Xiaomi Mi Bedside Lamp 2",
+    "Govee Table Lamp 2"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Lámpara portátil recargable (batería + cable 24V)",
+    "lumensRange": "520 lm (enchufada a 4000K)",
+    "kelvinRange": "2000K – 6500K + RGB",
+    "criOrIp": "CRI ≥ 80 · IP20 (salpicaduras leves, no sumergible)",
+    "keyAlert": "Al desconectar el cable, el brillo máximo se limita automáticamente para proteger la batería; su autonomía real oscila entre 2,5 h y 18 h según la escena."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "9 min de lectura",
+  "wordCount": 1869,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Philips Hue Go V2 es una lámpara ambiental portátil de 520 lúmenes que combina conectividad Bluetooth y Zigbee con una batería integrada capaz de ofrecer entre 2,5 horas a máxima potencia y hasta 18 horas en modo vela nocturna. Resulta ideal como luz de mesita, acento en estanterías o cenas puntuales en terraza, aunque su puerto de carga propietario en la parte trasera impide apoyarla plana sobre la base mientras carga sin inclinarla ligeramente.",
+  "comparisonTable": {
+    "caption": "Philips Hue Go V2 frente a lámparas de mesa inteligentes rivales",
+    "headers": [
+      "Modelo",
+      "Flujo máximo",
+      "Batería portátil",
+      "Conectividad",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Philips Hue Go V2",
+        "520 lm (enchufada)",
+        "Sí (2,5 h – 18 h reales)",
+        "Zigbee + Bluetooth (Bridge opcional)",
+        "75–95 € / $"
+      ],
+      [
+        "Xiaomi Mi Bedside Lamp 2",
+        "400 lm",
+        "No (solo cable USB-C / 12V)",
+        "Wi-Fi + Apple HomeKit",
+        "40–55 € / $"
+      ],
+      [
+        "Govee Table Lamp 2",
+        "500 lm",
+        "No (alimentación por cable)",
+        "Wi-Fi + Bluetooth + Matter",
+        "55–70 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue Go V2 (Portátil)",
+      "badge": "Modelo Analizado",
+      "bestFor": "Quienes buscan una luz ambiental móvil para dormitorio, salón y cenas puntuales en exterior",
+      "powerAndLumens": "6W · 520 lm a 4000K (enchufada)",
+      "kelvinAndCri": "2000K–6500K + RGB · CRI ≥ 80",
+      "protocolOrSocket": "Zigbee 3.0 + Bluetooth · Cargador DC incluido",
+      "priceRange": "75–95 € / $",
+      "keySpecs": [
+        "520 lúmenes reales enchufada (V1 anterior ofrecía 300 lm)",
+        "Botón físico trasero para alternar 7 escenas integradas sin usar el móvil",
+        "Batería de iones de litio integrada con 2,5 h a brillo máximo y 18 h en modo vela",
+        "Base redondeada con pequeño apoyo plano para orientar el haz a 45° o vertical"
+      ],
+      "pros": [
+        "Portabilidad real sin cables: perfecta para llevar del dormitorio al balcón",
+        "Botón físico muy práctico para cambiar escenas dinámicas (vela, bosque, café) sin app",
+        "Calidad de blancos cálidos y regulación mínima superior a la media"
+      ],
+      "cons": [
+        "El conector de carga entra por la parte posterior e impide ciertos ángulos si está enchufada",
+        "No tiene puerto USB-C estándar: depende de su adaptador propietario",
+        "Su grado IP20 no permite dejarla bajo la lluvia ni en exteriores permanentes"
+      ],
+      "analysis": "La segunda generación de la Philips Hue Go dio un salto importante respecto a la V1 al subir de 300 a 520 lúmenes cuando está conectada a la corriente, además de sumar Bluetooth para no obligar a comprar el Hue Bridge desde el primer día. Su diseño semiesférico en policarbonato blanco opalino actúa como un difusor perfecto: no deslumbran los diodos internos en ningún ángulo y genera un baño de luz suave ideal para mesitas de noche o rincones oscuros del salón. Al desenchufarla para usarla con batería, el firmware recorta ligeramente la potencia máxima para evitar descargas agresivas; en pruebas reales de uso nocturno en modo 'luz de vela' parpadeante, supera sin problemas las 15–18 horas, mientras que con blanco brillante constante ronda las 2,5 horas. Si buscas una luz auxiliar portátil dentro del ecosistema Hue, sigue siendo única en su especie, aunque la ausencia de USB-C y su precio cercano a los 90 € exigen valorar si realmente vas a moverla de sitio.",
+      "queryES": "Philips Hue Go V2",
+      "queryUS": "Philips Hue Go V2 Portable Smart Lamp"
+    },
+    {
+      "name": "Xiaomi Mi Bedside Lamp 2",
+      "badge": "Mejor Mesita Fija Económica",
+      "bestFor": "Mesitas de noche que no necesitan moverse y buscan control táctil directo",
+      "powerAndLumens": "9W · 400 lm",
+      "kelvinAndCri": "1700K–6500K + RGB · CRI ≥ 80",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth + Apple HomeKit",
+      "priceRange": "40–55 € / $",
+      "keySpecs": [
+        "Cilindro luminoso completo de 360° con difusor de doble capa",
+        "Panel táctil frontal capacitivo para deslizar el brillo con el dedo",
+        "Compatible de forma nativa con Apple HomeKit, Alexa y Google Home",
+        "Brillo mínimo ultrabajo (< 2 lúmenes) ideal como luz nocturna infantil"
+      ],
+      "pros": [
+        "Cuesta prácticamente la mitad que la Philips Hue Go V2",
+        "Control táctil frontal comodísimo a oscuras sin buscar un botón trasero",
+        "Excelente modo nocturno ultratenue para dormitorios"
+      ],
+      "cons": [
+        "No tiene batería: siempre debe estar conectada a un enchufe",
+        "400 lúmenes dispersos en 360° dan sensación de menor intensidad focal"
+      ],
+      "analysis": "Si tu objetivo es colocar la lámpara sobre una mesita de noche y no moverla jamás de ahí, la Xiaomi Mi Bedside Lamp 2 ofrece una experiencia diaria más cómoda que la Hue Go por la mitad de precio. Su barra táctil frontal permite regular la intensidad deslizando el dedo medio dormido, algo imposible en el pequeño botón trasero de la Hue Go. Además, integra Wi-Fi nativo con soporte directo para Apple HomeKit sin puentes intermedios. Eso sí, carece de batería interna y su iluminación en 360 grados resulta algo menos concentrada que la semiesfera dirigida de Philips.",
+      "queryES": "Xiaomi Mi Bedside Lamp 2",
+      "queryUS": "Xiaomi Mi Bedside Lamp 2"
+    },
+    {
+      "name": "Govee Table Lamp 2",
+      "badge": "Alternativa Matter RGBIC",
+      "bestFor": "Mesas de salón o escritorios que buscan efectos multicolor y compatibilidad Matter",
+      "powerAndLumens": "12W · 500 lm",
+      "kelvinAndCri": "2700K–6500K + RGBIC · CRI ≥ 80",
+      "protocolOrSocket": "Wi-Fi + Bluetooth + Matter",
+      "priceRange": "55–70 € / $",
+      "keySpecs": [
+        "Iluminación RGBIC segmentada para mostrar varios colores simultáneos",
+        "500 lúmenes reales en blanco neutro",
+        "Compatible con Matter para integración directa en HomeKit, Alexa o Google",
+        "Base metálica con control táctil superior"
+      ],
+      "pros": [
+        "Permite degradados multicolor animados imposibles en la Hue Go V2",
+        "Certificación Matter sin necesidad de hub adicional",
+        "Flujo luminoso muy cercano a la Hue Go por un precio menor"
+      ],
+      "cons": [
+        "Sin batería interna para uso portátil",
+        "Estética más tecnológica y menos neutra que la semiesfera de Philips"
+      ],
+      "analysis": "La Govee Table Lamp 2 compite en flujo luminoso (500 lm frente a 520 lm) y añade soporte nativo para el estándar Matter, lo que facilita integrarla en cualquier plataforma domótica sin comprar accesorios extra. Su gran ventaja visual reside en la tecnología RGBIC: puede proyectar un degradado cálido abajo y un tono azulado arriba al mismo tiempo. A cambio, renuncia por completo a la batería portátil y a la estética minimalista de cuenco luminoso que caracteriza a la Hue Go V2.",
+      "queryES": "Govee Table Lamp 2",
+      "queryUS": "Govee Table Lamp 2 Matter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diseño semiesférico, postura de apoyo y carga trasera",
+      "level": 2,
+      "paragraphs": [
+        "La Hue Go V2 tiene forma de cuenco invertido de 15 cm de diámetro y 7,9 cm de alto. Su carcasa está fabricada en policarbonato blanco mate muy resistente a pequeños roces, y en la parte inferior cuenta con una pequeña muesca plana que permite apoyarla inclinada unos 45 grados hacia una pared. Colocada así, proyecta un baño de luz indirecta muy limpio sobre el muro del salón o detrás del cabecero de la cama.",
+        "El detalle mecánico más discutible es la ubicación de su toma de corriente en la parte trasera. Cuando está enchufada, el conector recto sobresale lo suficiente como para impedir que la apoyes mirando completamente hacia arriba si el cable choca con la mesa. Además, Philips no incluyó USB-C en esta versión V2 (funciona con fuente de 24V propietaria), por lo que no puedes recargarla con una batería externa (powerbank) estándar durante un viaje o acampada."
+      ],
+      "bullets": [
+        "Peso ligero de 620 gramos: se transporta con una sola mano.",
+        "Botón físico en la base: un toque cambia entre 7 escenas pregrabadas; mantener pulsado 2 segundos la pone en reposo."
+      ]
+    },
+    {
+      "heading": "Autonomía real de la batería según escena y brillo",
+      "level": 2,
+      "paragraphs": [
+        "Signify anuncia hasta 18 horas de autonomía, una cifra real pero que conviene matizar para evitar decepciones. Esas 18 horas se consiguen exclusivamente en el modo 'Cozy Candle' (luz de vela cálida a bajo brillo). Si desconectas la lámpara del cargador y la pones a máxima potencia en blanco frío o en un color saturado intenso, la batería entrega entre 2,5 y 3 horas de funcionamiento continuo antes de apagarse.",
+        "Además, para preservar las celdas de litio, al retirar el cable la lámpara reduce automáticamente el techo de brillo respecto a los 520 lúmenes máximos que alcanza enchufada. En un escenario doméstico habitual —por ejemplo, llevarla a la mesa de la terraza para cenar con luz cálida al 50 %— ofrece entre 5 y 6 horas sobradas, y recupera el 100 % de carga en aproximadamente 3 horas."
+      ],
+      "callout": {
+        "label": "Consejo de uso fuera de casa",
+        "text": "Si dejas la Hue Go V2 desenchufada en el modo de reposo habitual (standby Zigbee/Bluetooth), la radio sigue escuchando órdenes y consume la batería en unos 2 o 3 días aunque la luz esté apagada. Para guardarla semanas sin usarla, mantén pulsado el botón trasero 10 segundos hasta que parpadee para apagarla por completo."
+      }
+    },
+    {
+      "heading": "Brillo, calidad de luz y conectividad Zigbee + Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Con 520 lúmenes a 4000K enchufada, la Hue Go V2 rinde casi el doble que la primera generación, pero sigue siendo una lámpara ambiental o de lectura muy cercana, nunca una fuente principal para iluminar una habitación entera. Su punto fuerte es la mezcla cromática: los blancos entre 2200K y 3000K resultan acogedores y sin tintes artificiales, y la regulación mínima es lo bastante tenue como para usarla de luz nocturna.",
+        "Gracias a su doble chip, puedes empezar usándola por Bluetooth directamente con el móvil (sin Bridge) o mediante su botón físico, y más adelante vincularla por Zigbee a un Philips Hue Bridge o a Home Assistant (vía Zigbee2MQTT). Al integrarla en el Bridge desbloqueas rutinas de despertar progresivo, control fuera de casa y sincronización con música o películas."
+      ]
+    },
+    {
+      "heading": "Para quién sí y para quién no conviene la Philips Hue Go V2",
+      "level": 2,
+      "paragraphs": [
+        "La Hue Go V2 merece la pena si valoras poder desenchufar una lámpara inteligente de calidad y llevártela a la bañera, al jardín en noches secas o a una estantería sin enchufes cercanos, integrándola después en tu red Philips Hue. También es excelente como luz de apoyo en casas con cortes eléctricos frecuentes, ya que permanece encendida sin depender del enchufe.",
+        "En cambio, si la vas a dejar fija en una mesita de noche y no tienes más dispositivos Hue, opciones como la Xiaomi Mi Bedside Lamp 2 o la Govee Table Lamp 2 te darán mejor control táctil o efectos multicolor por bastante menos dinero. Y si necesitas una lámpara verdaderamente resistente a la lluvia permanente en jardín, conviene mirar la versión más reciente Philips Hue Go Portable Table Lamp (con base de carga y IP54), aunque su precio es notablemente superior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar la Hue Go V2",
+    "paragraphs": [
+      "Asegúrate en la ficha del vendedor de Amazon de que se trata de la versión V2 (identificable por especificar 520 lúmenes y conectividad Bluetooth en la caja, modelo 7602031P7 en Europa o equivalente en América). Todavía circulan unidades remanentes o reacondicionadas de la V1 de 300 lúmenes sin Bluetooth que no compensan al mismo precio.",
+      "Ten presente también el uso en exteriores: la certificación IP20 significa que resiste una humedad ambiental ligera durante una cena en el porche, pero debes meterla dentro de casa al terminar. No resiste lluvia directa ni rocío nocturno intenso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede dejar la Philips Hue Go V2 siempre enchufada sin estropear la batería?",
+      "answer": "Sí. La electrónica interna gestiona la carga automáticamente para evitar sobrecargas cuando permanece conectada en una mesita de noche. No obstante, hacer un ciclo de descarga parcial una vez al mes ayuda a mantener calibrada la batería de iones de litio."
+    },
+    {
+      "question": "¿Sirve la Hue Go V2 para leer en la cama?",
+      "answer": "A corta distancia (30–40 cm) y enchufada a máximo brillo en blanco cálido-neutro (3000K–4000K) ofrece luz suficiente para lectura puntual, aunque al ser un difusor omnidireccional abierto puede iluminar demasiado el resto del dormitorio si duermes acompañado."
+    },
+    {
+      "question": "¿Funciona el botón trasero si no tengo internet ni Hue Bridge?",
+      "answer": "Sí. El botón físico funciona de manera totalmente autónoma sin Wi-Fi, sin móvil y sin Bridge: permite encender, apagar y ciclar por 7 escenas de luz preconfiguradas de fábrica en cualquier lugar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "tabla-temperatura-color-kelvin-1800k-a-6500k"
+  ]
+}

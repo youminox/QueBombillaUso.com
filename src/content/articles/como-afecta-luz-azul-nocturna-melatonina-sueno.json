@@ -1,0 +1,197 @@
+{
+  "id": 76,
+  "slug": "como-afecta-luz-azul-nocturna-melatonina-sueno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Cómo Afecta la Luz Azul Nocturna a la Melatonina y Qué Bombillas Usar",
+  "metaDescription": "Evidencia práctica sobre espectros por debajo de 2200K en las 2 horas previas a dormir y cómo adaptar tu dormitorio sin quedarte a oscuras.",
+  "primaryKeyword": "luz azul bombillas nocturna melatonina sueno",
+  "secondaryKeywords": [
+    "luz azul bombillas nocturna melatonina sueno guia",
+    "luz azul bombillas nocturna melatonina sueno calculo",
+    "luz azul bombillas nocturna melatonina sueno consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / E26 / Pinza USB-C",
+    "lumensRange": "50 – 470 lm nocturnos",
+    "kelvinRange": "1800K – 2200K (sin pico azul)",
+    "criOrIp": "CRI ≥ 80 · < 2% emisión 460–490 nm",
+    "keyAlert": "Evita bombillas de 4000K–6500K en las 2 horas previas a acostarte; su pico en 480 nm frena la melatonina incluso a baja intensidad."
+  },
+  "amazonBrandsModels": [
+    "Glocusent Luz Lectura Ámbar 1800K"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1647,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La luz azul entre 460 y 490 nanómetros estimula las células ganglionares ipRGC de la retina e inhibe la secreción de melatonina hasta en un 50 % cuando superas los 30 lux nocturnos. Para proteger el descanso sin quedarte a oscuras, sustituye la luz general de 4000K por lámparas auxiliares de 1800K a 2200K reguladas por debajo de 150 lúmenes durante las dos horas previas a dormir.",
+  "comparisonTable": {
+    "caption": "Impacto circadiano según temperatura de color (CCT) y flujo luminoso nocturno",
+    "headers": [
+      "Espectro / Bombilla",
+      "Pico en 480 nm",
+      "Iluminancia segura (2 h antes)",
+      "Supresión melatonina estimada",
+      "Uso recomendado de noche"
+    ],
+    "rows": [
+      [
+        "Ámbar puro 1800K (sin fósforo azul)",
+        "< 1 %",
+        "Hasta 40–60 lux (100–250 lm)",
+        "Mínima / Despreciable",
+        "Lectura en cama y mesita de noche"
+      ],
+      [
+        "Filamento cálido 2200K",
+        "~4–7 %",
+        "20–35 lux (250–350 lm)",
+        "Baja (< 10 %)",
+        "Luz ambiental en salón y dormitorio"
+      ],
+      [
+        "Cálida estándar 2700K",
+        "~12–16 %",
+        "Máximo 15–20 lux (regulada)",
+        "Moderada (15–25 %)",
+        "Solo con dimmer al 20–30 % tras cenar"
+      ],
+      [
+        "Neutra 4000K (cocina/oficina)",
+        "~24–30 %",
+        "Evitar (< 5 lux)",
+        "Alta (35–55 %)",
+        "No usar en zonas de descanso nocturno"
+      ],
+      [
+        "Fría 6500K (luz día)",
+        "> 35 %",
+        "Evitar por completo",
+        "Muy alta (> 60 %)",
+        "Exclusiva para activación matinal o taller"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Glocusent Luz Lectura Ámbar 1800K",
+      "badge": "Solución Nocturna Directa",
+      "bestFor": "Lectura en cama sin alterar el ritmo circadiano ni molestar a tu pareja",
+      "powerAndLumens": "1.5W · 10 – 80 lm regulables (3 niveles)",
+      "kelvinAndCri": "1800K Ámbar / 3400K / 6000K · CRI ≥ 85",
+      "protocolOrSocket": "Pinza recargable USB-C · Batería 1000 mAh",
+      "priceRange": "15 – 22 € / $",
+      "keySpecs": [
+        "Modo específico 1800K que bloquea el 99.9 % del espectro azul",
+        "Cabezal articulado con haz concentrado de 30°–45°",
+        "Autonomía de hasta 80 horas en intensidad baja",
+        "Peso ligero de 60 g con pinza acolchada antideslizante"
+      ],
+      "pros": [
+        "Elimina el pico de 480 nm manteniendo contraste suficiente sobre papel",
+        "Evita encender el plafón del techo o la lámpara de mesita completa",
+        "Carga rápida USB-C compatible con cargadores de móvil"
+      ],
+      "cons": [
+        "No sirve como iluminación ambiental para toda la habitación",
+        "El modo 6000K resulta demasiado frío si se pulsa por error de noche"
+      ],
+      "analysis": "La Glocusent Luz Lectura Ámbar 1800K resuelve el problema principal del dormitorio: leer con comodidad sin inundar la retina de fotones en la banda melanópica (480 nm). Mientras una bombilla LED estándar de 2700K sigue emitiendo un pico azul notable porque parte de un chip azul recubierto de fósforo, el modo ámbar de 1800K de esta pinza recorta casi por completo esa longitud de onda. Al ofrecer tres escalones de flujo (alrededor de 15, 45 y 80 lúmenes reales) y un cuello flexible que dirige el haz exclusivamente hacia el libro, reduce la iluminancia periférica en la habitación por debajo de 5 lux. Es una herramienta práctica y económica frente a cambiar todas las luminarias del techo.",
+      "queryES": "Glocusent luz lectura ambar 1800K",
+      "queryUS": "Glocusent amber book light 1800K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el pico de 480 nanómetros frena la melatonina",
+      "level": 2,
+      "paragraphs": [
+        "En la retina humana no solo existen conos y bastones encargados de formar imágenes. A principios de este siglo se identificaron las células ganglionares intrínsecamente fotosensibles (ipRGC), que contienen un fotopigmento llamado melanopsina. Su sensibilidad máxima se sitúa exactamente entre 460 y 490 nanómetros, dentro de la franja azul-cian del espectro visible. Cuando la luz alcanza esa banda, las ipRGC envían una señal directa al núcleo supraquiasmático del cerebro indicando que sigue siendo de día.",
+        "Como respuesta fisiológica, la glándula pineal retrasa o reduce drásticamente la síntesis de melatonina, la hormona que coordina la caída de la temperatura corporal y el inicio del sueño profundo. El problema con las bombillas LED convencionales —incluso muchas etiquetadas como cálidas de 2700K o 3000K— es que utilizan un diodo emisor azul de 450 nm recubierto con fósforo amarillo. Si observas su gráfica espectral, casi todas conservan un pico azul residual capaz de activar la melanopsina cuando iluminan con demasiada intensidad."
+      ],
+      "bullets": [
+        "Banda crítica melanópica: 460–490 nm (pico máximo en 480 nm).",
+        "Umbral práctico en adultos: exposiciones superiores a 30 lux de luz neutra retrasan el inicio del sueño entre 30 y 60 minutos.",
+        "Efecto acumulativo: dos horas bajo un plafón de 4000K a 150 lux equivalen a recibir luz solar vespertina justo antes de acostarse."
+      ],
+      "callout": {
+        "label": "Dato fotométrico clave",
+        "text": "La métrica EDI (Equivalent Daylight Illuminance) melanópica mide mejor el impacto circadiano que los lúmenes clásicos: dos bombillas de 800 lm pueden tener un efecto biológico opuesto si una es 1800K y otra 4000K."
+      }
+    },
+    {
+      "heading": "Cálculo real de lux en el dormitorio y lúmenes recomendados",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios miran únicamente los grados Kelvin y olvidan la cantidad total de luz que llega al ojo (iluminancia vertical medida en lux). Una bombilla de 2200K muy potente (por ejemplo, 1055 lúmenes en una lámpara sin pantalla) colocada a un metro de la cama puede proyectar más de 80 lux directos sobre la cara, generando igualmente un estado de alerta visual. Por el contrario, mantener la iluminancia en el plano ocular por debajo de 15 a 25 lux facilita la transición al descanso.",
+        "Para calcularlo sin luxómetro, divide los lúmenes efectivos de la lámpara entre la superficie de la estancia y aplica el factor de reducción de la pantalla textil o del techo. En un dormitorio de 12 m², encender un plafón central de 1500 lm a 4000K genera unos 125 lux medios. Si lo sustituyes por dos lámparas de mesita con bombillas de 2200K y 250 lm cubiertas por pantalla opaca lateral, la luz útil en el ojo cae por debajo de 15 lux."
+      ],
+      "bullets": [
+        "Dormitorio de 10–14 m² (2 horas antes de dormir): máximo 200–350 lúmenes totales repartidos en puntos bajos.",
+        "Lectura nocturna localizada: 40–80 lúmenes dirigidos sobre la página a 30 cm de distancia.",
+        "Pasillo o baño de madrugada: luces guía de 5–20 lúmenes con sensor PIR y temperatura ≤ 2200K."
+      ]
+    },
+    {
+      "heading": "Qué bombillas elegir según casquillo y región (230V vs 120V)",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas lámparas de mesita estándar con rosca gruesa —E27 en España, Argentina, Chile o Perú (220–240V), y E26 en México, Colombia o Estados Unidos (110–127V)—, la opción más eficaz sin entrar en domótica compleja son las bombillas LED de filamento ámbar de 1800K o 2000K con potencia de 2W a 4W (entre 150 y 350 lúmenes). El vidrio tintado en dorado actúa como filtro óptico adicional reduciendo el componente azul.",
+        "En hogares con interruptores inteligentes o bombillas conectadas (Zigbee, Matter o Wi-Fi), resulta muy práctico programar una escena circadiana automática a las 21:30. A esa hora, las luminarias del salón y la recámara bajan al 25 % de brillo y cambian su temperatura a 2000K–2200K. Eso sí, asegúrate de que la bombilla seleccionada admita regulación real por debajo de 2200K (muchos modelos económicos solo bajan hasta 2700K)."
+      ],
+      "bullets": [
+        "Evita tiras LED RGB configuradas en blanco frío: mezcla rojo, verde y azul con fuerte componente de 465 nm.",
+        "Comprueba el índice de parpadeo (flicker < 5 %): un driver barato con parpadeo invisible provoca fatiga ocular nocturna aunque la luz sea cálida.",
+        "Si compartes dormitorio, prioriza luminarias de haz cerrado (pinza o flexo orientable) frente a pantallas translúcidas."
+      ]
+    },
+    {
+      "heading": "Protocolo práctico de iluminación en las 2 horas previas al sueño",
+      "level": 2,
+      "paragraphs": [
+        "Adaptar la iluminación doméstica no significa tropezar en penumbra. El primer paso consiste en apagar todas las fuentes cenitales (plafones, downlights empotrados y tubos de cocina) dos horas antes de acostarte, ya que la luz que llega desde arriba incide con mayor ángulo sobre la zona inferior de la retina, donde se concentran más receptores ipRGC.",
+        "A continuación, trabaja únicamente con iluminación indirecta situada por debajo de la línea de los ojos: lámparas de pie dirigidas a la pared, tiras LED detrás del cabecero en tono ámbar o lámparas de mesita con pantalla textil gruesa. Si necesitas ir al baño durante la noche, evita encender el espejo de 4000K; instala una luz nocturna enchufable con sensor de movimiento en 2000K para no interrumpir el ciclo de melatonina en mitad de la madrugada."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si tu baño tiene downlights GU10 conectados a un solo interruptor, añade un enchufe con luz guía de 1W y sensor crepuscular: ahorrarás despertar al cerebro con 800 lúmenes a las 3 de la mañana."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido para elegir iluminación nocturna saludable",
+    "paragraphs": [
+      "Antes de comprar cualquier bombilla para el dormitorio, revisa tres datos en la caja o ficha técnica: temperatura de color igual o inferior a 2200K (idealmente 1800K para lectura), flujo luminoso contenido entre 100 y 350 lúmenes si no cuenta con regulador, y compatibilidad eléctrica con tu red (220–240V E27 o 110–127V E26).",
+      "Si prefieres versatilidad diurna y nocturna en una misma lámpara, elige modelos Tunable White con rango extendido desde 1800K o 2000K hasta 6500K y certificación flicker-free. De este modo podrás aprovechar luz neutra de 4000K por la mañana para despejarte y automatizar el cambio a tono ámbar al caer la tarde."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una bombilla cálida de 2700K sigue teniendo luz azul?",
+      "answer": "Sí. Aunque visualmente se percibe amarillenta, la mayoría de bombillas LED de 2700K generan la luz a partir de un chip azul de 450 nm recubierto de fósforo. Emiten alrededor de un 12 % a 16 % de energía en la franja azul, por lo que si superan los 400–600 lúmenes cerca de la cama pueden seguir frenando la melatonina."
+    },
+    {
+      "question": "¿Cuántos Kelvin debe tener una bombilla para dormir mejor?",
+      "answer": "Lo recomendable para las dos horas previas a acostarse es situarse entre 1800K y 2200K. Las lámparas ámbar específicas de 1800K eliminan prácticamente el 99 % de la banda de 460–490 nm, mientras que los filamentos de 2000K–2200K ofrecen un equilibrio agradable para moverse por la habitación sin fatiga visual."
+    },
+    {
+      "question": "¿Sirve poner una bombilla RGB en color rojo puro por la noche?",
+      "answer": "Desde el punto de vista estrictamente circadiano, el rojo puro (620–660 nm) no estimula la melanopsina y apenas afecta a la melatonina. Sin embargo, reduce mucho el contraste para leer y puede resultar incómodo para orientarse. Un tono ámbar de 1800K ofrece un compromiso mucho más natural para el ojo humano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "mejores-lamparas-mesita-noche-tactiles-inteligentes"
+  ]
+}

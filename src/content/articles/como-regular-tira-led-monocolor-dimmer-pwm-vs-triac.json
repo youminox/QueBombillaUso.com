@@ -1,0 +1,171 @@
+{
+  "id": 202,
+  "slug": "como-regular-tira-led-monocolor-dimmer-pwm-vs-triac",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiras-led-rgbic-y-ambilight-tv",
+  "title": "Cómo Regular una Tira LED Monocolor: Dimmer PWM vs Fuente Triac de Pared",
+  "metaDescription": "Diferencia de cableado y compatibilidad si quieres atenuar tus tiras de foseado desde el interruptor de pared clásico o desde domótica Zigbee.",
+  "primaryKeyword": "como regular intensidad tira led dimmer pwm triac",
+  "secondaryKeywords": [
+    "como regular intensidad tira led dimmer pwm triac guia",
+    "como regular intensidad tira led dimmer pwm triac calculo",
+    "como regular intensidad tira led dimmer pwm triac consejos"
+  ],
+  "amazonBrandsModels": [
+    "Shelly RGBW2 / Fuente Regulable Triac 24V"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tira LED 12V/24V DC (Dimmer PWM vs Driver Triac)",
+    "lumensRange": "800 – 2000 lm/m según densidad SMD/COB",
+    "kelvinRange": "2700K / 3000K / 4000K Monocolor",
+    "criOrIp": "CRI ≥ 90 recomendado en foseados · 24V DC",
+    "keyAlert": "Nunca conectes un regulador de pared Triac de 230V/120V a una fuente de alimentación 24V normal (no regulable): quemarás la fuente o la tira parpadeará violentamente."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1383,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para regular una tira LED monocolor de 12V o 24V existen dos métodos incompatibles entre sí: el dimmer PWM (colocado entre una fuente estándar de voltaje constante y la tira, ideal para domótica Wi-Fi/Zigbee o mandos RF) y la fuente regulable Triac (colocada tras un regulador giratorio o pulsador clásico de pared en alta tensión AC).",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre regulación PWM (secundario DC) y Triac (primario AC)",
+    "headers": [
+      "Criterio técnico",
+      "Dimmer PWM (12V / 24V DC)",
+      "Fuente Regulable Triac (230V / 120V AC)"
+    ],
+    "rows": [
+      [
+        "Ubicación en el circuito",
+        "En el lado de baja tensión (entre fuente y tira)",
+        "En el lado de alta tensión (regulador de pared → fuente)"
+      ],
+      [
+        "Fuente de alimentación necesaria",
+        "Fuente estándar NO regulable (ej. Mean Well LRS/APV)",
+        "Driver específico 'Triac Dimmable' (corte de fase)"
+      ],
+      [
+        "Rango real de atenuación",
+        "1% – 100% muy fino y sin parpadeos (alta frecuencia)",
+        "10% – 100% (puede parpadear o cortar por debajo del 10%)"
+      ],
+      [
+        "Control ideal",
+        "App Wi-Fi/Zigbee, Home Assistant, mando RF o pulsador",
+        "Regulador giratorio o pulsador Triac clásico de pared"
+      ],
+      [
+        "Riesgo principal",
+        "Zumbido o parpadeo en cámara si la frecuencia PWM es < 1 kHz",
+        "Incompatibilidad entre marcas de regulador y driver (Leading/Trailing)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shelly Plus RGBW PM / Shelly RGBW2 (Controlador PWM Wi-Fi 12/24V)",
+      "badge": "Estándar Domótico PWM",
+      "bestFor": "Foseados de techo, cocinas bajo mueble y estanterías con control por pulsador de pared y app/Home Assistant",
+      "powerAndLumens": "12V o 24V DC · Hasta 4 canales independientes (4x 4A = 288W a 24V)",
+      "kelvinAndCri": "Compatible con 4 tiras monocolor, tiras CCT o RGBW",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth · Medición de consumo · Entrada para pulsador físico",
+      "priceRange": "20–28 € / $",
+      "keySpecs": [
+        "Permite regular hasta 4 tiras LED monocolor de 24V de forma independiente",
+        "Frecuencia PWM alta sin parpadeo perceptible ni zumbido en la fuente",
+        "Admite pulsador físico de pared (encendido con toque corto, dimming manteniendo pulsado)",
+        "Integración local nativa con Home Assistant, Alexa y Google Home"
+      ],
+      "pros": [
+        "Regulación ultraprofunda desde el 1% hasta el 100% sin saltos",
+        "Compatible con cualquier fuente estándar de 12V o 24V DC de buena calidad",
+        "Tamaño minúsculo (42 x 37 x 17 mm) que cabe dentro del foseado o caja de registro"
+      ],
+      "cons": [
+        "Requiere fuente de alimentación externa de 12V o 24V DC (no se conecta directo a 230V/120V)",
+        "En foseados con pulsadores antiguos requiere llevar cableado de baja tensión o módulo AC compatible"
+      ],
+      "analysis": "El Shelly Plus RGBW PM (evolución directa del veterano Shelly RGBW2) es la herramienta más versátil para regular tiras LED monocolor de 12V o 24V mediante PWM de alta frecuencia. Su gran ventaja frente a los dimmers baratos de ruleta o mandos infrarrojos es doble: permite controlar hasta cuatro tramos de tira monocolor independientes desde un único módulo (por ejemplo, foseado del salón, estantería y mueble de TV) y admite conectar un pulsador de pared tradicional mediante su entrada de control, de modo que mantienes la comodidad del interruptor físico junto con automatizaciones en Home Assistant o control por voz.",
+      "queryES": "Shelly Plus RGBW PM controlador LED",
+      "queryUS": "Shelly Plus RGBW PM LED controller"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona un dimmer PWM y dónde se conecta exactamente",
+      "level": 2,
+      "paragraphs": [
+        "La modulación por ancho de pulsos (PWM, Pulse Width Modulation) regula el brillo de una tira LED encendiendo y apagando los diodos cientos o miles de veces por segundo. Al reducir el tiempo que el pulso permanece encendido frente al tiempo apagado (ciclo de trabajo o duty cycle), el ojo humano percibe una reducción de intensidad perfectamente lineal sin alterar la temperatura de color ni la reproducción cromática.",
+        "El esquema de conexión es siempre el siguiente: Red eléctrica (230V en España/Cono Sur o 120V en México/Colombia/USA) → Fuente de alimentación estándar de voltaje constante (12V o 24V DC) → Dimmer PWM (entrada + / -) → Tira LED monocolor (salida + / -). En este montaje, el interruptor de pared normal debe quedar siempre encendido o sustituirse por un pulsador conectado a la entrada de control del dimmer inteligente (como Shelly o módulos Zigbee Gledopto)."
+      ],
+      "bullets": [
+        "Ventaja clave: una regulación suave hasta el 1% real, perfecta para luz nocturna o cine en casa.",
+        "Frecuencia recomendada: busca controladores PWM con frecuencia superior a 1–2 kHz (y > 20 kHz si grabas vídeo con cámara o móvil para evitar bandas negras)."
+      ]
+    },
+    {
+      "heading": "Cómo funciona una fuente regulable Triac para dimmers clásicos de pared",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes un regulador giratorio o de pulsación instalado en la pared de tu salón (por ejemplo, de las series Simon, Schneider, Niessen o Lutron) y no quieres usar aplicaciones móviles ni cambiar el mecanismo de la pared, necesitas el camino opuesto: regulación Triac (corte de fase en el lado de corriente alterna).",
+        "En este esquema, el regulador de pared recorta la onda senoidal de 230V/120V antes de que llegue al transformador. Por tanto, debes comprar obligatoriamente una fuente de alimentación etiquetada como 'Triac Dimmable' (o corte de fase Leading Edge / Trailing Edge, como las gamas Mean Well PCD o Snappy Triac), y conectar la tira LED directamente a su salida de 24V DC sin ningún dimmer PWM intermedio."
+      ],
+      "callout": {
+        "label": "Advertencia crítica",
+        "text": "Nunca combines un regulador de pared Triac con un controlador PWM domótico aguas abajo: al recortar la tensión de entrada, el controlador PWM perderá alimentación y se reiniciará o quemará."
+      }
+    },
+    {
+      "heading": "Por qué las tiras de 24V regulan mejor que las de 12V en foseados largos",
+      "level": 2,
+      "paragraphs": [
+        "Para instalaciones de foseado de techo o muebles de cocina de más de 4 metros, trabaja siempre con tiras LED de 24V DC en lugar de 12V DC. A igual potencia, una tira de 24V circula la mitad de corriente (amperios) por las pistas de cobre, reduciendo a la cuarta parte las pérdidas por caída de tensión.",
+        "En la práctica, una tira de 12V de 5 metros suele mostrar el inicio muy brillante y el final más tenue cuando la regulas al 20% con un dimmer PWM. En cambio, una tira de 24V mantiene la uniformidad luminosa de principio a fin incluso en niveles bajos de atenuación, y permite utilizar fuentes y controladores PWM con menor calentamiento."
+      ]
+    },
+    {
+      "heading": "Cómo evitar zumbidos y parpadeos al regular tiras LED",
+      "level": 2,
+      "paragraphs": [
+        "El zumbido agudo (coil whine) en fuentes de alimentación LED suele aparecer cuando un dimmer PWM de baja calidad trabaja a frecuencias audibles (entre 500 Hz y 4 kHz) conectado a una fuente económica con transformador mal encapsulado. Elegir fuentes de marca contrastada (como Mean Well) sobredimensionadas al menos un 20% respecto al consumo total de la tira elimina la mayoría de ruidos.",
+        "Por su parte, en sistemas Triac, el parpadeo al bajar del 20% suele deberse a que la carga mínima de la fuente Triac no se cumple o a que el regulador de pared es de tipo 'Leading Edge' (corte al principio de fase, pensado para halógenos antiguos) mientras que el driver LED requiere 'Trailing Edge' (corte al final de fase, específico para cargas capacitivas LED)."
+      ]
+    },
+    {
+      "heading": "Cuál elegir según tu proyecto: guía rápida de decisión",
+      "level": 2,
+      "paragraphs": [
+        "Elige Dimmer PWM (Wi-Fi/Zigbee como Shelly Plus RGBW PM o controladores Zigbee 3.0 compatibles con Philips Hue/Home Assistant) si estás diseñando un foseado nuevo, quieres control desde el móvil o por voz, buscas atenuación profunda al 1% para ver películas o necesitas regular varios tramos de tira desde una misma fuente.",
+        "Elige Fuente Regulable Triac si estás reformando una vivienda donde ya existe cableado tradicional con un regulador de pared empotrado y tu prioridad absoluta es girar la ruleta clásica sin depender de redes Wi-Fi, hubs Zigbee ni aplicaciones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un regulador de pared Triac normal con una fuente LED cualquiera?",
+      "answer": "No. Una fuente conmutada estándar de 12V o 24V intenta estabilizar el voltaje de salida aunque bajes la tensión de entrada, por lo que provocará parpadeos graves o dañará tanto el regulador como la fuente. Debe ser explícitamente 'Triac Dimmable'."
+    },
+    {
+      "question": "¿Cómo calculo la potencia de la fuente para mi tira LED regulable?",
+      "answer": "Multiplica los vatios por metro de tu tira (por ejemplo, 14,4 W/m) por la longitud total (por ejemplo, 5 metros = 72W) y añade un margen de seguridad del 20% (72 × 1,2 = 86,4W). En ese caso necesitarías una fuente de 24V y al menos 100W."
+    },
+    {
+      "question": "¿Un dimmer PWM consume electricidad cuando la tira está apagada desde la app?",
+      "answer": "Sí, tanto la fuente de alimentación conectada a la red como el módulo Wi-Fi/Zigbee mantienen un consumo en espera combinado de aproximadamente 0,8W a 1,5W (menos de 1,1 kWh al mes)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiras-led-inteligentes-rgbic",
+    "mejores-tiras-led-cob-24v-sin-puntos",
+    "govee-envisual-t2-h605c-analisis-opiniones",
+    "mejores-sistemas-ambilight-tv-cualquier-televisor"
+  ]
+}

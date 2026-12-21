@@ -1,0 +1,163 @@
+{
+  "id": 284,
+  "slug": "que-es-tecnologia-dim-to-warm-atenuacion-calida",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Qué es Dim-to-Warm: Bombillas que se Vuelven Más Cálidas al Atenuar",
+  "metaDescription": "Cómo imitan la curva cálida de las incandescentes clásicas bajando de 2700K a 2200K y en qué se diferencian de una bombilla regulable estándar.",
+  "primaryKeyword": "que es dim to warm bombillas",
+  "secondaryKeywords": [
+    "que es dim to warm bombillas guia",
+    "que es dim to warm bombillas calculo",
+    "que es dim to warm bombillas consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "LED Regulable (Triac / Trailing Edge)",
+    "lumensRange": "470 – 1055 lm (100 % a < 5 %)",
+    "kelvinRange": "Curva 2700K → 2200K / 1800K",
+    "criOrIp": "CRI ≥ 90 habitual · IP20",
+    "keyAlert": "Requiere regulador LED compatible (corte de fase descendente / trailing edge); los dimmers antiguos causan parpadeo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1145,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "amazonBrandsModels": [
+    "Philips WarmGlow LED E27"
+  ],
+  "directAnswer": "Dim-to-Warm (atenuación cálida, conocida comercialmente como Philips WarmGlow) es una tecnología LED que cambia automáticamente la temperatura de color conforme bajas el brillo con un regulador de pared: pasa de un blanco cálido de 2700K al 100 % de potencia hasta un tono ámbar tipo vela de 2200K o 1800K al 10 %. A diferencia de un LED regulable estándar, evita esa luz grisácea y fría al atenuar.",
+  "comparisonTable": {
+    "caption": "Diferencia de comportamiento al atenuar: LED Regulable Estándar vs LED Dim-to-Warm vs Incandescente",
+    "headers": [
+      "Nivel de brillo",
+      "LED Regulable Estándar",
+      "LED Dim-to-Warm (WarmGlow)",
+      "Halógena / Incandescente clásica"
+    ],
+    "rows": [
+      [
+        "100 % (Máxima luz)",
+        "2700K (Cálido)",
+        "2700K (Cálido)",
+        "2700K–2800K (Cálido)"
+      ],
+      [
+        "50 % (Ambiente cena)",
+        "2700K (Mismo tono, percepción más apagada)",
+        "2450K (Más dorado y acogedor)",
+        "2400K (Filamento menos incandescente)"
+      ],
+      [
+        "10 % (Noche / relajación)",
+        "2700K (Se percibe grisáceo/plano)",
+        "2200K (Tono ámbar vela)",
+        "2000K–2200K (Resplandor naranja)"
+      ],
+      [
+        "Mecanismo técnico",
+        "Reduce corriente en 1 solo grupo de LEDs",
+        "Combina LEDs 2700K + 2200K/1800K",
+        "Enfriamiento natural del filamento de tungsteno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips WarmGlow LED E27 (8,5W / 806 lm · CRI 90)",
+      "badge": "Referencia en Dim-to-Warm",
+      "bestFor": "Comedores, salones con dimmer de pared, restaurantes y dormitorios principales",
+      "powerAndLumens": "8,5W · 806 lm (95 lm/W)",
+      "kelvinAndCri": "2700K → 2200K · CRI 90",
+      "protocolOrSocket": "E27 (220–240V) · Regulable por corte de fase",
+      "priceRange": "8–12 € / $",
+      "keySpecs": [
+        "Efecto WarmGlow progresivo de 2700K al 100 % hasta 2200K al mínimo",
+        "Índice de reproducción cromática CRI 90 para tonos de piel y alimentos naturales",
+        "No requiere Wi-Fi, app ni puente domótico: funciona con dimmer físico de pared",
+        "Certificación EyeComfort con curva de atenuación suave sin saltos"
+      ],
+      "pros": [
+        "Sensación idéntica a una bombilla incandescente clásica al bajar la intensidad",
+        "CRI 90 superior al 80 estándar de la mayoría de bombillas económicas",
+        "Cualquier invitado puede usarla girando la rueda de la pared sin apps"
+      ],
+      "cons": [
+        "Necesita un regulador de pared compatible con LED (no funciona con interruptores simples)",
+        "Si el dimmer antiguo tiene carga mínima alta (ej. 40W), puede parpadear al mínimo"
+      ],
+      "analysis": "La serie Philips WarmGlow E27 es la demostración más accesible de por qué la tecnología Dim-to-Warm mejora radicalmente el confort de un salón o comedor. Al 100 % de potencia entrega 806 lúmenes a 2700K con un excelente CRI 90, suficiente para iluminar una mesa mientras cenas o recoges la cocina. Pero en cuanto giras el regulador de pared hacia abajo para ver una película o tomar una copa, su driver interno redistribuye la corriente hacia un segundo conjunto de diodos ámbar de 2200K. El resultado es un ambiente íntimo, cálido y sin ese matiz apagado y tristón de los LED regulables convencionales. Al funcionar sobre cableado eléctrico tradicional (220–240V E27 en España/Cono Sur; disponible en E26 120V en Norteamérica/México), no sufre caídas de Wi-Fi ni latencias.",
+      "queryES": "Philips WarmGlow LED E27 regulable",
+      "queryUS": "Philips WarmGlow LED E26 dimmable"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué un LED regulable normal se ve 'apagado' y un Dim-to-Warm no",
+      "level": 2,
+      "paragraphs": [
+        "En las antiguas bombillas de filamento de tungsteno o halógenas, atenuar el voltaje hacía que el metal se calentara menos; físicamente, al bajar la temperatura del filamento, el espectro de emisión se desplazaba hacia el rojo y el naranja (ley de Planck del cuerpo negro). Por eso asociamos la luz tenue de la noche con tonos dorados y relajantes.",
+        "Un LED regulable estándar, en cambio, reduce la corriente o aplica modulación PWM manteniendo exactamente la misma mezcla de fósforo. Aunque bajes el brillo al 15 %, la temperatura de color sigue clavada en 2700K o 3000K. Según la curva de Kruithof, una iluminancia muy baja combinada con una temperatura de color neutra o relativamente alta resulta psicológicamente fría y desagradable. La tecnología Dim-to-Warm corrige este efecto incorporando dos chips LED distintos en el mismo casquillo."
+      ],
+      "bullets": [
+        "Al 100 % de señal del dimmer, domina el canal principal de 2700K–3000K.",
+        "Al bajar por debajo del 50 %, el circuito integrado deriva la corriente hacia diodos cálidos de 1800K–2200K."
+      ]
+    },
+    {
+      "heading": "Diferencia entre Dim-to-Warm y bombillas inteligentes Tunable White",
+      "level": 2,
+      "paragraphs": [
+        "Es fácil confundir Dim-to-Warm con una bombilla inteligente 'White Ambiance' o 'Tunable White' (blanco sintonizable), pero resuelven necesidades distintas. Una bombilla inteligente sintonizable te permite elegir de forma independiente el brillo y los Kelvin desde una app o comando de voz: puedes poner 2200K al 100 % de potencia o 6500K al 10 %.",
+        "En una bombilla Dim-to-Warm ambas variables están ligadas mecánicamente en una única curva fija: no puedes tener 2200K a máximo brillo ni 2700K al mínimo. A cambio, no necesitas Wi-Fi, hubs ni aplicaciones; funciona directamente con un regulador de pared tradicional o un módulo dimmer Zigbee/Shelly."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si quieres combinar lo mejor de ambos mundos sin cambiar los interruptores de pared, instala bombillas Dim-to-Warm de calidad (CRI 90) conectadas a un regulador inteligente empotrable como el Shelly Dimmer 2 o Lutron Caseta."
+      }
+    },
+    {
+      "heading": "Qué regulador (dimmer) necesitas para evitar parpadeos y zumbidos",
+      "level": 2,
+      "paragraphs": [
+        "El 90 % de las quejas sobre bombillas Dim-to-Warm no provienen de la bombilla, sino de instalarlas con reguladores antiguos diseñados para halógenas de 60W a 400W (corte de fase ascendente / Leading Edge o RL). Si conectas dos bombillas LED de 8,5W (17W en total) a un dimmer cuya carga mínima es de 40W, la luz vibrará al bajarla o no se apagará del todo.",
+        "Para garantizar una atenuación limpia hasta el 5–10 % sin parpadeo, utiliza un regulador LED específico de corte de fase descendente (Trailing Edge / RC) con carga mínima declarada desde 3W o 5W. Además, muchos dimmers modernos incluyen un pequeño potenciómetro de ajuste mínimo con destornillador para fijar el punto exacto donde la bombilla deja de parpadear."
+      ]
+    },
+    {
+      "heading": "Dónde aporta mayor valor instalar iluminación Dim-to-Warm",
+      "level": 2,
+      "paragraphs": [
+        "No tiene sentido pagar el sobrecoste de una bombilla Dim-to-Warm en una cocina, un garaje o un despacho donde trabajas con luz estable y rara vez atenúas. Su terreno natural son las estancias de transición entre actividad y descanso: comedores donde pasas de la cena a la sobremesa, salones donde ves cine por la noche, dormitorios principales y baños en suite.",
+        "También es muy apreciada en hostelería (restaurantes, hoteles boutique) porque permite al personal ajustar el ambiente de servicio diurno a cena romántica con un único giro de dial, manteniendo una reproducción cromática CRI ≥ 90 sobre platos y rostros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona una bombilla Dim-to-Warm si la pongo en un interruptor normal sin regulador?",
+      "answer": "Sí encenderá sin problema y sin dañarse, pero siempre trabajará al 100 % de potencia y en su temperatura máxima (2700K), perdiendo por completo la función de cambio de color cálido."
+    },
+    {
+      "question": "¿Existen focos empotrables GU10 con tecnología Dim-to-Warm?",
+      "answer": "Sí. Marcas como Philips (gama WarmGlow GU10 de 4,6W / 345 lm) u OSRAM/LEDVANCE ofrecen focos dicroicos GU10 Dim-to-Warm que bajan de 2700K a 2200K, ideales para falsos techos de salones y dormitorios."
+    },
+    {
+      "question": "¿El cambio de color a 2200K consume menos electricidad que a 2700K?",
+      "answer": "Sí, pero porque estás reduciendo la potencia total al atenuar la bombilla. Al 20 % de brillo una bombilla Dim-to-Warm de 8,5W consume apenas 1,7W–2W reales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

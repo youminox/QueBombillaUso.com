@@ -1,0 +1,154 @@
+{
+  "id": 146,
+  "slug": "como-cambiar-baterias-18650-nimh-focos-solares",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-solares-y-exterior-jardin",
+  "title": "Cómo Cambiar las Baterías de Focos y Balizas Solares para que Duren Años",
+  "metaDescription": "Aprende a distinguir celdas 18650 de 3.7V, LiFePO4 de 3.2V y AA Ni-MH de 1.2V para revivir tus luces solares en vez de tirarlas al segundo año.",
+  "primaryKeyword": "como cambiar bateria luces solares jardin 18650",
+  "secondaryKeywords": [
+    "como cambiar bateria luces solares jardin 18650 guia",
+    "como cambiar bateria luces solares jardin 18650 calculo",
+    "como cambiar bateria luces solares jardin 18650 consejos"
+  ],
+  "amazonBrandsModels": [
+    "Litom Foco Solar Exterior IP65"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Celdas 18650 / LiFePO4 / Ni-MH",
+    "lumensRange": "Restaura 100% autonomía",
+    "kelvinRange": "3000K – 6000K exterior",
+    "criOrIp": "3.7V vs 3.2V vs 1.2V · IP65",
+    "keyAlert": "NUNCA sustituyas una celda LiFePO4 de 3.2V por una 18650 de litio de 3.7V (ni al revés): arruinarás el controlador de carga solar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1316,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un foco o baliza solar deja de aguantar encendido por la noche al segundo verano, casi nunca está estropeado el LED ni el panel: simplemente se ha degradado su batería recargable. Abre el compartimento, lee el voltaje exacto impreso en la funda de la pila (1.2V Ni-MH, 3.2V LiFePO4 o 3.7V Li-Ion 18650) y sustitúyela por una celda nueva del mismo voltaje y química, limpiando la junta de goma IP65 antes de cerrar.",
+  "comparisonTable": {
+    "caption": "Guía de identificación de baterías recargables en luces solares de exterior",
+    "headers": [
+      "Tipo de celda",
+      "Voltaje nominal",
+      "Tamaño habitual",
+      "Dónde se usa",
+      "Cuidado crítico al sustituir"
+    ],
+    "rows": [
+      [
+        "Ni-MH (Níquel-Metal Hidruro)",
+        "1.2V",
+        "AA (14×50 mm) o AAA (10×44 mm)",
+        "Balizas de camino, guirnaldas y farolillos",
+        "No poner pilas alcalinas normales de 1.5V (no recargan y sulfatan)"
+      ],
+      [
+        "LiFePO4 (Litio-Ferrofosfato)",
+        "3.2V",
+        "14500 (AA) o 18650 (18×65 mm)",
+        "Focos medios y balizas de jardín modernas",
+        "No confundir con 3.7V aunque tengan el mismo tamaño físico"
+      ],
+      [
+        "Li-Ion (Iones de Litio)",
+        "3.7V",
+        "18650 (18×65 mm) o 21700",
+        "Focos solares potentes con sensor PIR (Litom, etc.)",
+        "Verificar si lleva tetón (button top) o polo plano (flat top)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Litom Foco Solar Exterior IP65 (con batería 18650 sustituible)",
+      "badge": "Referencia Foco Solar Reparable",
+      "bestFor": "Quienes buscan un foco solar de pared potente cuya batería estándar 18650 pueda cambiarse fácilmente en el futuro",
+      "powerAndLumens": "Panel monocristalino · ~600–1200 lm según modo",
+      "kelvinAndCri": "6000K / 6500K exterior · Sensor PIR 120°",
+      "protocolOrSocket": "Batería interna Li-Ion 18650 3.7V · IP65",
+      "priceRange": "20–32 € / $ (pack de 2)",
+      "keySpecs": [
+        "Diseño modular con carcasa trasera atornillada accesible para mantenimiento",
+        "Utiliza celda estándar 18650 de 3.7V (1800–2200 mAh)",
+        "3 modos de funcionamiento (sensor total, luz tenue + sensor, continuo)",
+        "Protección IP65 frente a lluvia intensa y polvo"
+      ],
+      "pros": [
+        "Fácil de abrir con destornillador de estrella para cambiar la batería a los 2–3 años",
+        "Gran ángulo de iluminación gracias a sus paneles LED laterales",
+        "Buena eficiencia de carga incluso en días parcialmente nublados"
+      ],
+      "cons": [
+        "Su luz fría de 6000K–6500K es funcional de seguridad, no decorativa cálida",
+        "Algunas revisiones llevan la celda 18650 con conector JST o pestañas soldadas"
+      ],
+      "analysis": "A la hora de comprar iluminación solar exterior, la diferencia entre un producto desechable y uno duradero está en la accesibilidad de su batería. Los focos solares sellados con pegamento térmico obligan a romper el plástico cuando la pila muere tras 500 ciclos de carga. Modelos consolidados como el Litom IP65 emplean tornillos de acero en su tapa trasera y alojan una celda estándar 18650 de 3.7V. Si al cabo de dos o tres inviernos notas que el foco solo aguanta encendido dos horas o parpadea débilmente al activarse el sensor, abrir los cuatro tornillos traseros e instalar una nueva 18650 de calidad (por ejemplo de 2600 mAh reales de marca reconocida) devuelve el foco a su rendimiento original por una fracción del precio de un equipo nuevo.",
+      "queryES": "Litom foco solar exterior LED sensor movimiento IP65",
+      "queryUS": "Litom solar outdoor motion sensor lights IP65"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué mueren las baterías solares antes que los LEDs (y cuándo cambiarlas)",
+      "level": 2,
+      "paragraphs": [
+        "Un diodo LED moderno puede funcionar 30.000 horas sin problemas, pero las baterías recargables instaladas en el exterior sufren condiciones térmicas extremas: pasan de 50 °C bajo el sol directo en agosto a 0 °C o menos en enero, completando un ciclo de carga y descarga cada 24 horas. En balizas económicas, las pilas Ni-MH de serie suelen degradarse en 12 a 18 meses; en focos solares con celdas 18650, la vida útil habitual ronda los 2 a 3 años.",
+        "Los síntomas inequívocos de batería agotada son claros: el foco se enciende con normalidad al anochecer pero se apaga a las 2 horas cuando antes duraba toda la noche, el brillo cae drásticamente a los pocos segundos de saltar el sensor de movimiento, o el LED parpadea de forma intermitente. Antes de tirar el foco a la basura, limpia el panel solar con un paño húmedo (el polvo y la cal reducen la carga hasta un 40%) y comprueba la celda interior."
+      ]
+    },
+    {
+      "heading": "La regla de oro de los voltajes: 1.2V vs 3.2V vs 3.7V",
+      "level": 2,
+      "paragraphs": [
+        "El error más peligroso al reemplazar una batería solar es fijarse únicamente en el tamaño físico y no en la química. Una pila tamaño AA puede ser Ni-MH de 1.2V o LiFePO4 14500 de 3.2V o Li-Ion 14500 de 3.7V; igualmente, una celda cilíndrica grande de 18×65 mm (formato 18650) existe tanto en versión LiFePO4 de 3.2V como en versión Li-Ion estándar de 3.7V.",
+        "El circuito controlador de la placa solar está calibrado para cortar la carga a un voltaje exacto. Si pones una celda Li-Ion de 3.7V en una baliza diseñada para LiFePO4 de 3.2V, el circuito nunca la cargará al 100% o los LEDs recibirán exceso de tensión y se quemarán. Si haces lo contrario (poner una 3.2V en un foco de 3.7V), el cargador sobrecargará la celda hasta dañarla o provocar fugas. Lee siempre el código impreso en el plástico retráctil de la batería original y respeta exactamente el mismo voltaje."
+      ],
+      "bullets": [
+        "1.2V Ni-MH: busca pilas específicas 'Solar' o de baja autodescarga de 600 a 1000 mAh (AA/AAA). Las de 2500 mAh suelen tardar demasiado en cargarse con paneles diminutos.",
+        "3.2V LiFePO4: respeta el código IFR14500 o IFR18650 (3.2V).",
+        "3.7V Li-Ion: usa celdas INR/ICR 18650 de marcas fiables (Samsung, LG, Panasonic, Sony/Murata) de 2200–3000 mAh; huye de baterías chinas falsas que prometen '9900 mAh' porque físicamente es imposible en formato 18650."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si tu foco lleva una batería 18650 con cables soldados (conector blanco de 2 pines), respeta la polaridad rojo (+) y negro (-). Muchas baterías de recambio con conector JST traen los cables invertidos respecto al foco original: comprueba la posición antes de enchufar."
+      }
+    },
+    {
+      "heading": "Paso a paso seguro para sustituir la batería y mantener la estanqueidad IP65",
+      "level": 2,
+      "paragraphs": [
+        "Realiza el cambio en un lugar seco y a la sombra. Retira los tornillos de la tapa trasera o desenrosca el cabezal superior de la baliza con cuidado de no tirar de los cables finos del panel solar. Observa si la batería va en un portapilas con muelles (como en la mayoría de balizas AA y algunos focos 18650) y fíjate en si el polo positivo es plano (flat top) o sobresaliente (button top), ya que una pila de polo plano puede no hacer contacto en ciertos portapilas con tope plástico.",
+        "Una vez retirada la pila vieja (llévala a un punto limpio de reciclaje de baterías), limpia con un bastoncillo seco los contactos metálicos si presentan óxido blanco o verdoso. Antes de cerrar la carcasa, revisa la junta tórica de goma o silicona que rodea la tapa: si está reseca o sucia de arena, límpiala y aplícale una gota mínima de grasa de silicona. Un cierre mal encajado dejará entrar condensación en la primera lluvia otoñal y sulfatará la placa nueva en semanas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner una pila recargable AA normal de 2400 mAh en una baliza solar?",
+      "answer": "Funcionar funciona si es Ni-MH de 1.2V, pero en balizas con panel solar muy pequeño es contraproducente: el panel apenas genera 30–50 mA al sol y nunca logrará cargar una pila de 2400 mAh en un día. Es mucho mejor usar pilas Ni-MH de 600 a 1000 mAh, que alcanzan carga completa incluso en días con pocas horas de sol."
+    },
+    {
+      "question": "¿Por qué no existen baterías 18650 reales de 9800 mAh?",
+      "answer": "Por límite químico físico del litio en ese volumen cilíndrico (18×65 mm), la capacidad máxima real de una celda 18650 de primer nivel en el mercado ronda los 3500–3600 mAh. Cualquier batería 18650 anunciada con 5000, 8000 o 9900 mAh es fraudulenta y suele pesar menos de 30 gramos con apenas 500–800 mAh reales."
+    },
+    {
+      "question": "¿Debo cargar la batería nueva antes de meterla en el foco solar?",
+      "answer": "Sí, es muy recomendable darle una carga completa inicial (o dejar el foco apagado con el interruptor en OFF dos días seguidos al sol tras montarla) para que la celda arranque equilibrada y no sufra una descarga profunda la primera noche."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-focos-solares-exterior-sensor-movimiento",
+    "mejores-guirnaldas-luces-exterior-ip65-terraza",
+    "mejores-proyectores-led-exterior-cableados-ip66",
+    "mejores-luces-solares-jardin-caminos-vallas"
+  ]
+}

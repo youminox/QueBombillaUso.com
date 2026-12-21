@@ -1,0 +1,156 @@
+{
+  "id": 210,
+  "slug": "contaminacion-luminica-exterior-como-cumplir-buenas-practicas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-solares-y-exterior-jardin",
+  "title": "Contaminación Lumínica en Jardines: Cómo Iluminar Hacia el Suelo sin Desperdiciar Luz",
+  "metaDescription": "Por qué las luminarias apantalladas de flujo hemisférico superior cero (<3000K) mejoran la seguridad nocturna, el cielo estrellado y la fauna.",
+  "primaryKeyword": "como evitar contaminacion luminica jardin exterior",
+  "secondaryKeywords": [
+    "como evitar contaminacion luminica jardin exterior guia",
+    "como evitar contaminacion luminica jardin exterior calculo",
+    "como evitar contaminacion luminica jardin exterior consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips Tyla Aplique Solar"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Aplique / Baliza Exterior Apantallada",
+    "lumensRange": "150 – 800 lm (según función)",
+    "kelvinRange": "2200K – 2700K (≤ 3000K máximo)",
+    "criOrIp": "FHS 0 % · IP44 / IP65",
+    "keyAlert": "Evita globos transparentes y proyectores de 6000K apuntando al cielo; deslumbran, atraen insectos y reducen la visibilidad real."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1131,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar la contaminación lumínica en tu jardín o fachada debes instalar luminarias totalmente apantalladas (Flujo Hemisférico Superior FHS del 0 %) que dirijan el 100 % de la luz por debajo de la línea horizontal hacia el suelo, usar temperaturas de color cálidas o ámbar (≤ 2700K–3000K) y añadir sensores de presencia o temporizadores para no mantener el jardín encendido de madrugada.",
+  "comparisonTable": {
+    "caption": "Buenas prácticas frente a errores habituales en iluminación de jardines y fachadas",
+    "headers": [
+      "Parámetro técnico",
+      "Instalación contaminante (evitar)",
+      "Instalación responsable (FHS 0 %)",
+      "Impacto en visibilidad y fauna"
+    ],
+    "rows": [
+      [
+        "Flujo Hemisférico Superior (FHS)",
+        "Globos o faroles sin visera (> 50 % hacia arriba)",
+        "Luminaria opaca arriba (FHS = 0 %)",
+        "Elimina el halo naranja/blanco en el cielo nocturno"
+      ],
+      [
+        "Temperatura de color",
+        "5000K – 6500K (luz fría rica en azul)",
+        "2200K – 2700K (máximo 3000K)",
+        "Atrae un 60–70 % menos insectos y respeta la melatonina"
+      ],
+      [
+        "Flujo luminoso en caminos",
+        "Proyectores de 2.000–3.000 lm fijos",
+        "Balizas bajas de 100–250 lm cada 2–3 m",
+        "Evita el deslumbramiento y las sombras negras profundas"
+      ],
+      [
+        "Control horario",
+        "Encendido crepuscular toda la noche",
+        "Sensor PIR o atenuación tras las 00:00h",
+        "Ahorra energía y permite el descanso de aves y polinizadores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Tyla Aplique Solar LED (2700K)",
+      "badge": "Diseño Apantallado",
+      "bestFor": "Iluminar entradas, muros y caminos de jardín proyectando la luz exclusivamente hacia el suelo sin deslumbrar",
+      "powerAndLumens": "2,3W · 255 lm (luz cálida dirigida)",
+      "kelvinAndCri": "2700K Cálido · CRI ≥ 80",
+      "protocolOrSocket": "Solar autónomo con sensor de movimiento PIR · IP44",
+      "priceRange": "42–55 €",
+      "keySpecs": [
+        "Cuerpo superior opaco que dirige el haz luminoso hacia abajo",
+        "Luz cálida de 2700K respetuosa con el entorno nocturno",
+        "Modo dual: luz de cortesía tenue al anochecer y subida a 255 lm al detectar paso",
+        "Sin cableado eléctrico y con batería de litio reemplazable"
+      ],
+      "pros": [
+        "No emite luz hacia el cielo ni invade la ventana de los vecinos",
+        "El sensor de movimiento evita mantener el flujo máximo cuando nadie pasa",
+        "Tecnología LED de alta eficiencia que optimiza la autonomía en invierno"
+      ],
+      "cons": [
+        "Su flujo de 255 lm es para señalización y acceso, no para iluminar una pista deportiva",
+        "Requiere orientación sur o zona despejada para cargar bien el panel solar"
+      ],
+      "analysis": "El aplique solar Philips Tyla ejemplifica cómo debe iluminarse una fachada o camino privado de forma responsable. Al tener la parte superior completamente cerrada y el difusor orientado hacia el suelo, concentra sus 255 lúmenes en la zona de paso donde realmente pisan las personas, logrando un flujo hemisférico superior prácticamente nulo. Su tono cálido de 2700K reduce de forma notable la atracción de mosquitos y polillas en verano frente a los focos solares baratos de 6500K, mientras que el sensor de movimiento reserva la máxima potencia solo para cuando alguien se acerca.",
+      "queryES": "Philips Tyla Aplique Solar LED",
+      "queryUS": "Philips Outdoor Solar Wall Light 2700K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es el Flujo Hemisférico Superior (FHS) y por qué importa en casa",
+      "level": 2,
+      "paragraphs": [
+        "En luminotecnia exterior, el Flujo Hemisférico Superior (FHS) mide el porcentaje de luz que una luminaria emite por encima del plano horizontal, es decir, hacia el cielo y las fachadas colindantes en lugar de hacia el suelo. Un farol clásico de bola transparente o un proyector inclinado hacia arriba desperdician entre el 30 % y el 60 % de su energía iluminando el aire.",
+        "Las normativas de protección del cielo nocturno (como la normativa española sobre eficiencia energética en alumbrado exterior o las guías DarkSky internacionales) recomiendan un FHS inferior al 1 % en zonas residenciales y del 0 % en áreas rurales o cercanas a parques naturales. En tu jardín, cumplir esto es sencillo: elige balizas con visera superior opaca y apliques de pared que proyecten exclusivamente hacia abajo (down-light), evitando los apliques decorativos de doble haz arriba/abajo en fachadas exteriores."
+      ]
+    },
+    {
+      "heading": "Por qué la luz fría (6000K) reduce la seguridad y daña la fauna",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito extendido de que cuanta más luz blanca-azulada (5000K–6500K) pongas en el jardín, más segura es la casa. En realidad ocurre lo contrario: un proyector muy potente de 6500K mal orientado contrae la pupila del ojo humano por deslumbramiento, haciendo que las zonas que quedan fuera del cono de luz parezcan completamente negras. Un intruso puede ocultarse con mucha más facilidad en la sombra dura que genera un foco deslumbrante que en un camino iluminado suavemente con 2700K.",
+        "Además, el espectro azul intenso de las bombillas de 5000K–6500K se dispersa mucho más en la atmósfera (dispersión de Rayleigh), altera los ritmos circadianos si entra por las ventanas del dormitorio e interfiere gravemente con polinizadores nocturnos, aves migratorias y murciélagos. Bajar a 2700K o 2200K ámbar reduce hasta en dos tercios la concentración de insectos alrededor de tu terraza."
+      ],
+      "callout": {
+        "label": "Regla de oro en proyectores de seguridad",
+        "text": "Nunca inclines un proyector LED más de 20° respecto a la vertical hacia abajo. Si quieres cubrir más metros de jardín, súbelo de altura en la fachada en lugar de levantarlo hacia el horizonte."
+      }
+    },
+    {
+      "heading": "Niveles de lúmenes adecuados y control horario automático",
+      "level": 2,
+      "paragraphs": [
+        "Para caminar con total seguridad por un sendero de jardín o bajar unos escalones exteriores bastan entre 10 y 20 lux en el suelo. Esto se consigue con balizas bajas (de 40 a 70 cm de altura) equipadas con módulos de 100 a 250 lúmenes cada 2,5 o 3 metros, nunca con focos de 2.000 lúmenes.",
+        "Por último, acompaña las luminarias con un sensor crepuscular combinado con temporizador o detector de movimiento PIR. Dejar el jardín iluminado al 100 % desde las 2 de la madrugada hasta el amanecer no aporta utilidad práctica y multiplica el consumo eléctrico y el impacto ambiental."
+      ],
+      "bullets": [
+        "Caminos y escalones: balizas bajas apantalladas de 100–250 lm en 2200K–2700K.",
+        "Porche o mesa de cenar: aplique hacia abajo de 400–600 lm con regulador o interruptor interior.",
+        "Zonas de paso y garaje exterior: foco con sensor PIR apuntando al suelo (máx. 1.000 lm, 3000K)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las luces solares de jardín también generan contaminación lumínica?",
+      "answer": "Sí, si tienen cúpula transparente que deja escapar la luz hacia arriba o emiten luz blanca muy fría de 6000K toda la noche. Aunque no consuman electricidad de la red, siguen iluminando el cielo y atrayendo insectos. Elige modelos solares apantallados en 2700K–3000K con sensor de movimiento."
+    },
+    {
+      "question": "¿Qué hago si el foco de mi vecino entra directo por la ventana de mi dormitorio?",
+      "answer": "Suele ocurrir por proyectores mal inclinados hacia la horizontal. Habla con tu vecino para orientar el foco al menos 45° hacia el suelo o añadirle una visera metálica superior. En muchos municipios españoles existen ordenanzas de contaminación lumínica que prohíben la luz intrusa hacia viviendas colindantes."
+    },
+    {
+      "question": "¿Sirve una bombilla LED ámbar de 2200K para ahuyentar mosquitos?",
+      "answer": "No los repele activamente como un insecticida, pero al carecer prácticamente de espectro azul y ultravioleta, los insectos nocturnos no la detectan como punto de atracción, reduciendo muchísimo la nube de mosquitos y polillas alrededor de la puerta o terraza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-focos-solares-exterior-sensor-movimiento",
+    "mejores-guirnaldas-luces-exterior-ip65-terraza",
+    "mejores-proyectores-led-exterior-cableados-ip66",
+    "mejores-luces-solares-jardin-caminos-vallas"
+  ]
+}

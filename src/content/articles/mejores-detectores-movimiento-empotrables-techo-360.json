@@ -1,0 +1,251 @@
+{
+  "id": 87,
+  "slug": "mejores-detectores-movimiento-empotrables-techo-360",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Mejores Detectores de Movimiento Empotrables en Techo 360° (PIR y Radar)",
+  "metaDescription": "Automatiza pasillos, portales, trasteros y baños de oficina con sensores discretos de techo 360°: Steinel, Garza y Ledvance compatibles con carga LED.",
+  "primaryKeyword": "mejores detectores movimiento techo 360 empotrables",
+  "secondaryKeywords": [
+    "mejores detectores movimiento techo 360 empotrables amazon",
+    "mejores detectores movimiento techo 360 empotrables opiniones",
+    "mejores detectores movimiento techo 360 empotrables especificaciones"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Sensor PIR empotrable falso techo (corte 60–75 mm)",
+    "lumensRange": "Carga LED admisible: 100W – 600W",
+    "kelvinRange": "Ajuste crepuscular: 3 – 2000 lux",
+    "criOrIp": "Ángulo 360° · Alcance Ø 6–10 m · IP20 / IP54",
+    "keyAlert": "Verifica siempre la potencia máxima para carga LED (capacitiva), que suele ser entre 4 y 6 veces menor que la carga halógena indicada en la caja."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "10 min de lectura",
+  "wordCount": 1973,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores detectores de movimiento empotrables de techo 360° permiten encender luces automáticamente en pasillos, garajes o aseos con un acabado casi invisible en el falso techo. El Steinel IS 360-3 destaca por su precisión alemana y alcance de 12 metros, el Orbis Dicromat es el referente profesional por sus múltiples cabezales intercambiables, el Ledvance Sensor Ceiling ofrece gran fiabilidad para cargas LED y el Garza 360° es la opción más económica y compacta.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de detectores de movimiento empotrables 360°",
+    "headers": [
+      "Modelo",
+      "Diámetro de corte",
+      "Alcance Ø a 2.5–3m",
+      "Carga LED máx.",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Steinel IS 360-3 Techo",
+        "68 mm estándar",
+        "Hasta Ø 12 m",
+        "250W – 300W LED",
+        "45–65 € / $"
+      ],
+      [
+        "Orbis Dicromat Empotrable Techo",
+        "65 mm (con marco)",
+        "Hasta Ø 7 m",
+        "150W – 300W LED",
+        "32–45 € / $"
+      ],
+      [
+        "Ledvance Sensor Ceiling 360°",
+        "68 mm estándar",
+        "Hasta Ø 8 m",
+        "300W – 400W LED",
+        "25–35 € / $"
+      ],
+      [
+        "Garza Detector Movimiento Techo 360°",
+        "60–65 mm",
+        "Hasta Ø 6 m",
+        "200W – 300W LED",
+        "14–22 € / $"
+      ]
+    ]
+  },
+  "amazonBrandsModels": [
+    "Garza Detector Movimiento Techo 360°",
+    "Steinel IS 360-3 Techo",
+    "Ledvance Sensor Ceiling 360°",
+    "Orbis Dicromat Empotrable Techo"
+  ],
+  "products": [
+    {
+      "name": "Steinel IS 360-3 Techo",
+      "badge": "Máxima Precisión y Alcance",
+      "bestFor": "Pasillos largos, portales, vestíbulos y garajes amplios",
+      "powerAndLumens": "Soporta hasta 300W LED (2000W óhmica)",
+      "kelvinAndCri": "Sensor crepuscular regulable 2 – 2000 lux",
+      "protocolOrSocket": "220-240V · Empotrable techo (corte 68 mm) · IP54",
+      "priceRange": "45–65 € / $",
+      "keySpecs": [
+        "Triple pirosensor con cobertura real de 360° sin puntos ciegos",
+        "Alcance radial de hasta 6 m (12 m de diámetro) a 2.8 m de altura",
+        "Protección IP54 apta para porches cubiertos, baños y garajes húmedos",
+        "Temporizador regulable de 5 segundos a 15 minutos"
+      ],
+      "pros": [
+        "Detección inmediata incluso al caminar de frente hacia el sensor",
+        "Incluye láminas para enmascarar zonas y evitar falsos disparos",
+        "Grado IP54 superior a la mayoría de sensores empotrables de interior"
+      ],
+      "cons": [
+        "Precio más elevado que modelos básicos de bricolaje",
+        "Requiere hueco de unos 65-70 mm de profundidad en el falso techo"
+      ],
+      "analysis": "Steinel es el fabricante de referencia en detección infrarroja pasiva (PIR) en Europa, y el IS 360-3 demuestra por qué compensa invertir algo más en zonas de paso exigentes. Mientras los sensores económicos montan un único pirosensor con lente Fresnel sencilla, este modelo integra tres sensores dispuestos en ángulo para eliminar zonas muertas justo debajo o en los bordes de la habitación. A 2,8 metros de altura cubre un círculo de hasta 12 metros de diámetro y soporta picos de arranque de drivers LED hasta 300W sin que se queden pegados los contactos del relé. Su grado de estanqueidad IP54 permite instalarlo tanto en pasillos interiores como en techos de baños o soportales exteriores resguardados.",
+      "queryES": "Steinel IS 360-3 detector movimiento empotrable",
+      "queryUS": "Steinel IS 360-3 ceiling motion sensor"
+    },
+    {
+      "name": "Orbis Dicromat Empotrable Techo",
+      "badge": "Favorito de Electricistas",
+      "bestFor": "Comunidades de vecinos, oficinas, aseos y reformas profesionales",
+      "powerAndLumens": "Soporta 150W–300W LED (según versión relé/cruce por cero)",
+      "kelvinAndCri": "Crepuscular 5 – 2000 lux · Tiempo 6 s – 12 min",
+      "protocolOrSocket": "230V · Empotrable 65 mm o superficie con accesorio",
+      "priceRange": "32–45 € / $",
+      "keySpecs": [
+        "Conmutación por paso por cero (zero-crossing) para proteger drivers LED",
+        "Cabezal orientable o lentes intercambiables según gama Dicromat",
+        "Bornes de conexión rápida accesibles y seguros",
+        "Alta inmunidad frente a cambios bruscos de temperatura"
+      ],
+      "pros": [
+        "El relé dura años encendido-apagado en portales con cientos de ciclos diarios",
+        "Fácil ajuste de TIME y LUX con potenciómetros accesibles bajo el marco",
+        "Marca española con repuestos y soporte técnico consolidado"
+      ],
+      "cons": [
+        "Alcance algo más contenido (7 m de diámetro) que el Steinel",
+        "Protección IP20 en la versión estándar, solo para interior seco"
+      ],
+      "analysis": "La familia Dicromat de Orbis lleva décadas instalada en portales, escaleras y aseos de toda España por una razón técnica clara: la fiabilidad de su relé interno. Muchos detectores baratos acaban con los contactos soldados —dejando las luces encendidas para siempre— tras unos meses conmutando varios downlights LED por el pico capacitivo de arranque. Orbis cuida especialmente la conmutación para cargas LED y ofrece potenciómetros claros y precisos para fijar el umbral crepuscular y la temporización. Su diámetro de cobertura de 7 metros a 2,5 metros de altura es perfecto para vestíbulos, cuartos de baño o trasteros, encajando en falsos techos de escayola o pladur con muelles de presión firmes.",
+      "queryES": "Orbis Dicromat detector movimiento empotrable techo",
+      "queryUS": "Orbis Dicromat ceiling motion detector 360"
+    },
+    {
+      "name": "Ledvance Sensor Ceiling 360°",
+      "badge": "Mejor Equilibrio Técnico",
+      "bestFor": "Instalaciones con múltiples focos LED en pasillos, oficinas y trasteros",
+      "powerAndLumens": "Hasta 300W–400W LED",
+      "kelvinAndCri": "Crepuscular 10 – 2000 lux · Tiempo 10 s – 30 min",
+      "protocolOrSocket": "220-240V · Empotrable 68 mm (corona estándar de downlight)",
+      "priceRange": "25–35 € / $",
+      "keySpecs": [
+        "Corte exacto de 68 mm compatible con coronas estándar de mecanismos",
+        "Temporización amplia hasta 30 minutos para despachos o almacenes",
+        "Óptica de bajo perfil que apenas sobresale 15 mm del techo",
+        "Capacidad elevada para gestionar varios drivers LED en paralelo"
+      ],
+      "pros": [
+        "Temporizador de hasta 30 minutos, muy útil si pasas tiempo quieto en una zona",
+        "Estética minimalista blanca mate que se mimetiza con techos de pladur",
+        "Soporta cargas LED elevadas sin necesidad de contactor auxiliar"
+      ],
+      "cons": [
+        "Sensibilidad fija en algunos lotes, menos configurable que Steinel",
+        "No apto para exteriores expuestos a lluvia directa"
+      ],
+      "analysis": "El Ledvance Sensor Ceiling 360° destaca por estar optimizado desde su diseño para trabajar con luminarias LED modernas de alto factor de potencia y corrientes de irrupción notables. Su diámetro de corte de 68 mm coincide con el tamaño estándar de las coronas de electricista usadas para cajas de mecanismos o pequeños focos empotrables, agilizando la instalación en techos de pladur. Un detalle práctico muy valorado es su temporizador ampliado hasta 30 minutos (frente a los 7-15 minutos habituales), lo que evita que te quedes a oscuras en un trastero o vestidor mientras ordenas estanterías. Su perfil plano apenas sobresale del techo y su relación prestaciones-precio lo sitúa en el punto dulce del mercado.",
+      "queryES": "Ledvance Sensor Ceiling 360 empotrable techo",
+      "queryUS": "Ledvance ceiling motion sensor 360 recessed"
+    },
+    {
+      "name": "Garza Detector Movimiento Techo 360°",
+      "badge": "Mejor Opción Económica",
+      "bestFor": "Aseos pequeños, armarios vestidores, despensas y pasillos cortos",
+      "powerAndLumens": "Hasta 200W–300W LED",
+      "kelvinAndCri": "Crepuscular 3 – 2000 lux · Tiempo 10 s – 15 min",
+      "protocolOrSocket": "220-240V · Empotrable 60–65 mm",
+      "priceRange": "14–22 € / $",
+      "keySpecs": [
+        "Cuerpo ultracompacto con diámetro frontal reducido de ~75 mm",
+        "Ruedas de ajuste TIME y LUX integradas y accesibles",
+        "Instalación rápida mediante pinzas metálicas con muelle",
+        "Ahorro inmediato en estancias donde siempre se olvida apagar la luz"
+      ],
+      "pros": [
+        "Precio muy accesible para automatizar varias estancias pequeñas",
+        "Tamaño discreto que pasa desapercibido en techos bajos",
+        "Funcionamiento sencillo sin aplicaciones ni configuraciones complejas"
+      ],
+      "cons": [
+        "Alcance efectivo de unos 6 metros de diámetro, justo para pasillos muy largos",
+        "Calidad de plásticos más básica frente a Steinel u Orbis"
+      ],
+      "analysis": "Cuando el objetivo es evitar que la luz del vestidor, la despensa o el aseo de cortesía se quede encendida toda la tarde, el detector empotrable 360° de Garza cumple perfectamente sin disparar el presupuesto. Su cobertura de 6 metros de diámetro a una altura estándar de 2,5 metros resulta ideal para espacios contenidos de hasta 15-20 m². Incorpora los dos ajustes esenciales en la parte inferior o lateral: el dial LUX para que no encienda las luces durante el día si entra claridad por una ventana, y el dial TIME para mantener el encendido entre 10 segundos y 15 minutos. Si vas a controlar un par de downlights LED de 10W-15W, funcionará de forma estable durante años.",
+      "queryES": "Garza detector movimiento techo 360 empotrable",
+      "queryUS": "recessed ceiling PIR motion sensor 360 110V 220V"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Sensor PIR vs radar microondas: cuál conviene empotrar en el techo",
+      "level": 2,
+      "paragraphs": [
+        "La gran mayoría de detectores empotrables 360° utilizan tecnología infrarroja pasiva (PIR), que detecta cambios rápidos de calor corporal cruzando los haces de su lente Fresnel. Son inmunes a objetos inanimados y no atraviesan tabiques de ladrillo o puertas cerradas, por lo que no se encienden por error cuando alguien camina por el pasillo de al lado.",
+        "Los sensores de microondas (radar HF) son más sensibles a movimientos mínimos, pero pueden traspasar puertas de madera o tabiques finos de pladur y disparar la luz del baño desde el dormitorio. Por eso, en techos domésticos y pasillos, el PIR empotrable 360° sigue siendo la opción más fiable y predecible."
+      ],
+      "bullets": [
+        "El sensor PIR detecta mejor el movimiento transversal (cruzar por debajo) que el movimiento frontal directo hacia el sensor.",
+        "Evita orientar un PIR hacia radiadores, splits de aire acondicionado o ventanas con sol directo sobre el suelo."
+      ]
+    },
+    {
+      "heading": "El peligro de la carga LED máxima y los cables necesarios (L, N y L')",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al comprar un sensor de techo es fijarse en el rótulo grande de '1200W' o '2000W' de la caja. Esa cifra corresponde a antiguas bombillas incandescentes o halógenas (carga resistiva pura). Los drivers electrónicos de las bombillas y paneles LED generan un pico de corriente al arrancar que desgasta los contactos del relé, por lo que la carga LED admisible suele limitarse a entre 150W y 300W.",
+        "Respecto al cableado, prácticamente todos los detectores empotrables de techo requieren tres hilos: Fase permanente (L), Neutro (N) y el retorno de fase hacia las lámparas (L' o A). Si vas a sustituir un interruptor de pared normal por un sensor en el techo, asegúrate de bajar o derivar el cable neutro hasta el hueco del falso techo."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Deja un margen de seguridad del 30 % sobre la carga LED declarada por el fabricante. Si el sensor admite 300W LED, no conectes más de 200W reales de luminarias en ese circuito."
+      }
+    },
+    {
+      "heading": "Cómo ajustar los diales LUX y TIME para ahorrar sin quedarte a oscuras",
+      "level": 2,
+      "paragraphs": [
+        "El dial LUX determina a partir de qué nivel de oscuridad ambiental se activará el sensor. Si lo colocas en el símbolo del sol (2000 lux), la luz se encenderá incluso a plena luz del día; si lo giras hacia la luna (5-10 lux), solo actuará de noche o en total penumbra. El punto óptimo en pasillos interiores con algo de luz indirecta suele situarse entre 30 y 80 lux.",
+        "El dial TIME fija cuánto tiempo permanece encendida la luz tras el último movimiento detectado. En zonas de paso puro como un rellano o pasillo bastan 30 a 60 segundos; en un cuarto de baño o vestidor, fija al menos 3 a 5 minutos para no tener que agitar los brazos mientras estás frente al espejo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el detector empotrable 360° adecuado para tu techo",
+    "paragraphs": [
+      "Lo primero que debes medir es el espacio libre entre el falso techo de pladur o escayola y el forjado superior. La mayoría de detectores empotrables necesitan entre 50 y 70 mm de profundidad libre para alojar la caja de conexiones y que los muelles de fijación abran sin topar con el hormigón. También comprueba el diámetro de corte requerido (habitualmente 60 a 68 mm) si vas a aprovechar un agujero ya existente.",
+      "Después, revisa la altura del techo y la geometría de la estancia. Un techo estándar de 2,50 metros ofrece el diámetro nominal indicado en la ficha técnica; si tu techo supera los 3,5 metros, el alcance efectivo en el suelo se amplía pero la sensibilidad a pequeños pasos disminuye, por lo que conviene elegir modelos de triple pirosensor como el Steinel IS 360-3. Por último, confirma que el voltaje sea compatible con tu red eléctrica (220-240V en España y Sudamérica, o 110-127V si compras versión norteamericana para México o Colombia)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un detector empotrable de techo a varios focos LED a la vez?",
+      "answer": "Sí, puedes conectar tantos focos empotrables o bombillas en paralelo como permita la carga LED máxima del sensor. Por ejemplo, si el detector soporta 300W LED, podrías controlar hasta 30 focos de 10W sin problema, aunque es recomendable dejar un margen de seguridad del 25-30 %."
+    },
+    {
+      "question": "¿Funciona este tipo de sensor si tengo un interruptor normal en la pared?",
+      "answer": "Sí. Puedes mantener el interruptor de pared conectado en serie antes del sensor (si lo apagas, el sensor queda anulado y la luz no se encenderá aunque pases) o puenteado en la caja para que el sensor tenga corriente las 24 horas y funcione de forma totalmente automática."
+    },
+    {
+      "question": "¿Los perros o gatos activan los detectores de movimiento de techo 360°?",
+      "answer": "En interiores, las mascotas de tamaño mediano o grande suelen activar los sensores PIR estándar porque irradian calor corporal. Algunos modelos permiten colocar cintas o viseras en la lente para limitar el ángulo de detección o reducir la sensibilidad desde el techo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "sensor-pir-vs-radar-microondas-hf-vs-presencia-mmwave",
+    "como-regular-sensor-movimiento-time-lux-sens"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": 158,
+  "slug": "iluminacion-techos-altos-mas-3-metros-duplex-buhardillas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Cómo Iluminar Techos Altos (Más de 3 m), Dúplex y Buhardillas Abuhardilladas",
+  "metaDescription": "Fórmula de compensación de flujo, uso de haces cerrados (24°–36°), lámparas colgantes de bajada regulable y carriles orientables.",
+  "primaryKeyword": "como iluminar techos altos mas de 3 metros",
+  "secondaryKeywords": [
+    "como iluminar techos altos mas de 3 metros guia",
+    "como iluminar techos altos mas de 3 metros calculo",
+    "como iluminar techos altos mas de 3 metros consejos"
+  ],
+  "amazonBrandsModels": [
+    "Paulmann URail Carril Orientable"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Carril 230V orientable / Colgante / GU10 24°–36°",
+    "lumensRange": "1500 – 4000 lm por punto según altura",
+    "kelvinRange": "2700K – 3000K (salones) / 4000K (trabajo)",
+    "criOrIp": "CRI ≥ 90 · Haces cerrados 24°–36°",
+    "keyAlert": "La iluminancia cae con el cuadrado de la distancia: a 4 metros de altura necesitas más del doble de lúmenes o cerrar el haz a 24°–36°."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1354,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminar techos de más de 3 metros, dúplex o buhardillas sin que el suelo quede en penumbra, compensa la ley del inverso del cuadrado reduciendo la distancia con lámparas colgantes o usando focos de haz cerrado (24° a 36°) en lugar de plafones abiertos de 120°. En techos inclinados, instala carriles orientables paralelos a la cumbrera para dirigir la luz verticalmente sin deslumbrar.",
+  "comparisonTable": {
+    "caption": "Guía de compensación de flujo y óptica según altura del techo",
+    "headers": [
+      "Altura de techo",
+      "Factor de pérdida",
+      "Ángulo de haz ideal",
+      "Lúmenes por punto (para ~200 lux en mesa)",
+      "Tipología recomendada"
+    ],
+    "rows": [
+      [
+        "2,50 m (Estándar)",
+        "1.0x (Referencia)",
+        "60° – 120°",
+        "800 – 1055 lm",
+        "Downlight extraplano o plafón"
+      ],
+      [
+        "3,20 – 3,60 m (Piso señorial)",
+        "1.6x – 2.0x",
+        "36° – 60°",
+        "1300 – 1800 lm",
+        "Carril orientable o colgante a 2,1 m"
+      ],
+      [
+        "4,00 – 5,50 m (Dúplex / Loft)",
+        "2.5x – 4.0x",
+        "24° – 36°",
+        "2000 – 3500 lm",
+        "Proyector de carril + colgante largo"
+      ],
+      [
+        "Buhardilla (1,8 m a 4,2 m)",
+        "Variable según pendiente",
+        "Orientable 24°–38°",
+        "500 – 800 lm por foco",
+        "Sistema de carril o cable tensado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Paulmann URail Carril Orientable",
+      "badge": "Solución Versátil Techos Altos y Buhardillas",
+      "bestFor": "Techos inclinados de buhardillas, vigas de madera vista y salones de más de 3,2 metros",
+      "powerAndLumens": "Sistema 230V hasta 1000W · Focos LED GU10/integrados orientables",
+      "kelvinAndCri": "2700K – 4000K (según bombilla/foco) · CRI ≥ 80–90",
+      "protocolOrSocket": "Carril monofásico 230V (compatible GU10)",
+      "priceRange": "85 – 160 € / $ (kit inicial)",
+      "keySpecs": [
+        "Permite fijar múltiples focos orientables desde un único punto de luz en el techo",
+        "Compatible con conectores en L, T y flexibles para salvar vigas y pendientes",
+        "Focos giratorios 350° e inclinables 90° para compensar techos abuhardillados",
+        "Admite luminarias colgantes integradas en el propio carril sobre mesas"
+      ],
+      "pros": [
+        "Resuelve la falta de tomas eléctricas en techos altos con vigas sin hacer rozas",
+        "Puedes mezclar focos de haz cerrado (36°) para el suelo con colgantes para el comedor",
+        "Instalación modular ampliable con accesorios oficiales"
+      ],
+      "cons": [
+        "La estética técnica del carril visto no encaja en todos los estilos clásicos",
+        "Requiere elegir focos con suficiente potencia si el techo supera los 4 metros"
+      ],
+      "analysis": "El sistema Paulmann URail es una de las herramientas más eficaces para resolver techos complejos sin obra. En buhardillas donde un downlight empotrado fijo apuntaría en diagonal hacia los ojos debido a la inclinación del tejado, el carril permite orientar cada proyector exactamente en vertical hacia el suelo o hacia las paredes para crear luz de rebote. Además, su versatilidad permite colgar lámparas suspendidas directamente desde el carril sobre la mesa de comedor mientras otros focos del mismo circuito bañan las estanterías o cuadros laterales, aprovechando una única salida eléctrica de techo.",
+      "queryES": "Paulmann URail carril iluminacion kit",
+      "queryUS": "track lighting system kit sloped ceiling"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La ley del inverso del cuadrado: por qué un plafón normal fracasa a 4 metros",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios instalan en un salón de 3,8 metros de altura el mismo plafón LED de 24W y 2.400 lúmenes (120° de apertura) que funcionaba bien en un piso convencional de 2,5 metros, y se sorprenden al notar el ambiente lúgubre. Esto ocurre por la ley física del inverso del cuadrado: la iluminancia (medida en lux sobre el suelo o la mesa) disminuye de forma proporcional al cuadrado de la distancia entre la bombilla y la superficie iluminada.",
+        "Si duplicas la distancia desde la luminaria hasta la mesa —por ejemplo, pasando de 1,7 metros de caída en un techo estándar a 3,4 metros en un dúplex—, la cantidad de lux que llega al plano útil se divide entre cuatro. Es decir, un plafón abierto dispersa la mayoría de sus lúmenes iluminando la parte alta de las paredes vacías antes de alcanzar el sofá. Para contrarrestarlo tienes dos vías técnicas: acercar la fuente de luz mediante cables de suspensión o concentrar el haz luminoso en ángulos cerrados de 24° a 36°."
+      ],
+      "bullets": [
+        "Fórmula rápida de compensación: multiplica los lúmenes base de una estancia estándar por (Altura nueva / 2,5)² si usas luz difusa sin focalizar.",
+        "En techos de 3,5 a 5 metros, sustituye los downlights de 120° por proyectores con óptica profunda (UGR < 19) de 24° o 36°.",
+        "Recuerda que el flujo perdido en paredes oscuras es irrecuperable; pinta las zonas altas en blanco mate para aprovechar la reflexión difusa."
+      ],
+      "callout": {
+        "label": "Cálculo real en un dúplex",
+        "text": "Para lograr 200 lux sobre una mesa de centro desde un techo a 4,5 metros, un foco abierto de 120° necesitaría más de 4.000 lúmenes, mientras que un foco de haz cerrado de 24° lo consigue con unos 1.100–1.300 lúmenes reales."
+      }
+    },
+    {
+      "heading": "Lámparas colgantes de bajada regulable: la solución más eficiente",
+      "level": 2,
+      "paragraphs": [
+        "Sobre mesas de comedor, islas de cocina o rincones de lectura en espacios de doble altura, la estrategia más inteligente no es comprar bombillas ultrapotentes de 40W, sino bajar la luminaria hasta la altura humana. Una lámpara colgante con cable textil largo (de 1,5 a 3 metros) situada a unos 75–85 cm por encima del tablero de la mesa de comedor funciona exactamente igual que en un techo estándar, permitiendo usar bombillas E27 cálidas de 806 lúmenes (2700K) sin deslumbrar.",
+        "Además de ahorrar energía, las luminarias suspendidas rompen la sensación de vacío vertical propia de los dúplex y aportan escala arquitectónica a la estancia. En zonas de paso libre donde no hay mesa debajo, asegúrate de que la parte más baja de la lámpara quede al menos a 2,15–2,20 metros del suelo para evitar golpes accidentales."
+      ]
+    },
+    {
+      "heading": "Cómo iluminar techos inclinados y buhardillas sin deslumbrar",
+      "level": 2,
+      "paragraphs": [
+        "Las buhardillas combinan dos retos opuestos en pocos metros: una zona baja junto al alero (a menudo de 1,40 a 1,80 metros) y una cumbrera alta (3,50 a 4,50 metros) con vigas de madera o pladur inclinado. Si empotras downlights fijos en la pendiente del techo, el haz saldrá torcido y te dará directamente en los ojos cada vez que mires hacia el lado contrario.",
+        "Para resolverlo, instala sistemas de carril electrificado o cable tensado paralelos a la cumbrera, o bien downlights basculantes con articulación de al menos 30° a 45° para corregir la pendiente. Complementa siempre el techo con apliques de pared en las zonas bajas apuntando hacia arriba (bañadores de pared): al iluminar la inclinación del techo por rebote, el espacio parece visualmente más amplio y acogedor."
+      ],
+      "bullets": [
+        "Evita colocar focos justo encima de vigas oscuras; proyectarán sombras duras sobre el suelo.",
+        "Usa bombillas GU10 regulables con ángulo de 36° en los carriles para dirigir cada haz hacia zonas concretas de uso."
+      ]
+    },
+    {
+      "heading": "Iluminación por capas: paredes, suelo y mantenimiento en altura",
+      "level": 2,
+      "paragraphs": [
+        "Depender exclusivamente de luminarias a 4 o 5 metros de altura obliga a sacar una escalera telescópica cada vez que falla un driver o una bombilla. Por eso, en techos muy altos conviene trasladar gran parte de la luz ambiental a alturas accesibles: lámparas de pie arqueadas, apliques de pared bidireccionales instalados a 1,80 metros y tiras LED ocultas en cornisas o detrás de muebles.",
+        "Cuando instales focos en la cumbrera de un dúplex, invierte en marcas con una vida útil certificada de al menos 25.000 a 50.000 horas (L70/B50) y evita packs económicos sin disipador de aluminio. Cambiar una bombilla de 4 euros a 5 metros de altura cuesta mucho más en tiempo y riesgo que la diferencia de precio de un foco profesional."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos lúmenes necesito para un salón de 3,5 metros de altura?",
+      "answer": "En un techo estándar se calculan unos 150–200 lm/m². Con 3,5 metros de altura debes aplicar un factor de corrección de entre 1,5x y 1,8x si usas luz general abierta (unos 250–320 lm/m²), o mantener los 180 lm/m² si concentras la luz mediante lámparas colgantes y focos de haz cerrado de 36°."
+    },
+    {
+      "question": "¿Qué ángulo de apertura es mejor para focos en techos de 4 metros?",
+      "answer": "El rango óptimo está entre 24° y 36°. Un ángulo de 60° o 120° dispersará la luz por las paredes superiores antes de llegar al suelo, dejando la zona de estar con sensación de penumbra."
+    },
+    {
+      "question": "¿Se puede poner un ventilador de techo con luz en una buhardilla inclinada?",
+      "answer": "Sí, siempre que el fabricante incluya una tija articulada compatible con inclinaciones (habitualmente hasta 15°–30°) y el diámetro de las aspas mantenga al menos 40 cm de distancia libre respecto a la pared inclinada para evitar turbulencias y golpes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

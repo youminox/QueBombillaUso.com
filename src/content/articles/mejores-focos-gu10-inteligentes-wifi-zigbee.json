@@ -1,0 +1,256 @@
+{
+  "id": 191,
+  "slug": "mejores-focos-gu10-inteligentes-wifi-zigbee",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Mejores Focos GU10 Inteligentes (Philips Hue, Tapo L630 y WiZ)",
+  "metaDescription": "Comparativa de ojos de buey GU10 inteligentes regulables y RGB para salones y cocinas: lúmenes reales, profundidad del foco y sincronización en grupo.",
+  "primaryKeyword": "mejores focos gu10 inteligentes",
+  "secondaryKeywords": [
+    "mejores focos gu10 inteligentes amazon",
+    "mejores focos gu10 inteligentes opiniones",
+    "mejores focos gu10 inteligentes especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Philips Hue White & Color GU10",
+    "TP-Link Tapo L630 GU10",
+    "WiZ GU10 Color Wi-Fi",
+    "Ledvance Smart+ GU10 Zigbee"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Casquillo GU10 (220-240V / 120V)",
+    "lumensRange": "345 – 400 lm reales por foco",
+    "kelvinRange": "2200K – 6500K + 16M colores RGB",
+    "criOrIp": "CRI ≥ 80 · Altura clave 54–58 mm",
+    "keyAlert": "Mide el fondo de tu aro empotrable: algunos focos GU10 inteligentes miden 58 mm de largo (4–6 mm más que un halógeno) y pueden chocar con el techo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "10 min de lectura",
+  "wordCount": 2036,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores focos GU10 inteligentes dependen de si vas a agrupar muchos ojos de buey o solo unos pocos: Philips Hue White & Color GU10 (Zigbee + Bluetooth) ofrece la sincronización grupal más rápida y fiable sin saturar el router; TP-Link Tapo L630 es la mejor opción Wi-Fi económica sin hub, mientras que WiZ GU10 y Ledvance Smart+ Zigbee equilibran precio, escenas y compatibilidad con Alexa, Google Home y Matter.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores focos LED GU10 inteligentes",
+    "headers": [
+      "Modelo",
+      "Protocolo",
+      "Flujo y potencia",
+      "Altura / Ángulo",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Philips Hue White & Color GU10",
+        "Zigbee + Bluetooth (Matter vía Bridge)",
+        "400 lm · 4.2W (95 lm/W)",
+        "58 mm · 45°",
+        "45–55 € (pack 2: ~85 €)"
+      ],
+      [
+        "TP-Link Tapo L630 GU10",
+        "Wi-Fi 2.4 GHz (sin hub)",
+        "350 lm · 3.7W (94 lm/W)",
+        "55 mm · 40°",
+        "10–14 € por foco"
+      ],
+      [
+        "WiZ GU10 Color Wi-Fi",
+        "Wi-Fi 2.4 GHz + Bluetooth (Matter)",
+        "345 lm · 4.7W (73 lm/W)",
+        "58 mm · 36°",
+        "13–17 € por foco"
+      ],
+      [
+        "Ledvance Smart+ GU10 Zigbee",
+        "Zigbee 3.0",
+        "350 lm · 4.9W (71 lm/W)",
+        "55 mm · 36°",
+        "14–19 € por foco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue White & Color Ambiance GU10 (400 lm)",
+      "badge": "Mejor para grupos grandes",
+      "bestFor": "Salones, pasillos y cocinas con 6 a 16 ojos de buey que deben encenderse al unísono",
+      "powerAndLumens": "4.2W · 400 lm (95 lm/W)",
+      "kelvinAndCri": "2000K–6500K + RGB · CRI ≥ 80",
+      "protocolOrSocket": "GU10 · Zigbee 3.0 + Bluetooth",
+      "priceRange": "45–55 € / $ (unidad) · Packs más económicos",
+      "keySpecs": [
+        "Nueva generación de 400 lúmenes a 4000K con solo 4.2W",
+        "Regulación ultraprofunda por debajo del 1% sin parpadeo",
+        "Altura estándar de 58 mm y diámetro de 50 mm (MR16/GU10)",
+        "Sincronización instantánea en grupo mediante Hue Bridge (Matter)"
+      ],
+      "pros": [
+        "Cero efecto palomita: 12 focos del techo se encienden y atenúan exactamente a la vez",
+        "Colores pastel y blancos cálidos de 2000K muy conseguidos",
+        "Malla Zigbee robusta que no sobrecarga tu router Wi-Fi doméstico"
+      ],
+      "cons": [
+        "Precio muy elevado si necesitas equipar un salón completo de 10 o 12 focos",
+        "Exige comprar el Hue Bridge para sacar partido a Matter y automatizaciones"
+      ],
+      "analysis": "Iluminar un techo con focos GU10 no es igual que poner una sola bombilla E27 en una lámpara de pie: aquí suelen trabajar entre 4 y 12 focos a la vez. En ese escenario, la nueva generación del Philips Hue GU10 de 400 lúmenes marca una diferencia clara gracias a su arquitectura Zigbee. Al enviar una orden de encendido o cambio de escena desde el móvil o desde un interruptor Hue, todos los focos responden en milisegundos de manera simultánea, sin ese molesto retardo escalonado típico del Wi-Fi barato. Además, su mejora de 350 a 400 lúmenes consumiendo solo 4.2W aporta más claridad en cocinas y salones, con una atenuación nocturna suave que baja prácticamente hasta un brillo de vela sin parpadeos.",
+      "queryES": "Philips Hue GU10 White and Color 400 lm",
+      "queryUS": "Philips Hue GU10 White and Color"
+    },
+    {
+      "name": "TP-Link Tapo L630 GU10",
+      "badge": "Mejor Calidad-Precio Wi-Fi",
+      "bestFor": "Habitaciones, estudios o zonas de TV con 2 a 6 focos sin invertir en puente Zigbee",
+      "powerAndLumens": "3.7W · 350 lm (94 lm/W)",
+      "kelvinAndCri": "2200K–6500K + RGB · CRI ≥ 80",
+      "protocolOrSocket": "GU10 · Wi-Fi 2.4 GHz",
+      "priceRange": "10–14 € / $ (packs de 2 o 4 muy baratos)",
+      "keySpecs": [
+        "No requiere hub ni controlador adicional",
+        "Ángulo de haz de 40° equilibrado entre acento e iluminación general",
+        "Modo Circadiano y programación horaria en la app Tapo",
+        "Monitorización estimada de consumo energético en la aplicación"
+      ],
+      "pros": [
+        "Cuesta una cuarta parte que un foco Hue equivalente",
+        "Consumo muy contenido de solo 3.7W por foco",
+        "Configuración rápida en 1 minuto compatible con Alexa y Google Assistant"
+      ],
+      "cons": [
+        "Si instalas más de 10–12 focos Wi-Fi en routers básicos puedes notar retardos grupales",
+        "No soporta Apple HomeKit ni Matter nativo en la versión L630 estándar"
+      ],
+      "analysis": "El TP-Link Tapo L630 se ha convertido en el foco GU10 inteligente más vendido para quienes buscan domotizar un dormitorio, un rincón de lectura o los focos sobre un mueble de televisión sin gastar cientos de euros. Con apenas 3.7W entrega 350 lúmenes y un haz de 40 grados que resulta muy agradable para iluminación ambiental y de trabajo. Su aplicación Tapo es limpia, estable y permite agrupar varios focos bajo un mismo control, ajustar blancos desde 2200K hasta 6500K y crear horarios de amanecer. Con 4 focos encendidos 4 horas al día, el gasto mensual apenas ronda los 1.77 kWh. Si tienes un router moderno y menos de 8 focos en la misma estancia, su respuesta es más que satisfactoria.",
+      "queryES": "TP-Link Tapo L630 GU10",
+      "queryUS": "TP-Link Tapo L630 GU10 smart bulb"
+    },
+    {
+      "name": "WiZ GU10 Color Wi-Fi (Matter)",
+      "badge": "Mejor con Matter sin Hub",
+      "bestFor": "Usuarios de Apple Home, Google Home o Alexa que quieren compatibilidad Matter directa",
+      "powerAndLumens": "4.7W · 345 lm (73 lm/W)",
+      "kelvinAndCri": "2200K–6500K + RGB · CRI ≥ 80",
+      "protocolOrSocket": "GU10 · Wi-Fi 2.4 GHz + Bluetooth · Matter",
+      "priceRange": "13–17 € / $",
+      "keySpecs": [
+        "Certificación Matter integrada directamente por Wi-Fi sin puente",
+        "Compatible con tecnología SpaceSense (detección de movimiento por Wi-Fi)",
+        "Ángulo de apertura focalizado de 36°",
+        "Efectos dinámicos preconfigurados (chimenea, océano, bosque)"
+      ],
+      "pros": [
+        "Funciona en Apple HomeKit a través de Matter sin comprar hub propietario",
+        "Respaldo de ingeniería Signify (misma matriz que Philips)",
+        "Función SpaceSense permite encender la luz al entrar si hay al menos dos focos WiZ"
+      ],
+      "cons": [
+        "Mide 58 mm de altura, algo justo en aros empotrables muy poco profundos",
+        "Eficacia luminosa algo más baja (73 lm/W) que Tapo L630 y Hue"
+      ],
+      "analysis": "WiZ pertenece a Signify, la misma empresa detrás de Philips Hue, pero enfocado al mercado Wi-Fi directo. Su gran baza en el formato GU10 es la compatibilidad nativa con Matter en las unidades recientes, lo que permite integrarlos sin puente adicional en Apple Home, Google Home, Alexa o SmartThings siempre que tengas un controlador de borde en casa (como un HomePod Mini o Echo reciente). Además, incorpora modos dinámicos muy bien resueltos y la curiosa función SpaceSense, capaz de detectar movimiento analizando pequeñas variaciones de la señal Wi-Fi entre dos focos de la misma habitación sin instalar sensores PIR físicos.",
+      "queryES": "WiZ GU10 Color Matter Wi-Fi",
+      "queryUS": "WiZ GU10 Smart Wi-Fi Color"
+    },
+    {
+      "name": "Ledvance Smart+ GU10 Zigbee",
+      "badge": "Alternativa Zigbee económica",
+      "bestFor": "Instalaciones con Home Assistant, Hue Bridge o Echo con hub Zigbee integrado",
+      "powerAndLumens": "4.9W · 350 lm (71 lm/W)",
+      "kelvinAndCri": "2700K–6500K + RGB · CRI ≥ 80",
+      "protocolOrSocket": "GU10 · Zigbee 3.0",
+      "priceRange": "14–19 € / $",
+      "keySpecs": [
+        "Estándar abierto Zigbee 3.0 compatible con múltiples hubs",
+        "Altura compacta de 55 mm para encajar en la mayoría de ojos de buey",
+        "Haz de 36° con buena definición para destacar cuadros o barras",
+        "Actúa como repetidor de malla Zigbee mientras tiene corriente"
+      ],
+      "pros": [
+        "Excelente opción para ampliar una red Hue o Home Assistant gastando mucho menos",
+        "Encendido simultáneo en grupo sin saturar la red Wi-Fi",
+        "Tamaño contenido de 55 mm similar al de un LED GU10 convencional"
+      ],
+      "cons": [
+        "Necesita obligatoriamente un coordinador Zigbee (no funciona solo por Wi-Fi)",
+        "Los colores saturados y el mínimo de brillo son algo menos finos que en Philips Hue"
+      ],
+      "analysis": "Si quieres los beneficios técnicos de Zigbee —respuesta inmediata en grupo, control local sin depender de la nube y cero saturación del router— pero el presupuesto de equipar 10 focos Hue se dispara, el Ledvance Smart+ GU10 Zigbee es el camino intermedio más sensato. Se empareja sin complicaciones con Zigbee2MQTT en Home Assistant, con altavoces Amazon Echo con hub Zigbee integrado e incluso con puentes compatibles Zigbee 3.0. Con 55 mm de largo entra con menos problemas en falsos techos ajustados que modelos de 58 mm, y aporta 350 lúmenes estables a 4.9W.",
+      "queryES": "Ledvance Smart+ GU10 Zigbee",
+      "queryUS": "Ledvance Smart+ GU10 Zigbee"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Wi-Fi vs Zigbee en focos GU10: por qué importa más que en bombillas E27",
+      "level": 2,
+      "paragraphs": [
+        "En una lámpara de mesa con una sola bombilla E27, elegir Wi-Fi o Zigbee apenas se nota en el día a día. Sin embargo, en un techo con ojos de buey GU10 es habitual instalar 6, 8 o hasta 14 focos en una sola estancia. Si todos son Wi-Fi, cada foco ocupa una dirección IP en tu router de 2.4 GHz; en routers básicos de operadora, tener 20 o 30 dispositivos inteligentes conectados suele provocar desconexiones aleatorias y el llamado efecto palomita, donde los focos de un mismo pasillo se encienden con medio segundo de diferencia entre sí.",
+        "El protocolo Zigbee (como Philips Hue o Ledvance Smart+ Zigbee) crea una red mallada independiente del Wi-Fi donde cada foco retransmite la señal al vecino. Aunque tengas 15 focos en el salón, solo ocupan un cable de red del puente en el router y responden todos a la vez ante una escena o pulsador inalámbrico."
+      ],
+      "bullets": [
+        "Hasta 4–6 focos en una estancia: Wi-Fi (Tapo L630 o WiZ) es práctico y económico.",
+        "Más de 6–8 focos o control por interruptores inalámbricos: Zigbee ofrece mucha mayor fluidez.",
+        "Nunca cortes la corriente desde el interruptor de pared clásico o perderás el control inteligente."
+      ]
+    },
+    {
+      "heading": "El problema oculto del tamaño: mide tu aro empotrable antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Un foco halógeno GU10 clásico o un LED estándar mide entre 50 y 54 mm de longitud total desde el cristal frontal hasta la punta de los pines. En cambio, los focos GU10 inteligentes necesitan alojar la antena, el microcontrolador inalámbrico y el driver regulable dentro del cuerpo, lo que estira muchos modelos hasta los 58 mm o incluso 60 mm.",
+        "Si tu falso techo tiene poca cámara de aire, o si tus aros empotrables llevan el portalámparas fijo en una pletina trasera rígida, esos 4 o 5 milímetros extra impedirán que el foco entre del todo o harán que sobresalga por debajo del techo. Antes de comprar un pack de 8 unidades, saca un foco actual y mide la distancia libre hasta el forjado o el soporte del casquillo."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si tu techo tiene poco fondo, prioriza modelos de 55 mm como Tapo L630 o Ledvance Smart+, o sustituye las pletinas rígidas del aro por portalámparas GU10 sueltos con cable flexible."
+      }
+    },
+    {
+      "heading": "Lúmenes y ángulo de haz: cuántos focos necesitas realmente",
+      "level": 2,
+      "paragraphs": [
+        "Los focos GU10 inteligentes suelen moverse entre 345 y 400 lúmenes reales, una cifra inferior a los focos GU10 LED convencionales de alta potencia que alcanzan 500 o 600 lúmenes. Esto se debe a las limitaciones térmicas del chip inalámbrico dentro de un cuerpo tan pequeño. Para no quedarte corto de luz en cocinas o salones, calcula aproximadamente un foco cada 1.5 a 2 metros cuadrados cuando el techo está a 2.5 metros de altura.",
+        "También influye el ángulo de apertura: 36° concentra un cono de luz marcado ideal para iluminar cuadros, barras o encimeras, mientras que 40°–45° reparte mejor la luz general en habitaciones."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tus focos GU10 inteligentes sin equivocarte",
+    "paragraphs": [
+      "Define primero cuántos focos van en el mismo techo y cómo los vas a encender. Si solo quieres ambientar un rincón de 2 a 4 focos y encenderlos con Alexa o el móvil, TP-Link Tapo L630 o WiZ te ahorrarán comprar un hub y ofrecen muy buen blanco cálido y colores. Si vas a sustituir los 10 focos principales del salón o la cocina, invierte en un ecosistema Zigbee (Philips Hue o Ledvance Smart+) acompañado de un pulsador de pared compatible para que cualquiera en casa pueda encender la luz aunque no use el móvil.",
+      "Por último, revisa siempre el voltaje de tu país (220-240V en España, Argentina, Chile o Perú frente a 120V en México, Colombia o EE. UU.) y comprueba los 55–58 mm de profundidad en al menos uno de tus aros empotrables antes de abrir todas las cajas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué pasa si apago el interruptor de pared con focos GU10 inteligentes?",
+      "answer": "Si cortas la corriente desde el interruptor convencional, el foco se queda sin alimentación y no responderá al móvil, rutinas ni asistentes de voz hasta que vuelvas a encender el interruptor. Para mantener el control de pared, usa un pulsador inalámbrico o un módulo relé en modo desacoplado."
+    },
+    {
+      "question": "¿Son compatibles los focos GU10 inteligentes con un regulador dimmer de pared?",
+      "answer": "No. Todos los focos inteligentes deben recibir alimentación fija sin recortes de fase. Conectarlos a un dimmer tradicional de rueda o pulsador provoca parpadeos, zumbidos y avería en la electrónica del foco. La regulación se hace siempre desde la app o mando inteligente."
+    },
+    {
+      "question": "¿Puedo mezclar focos WiZ o Tapo con Philips Hue en la misma app?",
+      "answer": "No de forma nativa dentro de la app de Philips Hue, porque WiZ y Tapo usan Wi-Fi mientras Hue usa Zigbee. Sin embargo, puedes controlarlos juntos dentro de Google Home, Amazon Alexa o Apple Home (si son Matter)."
+    },
+    {
+      "question": "¿Cuánta electricidad consumen 6 focos GU10 inteligentes en espera (standby)?",
+      "answer": "Cada foco inteligente apagado por app consume entre 0.3W y 0.5W para mantener viva su antena Wi-Fi o Zigbee. En 6 focos supone unos 2.4W constantes, es decir, aproximadamente 1.7 kWh al mes en total."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

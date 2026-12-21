@@ -1,0 +1,168 @@
+{
+  "id": 42,
+  "slug": "como-calcular-cuantos-focos-empotrables-downlights-techo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Cómo Calcular Cuántos Focos Empotrables Poner y a Qué Distancia Separarlos",
+  "metaDescription": "Regla práctica de separación desde la pared (60–80 cm) y entre focos (altura de techo ÷ 2) para evitar zonas oscuras o techos sobrecargados.",
+  "primaryKeyword": "cuantos focos empotrables poner en un techo distancia",
+  "secondaryKeywords": [
+    "cuantos focos empotrables poner en un techo distancia guia",
+    "cuantos focos empotrables poner en un techo distancia calculo",
+    "cuantos focos empotrables poner en un techo distancia consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips Meson Downlight / GU10"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Downlights 120° vs Focos GU10 36°–60°",
+    "lumensRange": "150 – 350 lux según estancia",
+    "kelvinRange": "2700K–3000K (Salón) · 4000K (Cocina/Baño)",
+    "criOrIp": "IP20 general · IP44/IP65 en baños",
+    "keyAlert": "Separación máxima entre focos: Altura del techo ÷ 2 (aprox. 1,25 m en techos de 2,5 m)."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1089,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular cuántos focos empotrables poner, multiplica los metros cuadrados de la habitación por los lux necesarios (150 lux en salón/dormitorio, 300 lux en cocina/baño) y divide el resultado entre los lúmenes de cada foco. En cuanto a la distribución, separa los focos entre 60 y 80 cm de la pared y mantén entre ellos una distancia máxima equivalente a la mitad de la altura del techo (unos 1,20–1,30 m en techos de 2,5 m).",
+  "comparisonTable": {
+    "caption": "Ejemplo práctico de cálculo de focos por estancia (techo estándar 2,5 m)",
+    "headers": [
+      "Estancia y superficie",
+      "Lux objetivo",
+      "Lúmenes totales",
+      "Focos GU10 (400 lm)",
+      "Downlights (1200 lm)"
+    ],
+    "rows": [
+      [
+        "Pasillo (1,1 x 5 m = 5,5 m²)",
+        "120 lux",
+        "660–900 lm",
+        "3–4 focos (cada 1,3 m)",
+        "2 downlights (cada 2,2 m)"
+      ],
+      [
+        "Baño estándar (5 m²)",
+        "250–300 lux",
+        "1.250–1.500 lm",
+        "4 focos GU10",
+        "2 downlights IP44"
+      ],
+      [
+        "Cocina rectangular (10 m²)",
+        "300–350 lux",
+        "3.000–3.500 lm",
+        "6–8 focos GU10",
+        "3 downlights 12W"
+      ],
+      [
+        "Dormitorio principal (12 m²)",
+        "150 lux",
+        "1.800 lm",
+        "4–6 focos (perimetral)",
+        "2 downlights (o plafón)"
+      ],
+      [
+        "Salón-comedor (20 m²)",
+        "150–200 lux",
+        "3.000–4.000 lm",
+        "8–10 focos (2 circuitos)",
+        "4 downlights 12W"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Meson Downlight / GU10",
+      "badge": "Referencia de Instalación",
+      "bestFor": "Proyectos de falso techo que buscan luz homogénea y recorte limpio",
+      "powerAndLumens": "13W · 1300 lm (Downlight) / 4.6W · 355 lm (GU10)",
+      "kelvinAndCri": "3000K o 4000K · CRI ≥ 80",
+      "protocolOrSocket": "220-240V AC · Driver integrado",
+      "priceRange": "9–14 € / $ (unidad)",
+      "keySpecs": [
+        "Difusor mate integrado de apertura amplia (110°–120°)",
+        "Chasis extraplano para falsos techos con poca cámara",
+        "Instalación rápida con muelles recubiertos",
+        "Certificación EyeComfort sin parpadeo visible"
+      ],
+      "pros": [
+        "Con 2 o 3 unidades iluminas una cocina entera sin llenar el techo de agujeros",
+        "Luz muy uniforme sin conos duros ni sombras en el suelo",
+        "Fiabilidad probada de marca líder a precio contenido"
+      ],
+      "cons": [
+        "En la versión downlight integrada hay que cambiar todo el foco si falla",
+        "No es regulable en intensidad en su versión básica"
+      ],
+      "analysis": "A la hora de planificar un falso techo de pladur o escayola, el Philips Meson Downlight ilustra a la perfección por qué un downlight de apertura ancha requiere menos perforaciones que un ojo de buey GU10 clásico. Mientras un foco GU10 estándar de 36° entrega unos 355-400 lúmenes concentrados y exige separaciones máximas de 1,2 metros para que sus haces se solapen, un downlight Philips Meson de 13W entrega 1300 lúmenes a 110°, permitiendo espaciarlos entre 1,8 y 2,2 metros manteniendo una uniformidad impecable en cocinas, baños y pasillos.",
+      "queryES": "Philips Meson Downlight LED empotrable 13W",
+      "queryUS": "Philips LED Recessed Downlight 4 inch 6 inch"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula exacta para calcular el número de focos por metro cuadrado",
+      "level": 2,
+      "paragraphs": [
+        "Evita calcular focos 'a ojo' o copiando el plano de otro piso con distinta altura de techo. El método profesional parte de tres datos: la superficie de la estancia (largo x ancho en m²), el nivel de iluminancia recomendado en lux según la actividad (150 lux en zonas de descanso, 300 lux en cocina o estudio) y el flujo luminoso real en lúmenes (lm) del foco elegido.",
+        "Multiplica los metros cuadrados por los lux necesarios y aplica un factor de aprovechamiento de 1,2 (para compensar la absorción de paredes oscuras y muebles). Por ejemplo, en una cocina de 10 m² a 300 lux necesitas 3.000 x 1,2 = 3.600 lúmenes totales. Si instalas focos GU10 de 450 lúmenes cada uno, necesitarás 3.600 ÷ 450 = 8 focos. Si en cambio montas downlights extraplanos de 1.200 lúmenes, bastará con 3 unidades bien repartidas."
+      ],
+      "callout": {
+        "label": "Regla de separación",
+        "text": "En techos estándar de 2,50 m de altura, separa los focos GU10 de 36°-60° a un máximo de 1,25 m entre sí y a 60-80 cm de la pared. Para downlights amplios de 120°, puedes ampliar la distancia entre focos hasta 1,80-2,20 m."
+      }
+    },
+    {
+      "heading": "Distancia a la pared: el truco de los 60–80 cm para evitar sombras",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual en reformas de cocinas y dormitorios es alinear los focos en el centro exacto de la habitación o pegarlos demasiado a la pared. Si colocas un foco a menos de 30 cm del tabique, proyectará un arco de luz muy marcado y feo sobre la pintura, exagerando cualquier imperfección del yeso. Además, en una cocina donde la encimera mide 60 cm de fondo, poner el foco pegado a los muebles altos hace que la puerta del armario tape la luz.",
+        "La medida óptima desde la pared hasta el centro del primer foco es de 60 a 80 cm en salones y dormitorios, y de unos 70 a 75 cm en cocinas (justo sobre el borde exterior de la encimera para que ilumine la zona de corte sin que tu propia cabeza haga sombra)."
+      ]
+    },
+    {
+      "heading": "Diferencia de reparto entre focos GU10 (36°–60°) y Downlights (120°)",
+      "level": 2,
+      "paragraphs": [
+        "La distancia entre focos depende directamente del ángulo de apertura del haz luminoso. Con bombillas GU10 focales de 36° o 40°, los conos de luz son estrechos; si los separas más de 1,30 metros en un techo de 2,5 m, quedarán zonas en penumbra a la altura de la cintura. Por eso requieren cuadrículas más densas (y permiten crear efectos decorativos muy elegantes).",
+        "Los downlights extraplanos con difusor opal abren el haz a 110°–120° y mezclan la luz mucho antes de llegar al suelo. Eso permite reducir el número de agujeros en el falso techo a menos de la mitad y mantener distancias de 1,8 a 2,2 metros entre centros sin que aparezcan manchas oscuras."
+      ],
+      "bullets": [
+        "Separa en dos encendidos (dos circuitos) los salones con más de 6 focos para modular ambientes.",
+        "Evita colocar un foco empotrable justo encima de las aspas de un ventilador de techo (produce efecto estroboscópico).",
+        "En pasillos estrechos (< 1,10 m), una sola línea centrada cada 1,2–1,5 m es suficiente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué distancia se ponen los focos empotrables en un pasillo?",
+      "answer": "En un pasillo estándar de 1 metro de ancho y 2,5 m de techo, coloca una fila centrada de focos GU10 cada 1,20 a 1,40 metros, dejando unos 70-80 cm desde las puertas de los extremos."
+    },
+    {
+      "question": "¿Qué diámetro de corte es mejor elegir para empotrables en falso techo?",
+      "answer": "Para ojos de buey GU10 el corte estándar es de 70 a 80 mm (fáciles de sustituir en el futuro). Para downlights extraplanos de iluminación general en cocinas o baños, los cortes más comunes en España son 150-170 mm (12W) y 200-205 mm (18W-20W)."
+    },
+    {
+      "question": "¿Cuántos focos LED necesito para un salón de 20 metros cuadrados?",
+      "answer": "Para un salón de 20 m² (3.000 a 3.600 lúmenes totales), puedes instalar 8 focos GU10 de 400-450 lm repartidos en dos líneas de 4 unidades, o bien 4 downlights de 900-1000 lm combinados con una lámpara de pie para lectura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

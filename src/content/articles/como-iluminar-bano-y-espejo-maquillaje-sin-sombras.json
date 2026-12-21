@@ -1,0 +1,173 @@
+{
+  "id": 62,
+  "slug": "como-iluminar-bano-y-espejo-maquillaje-sin-sombras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Cómo Iluminar el Espejo del Baño para Maquillarse o Afeitarse Sin Sombras",
+  "metaDescription": "Luz frontal lateral frente a focos cenitales que marcan ojeras: por qué 4000K con CRI ≥ 90 a ambos lados del rostro da el resultado más fiel.",
+  "primaryKeyword": "como iluminar espejo bano maquillarse sin sombras",
+  "secondaryKeywords": [
+    "como iluminar espejo bano maquillarse sin sombras guia",
+    "como iluminar espejo bano maquillarse sin sombras calculo",
+    "como iluminar espejo bano maquillarse sin sombras consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips MyBathroom Aplique Espejo IP44"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Aplique LED integrado / G9 / E14 lateral",
+    "lumensRange": "600 – 1,000 lm frontales en espejo",
+    "kelvinRange": "4000K (Blanco neutro fiel)",
+    "criOrIp": "CRI ≥ 90 · Mínimo IP44 en zona húmeda",
+    "keyAlert": "Nunca coloques un foco empotrable justo encima de tu cabeza frente al espejo: proyectará sombras duras bajo ojos, nariz y barbilla."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para maquillarte o afeitarte sin sombras en el baño necesitas iluminación frontal y simétrica a la altura del rostro (aproximadamente a 150–165 cm del suelo), utilizando apliques verticales a ambos lados del espejo o un espejo retroiluminado frontal con 4000K de temperatura de color, CRI ≥ 90 y protección mínima IP44 frente a la humedad.",
+  "comparisonTable": {
+    "caption": "Especificaciones técnicas recomendadas por zona del baño (Kelvin, CRI e IP)",
+    "headers": [
+      "Zona del baño",
+      "Iluminancia / Flujo",
+      "Temperatura (Kelvin)",
+      "CRI mínimo",
+      "Grado IP exigido"
+    ],
+    "rows": [
+      [
+        "Iluminación general de techo",
+        "200 – 300 lm/m²",
+        "3500K – 4000K",
+        "CRI ≥ 85",
+        "IP44 (fuera de ducha)"
+      ],
+      [
+        "Espejo (maquillaje / afeitado)",
+        "500 lux (600–1,000 lm frontales)",
+        "4000K (Neutro fiel)",
+        "CRI ≥ 90 (ideal R9 > 50)",
+        "IP44"
+      ],
+      [
+        "Zona de ducha / bañera (Zona 1)",
+        "150 – 200 lm/m²",
+        "3000K – 4000K",
+        "CRI ≥ 80",
+        "IP65 obligatorio (12V/24V o estanco)"
+      ],
+      [
+        "Luz nocturna bajo mueble",
+        "100 – 200 lm totales",
+        "2200K – 2700K",
+        "CRI ≥ 80",
+        "IP44 / IP65"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips MyBathroom Aplique de Espejo LED IP44",
+      "badge": "Estándar Seguro para Espejo",
+      "bestFor": "Instalación rápida sobre o junto al espejo con protección certificada contra salpicaduras IP44.",
+      "powerAndLumens": "6W – 11W · 600 – 1,100 lm según longitud",
+      "kelvinAndCri": "4000K (o 2700K según variante) · CRI ≥ 80–90",
+      "protocolOrSocket": "LED integrado 220-240V · IP44",
+      "priceRange": "35 – 55 €",
+      "keySpecs": [
+        "Certificación IP44 diseñada específicamente para ambientes con vapor y humedad",
+        "Difusor opalino sintético que suaviza el haz y evita deslumbramiento directo",
+        "Disponible en formatos de 30 cm a 60 cm para adaptarse al ancho del lavabo",
+        "Chasis resistente a la corrosión con montaje directo a pared o mueble"
+      ],
+      "pros": [
+        "Reparto uniforme de la luz sin puntos LED visibles que molesten a la vista",
+        "Cumple con la normativa eléctrica de zonas húmedas en cuartos de baño",
+        "Vida útil estimada de 15,000 a 25,000 horas sin mantenimiento"
+      ],
+      "cons": [
+        "Comprueba en la ficha exacta si la variante elegida es 4000K (algunas referencias MyBathroom vienen en 2700K)",
+        "Al ser LED integrado no permite cambiar la bombilla por separado tras agotarse"
+      ],
+      "analysis": "La gama Philips MyBathroom resuelve los dos fallos más peligrosos de improvisar luminarias de salón en el baño: el deslumbramiento directo sobre el cristal y la falta de sellado frente al vapor de la ducha. Su difusor opalino continuo reparte entre 600 y 1,100 lúmenes de forma homogénea, evitando los reflejos puntuales molestos al mirar el espejo de cerca. Si tienes espacio lateral a ambos lados del espejo, instalar dos apliques verticales en 4000K elimina prácticamente cualquier sombra facial; si solo dispones de un punto de luz superior, asegúrate de que el aplique mida al menos el 75 % del ancho del espejo y tenga un difusor inclinado hacia el rostro.",
+      "queryES": "Philips MyBathroom aplique espejo LED IP44 4000K",
+      "queryUS": "Philips bathroom vanity wall light IP44 4000K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los focos cenitales del techo arruinan el maquillaje y el afeitado",
+      "level": 2,
+      "paragraphs": [
+        "El error arquitectónico más frecuente en cuartos de baño consiste en colocar un único downlight empotrable justo encima del lavabo. Cuando te acercas al espejo, la luz cae verticalmente desde el techo sobre la frente, el puente de la nariz y los pómulos, proyectando sombras oscuras e irreales bajo los ojos (marcando ojeras), debajo de la nariz y bajo el labio inferior.",
+        "Al intentar compensar esas sombras con corrector o base de maquillaje bajo una luz cenital dura, el resultado al salir a la luz natural del día suele verse excesivo o mal difuminado. Para eliminar las sombras faciales por completo, la fuente de luz debe llegar de frente o desde ambos laterales a la altura aproximada de los ojos, rellenando las cavidades del rostro de manera simétrica."
+      ],
+      "callout": {
+        "label": "Geometría ideal del espejo",
+        "text": "Coloca dos apliques verticales a izquierda y derecha del espejo separados entre 70 y 90 cm entre sí, con el centro luminoso situado entre 150 y 165 cm desde el suelo."
+      }
+    },
+    {
+      "heading": "Temperatura de color (4000K) y CRI ≥ 90: la pareja imprescindible",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con una colocación lateral perfecta, una mala calidad espectral distorsionará el tono real de tu piel. Si instalas bombillas muy cálidas (2700K), el exceso de componente amarillo-ámbar oculta las rojeces y hace que parezcas más bronceado; por el contrario, una luz excesivamente fría (6000K–6500K) aporta un matiz azulado cadavérico que induce a aplicar tonos demasiado cálidos.",
+        "El punto óptimo de equilibrio es el blanco neutro de 4000K (con un margen aceptable entre 3800K y 4500K), que emula con fidelidad la luz diurna de media mañana. Junto a los Kelvin, exige siempre un Índice de Reproducción Cromática CRI ≥ 90. Un CRI 80 estándar suele tener un rendimiento pobre en el índice R9 (tonos rojos profundos), exactamente el espectro que define el color natural de la piel humana, los labios y los rubores."
+      ],
+      "bullets": [
+        "2700K–3000K: perfecto para una ducha relajante nocturna, pero impreciso para maquillarse.",
+        "4000K + CRI ≥ 90: reproducción fiel de tonos piel, bases, labiales y contorno de barba.",
+        "500–700 lux en el plano del rostro (unos 600–1,000 lm frontales con difusor mate)."
+      ]
+    },
+    {
+      "heading": "Tres formas de iluminar el espejo según tu toma eléctrica",
+      "level": 2,
+      "paragraphs": [
+        "La solución fotométrica ideal es instalar dos apliques verticales estrechos flanqueando el espejo a ambos lados. Al emitir luz difusa en paralelo al rostro, eliminan el 100 % de las sombras laterales y verticales. Si tu baño es estrecho y no hay espacio a los lados, la segunda mejor opción es un espejo con banda LED frontal integrada en los cuatro bordes (evita los que solo iluminan por detrás contra la pared, ya que crean halo decorativo pero apenas dan 150–200 lux sobre la cara).",
+        "Si ya tienes un único punto de luz cableado justo encima del espejo y no quieres hacer obra, elige una barra aplique horizontal larga (mínimo 50–60 cm) con difusor opalino inclinado hacia adelante a unos 15–20 cm de la pared, nunca un foco puntual pequeño que concentre la sombra bajo la barbilla."
+      ]
+    },
+    {
+      "heading": "Seguridad eléctrica en el baño: grados IP44 e IP65 obligatorios",
+      "level": 2,
+      "paragraphs": [
+        "La electricidad y el vapor de agua exigen respetar las zonas de seguridad reglamentarias (REBT ITC-BT-27 en España y normativas equivalentes en Latinoamérica). Dentro de la Zona 1 (vertical de la bañera o plato de ducha hasta 2.25 metros de altura) es obligatorio instalar luminarias con protección mínima IP65 contra chorros de agua, preferiblemente alimentadas a muy baja tensión de seguridad (12V o 24V).",
+        "En la Zona 2 (hasta 60 cm alrededor del borde de la bañera o ducha y encima del lavabo expuesto a salpicaduras y condensación), cualquier aplique o downlight debe contar como mínimo con certificación IP44. Instalar una bombilla o aplique IP20 de salón justo sobre el lavabo provoca oxidación prematura en los contactos, disparos del interruptor diferencial y riesgo eléctrico real."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor luz cálida o fría para maquillarse en el baño?",
+      "answer": "Ninguna de las dos extremas: la mejor opción es luz blanca neutra de 4000K con un CRI ≥ 90. La luz muy cálida (2700K) amarillea el rostro y oculta imperfecciones, mientras que la luz muy fría (6500K) apaga el tono natural de la piel y altera la percepción del maquillaje."
+    },
+    {
+      "question": "¿Basta con un espejo retroiluminado por detrás para maquillarse sin sombras?",
+      "answer": "No suele ser suficiente por sí solo. La retroiluminación trasera rebota contra la pared creando un efecto ambiental agradable, pero no proyecta luz directa sobre tu rostro. Para maquillarte o afeitarte con precisión, busca espejos con franja LED frontal translúcida integrada en el propio cristal o combina el espejo con apliques frontales."
+    },
+    {
+      "question": "¿Cuántos lúmenes necesita el aplique del espejo del baño?",
+      "answer": "Para un lavabo estándar de 60 a 90 cm de ancho, necesitas entre 600 y 1,000 lúmenes frontales repartidos de forma uniforme a través de un difusor opalino mate. Si instalas dos apliques laterales, dos unidades de 400–500 lúmenes cada una ofrecen el equilibrio perfecto sin deslumbrar."
+    },
+    {
+      "question": "¿Qué grado IP necesito para el aplique encima del lavabo?",
+      "answer": "Se recomienda un grado de protección mínimo IP44, que protege la electrónica interna contra salpicaduras de agua y entrada de vapor denso. Si el espejo está a menos de 60 cm de una ducha abierta sin mampara alta, sube a IP65 por seguridad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

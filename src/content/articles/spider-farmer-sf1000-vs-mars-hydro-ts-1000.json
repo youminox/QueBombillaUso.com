@@ -1,0 +1,209 @@
+{
+  "id": 217,
+  "slug": "spider-farmer-sf1000-vs-mars-hydro-ts-1000",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Spider Farmer SF1000 vs Mars Hydro TS 1000: Comparativa Cultivo LED",
+  "metaDescription": "Diodos Samsung LM301H EVO de máxima eficacia frente a 150W con reflector económico: PPFD real, temperatura en armario 60×60 y consumo eléctrico.",
+  "primaryKeyword": "spider farmer sf1000 vs mars hydro ts 1000",
+  "secondaryKeywords": [
+    "spider farmer sf1000 vs mars hydro ts 1000 amazon",
+    "spider farmer sf1000 vs mars hydro ts 1000 opiniones",
+    "spider farmer sf1000 vs mars hydro ts 1000 especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Spider Farmer SF1000 EVO",
+    "Mars Hydro TS 1000"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Quantum Board LED Cultivo Interior (60×60 / 70×70 cm)",
+    "lumensRange": "PPE: 3,14 µmol/J (SF1000 EVO) vs 2,3 µmol/J (TS 1000)",
+    "kelvinRange": "Full Spectrum 3000K + 5000K + 660nm + IR",
+    "criOrIp": "IP65 (placa sellada SF) · 100W vs 150W reales",
+    "keyAlert": "El TS 1000 consume 50W más (150W vs 100W), pero su eficacia menor genera más calor en el armario; el SF1000 EVO rinde casi igual gastando un 33 % menos de luz."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1648,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Spider Farmer SF1000 EVO (100W) es superior en eficiencia eléctrica, temperatura de trabajo y longevidad gracias a sus diodos Samsung LM301H EVO de 3,14 µmol/J, ideal para armarios de 60×60 cm. El Mars Hydro TS 1000 (150W) ofrece mayor potencia bruta para floración en espacios de 70×70 cm o 80×80 cm a un precio más bajo, aunque genera más calor y consume un 50 % más de electricidad.",
+  "comparisonTable": {
+    "caption": "Spider Farmer SF1000 EVO vs Mars Hydro TS 1000: parámetros fotométricos y eléctricos",
+    "headers": [
+      "Especificación",
+      "Spider Farmer SF1000 EVO",
+      "Mars Hydro TS 1000 (Versión actual)"
+    ],
+    "rows": [
+      [
+        "Consumo eléctrico real",
+        "100 W (±5 %)",
+        "150 W (±5 %)"
+      ],
+      [
+        "Diodos LED principales",
+        "Samsung LM301H EVO + Osram 660nm/IR",
+        "BridgeLux SMD Full Spectrum"
+      ],
+      [
+        "Eficacia fotónica (PPE)",
+        "Hasta 3,14 µmol/J (diodo) / ~2,7 sistema",
+        "2,3 µmol/J"
+      ],
+      [
+        "Cobertura óptima (Floración)",
+        "60 × 60 cm (70×70 cm máx)",
+        "70 × 70 cm a 80 × 80 cm"
+      ],
+      [
+        "Diseño térmico y ruido",
+        "Disipador aluminio plano sin ventilador (0 dB)",
+        "Capucha reflectora aluminio sin ventilador (0 dB)"
+      ],
+      [
+        "Regulación y Daisy Chain",
+        "Dimmer 10-100 % + RJ12 Daisy Chain",
+        "Dimmer 0-100 % + RJ12 Daisy Chain"
+      ],
+      [
+        "Voltaje de red",
+        "100–277V AC (apto España y Latam)",
+        "100–277V AC (apto España y Latam)"
+      ],
+      [
+        "Precio orientativo",
+        "125–155 € / $",
+        "105–130 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Spider Farmer SF1000 EVO (Diodos Samsung LM301H EVO)",
+      "badge": "Máxima Eficacia y Menor Calor",
+      "bestFor": "Armarios de 60×60 cm o 70×70 cm donde se busca el máximo rendimiento gramo/vatio con temperatura controlada",
+      "powerAndLumens": "100W reales · PPF ~270 µmol/s (PPE hasta 3,14 µmol/J)",
+      "kelvinAndCri": "3000K + 5000K + Rojo profundo 660nm + IR 730nm",
+      "protocolOrSocket": "100-277V AC · Driver desmontable/plano · IP65 en placa",
+      "priceRange": "125–155 € / $",
+      "keySpecs": [
+        "Chips Samsung LM301H EVO de última generación (mayor flujo azul/verde)",
+        "Recubrimiento impermeable en los diodos frente a humedad alta de cultivo",
+        "Conexión en cadena (Daisy Chain) hasta 20 paneles con un solo dimmer",
+        "Sin ventiladores móviles: refrigeración pasiva totalmente silenciosa"
+      ],
+      "pros": [
+        "Consume un 33 % menos electricidad que el TS 1000 manteniendo un PPFD excelente en 60×60",
+        "Calienta mucho menos el armario, facilitando mantener 24–26 °C en verano",
+        "Diodos protegidos con barniz transparente frente a pulverizaciones foliares"
+      ],
+      "cons": [
+        "En armarios de 80×80 cm los bordes quedan justos para floración exigente",
+        "Cuesta alrededor de 20–30 € más que el Mars Hydro pese a tener 100W"
+      ],
+      "analysis": "La actualización EVO del clásico Spider Farmer SF1000 eleva el listón de eficiencia energética en la gama de entrada. Al montar los nuevos diodos Samsung LM301H EVO junto con rojos profundos de 660 nm, logra transformar cada vatio eléctrico en fotones fotosintéticamente activos (PAR) con pérdidas mínimas por calor. En un armario estándar de 60×60 cm colgado a 35–40 cm del dosel en floración, entrega una media homogénea de 650 a 800 µmol/m²/s con solo 100W de consumo en el enchufe. Para cultivadores domésticos con tarifas eléctricas caras o en habitaciones cálidas donde la extracción de aire no puede ir al máximo por ruido, esta diferencia de eficiencia térmica frente a paneles de 150W supone cultivar sin estrés por calor ni picos en la factura.",
+      "queryES": "Spider Farmer SF1000 EVO Samsung LM301H",
+      "queryUS": "Spider Farmer SF1000 EVO LED grow light"
+    },
+    {
+      "name": "Mars Hydro TS 1000 (150W con Reflector)",
+      "badge": "Más Potencia Bruta por Euro",
+      "bestFor": "Armarios de 70×70 cm u 80×80 cm en espacios frescos que buscan máxima potencia inicial al menor precio",
+      "powerAndLumens": "150W reales · PPF ~343 µmol/s (PPE 2,3 µmol/J)",
+      "kelvinAndCri": "3200–4200K + 5200–6800K + Rojo 660nm + IR",
+      "protocolOrSocket": "100-277V AC · Driver extraíble fuera del armario",
+      "priceRange": "105–130 € / $",
+      "keySpecs": [
+        "Potencia real de 150W regulable del 0 % al 100 %",
+        "Carcasa blanca reflectora inclinada para concentrar la luz hacia abajo",
+        "Driver desmontable con cable de extensión para sacarlo fuera del armario",
+        "Puerto RJ12 para controlar varios paneles en serie"
+      ],
+      "pros": [
+        "Entrega un PPF total superior (343 frente a 270 µmol/s) para cubrir 80×80 cm",
+        "El driver se puede desatornillar y colocar fuera de la carpa para restar calor",
+        "Precio muy competitivo para iniciarse con 150W reales"
+      ],
+      "cons": [
+        "Diodos BridgeLux menos eficientes (2,3 µmol/J), mayor degradación a largo plazo",
+        "La placa sin recubrimiento de silicona es más sensible a salpicaduras directas"
+      ],
+      "analysis": "El Mars Hydro TS 1000 apuesta por la fuerza bruta económica. En lugar de pagar la licencia de los diodos Samsung tope de gama, utiliza una matriz densa de chips BridgeLux alimentados a 150W dentro de una bandeja de aluminio blanco que actúa como campana reflectora. Aunque su eficacia fotónica (2,3 µmol/J) es inferior a la del Spider Farmer EVO, al inyectar un 50 % más de potencia eléctrica acaba entregando un flujo total de fotones mayor (~343 µmol/s), lo que le permite llenar mejor las esquinas de un armario de 70×70 cm o incluso 80×80 cm durante la fase de floración. Su mejor baza de diseño es que el driver viene montado sobre una chapa desmontable: en verano puedes sacarlo fuera del armario para evacuar parte del calor generado por esos 150W.",
+      "queryES": "Mars Hydro TS 1000 LED cultivo 150W",
+      "queryUS": "Mars Hydro TS 1000 LED grow light"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diodos Samsung LM301H EVO vs BridgeLux: por qué 100W pueden competir con 150W",
+      "level": 2,
+      "paragraphs": [
+        "En iluminación hortícola no debes fijarte en los vatios consumidos de la pared para medir la luz que reciben tus plantas, sino en el PPF (Flujo de Fotones Fotosintéticos, en µmol/s) y en la eficacia (PPE, en µmol/J). El Spider Farmer SF1000 EVO convierte la electricidad en luz útil a razón de unos 2,7 µmol por julio a nivel de sistema (3,14 µmol/J a nivel de diodo), mientras que el Mars Hydro TS 1000 trabaja a 2,3 µmol/J.",
+        "Esto significa que, aunque el TS 1000 consume un 50 % más de electricidad (150W frente a 100W), solo produce un 27 % más de fotones totales. El resto de esa energía extra en el Mars Hydro se transforma directamente en calor que debes extraer de la habitación."
+      ],
+      "callout": {
+        "label": "Ahorro eléctrico en ciclo completo",
+        "text": "En un cultivo estándar (18h en crecimiento durante 30 días + 12h en floración durante 65 días), el SF1000 EVO consume 132 kWh totales frente a los 198 kWh del TS 1000. A 0,18 €/kWh, el Spider Farmer ahorra unos 12 € por cosecha, amortizando su sobrecoste inicial en apenas dos ciclos."
+      }
+    },
+    {
+      "heading": "Cobertura real en armarios de 60×60 cm frente a 80×80 cm",
+      "level": 2,
+      "paragraphs": [
+        "En un armario pequeño de 60×60 cm (0,36 m²), el Spider Farmer SF1000 EVO es el rey indiscutible: sus 270 µmol/s repartidos en esa superficie ofrecen una densidad media teórica de 750 µmol/m²/s, justo el punto dulce para plantas de alto requerimiento lumínico sin necesidad de suplementar con CO₂.",
+        "Si en cambio tu armario mide 80×80 cm (0,64 m²), el SF1000 EVO se queda corto en los perímetros exteriores (bajando de 400 µmol/m²/s en las esquinas). Ahí es donde los 150W y la campana reflectora del Mars Hydro TS 1000 sacan ventaja real, cubriendo mejor los laterales sin obligarte a subir tanto el presupuesto hacia luminarias de 200W–240W."
+      ]
+    },
+    {
+      "heading": "Temperatura interna, ruido y protección frente a humedad",
+      "level": 2,
+      "paragraphs": [
+        "Ninguno de los dos paneles incorpora ventiladores en su chasis, por lo que ambos son 100 % silenciosos (0 dB). La diferencia térmica está en cuánto suben la temperatura del armario: el SF1000 EVO trabaja sorprendentemente tibio gracias a su menor vataje y su placa disipadora de aluminio grueso, subiendo apenas 2–3 °C respecto a la habitación con un extractor básico.",
+        "El TS 1000, al disipar 150W con menor eficiencia, calienta más el dosel superior si lo acercas por debajo de 30 cm. Además, Spider Farmer aplica una película protectora transparente sobre los diodos (grado IP65 en la placa) que evita sulfataciones cuando la humedad relativa sube del 70 % en fase vegetativa."
+      ]
+    },
+    {
+      "heading": "Veredicto cerrado: cuál elegir según tu armario y presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Elige el Spider Farmer SF1000 EVO si tienes un armario de 60×60 cm (o 70×70 cm), vives en una zona cálida donde controlar la temperatura es prioritario, valoras la protección impermeable en los diodos y quieres la menor factura eléctrica posible a largo plazo.",
+        "Elige el Mars Hydro TS 1000 si tu armario es de 70×70 cm u 80×80 cm, cultivas en un sótano o habitación fresca donde un poco de calor extra incluso ayuda en invierno, y buscas la mayor cantidad de luz bruta posible por debajo de 130 €."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo colgar y regular cualquiera de estos paneles sin quemar las hojas",
+    "paragraphs": [
+      "Tanto el SF1000 EVO como el TS 1000 incluyen poleas ajustables de trinquete y potenciómetro regulador integrado. Durante la fase de plántula y esquejes, no pongas nunca el panel al 100 %: colócalo a 50–60 cm de altura y regula el dimmer al 30 %–40 % para entregar unos 200–300 µmol/m²/s sin estresar las raíces jóvenes.",
+      "En crecimiento vegetativo sube progresivamente al 60 %–75 % a 45 cm de distancia, y reserva el 100 % de potencia únicamente para la fase de floración a 30–35 cm (en el SF1000) o 35–40 cm (en el TS 1000). Si notas que las puntas de las hojas superiores se curvan hacia arriba en forma de taco, sube el panel 5–10 cm o baja el dimmer al 85 %."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál de los dos paneles produce más cosecha en un armario 60×60 cm?",
+      "answer": "En 60×60 cm ambos consiguen resultados muy similares en peso seco (entre 100 y 150 g en manos experimentadas), pero el Spider Farmer SF1000 EVO logra una mejor relación gramo/vatio (hasta 1,5 g/W frente a ~1,0 g/W del TS 1000) y menor riesgo de estrés térmico."
+    },
+    {
+      "question": "¿Funcionan ambos en España (230V) y Latinoamérica (110V–127V)?",
+      "answer": "Sí. Tanto el driver del Spider Farmer SF1000 EVO como el del Mars Hydro TS 1000 admiten un rango universal de 100–277V AC a 50/60 Hz. Solo asegúrate de seleccionar el enchufe europeo (EU) en Amazon.es o el enchufe americano (US) si compras en Amazon.com para México o Colombia."
+    },
+    {
+      "question": "¿Se nota la falta de protección IP65 en los diodos del Mars Hydro TS 1000?",
+      "answer": "En condiciones normales de armario (45 %–65 % de humedad) no da problemas, pero si pulverizas agua o fungicidas sobre las plantas con la luz encendida, las gotas sobre los diodos desnudos del TS 1000 pueden provocar quemaduras puntuales o corrosión. Apaga siempre el panel y espera 10 minutos antes de pulverizar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "que-es-deslumbramiento-ugr-19-oficinas-y-estudios",
+    "normativa-iluminacion-oficinas-comercios-talleres-lux",
+    "que-son-par-ppfd-dli-lamparas-led-plantas-interior"
+  ]
+}

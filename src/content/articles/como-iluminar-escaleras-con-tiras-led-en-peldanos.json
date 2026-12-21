@@ -1,0 +1,162 @@
+{
+  "id": 218,
+  "slug": "como-iluminar-escaleras-con-tiras-led-en-peldanos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiras-led-rgbic-y-ambilight-tv",
+  "title": "Cómo Instalar Tiras LED en Peldaños de Escalera con Encendido Automático",
+  "metaDescription": "Perfil antigolpes en nariz de peldaño, colocación de sensores en primer y último escalón y previsión de tubo corrugado en obra o reforma.",
+  "primaryKeyword": "como poner tiras led en peldanos escalera",
+  "secondaryKeywords": [
+    "como poner tiras led en peldanos escalera guia",
+    "como poner tiras led en peldanos escalera calculo",
+    "como poner tiras led en peldanos escalera consejos"
+  ],
+  "amazonBrandsModels": [
+    "BTF-Lighting COB 24V + Perfil Escalera"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tira LED COB 24V DC + Perfil aluminio escalera",
+    "lumensRange": "400 – 800 lm/m (cálida señalización)",
+    "kelvinRange": "2700K – 3000K (Cálido sin deslumbramiento)",
+    "criOrIp": "IP20 / IP65 · 5W–10W por metro",
+    "keyAlert": "Nunca pegues tiras LED vistas sin perfil de aluminio bajo el peldaño: el calor despega el adhesivo y los diodos SMD se reflejan como puntos en el suelo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1346,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminar peldaños de escalera con acabado profesional y encendido automático secuencial, usa tiras LED COB de 24V en tono cálido (2700K–3000K) alojadas en perfiles de aluminio con difusor opal orientados a 45° bajo el vuelo de cada escalón. Instala dos sensores PIR en el primer y último peldaño conectados a un controlador secuencial y pasa un cable paralelo desde cada escalón hasta el registro de la fuente de alimentación.",
+  "comparisonTable": {
+    "caption": "Opciones de instalación según el estado de tu escalera (obra nueva vs escalera terminada)",
+    "headers": [
+      "Tipo de instalación",
+      "Cableado necesario",
+      "Tipo de tira y perfil recomendado",
+      "Encendido secuencial",
+      "Dificultad de montaje"
+    ],
+    "rows": [
+      [
+        "En obra o reforma (regata/tabique)",
+        "Tubo corrugado 16 mm de cada peldaño a caja central",
+        "COB 24V (8W/m) + Perfil empotrado o bajo nariz",
+        "Sí (controlador 16–32 canales)",
+        "Media (requiere albañilería previa)"
+      ],
+      [
+        "Escalera de madera ya instalada",
+        "Cable fino oculto por zanquín lateral o bajo huella",
+        "COB 24V (5–8W/m) + Perfil aluminio 45° bajo vuelo",
+        "Sí o encendido conjunto",
+        "Media-Alta (taladro oculto lateral)"
+      ],
+      [
+        "Escalera terminada sin obras (pasamano)",
+        "Un único cable 24V por debajo del pasamano",
+        "COB 24V (10W/m) + Perfil redondo en barandilla",
+        "No (encendido completo por 2 sensores)",
+        "Baja (limpia y reversible)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BTF-Lighting Tira LED COB 24V 3000K CRI90+ (5m)",
+      "badge": "Luz Continua Sin Puntos",
+      "bestFor": "Peldaños de escalera, pasamanos y rodapiés donde el reflejo en mármol, porcelánico o madera barnizada delata los LED individuales",
+      "powerAndLumens": "10W/m (800–900 lm/m, regulable con controlador) · 24V DC",
+      "kelvinAndCri": "2700K / 3000K · CRI ≥ 90",
+      "protocolOrSocket": "24V DC · Corte cada 5 cm · 480 LED/m COB",
+      "priceRange": "18–26 € / $ (rollo 5 m)",
+      "keySpecs": [
+        "Tecnología COB de alta densidad (480 chips/m) sin puntos visibles",
+        "Tensión de 24V DC con mínima caída de voltaje en tiradas largas",
+        "Excelente índice cromático CRI > 90 para realzar madera y piedra",
+        "Compatible con controladores secuenciales de escalera de 24V"
+      ],
+      "pros": [
+        "Emite una línea de luz homogénea incluso con difusores poco profundos",
+        "Se corta cada 5 cm para ajustar al ancho exacto del peldaño (80–100 cm)",
+        "Consumo muy bajo si se regula al 30 %–50 % de brillo para señalización nocturna"
+      ],
+      "cons": [
+        "Requiere fuente de alimentación de 24V DC aparte (no enchufar directo a 220V/110V)",
+        "Las soldaduras en los cortes exigen estaño y cable fino de 0,5 mm²"
+      ],
+      "analysis": "El mayor error visual al iluminar escaleras ocurre cuando se utilizan tiras LED SMD convencionales de 30 o 60 LEDs por metro sobre peldaños de mármol, gres pulido o tarima barnizada: el suelo actúa como un espejo y refleja decenas de puntitos brillantes molestos. La tira BTF-Lighting COB de 24V soluciona este problema de raíz al integrar 480 micro-diodos por metro bajo una banda continua de fósforo. Al trabajar a 24V en corriente continua soporta perfectamente el cableado desde una fuente centralizada situada debajo de la escalera sin pérdidas notables de brillo entre el primer escalón y el último. Regulándola al 40 % mediante un controlador secuencial de escalera, obtienes unos 350 lúmenes por peldaño en tono cálido 3000K: suficiente para ver cada escalón con total seguridad de noche sin deslumbrar al salir del dormitorio.",
+      "queryES": "BTF-Lighting tira LED COB 24V 3000K 5m",
+      "queryUS": "BTF-Lighting COB LED strip 24V 3000K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué usar 24V y perfiles de aluminio en nariz de peldaño",
+      "level": 2,
+      "paragraphs": [
+        "En una escalera típica de 15 peldaños de 90 cm necesitas unos 13,5 metros de tira LED repartidos en tramos individuales. Elegir 24V DC en lugar de 12V reduce a la mitad la intensidad de corriente (amperios) que circula por los cables ocultos, permitiendo usar cableado más fino (2×0,5 mm² o 2×0,75 mm²) sin caídas de tensión ni calentamiento en los empalmes.",
+        "Además, el perfil de aluminio es innegociable por dos motivos: disipa el calor de la tira para que el adhesivo 3M no se despegue a los seis meses, y protege los diodos frente a golpes de escoba, aspiradora o tacones. Si la escalera tiene voladizo (nariz), coloca un perfil angular de 45° oculto justo debajo del borde para que la luz bañe la contrahuella sin que nadie vea la fuente luminosa directamente."
+      ],
+      "bullets": [
+        "Escalones sin voladizo (a ras): usa perfil específico de nariz de peldaño con goma antideslizante superior.",
+        "Temperatura recomendada: 2700K o 3000K (blanco cálido); el 6000K resulta agresivo de madrugada.",
+        "Potencia ideal: tiras de 5W/m a 10W/m reguladas al 35–50 %."
+      ]
+    },
+    {
+      "heading": "Previsión eléctrica en obra o reforma: el tubo corrugado que salva la instalación",
+      "level": 2,
+      "paragraphs": [
+        "Si estás en fase de obra o reforma, planifica la preinstalación antes de alicatar o colocar los peldaños. El esquema más limpio y mantenible consiste en llevar un tubo corrugado de 16 mm desde el extremo lateral de cada peldaño (donde nace la tira LED) hasta una única caja de registro grande situada debajo de la escalera, en un armario cercano o junto al cuadro secundario.",
+        "Dentro de esa caja alojarás la fuente de alimentación de 24V (calculando un 20 % de margen de potencia; por ejemplo, 150W para 15 peldaños de 8W) y el controlador automático de escalera. Deja también un tubo corrugado específico en la base del primer peldaño y otro en la parte alta del último peldaño a unos 25–30 cm de altura para empotrar los sensores de movimiento."
+      ],
+      "callout": {
+        "label": "Error clásico en obra",
+        "text": "No conectes todos los peldaños en serie de un escalón a otro con un solo cable si quieres encendido secuencial (efecto cascada). Para que se enciendan uno a uno según subes o bajas, cada peldaño debe llevar su propio cable independiente hasta el controlador."
+      }
+    },
+    {
+      "heading": "Colocación exacta de los sensores para que no se enciendan al pasar por delante",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más molesto en escaleras automáticas es que el sensor inferior se dispare cada vez que alguien camina por el pasillo sin intención de subir. Para evitarlo, instala sensores PIR de haz estrecho (o sensores ultrasónicos/láser de corto alcance incluidos en kits de escalera) orientados perpendicularmente a través del primer y último peldaño, nunca apuntando hacia el pasillo abierto.",
+        "Ajusta la sensibilidad y distancia del sensor a unos 80–100 cm (el ancho exacto de tu escalera). Así, la secuencia de encendido solo arrancará cuando tu pie cruce físicamente la línea de entrada del primer o último escalón. Complementa los PIR con un sensor crepuscular (lux) integrado en el controlador para que las tiras permanezcan apagadas durante el día cuando hay luz natural."
+      ]
+    },
+    {
+      "heading": "Cómo calcular la fuente de alimentación de 24V sin quedarte corto",
+      "level": 2,
+      "paragraphs": [
+        "Multiplicar metros totales por vatios por metro te da el consumo máximo teórico. En una escalera de 16 peldaños de 0,90 m con tira COB de 10W/m tienes 14,4 metros de tira × 10W = 144W máximos al 100 % de brillo. Aplicando la regla de seguridad del 20 % de holgura para que la fuente trabaje fría y silenciosa, necesitarás una fuente de 24V DC de al menos 180W (7,5 A) o 200W.",
+        "Si el controlador secuencial incluye regulación PWM de brillo y dejas los peldaños al 40 % de intensidad, el consumo real en funcionamiento será de apenas 58W, lo que equivale a menos de 0,06 kWh por hora acumulada de uso (céntimos al mes)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner tira LED en una escalera ya terminada sin hacer rozas?",
+      "answer": "Sí, aunque el resultado es más laborioso. Si la escalera es de madera abierta o tiene zanquín lateral, puedes pasar cables finos ocultos bajo las huellas o por una canaleta pintada del color del rodapié. La alternativa más sencilla sin obras es colocar una única tira COB continua en perfil redondo bajo el pasamano de la barandilla con dos sensores en los extremos."
+    },
+    {
+      "question": "¿Qué pasa si quiero encendido simultáneo en lugar de efecto cascada?",
+      "answer": "Te ahorras muchísimo cableado. Para encendido simultáneo de todos los peldaños a la vez, basta con tirar una única línea troncal de 24V por un lateral de la escalera e ir conectando cada peldaño en paralelo a esa línea, gobernada por dos sensores PIR en paralelo o un relé crepuscular."
+    },
+    {
+      "question": "¿Cuántos lúmenes necesito por peldaño para no deslumbrar de noche?",
+      "answer": "Como luz de señalización y seguridad nocturna bastan entre 250 y 400 lúmenes por peldaño (un tramo de 90 cm de tira de 5W/m, o una tira de 10W/m regulada al 40 %). Más potencia puede resultar molesta al salir a oscuras de una habitación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiras-led-inteligentes-rgbic",
+    "mejores-tiras-led-cob-24v-sin-puntos",
+    "govee-envisual-t2-h605c-analisis-opiniones",
+    "mejores-sistemas-ambilight-tv-cualquier-televisor"
+  ]
+}

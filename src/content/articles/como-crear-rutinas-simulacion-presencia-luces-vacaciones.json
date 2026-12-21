@@ -1,0 +1,165 @@
+{
+  "id": 136,
+  "slug": "como-crear-rutinas-simulacion-presencia-luces-vacaciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Cómo Configurar Simulación de Presencia con Luces Inteligentes en Vacaciones",
+  "metaDescription": "Crea encendidos aleatorios creíbles al anochecer con Alexa, Google Home, Tapo o Philips Hue sin parecer un temporizador mecánico repetitivo.",
+  "primaryKeyword": "simulacion presencia luces inteligentes vacaciones",
+  "secondaryKeywords": [
+    "simulacion presencia luces inteligentes vacaciones guia",
+    "simulacion presencia luces inteligentes vacaciones calculo",
+    "simulacion presencia luces inteligentes vacaciones consejos"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo L535E / Philips Hue"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Bombilla Wi-Fi / Zigbee / Matter (E27 / E26)",
+    "lumensRange": "806 – 1055 lm",
+    "kelvinRange": "2200K – 6500K",
+    "criOrIp": "CRI ≥ 80 · Modo Ausente / Guard",
+    "keyAlert": "Evita encender todas las luces a la misma hora exacta (ej. 20:00 en punto): los ladrones detectan en dos días un patrón fijo de reloj mecánico."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Para crear una simulación de presencia creíble durante las vacaciones, combina disparadores astronómicos (puesta de sol) con modos nativos de encendido aleatorio —como 'Modo Ausente' en TP-Link Tapo o 'Imitar presencia' en Philips Hue— y reparte los encendidos entre varias estancias (salón, pasillo, dormitorio) en lugar de usar horarios fijos exactos. Además, conserva los interruptores de pared siempre en posición encendida.",
+  "comparisonTable": {
+    "caption": "Capacidades nativas de simulación de presencia según ecosistema domótico",
+    "headers": [
+      "Ecosistema / App",
+      "Función Nativa de Presencia",
+      "Aleatorización Real",
+      "Disparador por Ocaso",
+      "Requisito Adicional"
+    ],
+    "rows": [
+      [
+        "TP-Link Tapo (L530E / L535E)",
+        "Modo Ausente (Away Mode)",
+        "Sí (encendido/apagado aleatorio en franja)",
+        "Sí (en automatizaciones)",
+        "Solo Wi-Fi 2.4 GHz (sin hub)"
+      ],
+      [
+        "Philips Hue (Zigbee)",
+        "Automatización 'Imitar presencia'",
+        "Sí (aprende o alterna hábitos reales)",
+        "Sí (ajuste solar automático)",
+        "Requiere Hue Bridge para modo avanzado"
+      ],
+      [
+        "Amazon Alexa (Routines)",
+        "Rutinas con retardo + Hunches",
+        "Parcial (Alexa Guard / desplazamientos)",
+        "Sí (Al anochecer +/- minutos)",
+        "Altavoz Echo o cuenta Alexa"
+      ],
+      [
+        "Apple Home / Matter",
+        "Automatizaciones con atajos aleatorios",
+        "Mediante HomePod / Apple TV",
+        "Sí (Al ponerse el sol)",
+        "Central (HomePod mini o Apple TV)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo L535E (Bombilla LED Inteligente Matter 1055 lm)",
+      "badge": "Mejor Calidad-Precio sin Hub",
+      "bestFor": "Viviendas que buscan simulación de presencia rápida con Modo Ausente sin comprar puente Zigbee",
+      "powerAndLumens": "8.6W · 1055 lm (122 lm/W)",
+      "kelvinAndCri": "2500K – 6500K + RGB · CRI ≥ 80",
+      "protocolOrSocket": "E27 (220–240V EU) · Wi-Fi + Matter",
+      "priceRange": "12–16 € / $",
+      "keySpecs": [
+        "Modo Ausente nativo en la app Tapo con franja horaria aleatoria",
+        "Compatible con Matter sobre Wi-Fi para integrarse en Alexa, Google Home y Apple Home",
+        "Monitorización de consumo eléctrico en tiempo real desde la aplicación",
+        "Flujo de 1055 lúmenes suficiente para iluminar un salón visible desde la calle"
+      ],
+      "pros": [
+        "No requiere hub adicional: se conecta directamente al router Wi-Fi de casa",
+        "El Modo Ausente enciende y apaga la bombilla de forma impredecible dentro del horario elegido",
+        "Muy bajo consumo en reposo y buena potencia lumínica equivalente a 75W"
+      ],
+      "cons": [
+        "Si se va el Wi-Fi o reinicias el router en vacaciones, las rutinas en la nube pueden fallar hasta reconectar",
+        "En países de 110–127V (México/Colombia) debes buscar su equivalente E26 Tapo L535E/L530 US"
+      ],
+      "analysis": "La TP-Link Tapo L535E es la forma más rápida y económica de montar un sistema creíble de simulación de presencia antes de salir de viaje. Su aplicación integra de fábrica el 'Modo Ausente' (Away Mode): en lugar de obligarte a programar diez alarmas rígidas, defines una ventana —por ejemplo, desde la puesta de sol hasta las 23:45— y la bombilla genera encendidos y apagados con duraciones variables cada noche. Gracias a sus 1055 lúmenes (un 30 % más que una bombilla estándar de 806 lm), proyecta suficiente luz detrás de las cortinas del salón como para simular actividad real desde la calle. Al incorporar Matter, además puedes combinarla en rutinas mixtas con enchufes inteligentes de otras marcas.",
+      "queryES": "TP-Link Tapo L535E bombilla Matter",
+      "queryUS": "TP-Link Tapo L535E smart bulb Matter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué fallan los temporizadores clásicos y qué hace creíble una simulación",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas, la solución habitual para simular presencia en vacaciones fue el temporizador mecánico de enchufe con pestañas cada 15 minutos. El problema de ese método es evidente para cualquiera que observe la fachada de una vivienda durante dos noches seguidas: la lámpara de pie del salón se enciende exactamente a las 20:00:00 y se apaga a las 23:30:00, mientras el resto de la casa permanece en oscuridad absoluta. Esa regularidad matemática delata que no hay nadie dentro.",
+        "Una simulación de presencia convincente con luces inteligentes imita el comportamiento humano real en tres dimensiones: desplazamiento horario según el ocaso (anochece más tarde en junio que en septiembre), movimiento secuencial entre habitaciones (salón, cocina, pasillo y dormitorio) y variabilidad aleatoria de entre 10 y 35 minutos cada día. Cuando alguien vive en casa, no enciende el salón a la misma hora exacta ni apaga todas las estancias al segundo."
+      ],
+      "bullets": [
+        "Usa disparadores astronómicos ('Al ponerse el sol + 15 minutos') en lugar de horas fijas del reloj.",
+        "Evita dejar una luz encendida toda la madrugada en el salón; programa un apagado escalonado entre las 23:15 y las 00:30.",
+        "Incluye breves encendidos nocturnos de 5 a 10 minutos en el pasillo o el baño para reforzar la sensación de vivienda habitada."
+      ],
+      "callout": {
+        "label": "Error crítico antes de salir",
+        "text": "Asegúrate de que el interruptor físico de la pared quede encendido (y ponle un protector plástico o cinta discreta si hay visitas o limpieza). Si alguien apaga el interruptor tradicional, la bombilla inteligente queda sin corriente y no ejecutará ninguna rutina."
+      }
+    },
+    {
+      "heading": "Cómo configurar el Modo Ausente en TP-Link Tapo, Philips Hue y Alexa paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas bombillas Wi-Fi económicas como TP-Link Tapo (L530E / L535E), abre la app Tapo, entra en la bombilla o enchufe elegido, pulsa en 'Modo Ausente' (Away), marca los días de la semana y fija la franja de inicio y fin. Es recomendable crear dos bloques distintos: por ejemplo, en el salón de 19:45 a 23:30 y en el dormitorio principal de 22:30 a 00:15, para que parezca que te trasladas a dormir.",
+        "En el ecosistema Philips Hue (Zigbee), la ventaja es que la programación se guarda localmente en el Hue Bridge: aunque caiga tu conexión a internet durante las vacaciones, la casa seguirá ejecutando las luces sin fallos. Dentro de la app Hue, ve a Automatizaciones > '+' > 'Imitar presencia'. El sistema utiliza algoritmos que replican tus horarios habituales de encendido de las últimas semanas y los alterna entre las habitaciones que selecciones. En Amazon Alexa, si no usas Tapo ni Hue, puedes crear Rutinas disparadas 'Al anochecer' con bloques de 'Esperar' (Wait) distintos y combinarlas con el modo 'Ausente' en dispositivos compatibles."
+      ],
+      "bullets": [
+        "Combina al menos 1 bombilla en zona visible desde la calle (salón/comedor) y 1 enchufe inteligente conectado a una lámpara de mesilla o televisor simulado.",
+        "En viviendas con persianas motorizadas inteligentes, coordina la bajada de persianas 20 minutos después de encender la luz del salón."
+      ]
+    },
+    {
+      "heading": "Consumo eléctrico real y qué pasa si hay un corte de luz en vacaciones",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto técnico que muchos usuarios olvidan comprobar antes de marcharse dos semanas es el comportamiento tras un microcorte eléctrico (Power-On Behavior). Por defecto, muchas bombillas LED inteligentes baratas se encienden al 100 % de brillo en cuanto vuelve la electricidad tras un apagón nocturno, pudiendo quedarse encendidas durante días si el router aún no ha arrancado cuando reciben la orden inicial.",
+        "Antes de viajar, entra en los ajustes avanzados de tu bombilla (Tapo, Philips Hue, Wiz, Aqara o Tuya) y configura 'Comportamiento al encender' en 'Último estado' (Last State) o 'Apagado' (Off) si dependes exclusivamente de automatizaciones posteriores. En cuanto al coste en la factura eléctrica, simular presencia 4 horas al día durante 15 días con dos bombillas LED de 9W supone apenas 1,08 kWh en total (menos de 0,25 € o dólares en todo el viaje), incluyendo su consumo en stand-by Wi-Fi de unos 0,4W."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas bombillas necesito para simular presencia en vacaciones de forma realista?",
+      "answer": "Con 2 o 3 puntos de luz bien elegidos es suficiente: una bombilla en el salón o lámpara de pie visible desde el exterior, otra en la cocina o pasillo para encendidos breves de paso, y una tercera en un dormitorio para el tramo final de la noche."
+    },
+    {
+      "question": "¿Funcionan las rutinas de vacaciones si se cae el Wi-Fi o internet en casa?",
+      "answer": "Las bombillas basadas en Zigbee con hub local (como Philips Hue Bridge o Aqara Hub) o protocolos Matter locales con centralita (HomePod/Apple TV) siguen ejecutando sus horarios aunque se corte internet. Las bombillas Wi-Fi en la nube suelen necesitar conexión activa para disparar automatizaciones basadas en clima u ocaso, aunque algunas guardan horarios simples en memoria."
+    },
+    {
+      "question": "¿Es mejor usar bombillas inteligentes o enchufes inteligentes para simular presencia?",
+      "answer": "Las bombillas inteligentes permiten regular el brillo y la calidez (por ejemplo 2400K tenue en el dormitorio), pero dependen de que nadie apague el interruptor de pared. Los enchufes inteligentes conectados a lámparas de pie o de mesilla son igual de efectivos, no sufren cortes por interruptor de pared y permiten conectar también una radio o simulador de TV."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

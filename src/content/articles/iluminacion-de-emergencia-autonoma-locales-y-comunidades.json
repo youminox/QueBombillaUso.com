@@ -1,0 +1,186 @@
+{
+  "id": 196,
+  "slug": "iluminacion-de-emergencia-autonoma-locales-y-comunidades",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Iluminación de Emergencia Autónoma en Locales y Comunidades: Claves Técnicas",
+  "metaDescription": "Qué significa permanente vs no permanente, autonomía mínima de 1 hora, lúmenes exigidos en vías de evacuación y mantenimiento de baterías.",
+  "primaryKeyword": "iluminacion de emergencia autonoma normativa locales",
+  "secondaryKeywords": [
+    "iluminacion de emergencia autonoma normativa locales guia",
+    "iluminacion de emergencia autonoma normativa locales calculo",
+    "iluminacion de emergencia autonoma normativa locales consejos"
+  ],
+  "amazonBrandsModels": [
+    "Normalux / Legrand Emergencia LED"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Luminaria Autónoma LED (Permanente / No Permanente)",
+    "lumensRange": "150 – 500 lm en modo emergencia",
+    "kelvinRange": "5000K – 6500K (Blanco frío alta visibilidad)",
+    "criOrIp": "CRI ≥ 70 · IP42 interior / IP65 garajes",
+    "keyAlert": "La línea de alimentación de emergencia debe tomarse del mismo circuito de alumbrado normal de la zona para activarse si salta ese magnetotérmico."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1609,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una luminaria de emergencia autónoma incorpora su propia batería interna (Ni-Cd, Ni-MH o LiFePO4) para garantizar al menos 1 hora de autonomía cuando falla el suministro eléctrico. En locales comerciales y comunidades debe aportar un mínimo de 1 lux en el eje de vías de evacuación y 5 lux en puntos de equipos contra incendios o cuadros eléctricos.",
+  "comparisonTable": {
+    "caption": "Requisitos fotométricos y técnicos según zona de evacuación (CTE DB-SUA 4 / REBT ITC-BT-28)",
+    "headers": [
+      "Zona de aplicación",
+      "Iluminancia mínima",
+      "Autonomía exigida",
+      "Uniformidad (Emax/Emin)",
+      "Grado IP recomendado"
+    ],
+    "rows": [
+      [
+        "Vías de evacuación (pasillos y escaleras)",
+        "1 lux en el eje central (anchura ≤ 2 m)",
+        "1 hora (60 min) mínimo",
+        "≤ 40:1",
+        "IP42 (interior seco)"
+      ],
+      [
+        "Equipos contra incendios y cuadros eléctricos",
+        "5 lux a nivel de suelo / elemento",
+        "1 hora (60 min) mínimo",
+        "≤ 40:1",
+        "IP42 – IP44"
+      ],
+      [
+        "Garajes, cuartos de calderas y sótanos húmedos",
+        "1 lux en recorridos / 5 lux en pulsadores",
+        "1 hora (locales pública concurrencia)",
+        "≤ 40:1",
+        "IP65 + IK07/IK08"
+      ],
+      [
+        "Locales de espectáculos / salidas de emergencia",
+        "1 lux mínimo + rótulo iluminado",
+        "1 hora (permanente obligatoria en salidas)",
+        "≤ 40:1",
+        "IP42 – IP65 según ambiente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Legrand Ura21 LED 160 lm IP42 (Ref. 661601 / 661611)",
+      "badge": "Estándar Profesional Homologado",
+      "bestFor": "Portales de comunidades de vecinos, pasillos de oficinas y pequeños comercios",
+      "powerAndLumens": "1.2W en carga · 160 lm en emergencia (1 hora)",
+      "kelvinAndCri": "5700K Blanco frío · CRI ≥ 70",
+      "protocolOrSocket": "230V AC 50/60Hz · Bornas rápidas sin tornillos · AutoTest opcional",
+      "priceRange": "28–38 € / $",
+      "keySpecs": [
+        "Autonomía certificada de 1 hora (EN 60598-2-22)",
+        "Batería Ni-Cd o Ni-MH reemplazable de 3.6V",
+        "Opción de instalación en superficie o empotrada con marco",
+        "Telemando compatible para puesta en reposo en obra"
+      ],
+      "pros": [
+        "Óptica optimizada para cubrir pasillos de hasta 12 metros con 1 lux",
+        "Bornas de conexión rápida que agilizan el cableado en paralelo",
+        "Repuestos de batería y pictogramas adhesivos fáciles de conseguir"
+      ],
+      "cons": [
+        "Grado IP42 insuficiente para garajes húmedos o exteriores sin techo",
+        "El modelo básico sin AutoTest requiere comprobación manual periódica"
+      ],
+      "analysis": "La serie Ura21 de Legrand (junto con las gamas equivalentes de Normalux como Dunna o Stilux) representa el estándar real que instalan los electricistas autorizados en España y Latinoamérica en portales y locales comerciales. Sus 160 lúmenes en modo emergencia parecen modestos frente a una bombilla doméstica, pero su difusor prismático dirige el flujo horizontalmente para cumplir con la exigencia de 1 lux en el eje del pasillo y 5 lux bajo la vertical de un extintor o cuadro de mando. Admite telemando de puesta en reposo (L+/L-), indispensable para evitar que la batería se descargue si el local aún no tiene suministro eléctrico definitivo, y cumple estrictamente con la norma UNE-EN 60598-2-22.",
+      "queryES": "Legrand Ura21 LED emergencia 160 lumenes",
+      "queryUS": "Legrand emergency exit LED light 1 hour battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Luminaria permanente vs no permanente: cómo funciona cada modo",
+      "level": 2,
+      "paragraphs": [
+        "La confusión más habitual al comprar alumbrado de emergencia para un local o comunidad radica en elegir entre funcionamiento permanente o no permanente. Una luminaria no permanente mantiene sus LED apagados mientras hay tensión en la red eléctrica; únicamente enciende un pequeño piloto verde de carga para indicar que la batería recibe corriente y está lista. Cuando ocurre un corte de luz o salta la protección del circuito, la electrónica interna conmuta en menos de 0,5 segundos y alimenta los LED principales desde la batería.",
+        "Por el contrario, una luminaria permanente (también llamada combinada si integra dos circuitos LED) permanece encendida de forma continua incluso con suministro eléctrico normal, reduciendo o manteniendo su flujo al pasar a batería. Este modo es obligatorio en locales de pública concurrencia con aforo elevado (cines, teatros, restaurantes oscuros) para señalizar las salidas de evacuación con pictogramas retroiluminados visibles en todo momento. Muchos modelos actuales son configurables mediante un puente interno o borna auxiliar."
+      ],
+      "bullets": [
+        "No permanente: ideal para escaleras de comunidades, garajes con alumbrado general y pasillos iluminados de día.",
+        "Permanente: obligatoria en rótulos de 'Salida' en locales oscuros, salas de espectáculos y recorridos sin luz natural.",
+        "Consumo en espera: una emergencia LED moderna consume entre 0,8 W y 1,5 W en carga de mantenimiento (menos de 1,1 kWh al mes)."
+      ]
+    },
+    {
+      "heading": "Niveles de lux, lúmenes necesarios y separación entre equipos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los fabricantes anuncian el flujo luminoso en lúmenes (100 lm, 160 lm, 200 lm, 350 lm o 500 lm), la normativa técnica exige iluminancia medida en lux sobre el plano del suelo. En España, el Código Técnico de la Edificación (DB-SUA 4) y el REBT (ITC-BT-28) fijan un mínimo de 1 lux en el eje central de las vías de evacuación de hasta 2 metros de ancho, y 5 lux en los puntos donde se ubiquen cuadros de distribución eléctrica, pulsadores de alarma o extintores.",
+        "En techos estándar de 2,5 a 3 metros de altura, una luminaria autónoma de 150 a 200 lúmenes con óptica extensiva cubre aproximadamente una distancia de 10 a 12 metros entre equipos consecutivos manteniendo 1 lux en el centro. Si el techo supera los 4 metros —como ocurre en naves comerciales o rampas de garaje—, el flujo cae con el cuadrado de la distancia y resulta imprescindible escalar a modelos de 350 o 500 lúmenes con óptica concentradora, además de elevar la protección mecánica a IP65 e IK08."
+      ],
+      "callout": {
+        "label": "Regla de instalador",
+        "text": "Coloca siempre una luminaria de emergencia a menos de 2 metros en horizontal de cada puerta de salida, cambio de dirección de pasillo, tramo de escalera, extintor y cuadro eléctrico."
+      }
+    },
+    {
+      "heading": "Cableado correcto en el cuadro eléctrico: el error que anula la seguridad",
+      "level": 2,
+      "paragraphs": [
+        "El fallo de instalación más peligroso en comunidades y comercios es conectar las luminarias de emergencia a un circuito independiente protegido por su propio magnetotérmico en el cuadro general. Si un cortocircuito en el alumbrado normal del pasillo dispara el interruptor del alumbrado ordinario, la línea de emergencia seguirá teniendo tensión y las luminarias no se encenderán, dejando el pasillo completamente a oscuras.",
+        "La normativa eléctrica establece que la alimentación de cada luminaria autónoma debe tomarse aguas abajo del magnetotérmico que protege el alumbrado normal de esa misma zona (antes del interruptor de encendido o detector de presencia, mediante fase directa sin conmutar). En redes de 220–240V (España, Argentina, Chile, Perú) se lleva fase directa, neutro y tierra si la envolvente es metálica; en redes de 110–127V (México, Colombia, Estados Unidos) debe verificarse que el cargador interno sea multivoltaje 100–240V 50/60Hz."
+      ]
+    },
+    {
+      "heading": "Baterías Ni-Cd, Ni-MH vs LiFePO4 y mantenimiento obligatorio",
+      "level": 2,
+      "paragraphs": [
+        "El punto débil de toda luminaria autónoma es su batería, sometida a carga permanente y temperaturas elevadas cerca del techo. Las baterías tradicionales de Níquel-Cadmio (Ni-Cd) toleran bien el calor hasta 45 °C pero sufren efecto memoria y contienen cadmio contaminante, por lo que están siendo sustituidas por Níquel-Metal Hidruro (Ni-MH) y, cada vez más, por Fosfato de Hierro y Litio (LiFePO4).",
+        "Las baterías LiFePO4 ofrecen entre 6 y 8 años de vida útil real frente a los 3 o 4 años de las Ni-Cd, con menor autodescarga y mayor resistencia a ciclos de prueba. Sea cual sea la química, es obligatorio realizar una prueba de descarga mensual breve (comprobación de encendido) y una prueba anual de autonomía completa de 60 minutos. Los modelos con función AutoTest ejecutan estas pruebas automáticamente y avisan mediante un LED rojo o ámbar parpadeante cuando la batería ha perdido capacidad."
+      ],
+      "bullets": [
+        "LED verde fijo: red eléctrica presente y batería cargando correctamente.",
+        "LED apagado con red activa: fallo de alimentación, fusible fundido o batería desconectada.",
+        "LED rojo/ámbar parpadeante (en modelos AutoTest): fallo de lámpara o batería por debajo de la autonomía mínima."
+      ]
+    },
+    {
+      "heading": "Diferencias prácticas entre España y Latinoamérica en normativa",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los principios fotométricos son idénticos en toda Iberoamérica (1 lux en vías de evacuación y 5 lux en equipos de extinción), conviene verificar las exigencias locales antes de adquirir equipos. En España y la Unión Europea se exige marcado CE y conformidad con la norma UNE-EN 60598-2-22, con autonomía mínima estándar de 1 hora (ampliable a 2 o 3 horas en hospitales o centros específicos).",
+        "En México (NOM-001-SEDE y NOM-025-STPS), Colombia (RETIE / RETILAP) y Chile (RIC N°04 de la SEC), la autonomía exigida por defecto suele oscilar entre 90 minutos (1,5 horas) y 2 horas en edificios públicos y centros de trabajo, trabajando habitualmente a 120V/60Hz o 220V/50Hz según el país. Por ello, al comprar por internet equipos europeos o americanos, resulta esencial comprobar tanto el rango de voltaje del cargador como los minutos de autonomía declarados en la ficha técnica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos años dura la batería de una luz de emergencia LED?",
+      "answer": "En condiciones normales de temperatura (20–30 °C), una batería de Ni-Cd o Ni-MH suele durar entre 3 y 4 años antes de caer por debajo de la hora de autonomía. Las versiones modernas con batería LiFePO4 alcanzan entre 6 y 8 años de servicio fiable."
+    },
+    {
+      "question": "¿Por qué parpadea o se queda encendida tenue una luz de emergencia?",
+      "answer": "Si el piloto LED parpadea en rojo o ámbar en un equipo AutoTest, indica que la batería ha agotado su vida útil o que la tira LED interna presenta un fallo. Si los LED principales brillan levemente con tensión normal, suele deberse a una fuga capacitiva en el circuito o a un fallo del relé/conmutador interno."
+    },
+    {
+      "question": "¿Se puede conectar una luz de emergencia a un enchufe normal?",
+      "answer": "Para uso doméstico ocasional existen linternas de emergencia enchufables, pero en locales comerciales y comunidades de propietarios la normativa exige instalación fija conectada directamente al circuito de alumbrado normal sin enchufes intermedios que puedan desconectarse."
+    },
+    {
+      "question": "¿Qué diferencia hay entre luminaria de evacuación y antipánico?",
+      "answer": "La luminaria de evacuación está pensada para pasillos estrechos y exige un mínimo de 1 lux en el eje central. El alumbrado antipánico cubre espacios diáfanos superiores a 60 m² (salas de ventas, oficinas abiertas) garantizando al menos 0,5 lux en toda la superficie útil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "mejores-lamparas-led-cultivo-plantas-interior",
+    "mejores-luces-streaming-elgato-key-light-logitech-litra",
+    "mejores-paneles-led-cultivo-sansi-spider-farmer-mars-hydro"
+  ]
+}

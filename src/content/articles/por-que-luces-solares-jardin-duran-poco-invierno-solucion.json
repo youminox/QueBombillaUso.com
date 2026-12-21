@@ -1,0 +1,172 @@
+{
+  "id": 53,
+  "slug": "por-que-luces-solares-jardin-duran-poco-invierno-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-solares-y-exterior-jardin",
+  "title": "Por Qué tus Luces Solares Duran Poco en Invierno (y 5 Formas de Mejorarlas)",
+  "metaDescription": "Orientación del panel al sur/norte según hemisferio, degradación de pilas Ni-MH vs LiFePO4, limpieza de suciedad y cuándo usar panel separado con cable.",
+  "primaryKeyword": "por que luces solares jardin duran poco invierno",
+  "secondaryKeywords": [
+    "por que luces solares jardin duran poco invierno guia",
+    "por que luces solares jardin duran poco invierno calculo",
+    "por que luces solares jardin duran poco invierno consejos"
+  ],
+  "amazonBrandsModels": [
+    "T-SUN Foco Solar Panel Separado 5m"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Panel solar monocristalino + Batería LiFePO4 / Ni-MH",
+    "lumensRange": "20 – 1200 lm según modo invierno",
+    "kelvinRange": "3000K – 6500K",
+    "criOrIp": "IP65 / IP66 exterior · -10°C a +45°C",
+    "keyAlert": "Por debajo de 0°C las baterías Ni-MH y de ion-litio estándar pierden hasta un 40 % de su capacidad útil y cargan mucho más lento."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1468,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las luces solares duran menos en invierno por tres causas físicas acumuladas: menos horas de radiación solar directa con el sol más bajo en el horizonte, noches más largas (hasta 14 horas de descarga continua frente a 8 en verano) y caída química de rendimiento en las pilas por el frío. Puedes solucionarlo reorientando el panel hacia el sur (o norte en el hemisferio sur) a 45°, limpiando el encapsulado, cambiando pilas Ni-MH degradadas y usando focos con panel separado por cable.",
+  "comparisonTable": {
+    "caption": "Impacto real del invierno en la autonomía según el tipo de batería y panel solar",
+    "headers": [
+      "Componente",
+      "Comportamiento en verano",
+      "Comportamiento en invierno",
+      "Solución práctica recomendada"
+    ],
+    "rows": [
+      [
+        "Batería Ni-MH (1.2V AA/AAA)",
+        "Carga completa en 6h · 8–10h de luz",
+        "Pierde 35–45% capacidad bajo 5°C",
+        "Sustituir cada 12–18 meses por Ni-MH de baja autodescarga (2000+ mAh)"
+      ],
+      [
+        "Batería Li-Ion 18650 (3.7V)",
+        "Alta densidad · 10–12h de luz",
+        "No debe cargarse bajo 0°C (BMS corta carga)",
+        "Usar modo sensor de movimiento en lugar de encendido continuo"
+      ],
+      [
+        "Batería LiFePO4 (3.2V)",
+        "Estable y segura · 2000+ ciclos",
+        "Soporta mejor el frío hasta -10°C",
+        "Priorizar luminarias que especifiquen química LiFePO4"
+      ],
+      [
+        "Panel policristalino integrado",
+        "Suficiente con sol alto vertical",
+        "Pierde hasta 70% de rendimiento a la sombra",
+        "Cambiar a foco con panel monocristalino separado con cable de 5 m"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "T-SUN Foco Solar Panel Separado 5m",
+      "badge": "Solución Para Zonas Sombrías",
+      "bestFor": "Porches cubiertos, muros orientados al norte/sombra y jardines arbolados en invierno",
+      "powerAndLumens": "Panel 5V/3W separado · 600–1000 lm reales según modelo",
+      "kelvinAndCri": "3000K o 6000K según versión · CRI > 75",
+      "protocolOrSocket": "Autónomo solar · Cable estanco de 5 metros + IP65",
+      "priceRange": "28–39 € / $",
+      "keySpecs": [
+        "Cable de 5 metros que permite fijar el foco en la sombra y el panel al sol pleno del tejado o valla",
+        "Panel solar orientable en inclinación para aprovechar el sol bajo de diciembre y enero",
+        "Batería interna recargable de litio de alta capacidad con protección IP65",
+        "Modo de brillo regulable (Alto / Medio) para estirar la autonomía en días nublados"
+      ],
+      "pros": [
+        "Resuelve de raíz el problema de los porches techados o paredes sin sol directo en invierno",
+        "Permite inclinar el panel 45°–60° sin alterar hacia dónde apunta el foco de luz",
+        "Instalación sencilla con estaca de jardín o tornillos de pared incluidos"
+      ],
+      "cons": [
+        "Requiere guiar y sujetar el cable de 5 metros de forma limpia por la fachada o pérgola",
+        "En semanas seguidas de lluvia intensa sigue necesitando alternar a modo bajo o sensor"
+      ],
+      "analysis": "El foco solar T-SUN con panel separado de 5 metros ataca la causa número uno de fallo invernal: intentar cargar un panel integrado debajo de un alero o en un muro sombrío. En diciembre, la trayectoria del sol desciende decenas de grados respecto a julio, haciendo que paredes que en verano recibían seis horas de sol queden en sombra permanente. Al separar el captador fotovoltaico mediante un cable estanco de 5 metros, puedes instalar el foco exactamente donde necesitas iluminar (la puerta del garaje, el cenador o el camino de entrada) y subir el panel hasta la cumbrera de la valla o el borde de la pérgola con orientación limpia al sol del mediodía.",
+      "queryES": "T-SUN Foco Solar Exterior Panel Separado 5m",
+      "queryUS": "T-SUN Solar Spotlight Separated Panel 5m"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. La doble pinza matemática del invierno: menos carga y más horas de noche",
+      "level": 2,
+      "paragraphs": [
+        "El desplome de autonomía entre agosto y enero no significa necesariamente que tus balizas o focos solares estén estropeados. En verano, un panel solar recibe entre 10 y 12 horas de luz intensa y la batería solo tiene que alimentar los LEDs durante unas 8 horas de oscuridad. En invierno ocurre exactamente lo contrario: las horas de radiación solar útil caen a 3 o 4 horas en días despejados —y apenas un 15 % de potencia en días muy nublados—, mientras la noche se alarga hasta 14 horas.",
+        "Si una baliza de jardín consume 0,2W por hora, necesita 2,8 Wh para aguantar toda una noche de enero. Un panel pequeño que apenas capta 1,2 Wh en un día gris descargará la batería por completo antes de medianoche."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Un día completamente cubierto reduce la generación de un panel solar doméstico entre un 75 % y un 85 % respecto a un día despejado de verano."
+      }
+    },
+    {
+      "heading": "2. Reorienta e inclina el panel según tu hemisferio",
+      "level": 2,
+      "paragraphs": [
+        "Muchas luces solares económicas montan el panel plano en horizontal sobre la parte superior de la carcasa. Esa postura funciona bien en julio cuando el sol pasa casi perpendicular sobre nuestras cabezas, pero en invierno los rayos solares inciden con un ángulo muy rasante, reflejándose en el cristal o plástico del panel en lugar de penetrar en las células fotovoltaicas.",
+        "Si tus focos permiten inclinar el panel, oriéntalo hacia el Sur geográfico si vives en España, México, Colombia norte o Estados Unidos, o hacia el Norte geográfico si te encuentras en Argentina, Chile, Uruguay o Perú. Ajusta la inclinación entre 45° y 60° respecto al suelo para interceptar perpendicularmente el sol bajo invernal."
+      ],
+      "bullets": [
+        "Hemisferio Norte (España, México, EE. UU.): apunta el panel hacia el Sur con 45°–55° de inclinación.",
+        "Hemisferio Sur (Argentina, Chile, Uruguay, Perú): apunta el panel hacia el Norte con 45°–55° de inclinación.",
+        "Evita sombras proyectadas por ramas secas, chimeneas o muros vecinos entre las 10:00 y las 15:00."
+      ]
+    },
+    {
+      "heading": "3. El frío castiga la química de las baterías Ni-MH y litio",
+      "level": 2,
+      "paragraphs": [
+        "Las reacciones electroquímicas dentro de una pila recargable se ralentizan bruscamente con las bajas temperaturas. Las pilas Ni-MH (1.2V AA o AAA) que equipan el 80 % de las balizas de camino pierden entre un 30 % y un 45 % de su capacidad efectiva cuando el termómetro baja de 5 °C. Además, después de un verano de altas temperaturas al sol, muchas pilas Ni-MH baratas sufren sulfatación o efecto memoria tras apenas 300 ciclos.",
+        "En focos más potentes con baterías de ion-litio 18650 (3.7V), el circuito de protección BMS corta la recarga automáticamente si la temperatura interna baja de 0 °C para evitar daños irreversibles en el ánodo. Si vives en zonas con heladas nocturnas frecuentes, busca luminarias equipadas con baterías LiFePO4 (3.2V), mucho más estables en climas fríos."
+      ]
+    },
+    {
+      "heading": "4. Limpieza del panel y cambio estratégico al modo sensor",
+      "level": 2,
+      "paragraphs": [
+        "Tras el otoño, es habitual que una película de polvo fino, polen seco, restos de hojas o cal de lluvia cubra el encapsulado epoxi del panel solar. Una simple capa opaca de suciedad puede restar otro 20 % a 30 % de captación eléctrica. Limpia los paneles una vez al mes con un paño húmedo de microfibra y jabón neutro, evitando estropajos abrasivos que rayen la resina protectora (el plástico opaco y rayado bloquea la luz de forma permanente).",
+        "Asimismo, si tus focos solares tienen varios modos de trabajo, cambia del modo luz tenue continua al modo sensor de movimiento puro durante los meses de noviembre a febrero. Mantener 50 lúmenes encendidos toda la noche consume diez veces más energía que disparar 500 lúmenes durante 20 segundos cada vez que alguien cruza el jardín."
+      ]
+    },
+    {
+      "heading": "5. El truco de la carga inicial de refuerzo antes de la ola de frío",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de instalar balizas nuevas en diciembre o notas que las antiguas entran en un bucle en el que nunca llegan a llenarse, realiza un reinicio de carga: apaga el interruptor físico (OFF) de la lámpara solar y déjala expuesta al sol durante dos días completos sin encenderse de noche. Al eliminar la descarga nocturna, el regulador interno logra llevar la batería al 100 % de tensión nominal, recuperando estabilidad para las jornadas siguientes.",
+        "En las balizas de estaca que utilizan pilas AA o AAA extraíbles, otra solución inmediata y muy barata consiste en sustituir las pilas de fábrica (a menudo de apenas 400–600 mAh) por pilas Ni-MH de marca reconocida de 2000 a 2450 mAh cargadas previamente en un cargador de pared."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner pilas alcalinas normales en una luz solar de jardín?",
+      "answer": "No, nunca uses pilas alcalinas desechables en luminarias solares. El panel solar intentará recargarlas cada día durante horas, lo que provoca sobrecalentamiento, fugas de líquido corrosivo y riesgo de rotura o explosión de la pila. Utiliza únicamente pilas recargables Ni-MH de 1.2V (o la química exacta que indique el compartimento)."
+    },
+    {
+      "question": "¿Las luces solares cargan aunque el día esté nublado?",
+      "answer": "Sí cargan, pero a una fracción mínima de su capacidad normal (entre un 10 % y un 25 % de un día soleado). Si encadenas cuatro o cinco días muy nublados en invierno, la batería se agotará antes del amanecer a menos que uses un modo de sensor de movimiento."
+    },
+    {
+      "question": "¿Cuánto dura la batería de una luz solar antes de tener que cambiarla?",
+      "answer": "Las pilas Ni-MH económicas incluidas de serie suelen degradarse tras 1 a 2 años a la intemperie. Las baterías integradas de ion-litio 18650 duran entre 2 y 3 años, mientras que las baterías LiFePO4 alcanzan fácilmente de 4 a 6 años de servicio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-focos-solares-exterior-sensor-movimiento",
+    "mejores-guirnaldas-luces-exterior-ip65-terraza",
+    "mejores-proyectores-led-exterior-cableados-ip66",
+    "mejores-luces-solares-jardin-caminos-vallas"
+  ]
+}

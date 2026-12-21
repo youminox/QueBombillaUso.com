@@ -1,0 +1,174 @@
+{
+  "id": 254,
+  "slug": "que-es-selector-cct-en-plafones-y-downlights",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Qué es el Selector CCT (3000K / 4000K / 6000K) en Plafones y Downlights",
+  "metaDescription": "Cómo funciona el interruptor físico trasero que te permite cambiar la temperatura de color antes de instalar sin devolver el pedido.",
+  "primaryKeyword": "que es selector cct en focos downlights",
+  "secondaryKeywords": [
+    "que es selector cct en focos downlights guia",
+    "que es selector cct en focos downlights calculo",
+    "que es selector cct en focos downlights consejos"
+  ],
+  "amazonBrandsModels": [
+    "Aigostar Downlight Extraplano CCT"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Downlight / Plafón LED con switch 3CCT integrado",
+    "lumensRange": "600 – 2400 lm según diámetro (6W a 24W)",
+    "kelvinRange": "3000K (Cálido) · 4000K (Neutro) · 6000K (Frío)",
+    "criOrIp": "CRI ≥ 80 · IP20 a IP44 / IP54 en baño",
+    "keyAlert": "Fija la posición del interruptor trasero antes de encajar las pinzas en el falso techo; una vez instalado no es accesible desde fuera."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1378,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El selector CCT (Correlated Color Temperature) es un pequeño interruptor deslizante ubicado en la parte trasera del plafón o en el driver del downlight que permite elegir entre luz cálida (3000K), neutra (4000K) o fría (6000K/6500K) antes de fijarlo al techo. Evita errores de compra y devoluciones, aunque requiere bajar la luminaria si deseas cambiar el tono después.",
+  "comparisonTable": {
+    "caption": "Equivalencia práctica de las tres posiciones habituales en un selector 3CCT",
+    "headers": [
+      "Posición del selector",
+      "Temperatura (Kelvin)",
+      "Percepción visual",
+      "Estancias recomendadas",
+      "Rendimiento lumínico típico"
+    ],
+    "rows": [
+      [
+        "WW (Warm White)",
+        "3000K",
+        "Blanco cálido acogedor, tono ámbar suave",
+        "Dormitorios, salones, pasillos cálidos",
+        "~90–95 % del flujo máximo"
+      ],
+      [
+        "NW (Neutral White)",
+        "4000K",
+        "Blanco neutro limpio, sin tinte amarillo ni azul",
+        "Cocinas, baños, oficinas, vestidores",
+        "100 % del flujo nominal (máxima eficacia)"
+      ],
+      [
+        "CW / DW (Cool White)",
+        "6000K – 6500K",
+        "Blanco frío intenso, ligero matiz azulado",
+        "Garajes, trasteros, lavaderos, talleres",
+        "~95–98 % del flujo máximo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aigostar Downlight Extraplano CCT",
+      "badge": "Estándar 3CCT Fiable",
+      "bestFor": "Renovación de falsos techos en cocinas, baños, pasillos y oficinas con corte de 150–170 mm",
+      "powerAndLumens": "18W · 1620 lm (90 lm/W)",
+      "kelvinAndCri": "Selector 3000K / 4000K / 6000K · CRI ≥ 80",
+      "protocolOrSocket": "220–240V AC · Driver externo con selector deslizante · IP40/IP44 frontal",
+      "priceRange": "10–14 € / unidad (packs de 4 a 6)",
+      "keySpecs": [
+        "Interruptor trasero de 3 posiciones (3000K / 4000K / 6000K)",
+        "Perfil extraplano de 25 mm ideal para techos con poco plenum",
+        "Ángulo de apertura amplio de 120° para iluminación general uniforme",
+        "Vida útil estimada de 25.000 horas sin parpadeo visible"
+      ],
+      "pros": [
+        "Permite probar el tono exacto en la pared antes de empotrar el foco",
+        "Unifica repuestos en casa: el mismo foco sirve para dormitorio y cocina",
+        "Excelente relación lúmenes/euro en packs multipieza"
+      ],
+      "cons": [
+        "No es regulable con dimmer de pared ni modificable por Wi-Fi",
+        "El selector está detrás del cuerpo; obliga a descolgar el foco para cambiarlo"
+      ],
+      "analysis": "El Aigostar Downlight Extraplano CCT ejemplifica por qué los focos con temperatura seleccionable han desplazado a los modelos de tono fijo en reformas residenciales. Con 18W y 1620 lúmenes reales, cubre con solvencia estancias de 8 a 10 m² por unidad gracias a su difusor opal de 120 grados. Su driver externo incorpora un conmutador mecánico de tres pasos claramente serigrafiado (3000K, 4000K y 6000K) que conmuta entre dos hileras internas de chips SMD cálidos y fríos. Al situar el selector en 4000K se encienden ambos canales al 50% sumando el flujo máximo de la placa. Es una solución económica y muy práctica si dudas entre luz cálida o neutra para el baño o la cocina, aunque recuerda verificar el diámetro de corte exacto de tu falso techo (habitualmente entre 150 y 175 mm en 18W) y comprobar que en países de 110–127V necesitas la variante multivoltaje equivalente.",
+      "queryES": "Aigostar Downlight LED Extraplano CCT 18W",
+      "queryUS": "Recessed LED Downlight 5CCT Selectable 120V"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona internamente un plafón o downlight con selector CCT",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una luminaria monocromática que monta un único tipo de diodo LED en su placa PCB, un foco o plafón con selector CCT (también llamado 3CCT o 5CCT en el mercado estadounidense de 120V) integra dos juegos alternos de chips LED: unos recubiertos de fósforo cálido (2700K–3000K) y otros de fósforo frío (6000K–6500K).",
+        "El interruptor deslizante situado en la carcasa trasera o en el propio driver redirige la corriente continua hacia una u otra rama. Cuando seleccionas 3000K o 6000K, se alimenta exclusivamente el grupo correspondiente; al colocar el conmutador en el punto central (4000K), el driver reparte la corriente entre ambos grupos a partes iguales, mezclando su luz detrás del difusor opal para producir un blanco neutro equilibrado."
+      ],
+      "bullets": [
+        "Plafones 3CCT: ofrecen 3000K, 4000K y 6000K/6500K.",
+        "Modelos 5CCT (muy comunes en 120V México/EE. UU.): añaden pasos intermedios en 2700K, 3500K y 5000K.",
+        "Consumo eléctrico idéntico en las tres posiciones (ej. 18W nominales)."
+      ]
+    },
+    {
+      "heading": "Selector CCT trasero vs. cambio por interruptor de pared (Step-CCT) vs. Smart",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual confundir el selector CCT físico con dos tecnologías distintas que también prometen varios tonos de blanco. La primera es el sistema Step-CCT o memoria por pulsación, donde cada vez que apagas y enciendes rápido el interruptor de la pared el plafón salta de 3000K a 4000K y 6000K; suele ser molesto en hogares con niños o cortes breves de luz porque desincroniza varios focos de un mismo pasillo.",
+        "La segunda es la iluminación inteligente (Wi-Fi, Zigbee o Matter), que permite variar los Kelvin desde el móvil o por voz en cualquier momento. El selector CCT físico sigue siendo preferido por electricistas porque es 100 % inmune a desconfiguraciones, no depende de redes Wi-Fi ni de la electrónica de conmutación rápida y cuesta menos de la mitad."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Desconecta siempre la alimentación eléctrica en el cuadro general antes de mover el selector CCT. Hacerlo con el foco encendido bajo tensión puede dañar el driver en modelos económicos."
+      }
+    },
+    {
+      "heading": "Cómo elegir la posición correcta antes de cerrar el techo",
+      "level": 2,
+      "paragraphs": [
+        "La regla práctica más efectiva es conectar el downlight o plafón de forma provisional (con el automático bajado y usando regletas rápidas Wago o clemas seguras) y probarlo de noche antes de encajarlo definitivamente en el techo. La percepción del blanco cambia drásticamente según el color de la pintura y la encimera: una pared gris o mármol blanco pide 4000K, mientras que suelos de madera natural o tonos beige agradecen 3000K.",
+        "Si vas a instalar cuatro o seis downlights en un mismo pasillo o cocina, comprueba uno por uno que todos los selectores están exactamente en la misma muesca antes de subirlos al falso techo. Un único foco olvidado en 3000K junto a tres en 4000K cantará de inmediato al encender la estancia."
+      ],
+      "bullets": [
+        "Salón y dormitorios: 3000K (relaja la vista y respeta el ritmo circadiano nocturno).",
+        "Cocina, baño y zona de estudio: 4000K (reproduce colores reales de alimentos y maquillaje sin frialdad clínica).",
+        "Garaje, trastero y cuarto de lavadora: 6000K (máxima sensación de contraste y alerta)."
+      ]
+    },
+    {
+      "heading": "Limitaciones técnicas que debes conocer antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "El selector CCT resuelve la elección de temperatura de color, pero no convierte un foco estándar en regulable en intensidad (dimmable). Si tienes un regulador giratorio o pulsador dimmer en la pared, debes verificar explícitamente que la ficha del plafón indique 'Regulable Triac / 0-10V' además de CCT.",
+        "Otro detalle importante en reformas es la altura libre sobre el falso techo (plenum). Aunque el downlight sea extraplano (20–30 mm), el driver externo donde suele alojarse el selector CCT mide entre 25 y 35 mm de grosor; asegúrate de que cabe por el hueco de corte antes de hacer la compra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido al comprar plafones o downlights CCT",
+    "paragraphs": [
+      "Fíjate en tres datos de la etiqueta más allá del selector CCT: el diámetro de corte real (si sustituyes focos antiguos, mide el agujero de la escayola o pladur, no el aro exterior del foco viejo), el grado de protección IP (mínimo IP44 para zonas húmedas del baño) y el índice de reproducción cromática (CRI ≥ 80 para zonas de paso, o CRI ≥ 90 si buscas fidelidad superior en vestidores y encimeras).",
+      "Si compras desde México, Colombia u otros países con red de 110–127V y 60 Hz, confirma que el driver del downlight CCT indique rango amplio 100–240V AC (o 120V específico), ya que los modelos importados exclusivamente para Europa (220–240V) no encenderán a plena potencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede cambiar el selector CCT una vez instalado el downlight?",
+      "answer": "Sí, pero tendrás que descolgar el foco del falso techo tirando suavemente hacia abajo mientras sujetas las pinzas de resorte (con la luz apagada) para acceder al interruptor trasero. En plafones de superficie también hay que desmontar el difusor o desatornillar la base."
+    },
+    {
+      "question": "¿Consume más electricidad un foco CCT en 6000K que en 3000K?",
+      "answer": "No. El consumo en vatios (W) es prácticamente idéntico en las tres posiciones porque la potencia del driver es fija. Lo que cambia ligeramente es la eficacia luminosa (lúmenes por vatio), siendo la posición intermedia de 4000K la que suele entregar entre un 3 % y un 8 % más de lúmenes al activar ambos grupos de chips LED."
+    },
+    {
+      "question": "¿Un downlight con selector CCT sirve para regular la intensidad con dimmer?",
+      "answer": "No necesariamente. El selector CCT solo fija el tono de color (Kelvin) antes de instalar. Para variar el brillo desde la pared necesitas que el foco especifique compatibilidad con regulación Triac o corte de fase en su driver."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

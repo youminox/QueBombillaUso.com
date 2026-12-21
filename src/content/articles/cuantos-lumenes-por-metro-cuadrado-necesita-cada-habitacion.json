@@ -1,0 +1,230 @@
+{
+  "id": 23,
+  "slug": "cuantos-lumenes-por-metro-cuadrado-necesita-cada-habitacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Cuántos Lúmenes por Metro Cuadrado Necesita Cada Habitación",
+  "metaDescription": "Tabla maestra UNE-EN e IES de lúmenes/m² (lux) para salón, cocina, dormitorio, baño, oficina y garaje, con fórmula paso a paso y corrección por altura.",
+  "primaryKeyword": "cuantos lumenes por metro cuadrado necesita cada habitacion",
+  "secondaryKeywords": [
+    "cuantos lumenes por metro cuadrado necesita cada habitacion guia",
+    "cuantos lumenes por metro cuadrado necesita cada habitacion calculo",
+    "cuantos lumenes por metro cuadrado necesita cada habitacion consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips LED Ultra Efficient E27 840 lm"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Cálculo Fotométrico · 1 lux = 1 lm/m²",
+    "lumensRange": "100 – 500 lm/m² según estancia",
+    "kelvinRange": "2700K (descanso) – 4000K (trabajo)",
+    "criOrIp": "CRI ≥ 80 – 90 · Factor altura 1.0–1.5",
+    "keyAlert": "Los vatios (W) solo miden consumo eléctrico; el brillo real de tu habitación depende exclusivamente de los lúmenes (lm) totales."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1478,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una vivienda estándar necesita entre 100 y 150 lúmenes por metro cuadrado (lux) en dormitorios y pasillos, de 150 a 200 lm/m² en el salón, entre 250 y 300 lm/m² en baños y cocinas, y hasta 400–500 lm/m² en despachos o zonas de trabajo. Multiplica los metros cuadrados de la estancia por los lux recomendados y ajusta según la altura del techo y el color de las paredes.",
+  "comparisonTable": {
+    "caption": "Tabla maestra de iluminancia recomendada (UNE-EN 12464 / IES) por habitación",
+    "headers": [
+      "Habitación / Zona",
+      "Lux recomendados (lm/m²)",
+      "Ejemplo para 15 m²",
+      "Temperatura recomendada",
+      "CRI mínimo ideal"
+    ],
+    "rows": [
+      [
+        "Dormitorio / Recámara (general)",
+        "100 – 150 lm/m²",
+        "1,500 – 2,250 lm",
+        "2700K – 3000K (Cálida)",
+        "CRI ≥ 80"
+      ],
+      [
+        "Pasillo, recibidor y escaleras",
+        "100 – 150 lm/m²",
+        "1,500 – 2,250 lm",
+        "2700K – 3000K",
+        "CRI ≥ 80"
+      ],
+      [
+        "Salón / Sala de estar",
+        "150 – 250 lm/m²",
+        "2,250 – 3,750 lm",
+        "2700K – 3000K",
+        "CRI ≥ 85"
+      ],
+      [
+        "Baño (general) / Zona espejo",
+        "200 – 300 / 500 lm/m²",
+        "3,000 – 4,500 lm",
+        "3000K – 4000K (Neutra)",
+        "CRI ≥ 90"
+      ],
+      [
+        "Cocina (general) / Encimera",
+        "250 – 350 / 500 lm/m²",
+        "3,750 – 5,250 lm",
+        "4000K (Blanco neutro)",
+        "CRI ≥ 90"
+      ],
+      [
+        "Despacho / Oficina / Estudio",
+        "350 – 500 lm/m²",
+        "5,250 – 7,500 lm",
+        "4000K (Blanco neutro)",
+        "CRI ≥ 85"
+      ],
+      [
+        "Garaje, trastero o taller",
+        "200 – 300 lm/m²",
+        "3,000 – 4,500 lm",
+        "4000K – 5000K",
+        "CRI ≥ 80"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips LED Ultra Efficient E27 840 lm (4W)",
+      "badge": "Referencia en Eficiencia Clase A",
+      "bestFor": "Maximizar los lúmenes por metro cuadrado con el menor consumo eléctrico posible (210 lm/W).",
+      "powerAndLumens": "4W · 840 lm (210 lm/W)",
+      "kelvinAndCri": "2700K / 4000K · CRI ≥ 80",
+      "protocolOrSocket": "E27 (220-240V) · No regulable",
+      "priceRange": "9 – 12 €",
+      "keySpecs": [
+        "Clase energética A oficial bajo la normativa europea vigente",
+        "210 lúmenes por vatio: más del doble de eficaz que una LED estándar",
+        "Vida útil estimada de 50,000 horas (hasta 3.5 veces más que una LED convencional)",
+        "Disponible en blanco cálido 2700K y neutro 4000K"
+      ],
+      "pros": [
+        "Consumo mínimo de 4W para entregar 840 lúmenes reales",
+        "Ideal para habitaciones donde las luces permanecen encendidas muchas horas al día",
+        "Encendido instantáneo sin parpadeos apreciables"
+      ],
+      "cons": [
+        "No es compatible con reguladores de intensidad (dimmers)",
+        "Precio inicial algo superior al de una bombilla LED estándar Clase E o F"
+      ],
+      "analysis": "Cuando calculas los lúmenes totales que necesita tu vivienda y descubres que necesitas varios puntos de luz encendidos durante horas en el salón, la cocina o el pasillo, la eficacia en lm/W marca la factura eléctrica. Esta Philips LED Ultra Efficient entrega 840 lúmenes consumiendo únicamente 4W (210 lm/W), frente a los 8W–9W que necesita una bombilla LED habitual para lograr el mismo flujo. Con 3 bombillas de este modelo en un salón de 16 m² alcanzas 2,520 lúmenes reales gastando apenas 12W en total, es decir, 0.012 kWh por cada hora de uso.",
+      "queryES": "Philips LED Ultra Efficient E27 840 lm 4W",
+      "queryUS": "Philips Ultra Efficient LED A19 800 lumen"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es un lux y por qué no debes calcular con vatios (W)",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido al comprar bombillas es seguir guiándose por los vatios (W). Con las antiguas bombillas incandescentes existía una relación fija entre consumo y luz, pero en la tecnología LED dos bombillas de 9W pueden emitir cantidades de luz muy distintas: una LED económica de gama básica entrega unos 750 lúmenes (83 lm/W), mientras que una LED de alta eficiencia supera los 1,500 lúmenes con prácticamente la misma potencia.",
+        "Para dimensionar correctamente cualquier habitación se utilizan los lúmenes (lm), que miden el flujo luminoso total emitido por la fuente, y los lux (lx), que indican cuántos lúmenes llegan exactamente a cada metro cuadrado de superficie (1 lux = 1 lm/m²). Si conoces los metros cuadrados de tu estancia y el nivel de lux recomendado según la actividad que realizas en ella, calcularás la iluminación exacta sin quedarte a oscuras ni provocar deslumbramiento."
+      ]
+    },
+    {
+      "heading": "Fórmula paso a paso para calcular los lúmenes totales de tu estancia",
+      "level": 2,
+      "paragraphs": [
+        "El cálculo base es directo: multiplica la superficie útil en metros cuadrados (largo × ancho) por los lux recomendados en la tabla superior. Por ejemplo, un dormitorio de 4 × 3.5 metros tiene 14 m². Si aplicamos un nivel confortable de 120 lm/m², obtenemos 14 × 120 = 1,680 lúmenes totales. Eso equivale a dos bombillas de 806–840 lm repartidas entre el plafón central y las lámparas de mesilla.",
+        "En estancias multifunción como el salón o la cocina conviene aplicar iluminación por capas en lugar de concentrarlo todo en un único foco cenital. Para un salón de 22 m² (objetivo ~200 lm/m² = 4,400 lm totales), funciona mucho mejor combinar una lámpara central de 2,400 lm (tres bombillas de 806 lm) con dos lámparas de pie o lectura de 800–1,000 lm cada una que colocar una sola bombilla industrial de 4,000 lm en el centro del techo."
+      ],
+      "bullets": [
+        "Paso 1: Mide el largo y el ancho de la habitación en metros (Superficie = L × A).",
+        "Paso 2: Multiplica la superficie por el valor de lux de la tabla según el uso.",
+        "Paso 3: Aplica los factores de corrección por altura, color de paredes y tipo de pantalla.",
+        "Paso 4: Divide los lúmenes finales entre el número de puntos de luz disponibles."
+      ],
+      "callout": {
+        "label": "Regla rápida de instalador",
+        "text": "Si usas tulipas de tela oscura, cristal ahumado o luminarias indirectas que apuntan al techo, añade un 25 % a un 35 % extra de lúmenes al cálculo base para compensar la luz absorbida."
+      }
+    },
+    {
+      "heading": "Factores de corrección: altura del techo y reflectancia de paredes",
+      "level": 2,
+      "paragraphs": [
+        "La fórmula estándar asume techos residenciales convencionales de entre 2.40 y 2.60 metros y paredes en tonos claros (blanco, beige o gris suave) que rebotan entre el 60 % y el 80 % de la luz. Cuando la geometría o la decoración cambian, la intensidad luminosa que alcanza el suelo o la mesa disminuye siguiendo la ley del inverso del cuadrado de la distancia.",
+        "Si tu vivienda tiene techos altos de 3 metros o más (frecuentes en pisos antiguos o lofts), multiplica el resultado de lúmenes por un factor de 1.25 a 1.40. Del mismo modo, si las paredes son oscuras (azul marino, verde bosque, ladrillo visto o madera oscura), el porcentaje de absorción luminosa se dispara y deberás multiplicar el flujo total por 1.20 para evitar una sensación sombría."
+      ],
+      "table": {
+        "caption": "Factores multiplicadores de corrección fotométrica",
+        "headers": [
+          "Condición de la estancia",
+          "Factor multiplicador",
+          "Ejemplo sobre base de 2,000 lm"
+        ],
+        "rows": [
+          [
+            "Techo estándar (2.4 – 2.6 m) y paredes blancas",
+            "× 1.00 (sin cambios)",
+            "2,000 lm"
+          ],
+          [
+            "Techo alto (2.8 – 3.2 m)",
+            "× 1.25",
+            "2,500 lm"
+          ],
+          [
+            "Techo muy alto (> 3.3 m)",
+            "× 1.45",
+            "2,900 lm"
+          ],
+          [
+            "Paredes o suelos muy oscuros",
+            "× 1.20",
+            "2,400 lm"
+          ],
+          [
+            "Lámpara con pantalla opaca o difusor denso",
+            "× 1.30",
+            "2,600 lm"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Errores frecuentes al dimensionar la luz por habitación",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es confundir cantidad de luz con temperatura de color. Muchas personas instalan bombillas de 6500K (blanco muy frío azulado) en el salón pensando que iluminan más que unas de 2700K con los mismos lúmenes. Aunque el ojo percibe ligeramente más contraste bajo luz fría, la cantidad de lúmenes reales es prácticamente idéntica y el resultado estético en una sala de descanso resulta clínico e incómodo.",
+        "Otro error habitual ocurre en cocinas y despachos: confiar únicamente en un plafón central de 2,000 lúmenes. Al situarte frente a la encimera o el escritorio, tu propio cuerpo proyecta sombra sobre la zona de trabajo. Complementar la luz general con tiras o regletas LED bajo los muebles altos de cocina (500 lm/m²) o un flexo articulado en el escritorio resuelve el problema gastando menos energía que sobredimensionar el techo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos lúmenes necesito para un salón de 20 metros cuadrados?",
+      "answer": "Para un salón de 20 m² se recomiendan entre 150 y 250 lm/m², lo que equivale a un total de 3,000 a 5,000 lúmenes combinados. Lo ideal es repartirlos entre una lámpara principal de techo (2,400–3,000 lm) y dos lámparas auxiliares de pie o mesa (800 lm cada una) en tono cálido de 2700K–3000K."
+    },
+    {
+      "question": "¿Cuántos lúmenes equivale una antigua bombilla de 60W o 100W?",
+      "answer": "Una bombilla incandescente clásica de 60W producía alrededor de 806 lúmenes, mientras que una de 100W entregaba unos 1,521 lúmenes. Hoy puedes lograr esos mismos 806 lm con una bombilla LED estándar de 7W–8W (o incluso 4W en modelos Clase A ultraeficientes)."
+    },
+    {
+      "question": "¿Es malo poner demasiados lúmenes en una habitación?",
+      "answer": "Un exceso de lúmenes sin regulación ni difusores adecuados genera deslumbramiento (UGR alto), fatiga visual y reflejos molestos en pantallas de televisión o monitores. Si necesitas mucha potencia puntual para limpiar o trabajar, utiliza bombillas regulables (dimmables) o divide la estancia en dos circuitos independientes."
+    },
+    {
+      "question": "¿Cuántos lúmenes por metro cuadrado hacen falta en un baño pequeño de 4 m²?",
+      "answer": "En un baño de 4 m² necesitas unos 250–300 lm/m² de luz general, es decir, entre 1,000 y 1,200 lúmenes en el techo (por ejemplo, dos focos empotrables de 550–600 lm), más un aplique frontal o espejo retroiluminado de unos 600–800 lm adicionales frente al rostro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

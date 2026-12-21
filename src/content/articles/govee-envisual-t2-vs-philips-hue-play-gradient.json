@@ -1,0 +1,205 @@
+{
+  "id": 285,
+  "slug": "govee-envisual-t2-vs-philips-hue-play-gradient",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "tiras-led-rgbic-y-ambilight-tv",
+  "title": "Govee Envisual T2 vs Philips Hue Play Gradient + Sync Box: Duelo TV",
+  "metaDescription": "Cámara óptica económica compatible con apps nativas de Smart TV frente a precisión HDMI 2.1 con ecosistema Hue: pros, contras y coste total.",
+  "primaryKeyword": "govee t2 vs philips hue play gradient sync box",
+  "secondaryKeywords": [
+    "govee t2 vs philips hue play gradient sync box amazon",
+    "govee t2 vs philips hue play gradient sync box opiniones",
+    "govee t2 vs philips hue play gradient sync box especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Govee Envisual T2 H605C",
+    "Philips Hue Play Gradient + Sync Box 8K"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tira TV RGBIC + Cámara / Tira Zigbee + HDMI 2.1",
+    "lumensRange": "1100 – 1800 lm (según tamaño TV)",
+    "kelvinRange": "RGB + 2000K – 6500K",
+    "criOrIp": "CRI ≥ 80 · IP20",
+    "keyAlert": "La Sync Box no sincroniza apps internas del televisor (Netflix/YouTube nativas); exige reproductor externo por HDMI."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "9 min de lectura",
+  "wordCount": 1881,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sistema Govee Envisual T2 (H605C) gana por relación calidad-precio y compatibilidad universal con aplicaciones nativas de Smart TV gracias a su cámara dual superior. El conjunto Philips Hue Play Gradient Lightstrip junto al Philips Hue Play HDMI Sync Box 8K ofrece una precisión cromática milimétrica, cero latencia y compatibilidad HDMI 2.1 a 4K/120 Hz, pero multiplica por cuatro el presupuesto y requiere fuentes HDMI externas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Govee Envisual T2 (H605C) vs Philips Hue Play Gradient + Sync Box 8K",
+    "headers": [
+      "Parámetro",
+      "Govee Envisual T2 (H605C)",
+      "Philips Hue Play Gradient + Sync Box 8K"
+    ],
+    "rows": [
+      [
+        "Método de captura",
+        "Doble cámara óptica 1080p sobre el marco superior",
+        "Procesamiento directo de señal HDMI 2.1 (4 entradas / 1 salida)"
+      ],
+      [
+        "Apps nativas de Smart TV",
+        "Sí, captura cualquier imagen en pantalla",
+        "No, requiere Apple TV, Fire TV, PS5, Xbox o decodificador"
+      ],
+      [
+        "Resolución y refresco HDMI",
+        "Independiente del HDMI (funciona a 4K 120/144 Hz sin límite)",
+        "Hasta 8K 60 Hz y 4K 120 Hz con VRR y Dolby Vision (modelo 8K)"
+      ],
+      [
+        "Densidad LED y cobertura",
+        "60 LED/m en 4 lados completos (tira RGBIC cerrada)",
+        "Tira de silicona difusa para 3 lados (superior, izq. y dcha.)"
+      ],
+      [
+        "Flujo luminoso aproximado",
+        "~1200 lm totales en versión 55–65 pulgadas",
+        "1100 lm (55\") / 1500 lm (65\") / 1800 lm (75\")"
+      ],
+      [
+        "Protocolo y hub necesario",
+        "Wi-Fi 2.4 GHz + Bluetooth (sin hub) + DreamView",
+        "Zigbee (requiere Philips Hue Bridge obligatorio)"
+      ],
+      [
+        "Alimentación y consumo",
+        "Adaptador 12V CC · ~36W máx. (100–240V universal)",
+        "Fuente 24V CC (20W tira) + Sync Box 8K (hasta 7W en uso)"
+      ],
+      [
+        "Coste total estimado",
+        "120 – 150 € / $",
+        "530 – 620 € / $ (Tira + Sync Box 8K + Bridge)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee Envisual T2 (H605C)",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Usuarios de apps integradas en Smart TV que buscan ambilight 4 lados sin gastar 500 €",
+      "powerAndLumens": "36W (12V 3A) · ~1200 lm · 60 LED/m RGBIC",
+      "kelvinAndCri": "RGBIC (16,8 millones) + blanco simulado · CRI ≥ 80",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth + Cámara Dual · Sin Hub",
+      "priceRange": "120–150 € / $",
+      "keySpecs": [
+        "Doble cámara óptica de 1080p con contrapeso para paneles ultrafinos",
+        "Tira LED RGBIC de 3,6 m (55–65\") con cobertura de 4 lados",
+        "Sincronización DreamView con hasta 5–7 luminarias Govee adicionales",
+        "Fuente conmutada 100–240V AC a 12V CC válida para España y América"
+      ],
+      "pros": [
+        "Funciona con Netflix, Disney+, TDT y YouTube internos del televisor",
+        "No interfiere con el ancho de banda HDMI 2.1 de PS5 o Xbox Series X",
+        "Cuesta menos de una cuarta parte que el paquete completo de Philips Hue"
+      ],
+      "cons": [
+        "La cámara sobresale en la parte superior del marco del televisor",
+        "Los reflejos solares directos sobre la pantalla pueden falsear el color captado"
+      ],
+      "analysis": "La segunda generación del kit de Govee resuelve el principal defecto de las cámaras únicas gracias a su sensor óptico dual, que reduce la distorsión en las esquinas de paneles de 55 a 85 pulgadas y acelera la respuesta frente a cambios rápidos de escena. Al montar una tira de 60 LED por metro en los cuatro bordes traseros, genera un halo perimetral uniforme incluso en la parte inferior si el televisor está colgado en la pared. En salas con luz ambiental controlada, la fidelidad cromática ronda el 85–90 % respecto al fotograma original, con una latencia visual cercana a los 120–150 ms. Su gran ventaja técnica frente a cualquier caja HDMI es que resulta completamente transparente para la señal de vídeo: puedes jugar en 4K a 120 Hz con VRR o ver TDT sin cables extra ni pérdida de Dolby Vision. Eso sí, en estancias muy soleadas frente a ventanas, el reflejo sobre el panel obliga a recalibrar el balance de blancos desde la app Govee Home.",
+      "queryES": "Govee Envisual T2 H605C 55 65 pulgadas",
+      "queryUS": "Govee Envisual T2 TV Backlight H605C"
+    },
+    {
+      "name": "Philips Hue Play Gradient Lightstrip + Hue Play HDMI Sync Box 8K",
+      "badge": "Máxima Precisión",
+      "bestFor": "Salas de cine con reproductores HDMI externos y ecosistema Philips Hue ya instalado",
+      "powerAndLumens": "20W (24V tira 55–65\") + 7W (Sync Box) · 1100–1800 lm",
+      "kelvinAndCri": "RGB + Blanco 2000K–6500K · CRI ≥ 80 (difusor silicona)",
+      "protocolOrSocket": "Zigbee (exige Hue Bridge) + 4x HDMI 2.1 (4K 120Hz / 8K 60Hz)",
+      "priceRange": "530–620 € / $ (pack completo)",
+      "keySpecs": [
+        "Caja HDMI 2.1 de 48 Gbps compatible con 4K 120 Hz, 8K 60 Hz, HDR10+ y Dolby Vision",
+        "Tira Play Gradient con difusor de silicona angular a 45° para proyección mural sin puntos",
+        "Hasta 10 zonas de color simultáneas con interpolación fluida en 3 lados",
+        "Integración con hasta 10 bombillas y barras Hue en la misma área de entretenimiento"
+      ],
+      "cons": [
+        "Inversión total muy elevada al sumar tira, Sync Box 8K y Hue Bridge",
+        "No sincroniza las aplicaciones nativas del sistema operativo del televisor"
+      ],
+      "pros": [
+        "Precisión de color exacta píxel a píxel sin cámaras ni interferencias de luz ambiente",
+        "Latencia imperceptible (< 30 ms) ideal para shooters y escenas de acción rápida",
+        "Acabado de silicona con difusor continuo que evita ver los puntos LED reflejados"
+      ],
+      "analysis": "El conjunto de Philips Hue representa el estándar de referencia cuando el televisor se alimenta exclusivamente mediante fuentes HDMI externas como un Apple TV 4K, Nvidia Shield, PS5 o receptor AV. La llegada del Hue Play HDMI Sync Box 8K corrige la mayor limitación del modelo original de 2019, incorporando puertos HDMI 2.1 completos de 48 Gbps que dejan pasar 4K a 120 Hz con VRR y Dolby Vision sin degradar la señal. La tira Play Gradient, fabricada en silicona gruesa con perfil biselado a 45 grados, proyecta un lavado de luz homogéneo sobre la pared y elimina por completo los puntos brillantes individuales incluso en paredes satinadas. A diferencia de Govee, los negros absolutos apagan realmente los segmentos LED sin confundirse con reflejos de la habitación. Sin embargo, exige adquirir el Hue Bridge por separado si aún no lo tienes y deja fuera de juego a quienes usan Netflix o Prime Video directamente desde el mando del televisor.",
+      "queryES": "Philips Hue Play Gradient Lightstrip Sync Box 8K",
+      "queryUS": "Philips Hue Play Gradient Lightstrip HDMI Sync Box 8K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Captura óptica con cámara frente a lectura directa HDMI 2.1",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia estructural entre ambos sistemas reside en dónde leen la información de color. Govee Envisual T2 utiliza un módulo superior con dos lentes gran angular que apuntan hacia abajo y fotografían la pantalla en tiempo real. Un procesador interno divide el encuadre en decenas de zonas y traduce los tonos dominantes a los chips IC de la tira. Al ser un proceso óptico externo, no importa si la imagen procede de la antena TDT, una consola o la app interna de Netflix del televisor.",
+        "Philips Hue intercepta el flujo digital de vídeo antes de que llegue al televisor mediante la Sync Box 8K. Al analizar los metadatos RGB directamente en el cable HDMI, el color proyectado coincide con exactitud matemática con el borde de la película o videojuego y responde en menos de 30 milisegundos. Además, no hay ningún accesorio físico colgado sobre el marco superior de la pantalla, manteniendo la estética limpia del panel."
+      ],
+      "bullets": [
+        "Con cámara óptica (Govee T2): funciona con 100 % de fuentes, pero exige calibrar los puntos de esquina y evitar reflejos directos de ventanas.",
+        "Con caja HDMI (Philips Hue): cero errores de color por luz ambiental, pero inservible para apps internas de webOS, Tizen o Google TV."
+      ],
+      "callout": {
+        "label": "Dato técnico de instalador",
+        "text": "Si tu televisor Samsung o LG tiene compatibilidad nativa con la app de pago Philips Hue Sync TV, puedes ahorrar el coste de la Sync Box 8K, aunque sigue siendo obligatorio tener el Hue Bridge y la tira Play Gradient."
+      }
+    },
+    {
+      "heading": "Calidad de luz, difusor y cobertura de 3 frente a 4 lados",
+      "level": 2,
+      "paragraphs": [
+        "La tira de Philips Hue Play Gradient cubre únicamente tres lados del televisor (izquierdo, superior y derecho), dejando libre el borde inferior porque está pensada para televisores apoyados sobre un mueble bajo. Su funda de silicona opaca actúa como un difusor óptico de gran calidad que mezcla los diodos RGB y blancos dedicados antes de que la luz toque la pared, logrando degradados suaves y blancos puros entre 2000K y 6500K.",
+        "Govee Envisual T2 incluye una tira continua para los cuatro lados, lo que resulta especialmente agradecido si el televisor está colgado a media altura en la pared. Aunque sus 60 LED por metro ofrecen buena densidad, carece de difusor grueso de silicona; si colocas el televisor a menos de 8 cm de una pared blanca brillante, pueden intuirse ligeramente los puntos individuales en colores muy saturados. Separar el soporte entre 10 y 15 cm del tabique resuelve este efecto."
+      ]
+    },
+    {
+      "heading": "Coste total real y expansión en el salón",
+      "level": 2,
+      "paragraphs": [
+        "Calcular el presupuesto real evita sorpresas al pasar por caja. El kit Govee Envisual T2 llega listo para instalar en la caja: tira, módulo de doble cámara, clips de esquina y fuente de alimentación universal de 12V por unos 120 a 150 € / $. Si deseas ampliar el efecto al resto de la sala, puedes vincular bombillas E27 o barras de pie Govee mediante el protocolo DreamView por unos 25–40 € cada luminaria adicional.",
+        "En el ecosistema Philips Hue, el presupuesto se desglosa en tres piezas obligatorias si partes de cero: la tira Play Gradient (190–250 € según pulgadas), el Hue Play HDMI Sync Box 8K (alrededor de 350 €) y el Hue Bridge (55–60 €). El desembolso inicial supera fácilmente los 550 €, aunque a cambio accedes al ecosistema Zigbee más estable del mercado, con respuesta local instantánea incluso si cae tu conexión a internet."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto cerrado: cuándo comprar Govee T2 y cuándo Philips Hue",
+    "paragraphs": [
+      "Compra el Govee Envisual T2 (H605C) si ves series y películas directamente desde las aplicaciones instaladas en tu Smart TV, si tienes el televisor colgado y quieres iluminación en los cuatro bordes, o si buscas un efecto envolvente muy convincente manteniendo el presupuesto por debajo de los 150 €. También es la opción más sensata si juegas en PC o consola y no quieres intercalar ningún dispositivo intermedio en la ruta del cable HDMI.",
+      "Elige el paquete Philips Hue Play Gradient + Sync Box 8K si utilizas de forma habitual un reproductor externo (Apple TV, Nvidia Shield, consola de última generación), si eres muy exigente con la fidelidad cromática en escenas oscuras y la ausencia de cámara sobre el marco, o si ya tienes bombillas y Bridge de Philips Hue en el salón y deseas una sincronización cinematográfica de nivel profesional sin latencia perceptible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Govee Envisual T2 funciona si la pared trasera del televisor es oscura o de madera?",
+      "answer": "Sí funciona, pero la pared oscura absorbe entre el 50 % y el 70 % del flujo luminoso. Para compensarlo, conviene aumentar el brillo al 80–100 % en la app Govee Home y ajustar la saturación ligeramente a la baja para que los tonos reflejados no se vean empastados sobre el fondo oscuro."
+    },
+    {
+      "question": "¿Puedo usar la Philips Hue Play Gradient sin el Sync Box 8K?",
+      "answer": "Puedes encenderla y controlarla como tira ambiental multicolor con el Hue Bridge, pero no se sincronizará con la imagen del televisor salvo que uses la app de escritorio gratuita en Windows/Mac (Hue Sync PC) o la aplicación de pago Hue Sync TV en televisores Samsung (2022+) y LG (2024+)."
+    },
+    {
+      "question": "¿La cámara del Govee T2 graba vídeo o compromete la privacidad?",
+      "answer": "No. La cámara procesa los valores medios de color en tiempo real dentro del procesador local del controlador para mapear los segmentos LED y no almacena ni retransmite vídeo a la nube. Además, puedes apagar el kit por completo desde un enchufe inteligente o mediante su interruptor físico cuando no uses el televisor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiras-led-inteligentes-rgbic",
+    "mejores-tiras-led-cob-24v-sin-puntos",
+    "govee-envisual-t2-h605c-analisis-opiniones",
+    "tiras-led-12v-vs-24v-vs-220v-cuando-usar-cada-una"
+  ]
+}

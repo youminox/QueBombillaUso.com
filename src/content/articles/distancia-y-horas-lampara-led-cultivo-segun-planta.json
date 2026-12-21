@@ -1,0 +1,179 @@
+{
+  "id": 100,
+  "slug": "distancia-y-horas-lampara-led-cultivo-segun-planta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "A Qué Distancia y Cuántas Horas Poner una Luz LED para Plantas de Interior",
+  "metaDescription": "Guía práctica para monstera, potos, suculentas, orquídeas, semilleros y hierbas aromáticas evitando hojas amarillas o quemaduras foliares.",
+  "primaryKeyword": "distancia y horas luz led cultivo plantas interior",
+  "secondaryKeywords": [
+    "distancia y horas luz led cultivo plantas interior guia",
+    "distancia y horas luz led cultivo plantas interior calculo",
+    "distancia y horas luz led cultivo plantas interior consejos"
+  ],
+  "amazonBrandsModels": [
+    "SANSI 24W / 36W Full Spectrum"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / E26 Full Spectrum LED",
+    "lumensRange": "1.800 – 2.600 lm (25–36W)",
+    "kelvinRange": "4000K Blanco Neutro Espectro Completo",
+    "criOrIp": "CRI ≥ 95 · PPFD 150–450 µmol/m²/s",
+    "keyAlert": "Nunca coloques un foco LED de 24W–36W con óptica concentrada a menos de 20 cm de hojas tiernas: el estrés lumínico blanquea la clorofila."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de plantas de interior (monstera, potos, filodendro) necesitan la lámpara LED de cultivo entre 35 y 60 cm de distancia durante 10 a 12 horas diarias. Las suculentas, cactus y hierbas aromáticas requieren mayor intensidad (20–35 cm y 12–14 horas), mientras que semilleros y orquídeas prefieren luz suave (45–65 cm y 10–12 horas) para evitar quemaduras foliares o etiolación.",
+  "comparisonTable": {
+    "caption": "Distancia recomendada, PPFD objetivo y fotoperiodo diario según tipo de planta (foco LED 24W–36W)",
+    "headers": [
+      "Tipo de Planta",
+      "Distancia LED",
+      "PPFD Objetivo",
+      "Horas de Luz / Día",
+      "DLI Diario Aprox."
+    ],
+    "rows": [
+      [
+        "Potos, Calathea, Helechos",
+        "50 – 70 cm",
+        "75 – 150 µmol/m²/s",
+        "8 – 10 horas",
+        "3 – 5 mol/m²/d"
+      ],
+      [
+        "Monstera, Ficus, Filodendro",
+        "35 – 55 cm",
+        "150 – 250 µmol/m²/s",
+        "10 – 12 horas",
+        "6 – 10 mol/m²/d"
+      ],
+      [
+        "Orquídeas Phalaenopsis",
+        "45 – 60 cm",
+        "100 – 180 µmol/m²/s",
+        "10 – 12 horas",
+        "4 – 7 mol/m²/d"
+      ],
+      [
+        "Hierbas aromáticas (Albahaca, Menta)",
+        "25 – 35 cm",
+        "250 – 400 µmol/m²/s",
+        "12 – 14 horas",
+        "12 – 18 mol/m²/d"
+      ],
+      [
+        "Suculentas, Cactus, Semilleros",
+        "20 – 30 cm",
+        "300 – 500 µmol/m²/s",
+        "12 – 14 horas",
+        "14 – 22 mol/m²/d"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SANSI Bombilla LED Cultivo 36W E27/E26 Full Spectrum",
+      "badge": "Referencia Doméstica",
+      "bestFor": "Iluminar 1 a 3 plantas medianas o una repisa de suculentas con portalámparas estándar",
+      "powerAndLumens": "36W reales · 2.680 lm · PPFD 265 µmol/m²/s a 30 cm",
+      "kelvinAndCri": "4000K Espectro Completo · CRI 95+",
+      "protocolOrSocket": "E27 (220-240V España/Latam Sur) / E26 (110-127V México/USA)",
+      "priceRange": "28–38 € / $",
+      "keySpecs": [
+        "Disipador cerámico patentado sin ventilador (0 dB)",
+        "Óptica secundaria de 60° que concentra fotones en la copa",
+        "Espectro continuo 400–700 nm agradable a la vista (sin tono morado)",
+        "Vida útil estimada de 25.000 horas"
+      ],
+      "pros": [
+        "Sustituye paneles complejos usando una simple lámpara de pinza o pie",
+        "Luz blanca natural apta para salón o dormitorio sin fatiga visual",
+        "Emisión térmica hacia delante muy baja frente a halógenos o HPS"
+      ],
+      "cons": [
+        "Pesa unos 400 gramos; requiere portalámparas cerámico o brazo rígido firme",
+        "A menos de 20 cm su lente de 60° puede quemar hojas sensibles de calathea"
+      ],
+      "analysis": "La bombilla SANSI de 36W (y su hermana menor de 24W) se ha consolidado como el estándar doméstico cuando no quieres colgar un panel industrial sobre la estantería. Gracias a su tecnología Chip-on-Ceramic, disipa el calor directamente en el cuerpo cerámico sin necesitar ventiladores ruidosos. Con su haz de 60 grados entrega alrededor de 265 µmol/m²/s a 30 cm en el centro del cono, cifra más que suficiente para compactar suculentas o hacer brotar albahaca y perejil en la cocina. Para una monstera o un ficus lyrata basta elevarla a 45–50 cm, cubriendo un diámetro útil de unos 60 cm con un espectro blanco de 4000K y CRI superior a 95 que respeta los colores reales del hogar.",
+      "queryES": "SANSI bombilla LED cultivo 36W E27 espectro completo",
+      "queryUS": "SANSI 36W LED grow light bulb E26 full spectrum"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué la distancia sigue la ley del inverso del cuadrado",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la iluminación ambiental para personas, las plantas no perciben los lúmenes sino la densidad de flujo de fotones fotosintéticos, conocida como PPFD (medida en µmol/m²/s). Al alejar una lámpara LED de cultivo, la energía luminosa no cae de forma lineal: sigue la ley del inverso del cuadrado. Esto significa que duplicar la distancia entre el foco y las hojas —por ejemplo, pasar de 25 cm a 50 cm— reduce la intensidad real que recibe la planta a aproximadamente una cuarta parte, aunque el área iluminada se amplíe.",
+        "En bombillas con lente secundaria cerrada (45° o 60°), como los focos tipo PAR30 o las SANSI de 24W y 36W, el centro del haz concentra un pico muy alto de fotones. Si colocas un foco de 36W a solo 15 cm de un potos o un helecho, el exceso de radiación provoca fotoinhibición: las hojas superiores se decoloran, desarrollan manchas marrones secas o se enrollan hacia abajo para proteger sus cloroplastos."
+      ],
+      "bullets": [
+        "Regla rápida con la mano: coloca el dorso de la mano a la altura de la hoja más alta durante 30 segundos; si notas calor incómodo, aleja la lámpara 10 cm.",
+        "Usa un luxómetro básico o apps calibradas en el móvil: 10.000 lux de LED blanco neutro 4000K equivalen aproximadamente a 150 µmol/m²/s."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Mide siempre la distancia desde la lente del LED hasta la hoja más alta de la planta, no hasta la maceta. A medida que la planta crece, sube el foco 5–10 cm cada dos o tres semanas."
+      }
+    },
+    {
+      "heading": "Cuántas horas encender la luz LED: el papel del DLI y el descanso nocturno",
+      "level": 2,
+      "paragraphs": [
+        "El número de horas diarias determina el DLI (Daily Light Integral), que es la suma total de fotones útiles acumulados en 24 horas. Una planta tropical de sombra parcial como la calathea prospera con un DLI bajo de 3 a 5 mol/m²/día, lo que se consigue fácilmente con 8 a 10 horas de luz suave. En cambio, las plantas aromáticas culinarias como la albahaca, el romero o el cilantro necesitan entre 12 y 18 mol/m²/día, obligando a mantener el LED encendido 12 a 14 horas seguidas.",
+        "Dejar una luz de cultivo encendida las 24 horas del día es un error grave que frena el crecimiento y debilita el sistema radicular. Durante la fase oscura las plantas completan la respiración celular, transportan azúcares y regulan su reloj circadiano. Garantiza siempre un mínimo de 8 horas continuas de oscuridad total para especies ornamentales y al menos 6 horas para semilleros."
+      ],
+      "bullets": [
+        "Automatiza el encendido con un enchufe temporizador mecánico o inteligente (Wi-Fi/Zigbee) para mantener horarios idénticos todo el año.",
+        "En invierno, si la lámpara complementa una ventana con poca luz solar, prográmala de 08:00 a 18:00 para reforzar las horas centrales."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar las señales de exceso o falta de luz en las hojas",
+      "level": 2,
+      "paragraphs": [
+        "Las propias hojas indican en 7 a 14 días si la altura y el fotoperiodo elegidos son correctos. Cuando falta intensidad lumínica, los tallos se alargan buscando la fuente de luz con entrenudos muy separados (etiolación), las hojas nuevas nacen más pequeñas de lo normal y las variedades variegadas —como el potos Marble Queen o la monstera Thai Constellation— pierden sus manchas blancas para producir más clorofila verde.",
+        "Por el contrario, el exceso de luz LED se manifiesta primero en las hojas más cercanas al foco mediante un amarilleamiento o blanqueamiento uniforme en las zonas expuestas (clorosis fototóxica), bordes crujientes sin que el sustrato esté seco, o una coloración rojiza intensa en suculentas que pasa de tono ornamental a quemadura marrón necrótica. Si detectas cualquiera de estos síntomas, sube la lámpara 15 cm o recorta 2 horas el temporizador."
+      ]
+    },
+    {
+      "heading": "Instalación eléctrica segura y consumo mensual real",
+      "level": 2,
+      "paragraphs": [
+        "Antes de enroscar un foco de cultivo de 24W o 36W en una lámpara de pinza o flexo antiguo, comprueba la potencia máxima admitida por el portalámparas y el peso que soporta el brazo articulado. Las bombillas cerámicas de alta potencia superan los 350 gramos y requieren casquillos E27 (220–240V en España, Argentina, Chile o Perú) o E26 (110–127V en México, Colombia o EE. UU.) con fijación firme para no vencerse sobre las hojas.",
+        "En términos de factura eléctrica, mantener una lámpara LED de 36W encendida 12 horas al día consume 0,432 kWh diarios, es decir, 12,96 kWh al mes. Con una tarifa promedio de 0,15 €/kWh en España o 0,12 USD/kWh en Latinoamérica, el coste mensual ronda entre 1,55 USD y 1,95 € al mes: una fracción mínima frente a antiguos focos incandescentes o fluorescentes T5."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una bombilla LED normal de casa para plantas?",
+      "answer": "Sí sirve como apoyo básico si es de al menos 15W–20W reales, blanco neutro 4000K–5000K y se coloca a 20–30 cm de plantas poco exigentes como potos o sansevieria. Sin embargo, una bombilla doméstica omnidireccional dispersa la mitad de la luz hacia los lados; un foco de cultivo con lente concentradora aprovecha mucho mejor cada vatio sobre el follaje."
+    },
+    {
+      "question": "¿Es mejor luz morada (burple) o blanca de espectro completo 4000K?",
+      "answer": "Para el hogar, la luz blanca de espectro completo (3500K–4000K, CRI > 90) es superior. Contiene picos azules y rojos necesarios para la fotosíntesis además de verde, que penetra mejor en las hojas bajas, permite detectar plagas u hongos a simple vista y no tiñe la habitación de violeta."
+    },
+    {
+      "question": "¿Cuánto tarda en notarse la mejora tras ajustar la distancia del LED?",
+      "answer": "Las hojas dañadas por quemadura no se recuperan, pero en 10 a 15 días observarás brotes nuevos más compactos, tallos firmes y mejor coloración. En suculentas estresadas positivamente por buena luz, los bordes rojizos saludables aparecen tras dos o tres semanas de fotoperiodo estable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "mejores-lamparas-led-cultivo-plantas-interior",
+    "mejores-luces-streaming-elgato-key-light-logitech-litra",
+    "mejores-paneles-led-cultivo-sansi-spider-farmer-mars-hydro"
+  ]
+}

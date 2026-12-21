@@ -1,0 +1,213 @@
+{
+  "id": 13,
+  "slug": "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Xiaomi Monitor Light Bar vs BenQ ScreenBar Halo: ¿Cuál Comprar?",
+  "metaDescription": "Comparamos dos referentes del teletrabajo: óptica asimétrica, luz trasera ambiental de BenQ, compatibilidad con monitores curvos y diferencia de precio.",
+  "primaryKeyword": "xiaomi monitor light bar vs benq screenbar halo",
+  "secondaryKeywords": [
+    "xiaomi monitor light bar vs benq screenbar halo amazon",
+    "xiaomi monitor light bar vs benq screenbar halo opiniones",
+    "xiaomi monitor light bar vs benq screenbar halo especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Mi Computer Monitor Light Bar",
+    "BenQ ScreenBar Halo"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Barra LED asimétrica para monitor (USB 5V)",
+    "lumensRange": "270 lm (Xiaomi) vs 800+ lux / dual (BenQ)",
+    "kelvinRange": "2700K – 6500K regulable",
+    "criOrIp": "CRI ≥ 95 · Óptica sin reflejos · IP20",
+    "keyAlert": "Alimenta estas barras con un cargador USB dedicado de 5V/2A si los puertos USB de tu monitor se apagan al suspender el PC."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1832,
+  "requiresImage": true,
+  "image": "/images/articles/xiaomi-monitor-light-bar-vs-benq-screenbar-halo.webp",
+  "imageAlt": "Escritorio de teletrabajo iluminado por una barra de luz asimétrica sobre el monitor sin reflejos en la pantalla y con teclado de madera iluminado",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Xiaomi Mi Computer Monitor Light Bar es la compra más inteligente en calidad-precio (unos 40–50 €/$): ofrece CRI 95, cuerpo metálico y mando inalámbrico minimalista. El BenQ ScreenBar Halo cuesta tres veces más (169–179 €/$), pero añade luz ambiental trasera para reducir la fatiga en habitaciones oscuras, sensor automático de brillo y mejor óptica para monitores curvos o paneles brillantes.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: Xiaomi Mi Computer Monitor Light Bar vs BenQ ScreenBar Halo",
+    "headers": [
+      "Parámetro",
+      "Xiaomi Mi Computer Monitor Light Bar",
+      "BenQ ScreenBar Halo"
+    ],
+    "rows": [
+      [
+        "Iluminación trasera (Bias)",
+        "No (solo proyección frontal)",
+        "Sí (LED trasero ambiental integrado)"
+      ],
+      [
+        "Iluminancia máxima",
+        "~300–500 lux en zona teclado (270 lm)",
+        "Hasta 800+ lux en el centro de la mesa"
+      ],
+      [
+        "Temperatura de color",
+        "2700K – 6500K continua",
+        "2700K – 6500K continua (15 pasos)"
+      ],
+      [
+        "Índice CRI",
+        "Ra 95",
+        "CRI > 95"
+      ],
+      [
+        "Controlador inalámbrico",
+        "Disco rotatorio (2 pilas AAA)",
+        "Dial táctil + anillo giratorio (3 pilas AA)"
+      ],
+      [
+        "Sensor de luz ambiental",
+        "No",
+        "Sí (ajuste automático a 500 lux)"
+      ],
+      [
+        "Compatibilidad monitores curvos",
+        "Hasta 32 mm grosor (curvatura moderada)",
+        "Pinza contrapesada + accesorio curvos 1000R–1800R"
+      ],
+      [
+        "Alimentación requerida",
+        "USB-C 5V / 1A (5W)",
+        "USB-A 5V / 1.5A (7.5W máx.)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Mi Computer Monitor Light Bar",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Escritorios bien iluminados de día, monitores planos de 24 a 32 pulgadas y presupuestos ajustados",
+      "powerAndLumens": "5W · 270 lm (~350–500 lux en escritorio)",
+      "kelvinAndCri": "2700K–6500K · CRI 95",
+      "protocolOrSocket": "USB-C 5V/1A · Mando RF 2.4 GHz (2x AAA)",
+      "priceRange": "39–49 € / $",
+      "keySpecs": [
+        "Tubo de aluminio anodizado con acoplamiento magnético rotatorio de ±25°",
+        "Mando inalámbrico compacto en acabado mate: gira para brillo, pulsa y gira para Kelvin",
+        "Pinza magnética apta para monitores de hasta 32 mm de espesor",
+        "Óptica asimétrica diseñada para evitar reflejos directos sobre paneles mate"
+      ],
+      "pros": [
+        "Relación calidad-precio difícil de batir con CRI 95 real",
+        "Mando inalámbrico muy intuitivo y agradable al tacto",
+        "Instalación limpia mediante cable USB-C desmontable"
+      ],
+      "cons": [
+        "Carece de luz trasera ambiental para compensar paredes oscuras de noche",
+        "En monitores con curvatura muy pronunciada (1000R) puede proyectar algo de luz en los bordes superiores del marco"
+      ],
+      "analysis": "La Xiaomi Mi Computer Monitor Light Bar democratizó un formato que antes superaba fácilmente los cien euros. Su barra principal de aluminio se acopla magnéticamente a un contrapeso trasero mediante contactos dorados, lo que permite girar el ángulo de proyección hasta 25 grados sin cables colgando del cilindro. Con 5W de consumo y 270 lúmenes útiles, no pretende iluminar toda una habitación, sino concentrar un baño limpio de luz sobre el teclado, el ratón y un cuaderno de notas. Su CRI 95 sorprende positivamente en esta franja de precio, evitando tonos verdosos o pieles apagadas en videollamadas. El punto más débil frente a BenQ aparece cuando trabajas de noche con el cuarto totalmente a oscuras: al no emitir luz hacia la pared posterior ni incluir sensor automático, el contraste entre la pantalla brillante y el fondo negro depende de que enciendas otra lámpara auxiliar en la estancia.",
+      "queryES": "Xiaomi Mi Computer Monitor Light Bar",
+      "queryUS": "Xiaomi Mi Computer Monitor Light Bar"
+    },
+    {
+      "name": "BenQ ScreenBar Halo",
+      "badge": "Gama Alta Sin Concesiones",
+      "bestFor": "Jornadas nocturnas sin luz de techo, monitores curvos o ultrawide y usuarios sensibles a la fatiga visual",
+      "powerAndLumens": "7.5W · >800 lux en zona central + luz trasera",
+      "kelvinAndCri": "2700K–6500K · CRI > 95",
+      "protocolOrSocket": "USB-A 5V/1.5A · Dial inalámbrico RF + Sensor ambiental",
+      "priceRange": "169–179 € / $",
+      "keySpecs": [
+        "Doble fuente LED: barra frontal asimétrica + módulo trasero de luz ambiental (Bias Lighting)",
+        "Tres modos seleccionables desde el dial: solo frontal, solo trasera o ambas simultáneamente",
+        "Sensor óptico integrado que regula el brillo automáticamente según la luz de la sala",
+        "Pinza patentada con almohadilla especial para monitores curvos de hasta 1000R"
+      ],
+      "pros": [
+        "Elimina el contraste agresivo entre monitor y pared gracias a su luz trasera",
+        "Óptica asimétrica superior que no genera velo luminoso ni siquiera en pantallas brillantes",
+        "Sensor automático muy fiable para mantener 500 lux constantes durante todo el día"
+      ],
+      "cons": [
+        "Precio entre tres y cuatro veces superior al modelo de Xiaomi",
+        "El dial inalámbrico es algo más voluminoso y consume 3 pilas AA con mayor rapidez si activas mucho su luz LED táctil"
+      ],
+      "analysis": "La BenQ ScreenBar Halo lleva el concepto de iluminación de escritorio a un nivel profesional difícil de igualar. Su gran elemento diferenciador no es solo la mayor potencia frontal (supera los 800 lux en el centro de la mesa con una uniformidad lateral mucho más ancha), sino la incorporación de un segundo difusor orientado hacia la pared trasera del monitor. Este efecto de iluminación sesgada suaviza el salto lumínico entre la pantalla encendida y el entorno oscuro, reduciendo drásticamente la fatiga del músculo ciliar cuando trabajas o editas vídeo por la noche. Además, su óptica asimétrica recorta el haz de luz con mayor precisión geométrica que Xiaomi, evitando por completo el reflejo parásito en monitores curvos ultrawide o con recubrimiento glossy. La pinza trasera se adapta tanto a pantallas ultrafinas sin marcos como a monitores curvos gruesos sin ejercer presión peligrosa sobre el panel.",
+      "queryES": "BenQ ScreenBar Halo",
+      "queryUS": "BenQ ScreenBar Halo"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Óptica asimétrica y cero reflejos en pantalla: dónde gana BenQ",
+      "level": 2,
+      "paragraphs": [
+        "El propósito técnico de una barra de luz para monitor no es simplemente colgar un tubo LED arriba de la pantalla, sino dirigir el haz mediante un reflector asimétrico calculado para que ningún rayo directo impacte contra el cristal del panel. En monitores planos con acabado mate antirreflejo, tanto la Xiaomi Monitor Light Bar como la BenQ ScreenBar Halo cumplen bien si ajustas correctamente la inclinación de la barra.",
+        "La diferencia real emerge en monitores curvos (1500R o 1000R), pantallas OLED brillantes o monitores de más de 34 pulgadas. Al curvarse los extremos del panel hacia el usuario, los bordes laterales avanzan hacia la zona de proyección de la barra. La geometría del reflector de BenQ corta el haz de forma más abrupta en el plano vertical, impidiendo que la luz bañe el tercio superior del panel y lave los negros. En la barra de Xiaomi, sobre un monitor muy curvo, es habitual notar un ligero halo claro en las esquinas superiores."
+      ],
+      "callout": {
+        "label": "Regla de ajuste rápido",
+        "text": "Gira la barra hacia adelante hasta que veas iluminarse el borde superior del marco del monitor y, acto seguido, retrocede un par de milímetros hasta que el marco quede en sombra: ese es el ángulo exacto sin reflejos."
+      }
+    },
+    {
+      "heading": "Luz ambiental trasera (Bias Lighting) y sensor automático",
+      "level": 2,
+      "paragraphs": [
+        "Quien trabaja de noche frente al ordenador suele apagar la lámpara de techo para evitar reflejos, dejando la habitación en penumbra. En ese escenario, mirar durante horas un rectángulo brillante rodeado de oscuridad obliga al ojo a reajustarse continuamente. La BenQ ScreenBar Halo ataca este problema de raíz con su LED trasero integrado, que baña la pared detrás del monitor con una luz cálida o neutra suave.",
+        "A esto se suma el sensor de luz ambiental en la parte superior del cuerpo de BenQ: basta tocar un icono en el dial para que la barra mida la luz de la habitación y ajuste automáticamente su salida hasta alcanzar unos 500 lux sobre el teclado. Xiaomi prescinde de ambos extras para mantener un precio muy competitivo; con Xiaomi necesitarás girar el mando manualmente al caer la tarde y mantener encendida una lámpara auxiliar en la sala."
+      ]
+    },
+    {
+      "heading": "Mando inalámbrico, compatibilidad con monitores y alimentación USB",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos apuestan por un controlador inalámbrico de escritorio que evita tener que estirar el brazo hasta la parte superior del monitor. El disco de Xiaomi resulta más compacto, discreto y sencillo: una rueda física continua que funciona con dos pilas AAA durante muchos meses. El dial de BenQ es más grande, combina un anillo giratorio exterior con una superficie táctil capacitiva que se retroilumina al acercar la mano y utiliza tres pilas AA.",
+        "En cuanto a la fijación, BenQ ofrece un rango más amplio y seguro para monitores traseros curvos o con joroba central pronunciada, además de incluir un adaptador acolchado específico para pantallas ultrafinas. Respecto a la energía, Xiaomi consume 5W (5V/1A) y BenQ alcanza 7.5W (5V/1.5A) con ambos LEDs al máximo. Conviene recordar que muchos puertos USB traseros de monitores solo entregan 0.5A o 0.9A; si notas parpadeos o reinicios en cualquiera de las dos barras, conéctalas a un cargador de pared USB certificado de 5V/2A."
+      ]
+    },
+    {
+      "heading": "Veredicto final: cuándo comprar Xiaomi y cuándo BenQ ScreenBar Halo",
+      "level": 2,
+      "paragraphs": [
+        "Compra la Xiaomi Mi Computer Monitor Light Bar si tienes un monitor plano de 24 a 32 pulgadas, trabajas habitualmente con luz natural o con otra lámpara encendida en la habitación y buscas liberar espacio en tu escritorio por menos de 50 euros o dólares. Su CRI 95 y su mando rotatorio ofrecen una experiencia muy superior a cualquier flexo barato de precio similar.",
+        "Elige la BenQ ScreenBar Halo si pasas muchas horas frente al ordenador de noche sin luz ambiental, utilizas un monitor curvo, ultrawide o con panel glossy, o sufres fatiga visual con facilidad. La combinación de luz trasera ambiental, sensor automático y mayor amplitud lumínica justifica la inversión si la consideras una herramienta ergonómica diaria."
+      ],
+      "bullets": [
+        "Elige Xiaomi Monitor Light Bar: presupuesto contenido, monitor plano estándar y sala con iluminación general.",
+        "Elige BenQ ScreenBar Halo: trabajo nocturno intensivo, monitor curvo/OLED y máxima ergonomía automática."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Aspectos previos a revisar en tu monitor antes de pedir cualquiera de las dos",
+    "paragraphs": [
+      "Antes de pulsar comprar en Amazon, mide el grosor del borde superior de tu monitor y verifica si tiene cámara web instalada en el centro. Ninguna barra asimétrica se lleva bien con webcams de pinza en la misma posición central; con BenQ puedes apoyar algunas cámaras ligeras sobre su contrapeso plano superior, mientras que con Xiaomi suele ser necesario desplazar la webcam unos centímetros hacia un lateral.",
+      "Revisa también el acabado del marco: en monitores modernos casi sin bordes (frameless), asegúrate de que la pestaña frontal de la pinza no presione ni tape la zona activa de píxeles. Tanto Xiaomi como BenQ limitan la pestaña delantera a unos 4–6 milímetros, pero en paneles con bisel inferior a 3 mm el contrapeso de BenQ reparte mejor la presión sin pellizcar la matriz."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Xiaomi Monitor Light Bar sirve para un monitor curvo?",
+      "answer": "Sirve en monitores con curvatura suave (1800R o superior) siempre que el grosor trasero del monitor no supere los 32 mm. En monitores muy curvos (1000R) o muy gruesos en la parte superior, la pinza pierde estabilidad y la luz puede reflejarse ligeramente en las esquinas superiores; en ese caso es preferible la BenQ ScreenBar Halo."
+    },
+    {
+      "question": "¿Puedo conectar la barra al puerto USB del propio monitor?",
+      "answer": "Sí, siempre que el puerto USB del monitor entregue al menos 5V/1A para Xiaomi o 5V/1.5A para BenQ. Si el monitor corta la energía de sus puertos USB al entrar en reposo o la barra parpadea al subir el brillo al 100 %, utiliza un adaptador USB de pared de 5V/2A."
+    },
+    {
+      "question": "¿Realmente merece la pena pagar el triple por la BenQ ScreenBar Halo?",
+      "answer": "Merece la pena si trabajas muchas horas de noche con la habitación oscura o tienes un monitor curvo o de gama alta. Si ya cuentas con buena iluminación general en el despacho y usas un monitor plano estándar, la diferencia de calidad óptica sobre un teclado no justifica el triple de precio frente a Xiaomi."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "tabla-temperatura-color-kelvin-1800k-a-6500k",
+    "luz-calida-vs-luz-neutra-vs-luz-fria-en-cada-habitacion"
+  ]
+}

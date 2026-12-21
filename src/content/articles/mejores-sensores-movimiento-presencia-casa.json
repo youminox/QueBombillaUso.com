@@ -1,0 +1,291 @@
+{
+  "id": 16,
+  "slug": "mejores-sensores-movimiento-presencia-casa",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Mejores Sensores de Movimiento y Presencia para Luces en Casa",
+  "metaDescription": "Comparamos sensores PIR, radar y presencia humana mmWave en Amazon: Aqara FP2, Philips Hue Motion, Steinel IS 140-2, Tapo T100 y Sonoff SNZB-06P.",
+  "primaryKeyword": "mejores sensores de movimiento y presencia casa",
+  "secondaryKeywords": [
+    "mejores sensores de movimiento y presencia casa amazon",
+    "mejores sensores de movimiento y presencia casa opiniones",
+    "mejores sensores de movimiento y presencia casa especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Aqara Presence Sensor FP2",
+    "Philips Hue Motion Sensor",
+    "Steinel IS 140-2",
+    "TP-Link Tapo T100",
+    "Sonoff SNZB-06P"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Sensores PIR (pilas/230V) y Radar mmWave (USB 5V)",
+    "lumensRange": "Control de carga hasta 1000W LED (cableados) o escenas domóticas",
+    "kelvinRange": "Sensor crepuscular integrado (LUX ajustable)",
+    "criOrIp": "IP20 interior / IP54 exterior (Steinel)",
+    "keyAlert": "Los sensores PIR apagan la luz si estás quieto leyendo o en el sofá; para estancias estáticas necesitas un radar de presencia mmWave."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "12 min de lectura",
+  "wordCount": 2500,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-sensores-movimiento-presencia-casa.webp",
+  "imageAlt": "Pasillo arquitectónico moderno iluminado automáticamente mediante luces de cortesía y un sensor de presencia blanco discreto instalado en el techo",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Para pasillos, baños rápidos y recibidores, un sensor PIR a pilas como el Philips Hue Motion Sensor o el TP-Link Tapo T100 ofrece respuesta rápida y años de batería. Sin embargo, para salones, despachos o baños donde permaneces quieto, necesitas un sensor de presencia por radar mmWave como el Aqara FP2 (Wi-Fi/HomeKit, multizona) o el Sonoff SNZB-06P (Zigbee económico). Para exteriores cableados a 230V, el referente es el Steinel IS 140-2.",
+  "comparisonTable": {
+    "caption": "Comparativa de sensores de movimiento PIR y presencia mmWave para automatizar luces",
+    "headers": [
+      "Modelo",
+      "Tecnología",
+      "Alimentación",
+      "Protocolo / Salida",
+      "Uso ideal en casa"
+    ],
+    "rows": [
+      [
+        "Aqara Presence Sensor FP2",
+        "Radar mmWave 60 GHz",
+        "Cable USB-C 5V/1A",
+        "Wi-Fi + HomeKit + Home Assistant",
+        "Salones, despachos y zonas múltiples"
+      ],
+      [
+        "Sonoff SNZB-06P",
+        "Radar microondas 5.8 GHz",
+        "Cable USB-C 5V/1A",
+        "Zigbee 3.0 (hub compatible)",
+        "Baños, mesas de trabajo y dormitorios"
+      ],
+      [
+        "Philips Hue Motion Sensor",
+        "Infrarrojo pasivo (PIR)",
+        "2 pilas AAA (2+ años)",
+        "Zigbee (Bridge Hue)",
+        "Pasillos, escaleras y vestidores"
+      ],
+      [
+        "TP-Link Tapo T100",
+        "Infrarrojo pasivo (PIR)",
+        "1 pila CR2450 (1–2 años)",
+        "Sub-1GHz (requiere Hub Tapo)",
+        "Zonas de paso con bombillas/enchufes Tapo"
+      ],
+      [
+        "Steinel IS 140-2",
+        "PIR 140° orientable",
+        "Cableado directo 220–240V",
+        "Relé directo hasta 1000W / IP54",
+        "Portales, garajes, jardines y fachadas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aqara Presence Sensor FP2",
+      "badge": "Mejor Sensor de Presencia Avanzado",
+      "bestFor": "Salones amplios, despachos de teletrabajo y habitaciones donde quieres definir varias zonas independientes",
+      "powerAndLumens": "USB-C 5V/1A · Alcance hasta 8 m (40 m²)",
+      "kelvinAndCri": "Sensor de luz ambiental integrado (0–10000 lux)",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz · Apple HomeKit, Alexa, Google, Home Assistant",
+      "priceRange": "75–89 € / $",
+      "keySpecs": [
+        "Radar de onda milimétrica (mmWave) de 60 GHz capaz de detectar micro-movimientos respiratorios",
+        "Permite dividir una habitación de hasta 40 m² en hasta 30 zonas independientes (sofá, mesa, puerta)",
+        "Detección simultánea de hasta 5 personas y función de alerta por caídas en montaje en techo",
+        "Grado de protección IPX5 apto para instalación en baños húmedos"
+      ],
+      "pros": [
+        "Nunca apaga la luz mientras estás leyendo o frente al ordenador sin moverte",
+        "Sustituye a 3 o 4 sensores tradicionales al crear zonas virtuales dentro de la app",
+        "Respuesta ultrarrápida y sensor de luminosidad real aprovechable en automatizaciones"
+      ],
+      "cons": [
+        "Requiere cableado continuo USB-C (no funciona con pilas)",
+        "Necesita 10–15 minutos de calibración cuidadosa para excluir ventiladores o cortinas en movimiento"
+      ],
+      "analysis": "El Aqara FP2 supuso un punto de inflexión en la iluminación doméstica porque resuelve el gran defecto histórico de los sensores de movimiento: quedarte a oscuras mientras estás sentado en el sofá o trabajando con el teclado. Al emplear radar mmWave de 60 GHz, percibe incluso la respiración de una persona inmóvil. Su verdadera magia reside en el mapeado espacial desde la app Aqara Home: puedes dibujar un plano de tu salón y definir que la lámpara de pie se encienda solo cuando entras en la zona del sofá, mientras la luz del escritorio se activa únicamente al sentarte en la silla. Además, funciona directamente por Wi-Fi con integración nativa en Apple HomeKit y Home Assistant sin obligarte a comprar un hub Zigbee de Aqara.",
+      "queryES": "Aqara Presence Sensor FP2",
+      "queryUS": "Aqara Presence Sensor FP2"
+    },
+    {
+      "name": "Sonoff SNZB-06P",
+      "badge": "Mejor Presencia mmWave Económico",
+      "bestFor": "Usuarios de Zigbee (Home Assistant / ZHA / Zigbee2MQTT / eWeLink) que quieren presencia real a bajo coste",
+      "powerAndLumens": "USB-C 5V/1A · Alcance hasta 4 m",
+      "kelvinAndCri": "Detector de luz ambiente integrado (día/noche)",
+      "protocolOrSocket": "Zigbee 3.0 (requiere coordinador Zigbee)",
+      "priceRange": "16–24 € / $",
+      "keySpecs": [
+        "Radar de 5.8 GHz para detección estática continua en estancias pequeñas y medianas",
+        "Soporte magnético orientable incluido para montar en pared, techo o esquina",
+        "Compatible con Zigbee2MQTT, ZHA (Home Assistant) y puentes Sonoff Zigbee Bridge Pro",
+        "Sensor crepuscular integrado para evitar encender luces durante el día"
+      ],
+      "pros": [
+        "Cuesta una cuarta parte que el Aqara FP2 manteniendo la detección de persona quieta",
+        "Muy compacto y fácil de orientar con su soporte magnético articulado",
+        "Protocolo Zigbee 3.0 de respuesta local instantánea"
+      ],
+      "cons": [
+        "No soporta múltiples zonas ni detección multi-persona (solo presencia binaria en la sala)",
+        "El radar de 5.8 GHz puede atravesar tabiques finos si se ajusta la sensibilidad al máximo"
+      ],
+      "analysis": "Si utilizas Home Assistant o un ecosistema Zigbee 3.0 y quieres automatizar baños, vestidores o un despacho pequeño sin gastar ochenta euros por habitación, el Sonoff SNZB-06P es la compra más racional del mercado. A diferencia de los sensores PIR a pilas, el SNZB-06P mantiene el estado de ocupado mientras permaneces sentado en el escritorio o dentro de la ducha detrás de una mampara de cristal, evitando esos molestos apagones a mitad de uso. Eso sí, al emplear microondas de 5.8 GHz en lugar de 60 GHz, conviene bajar su sensibilidad o rango de distancia en pisos con paredes de pladur para que no detecte el movimiento de alguien caminando por el pasillo contiguo. Como todo radar continuo, necesita alimentación fija por cable USB-C.",
+      "queryES": "Sonoff SNZB-06P Sensor Presencia Zigbee",
+      "queryUS": "SONOFF SNZB-06P Zigbee Human Presence Sensor"
+    },
+    {
+      "name": "Philips Hue Motion Sensor",
+      "badge": "Mejor Sensor PIR a Pilas",
+      "bestFor": "Pasillos, escaleras, recibidores y baños rápidos dentro del ecosistema Philips Hue",
+      "powerAndLumens": "2 pilas AAA (hasta 2–3 años) · Alcance 5 m (100°)",
+      "kelvinAndCri": "Sensor de luz ambiental (lux) y temperatura integrados",
+      "protocolOrSocket": "Zigbee (requiere Philips Hue Bridge)",
+      "priceRange": "39–49 € / $",
+      "keySpecs": [
+        "Detección PIR ultrarrápida (<0,5 segundos al cruzar una puerta)",
+        "Base magnética orientable incluida para colocar en esquina, estantería o pared",
+        "Permite configurar escenas distintas según la hora (luz fuerte de día, luz tenue de madrugada)",
+        "Sensibilidad de movimiento y umbral de luz diurna regulables desde la app Hue"
+      ],
+      "pros": [
+        "Latencia casi nula: la luz se enciende antes de que des el segundo paso en el pasillo",
+        "Autonomía sobresaliente de más de dos años sin cables ni enchufes cerca",
+        "Reglas horarias muy bien resueltas para iluminación nocturna suave"
+      ],
+      "cons": [
+        "Requiere el puente Philips Hue Bridge (o coordinador Zigbee compatible)",
+        "Como sensor PIR, si te quedas inmóvil más allá del temporizador configurado, apagará la luz"
+      ],
+      "analysis": "En zonas de paso donde no te quedas sentado durante media hora, el sensor PIR sigue siendo imbatible por simplicidad, rapidez y ausencia total de cables. El Philips Hue Motion Sensor brilla especialmente en pasillos, escaleras y recibidores gracias a una latencia mínima y a una gestión horaria inteligente: puedes programarlo para que entre las 7:00 y las 23:00 encienda las bombillas al 100 % en blanco neutro, pero entre las 23:00 y las 7:00 active únicamente una luz cálida al 10 % para ir al baño sin desvelarte. Además, su sensor crepuscular evita encender luces innecesariamente cuando entra suficiente sol por la ventana, y su sensor de temperatura ambiente sirve como extra útil en domótica.",
+      "queryES": "Philips Hue Motion Sensor",
+      "queryUS": "Philips Hue Motion Sensor"
+    },
+    {
+      "name": "TP-Link Tapo T100",
+      "badge": "Mejor Opción Económica Sin Cables",
+      "bestFor": "Hogares con bombillas, tiras LED o enchufes TP-Link Tapo en pasillos, trasteros y escaleras",
+      "powerAndLumens": "1 pila CR2450 (1–2 años) · Alcance hasta 7 m (120°)",
+      "kelvinAndCri": "Detector de luz ambiental integrado",
+      "protocolOrSocket": "Sub-1GHz (requiere Hub Tapo H100 o H200)",
+      "priceRange": "15–22 € / $",
+      "keySpecs": [
+        "Tres rangos de distancia ajustables (3 m, 5 m y 7 m) para evitar falsas detecciones",
+        "Cuerpo muy pequeño con rótula adhesiva o magnética orientable en múltiples ángulos",
+        "Comunicación Sub-1GHz de muy bajo consumo y gran alcance a través de paredes",
+        "Compatible con automatizaciones locales dentro de la app Tapo"
+      ],
+      "pros": [
+        "Muy barato y fácil de ocultar en marcos de puerta, rodapiés o bajo muebles",
+        "Permite limitar la distancia de detección a 3 m para que no salte desde otra habitación",
+        "Excelente alcance inalámbrico gracias a la frecuencia Sub-1GHz"
+      ],
+      "cons": [
+        "No funciona por Wi-Fi directo: obliga a tener un hub Tapo H100 o H200",
+        "No es un sensor de presencia estática, solo movimiento PIR"
+      ],
+      "analysis": "El TP-Link Tapo T100 es el complemento perfecto si ya estás montando una casa inteligente asequible con bombillas o interruptores Tapo. Su tamaño diminuto y la posibilidad de fijarlo con imán o adhesivo en cualquier esquina permiten automatizar armarios, despensas o el pasillo nocturno en cinco minutos. Un detalle técnico muy agradecido en pisos pequeños es su selector físico/lógico de distancia en tres pasos (3, 5 o 7 metros), que evita que el sensor del baño se dispare cada vez que alguien pasa por delante con la puerta entreabierta. Necesita obligatoriamente un concentrador Tapo H100 conectado a la red eléctrica, pero a cambio ofrece una duración de pila de hasta dos años y una velocidad de disparo muy superior a los sensores Wi-Fi a pilas.",
+      "queryES": "TP-Link Tapo T100 Sensor Movimiento",
+      "queryUS": "TP-Link Tapo Smart Motion Sensor T100"
+    },
+    {
+      "name": "Steinel IS 140-2",
+      "badge": "Mejor Sensor Cableado Exterior / Portales",
+      "bestFor": "Garajes, portales, terrazas, fachadas y zonas exteriores con luminarias convencionales 230V",
+      "powerAndLumens": "220–240V AC · Hasta 1000W carga resistiva / LED compatible",
+      "kelvinAndCri": "Regulación crepuscular mecánica (2 a 2000 lux)",
+      "protocolOrSocket": "Cableado 3 hilos (Fase, Neutro, Vuelta) · Protección IP54",
+      "priceRange": "32–45 €",
+      "keySpecs": [
+        "Cabezal óptico orientable 180° en horizontal y 90° en vertical con alcance de 14 metros",
+        "Dial físico de tiempo (8 seg a 35 min) y umbral crepuscular (LUX) bajo el cabezal",
+        "Incluye láminas obturadoras para recortar el ángulo de detección hacia la calle o vecinos",
+        "Carcasa estanca IP54 resistente a lluvia, polvo y radiación UV"
+      ],
+      "pros": [
+        "Controla directamente focos o plafones convencionales sin depender de internet ni apps",
+        "Fiabilidad alemana de larga duración en exteriores exigentes",
+        "Ajuste preciso de zona mediante giro de lente y mascarillas de recorte"
+      ],
+      "cons": [
+        "Requiere instalación eléctrica de 3 hilos (necesita cable neutro en el punto de montaje)",
+        "Estética técnica pensada para exterior o garaje, no para salones decorativos"
+      ],
+      "analysis": "Cuando no quieres bombillas inteligentes ni aplicaciones móviles, sino automatizar un foco LED en el jardín, la entrada del garaje o un rellano de escalera, el Steinel IS 140-2 es un clásico indiscutible entre electricistas. Se conecta directamente a la red de 220–240V mediante esquema de tres hilos (fase de entrada, neutro y fase conmutada hacia la lámpara) y soporta sobradamente cargas LED modernas. Su lente Fresnel orientable alcanza hasta 14 metros tangenciales con un ángulo de 140°, e incluye unas pequeñas pestañas plásticas para tapar sectores concretos y evitar que el paso de coches o peatones por la acera encienda tu porche. Los potenciómetros inferiores permiten ajustar en segundos tanto la duración del encendido como el nivel de oscuridad exacto al que debe empezar a actuar.",
+      "queryES": "Steinel IS 140-2 Detector Movimiento",
+      "queryUS": "Steinel IS 140-2 Motion Detector"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Sensor PIR vs Radar mmWave: la diferencia clave que evita quedarte a oscuras",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un sensor, debes entender que movimiento y presencia no son lo mismo. Un sensor PIR (infrarrojo pasivo, como el Philips Hue Motion o el Tapo T100) detecta cambios bruscos de radiación térmica infrarroja cruzando su campo de visión. Funciona de maravilla con pilas durante años y reacciona al instante al entrar en un pasillo, pero si te sientas a leer o entras en la ducha detrás de un cristal, el PIR deja de ver movimiento térmico y apaga la luz.",
+        "Por el contrario, un sensor de presencia humana por radar mmWave o microondas (como el Aqara FP2 o el Sonoff SNZB-06P) emite ondas de radio de alta frecuencia y analiza el efecto Doppler de rebotes microscópicos, incluida la respiración. Detecta que sigues en la estancia aunque estés completamente inmóvil y atraviesa mamparas de cristal, a cambio de necesitar alimentación constante por cable USB."
+      ],
+      "bullets": [
+        "Usa PIR a pilas en: pasillos, escaleras, recibidores, trasteros, armarios y aseos de cortesía.",
+        "Usa Radar mmWave cableado en: salones, despachos de estudio, cocinas y baños completos con ducha.",
+        "Usa PIR cableado IP54 en: portales, garajes comunitarios, porches y jardines con focos tradicionales."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si instalas un sensor PIR en un pasillo, colócalo de forma que camines cruzando sus haces lateralmente y no de frente hacia la lente: la sensibilidad lateral de los PIR es hasta tres veces mayor que la frontal."
+      }
+    },
+    {
+      "heading": "Cómo ajustar el sensor crepuscular (LUX) y el tiempo de apagado (TIME)",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al instalar cualquier detector es dejar el umbral crepuscular al máximo, provocando que la luz se encienda a plena luz del mediodía y desperdiciando electricidad. Tanto los detectores cableados como Steinel como los sensores domóticos modernos incluyen un medidor de iluminancia en lux. El ajuste óptimo consiste en esperar al atardecer —justo en el momento en que empiezas a necesitar luz artificial— y fijar ese valor como umbral máximo de activación.",
+        "Respecto al tiempo de retardo (TIME), ajústalo según el uso real de la estancia: 30 a 60 segundos bastan para un pasillo o recibidor, mientras que en un garaje o cocina conviene subir a 3 o 5 minutos si utilizas un PIR tradicional para evitar apagones incómodos mientras descargas bolsas."
+      ]
+    },
+    {
+      "heading": "Requisitos eléctricos y compatibilidad domótica antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Revisa siempre qué infraestructura necesita cada sensor para hablar con tus luces. Los sensores Zigbee como el Philips Hue Motion o el Sonoff SNZB-06P no se conectan directamente al router Wi-Fi: requieren un puente o coordinador Zigbee (Hue Bridge, Sonoff ZBBridge o un dongle USB en Home Assistant). El TP-Link Tapo T100 exige su propio hub Sub-1GHz (Tapo H100), mientras que el Aqara FP2 se conecta directamente por Wi-Fi 2.4 GHz y funciona con adaptador USB 5V universal (apto para 110V y 230V).",
+        "En el caso de detectores cableados de pared como el Steinel IS 140-2, comprueba antes de comprarlo que en la caja de empalmes o punto de luz exterior dispongas de cable Neutro además de la Fase: la inmensa mayoría de sensores cableados electrónicos de 3 hilos no funcionan correctamente sin neutro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el sensor perfecto para cada habitación de tu casa",
+    "paragraphs": [
+      "Haz un mapa rápido de tus estancias antes de pedir varios sensores iguales. Divide la casa en zonas de paso rápido (donde prima la ausencia de cables y la larga duración de pilas) y zonas de estancia prolongada (donde compensa ocultar un cable USB-C detrás de un mueble o estantería para disfrutar de un radar mmWave sin apagones). Combinar ambos tipos en una misma vivienda suele ser la estrategia más económica y fiable.",
+      "Comprueba también si tienes mascotas grandes en casa: un perro de más de 15 kg puede disparar sensores PIR colocados a baja altura o radares mmWave muy sensibles. En esos casos, inclina ligeramente hacia arriba el sensor PIR a unos 2,10 metros del suelo o configura zonas excluidas y filtros de altura en modelos avanzados como el Aqara FP2 para que la luz no se encienda cada vez que tu mascota cruce el salón de madrugada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre un sensor de movimiento PIR y un sensor de presencia mmWave?",
+      "answer": "El sensor PIR detecta movimiento corporal mediante calor infrarrojo y funciona años con pilas, pero apaga la luz si te quedas quieto leyendo o sentado. El radar mmWave detecta micro-movimientos como la respiración para mantener la luz encendida aunque no te muevas, pero requiere cable USB de corriente continua."
+    },
+    {
+      "question": "¿Necesito un Hub o puente para usar el Aqara FP2?",
+      "answer": "No. A diferencia de otros dispositivos Zigbee de Aqara, el FP2 incorpora Wi-Fi 2.4 GHz integrado, por lo que se conecta directamente a tu router y es compatible de forma nativa con Apple HomeKit, Google Home, Amazon Alexa y Home Assistant."
+    },
+    {
+      "question": "¿Puedo usar un sensor de movimiento para encender bombillas LED normales no inteligentes?",
+      "answer": "Sí, pero para controlar bombillas convencionales sin conectividad necesitas un detector cableado con relé integrado (como el Steinel IS 140-2) intercalado en la línea eléctrica de la lámpara. Los sensores a pilas (Hue, Tapo) y USB (Aqara, Sonoff) solo envían señales domóticas a bombillas o interruptores inteligentes."
+    },
+    {
+      "question": "¿El radar mmWave atraviesa puertas o paredes?",
+      "answer": "Los radares de 5.8 GHz (como el Sonoff SNZB-06P) pueden atravesar tabiques finos de cartón-yeso o puertas de madera si se configuran al máximo alcance. Los radares de 60 GHz (como el Aqara FP2) tienen mucha menos penetración en paredes sólidas, aunque sí atraviesan cristal fino y cortinas."
+    }
+  ],
+  "relatedSlugs": [
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "sensor-pir-vs-radar-microondas-hf-vs-presencia-mmwave",
+    "como-regular-sensor-movimiento-time-lux-sens",
+    "como-conectar-detector-movimiento-3-hilos-esquema"
+  ]
+}

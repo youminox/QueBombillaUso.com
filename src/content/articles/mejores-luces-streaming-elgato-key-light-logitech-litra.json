@@ -1,0 +1,287 @@
+{
+  "id": 56,
+  "slug": "mejores-luces-streaming-elgato-key-light-logitech-litra",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Luces para Streaming y Videollamadas: Elgato Key Light vs Logitech Litra",
+  "metaDescription": "Comparamos el catálogo de iluminación de escritorio de Elgato, Logitech y Neewer en Amazon: difusión sin deslumbramiento, control desde PC y soporte.",
+  "primaryKeyword": "mejores luces streaming elgato logitech litra",
+  "secondaryKeywords": [
+    "mejores luces streaming elgato logitech litra amazon",
+    "mejores luces streaming elgato logitech litra opiniones",
+    "mejores luces streaming elgato logitech litra especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Elgato Key Light",
+    "Elgato Key Light Air",
+    "Elgato Key Light Neo",
+    "Logitech Litra Glow",
+    "Logitech Litra Beam LX"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Panel LED Edge-Lit para escritorio / monitor",
+    "lumensRange": "250 – 2800 lm (regulación continua sin parpadeo)",
+    "kelvinRange": "2700K – 7000K + RGB trasero (Litra Beam LX)",
+    "criOrIp": "CRI ≥ 93–94+ · Óptica difusa sin deslumbramiento",
+    "keyAlert": "Si usas gafas graduadas, sitúa el panel por encima de la línea de los ojos y desplazado 30°–45° a un lado para evitar reflejos blancos en los cristales."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "12 min de lectura",
+  "wordCount": 2448,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de las dos marcas líderes en iluminación para streaming y videollamadas, Elgato domina en potencia bruta y control Wi-Fi/Stream Deck: el Elgato Key Light (2800 lm) es ideal para estudios amplios o croma verde, y el Key Light Neo ofrece gran relación calidad-precio para videollamadas. Logitech destaca en suavidad óptica compacta y versatilidad USB/Bluetooth: la Litra Glow es la mejor opción económica para monitor y la Litra Beam LX añade barra trasera RGB.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama Elgato Key Light vs Logitech Litra en Amazon",
+    "headers": [
+      "Modelo",
+      "Flujo luminoso",
+      "Temperatura y CRI",
+      "Soporte incluido",
+      "Conectividad y Alimentación"
+    ],
+    "rows": [
+      [
+        "Elgato Key Light",
+        "2800 lm (45W máx.)",
+        "2900K–7000K · CRI > 94",
+        "Pinza telescópica de escritorio (hasta 125 cm)",
+        "Wi-Fi (PC/Mac/App/Stream Deck) · Fuente 100–240V"
+      ],
+      [
+        "Elgato Key Light Air",
+        "1400 lm (25W máx.)",
+        "2900K–7000K · CRI > 94",
+        "Base pesada de mesa (altura 60–88 cm)",
+        "Wi-Fi (PC/Mac/App/Stream Deck) · Fuente 100–240V"
+      ],
+      [
+        "Elgato Key Light Neo",
+        "400–1000 lm (USB vs 5V/3A)",
+        "2900K–7000K · CRI 94",
+        "Pinza para monitor (con rosca 1/4\")",
+        "Botones físicos + Wi-Fi · USB-C"
+      ],
+      [
+        "Logitech Litra Glow",
+        "250 lm (difusor TrueSoft)",
+        "2700K–6500K · CRI 93",
+        "Pinza trasera para monitor (rosca 1/4\")",
+        "Botones físicos + USB (Logi G Hub / Tune)"
+      ],
+      [
+        "Logitech Litra Beam LX",
+        "400 lm frontal + RGB trasero",
+        "2700K–6500K · CRI 93 + LIGHTSYNC",
+        "Soporte de escritorio articulado",
+        "Botones + Bluetooth + USB (G Hub) · Fuente 100–240V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Key Light",
+      "badge": "Referencia Profesional Estudio",
+      "bestFor": "Creadores de contenido, streamers en Twitch/YouTube y setups con fondo croma (green screen)",
+      "powerAndLumens": "45W · 2800 lm reales",
+      "kelvinAndCri": "2900K–7000K · CRI > 94",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz (Control Center / Stream Deck) · Fuente 100–240V",
+      "priceRange": "179–199 € / $",
+      "keySpecs": [
+        "Arquitectura LED Edge-Lit multicapa con vidrio opalino que elimina puntos calientes",
+        "Mástil metálico extensible con mordaza acolchada para sujetar al borde de la mesa sin ocupar espacio",
+        "Regulación ultrafina desde Windows, macOS, móvil o botones de Elgato Stream Deck",
+        "Disipación pasiva en aluminio sin ventiladores (cero ruido en micrófonos de condensador)"
+      ],
+      "pros": [
+        "Potencia de 2800 lúmenes sobrada incluso para iluminar con dos paneles un estudio completo",
+        "El control por Wi-Fi desde el ordenador permite ajustar brillo sin levantarte de la silla",
+        "Brazo telescópico muy estable incluido en la caja (otros fabricantes lo venden aparte)"
+      ],
+      "cons": [
+        "Tamaño grande (35×25 cm) que puede resultar excesivo en escritorios pequeños",
+        "Requiere Wi-Fi de 2.4 GHz para la configuración inicial; no tiene botones físicos en el panel"
+      ],
+      "analysis": "El Elgato Key Light original sigue siendo el estándar de los estudios de streaming por una razón muy concreta: combina una potencia real de 2800 lúmenes con una difusión lateral (Edge-Lit) que proyecta los LEDs hacia un reflector interno antes de atravesar el vidrio opalino. El resultado es una luz envolvente y suave que favorece los tonos de piel sin cegar al presentador aunque pase seis horas seguidas en directo. Al venir de serie con una mordaza telescópica de acero capaz de elevar el panel hasta 125 cm sobre la mesa, queda perfectamente por encima del monitor y de la cámara. Su integración con Stream Deck permite cambiar de luz fría de trabajo a escena cálida nocturna con una sola pulsación.",
+      "queryES": "Elgato Key Light",
+      "queryUS": "Elgato Key Light"
+    },
+    {
+      "name": "Elgato Key Light Air",
+      "badge": "Mejor con Peana Sin Pinza",
+      "bestFor": "Escritorios pegados a la pared donde no cabe una pinza trasera y streams de escritorio cercano",
+      "powerAndLumens": "25W · 1400 lm reales",
+      "kelvinAndCri": "2900K–7000K · CRI > 94",
+      "protocolOrSocket": "Wi-Fi (Control Center / Stream Deck) · Fuente 100–240V",
+      "priceRange": "119–139 € / $",
+      "keySpecs": [
+        "Base plana independiente de acero que se apoya directamente sobre la mesa",
+        "Mástil telescópico regulable de 60 a 88 cm con gestión oculta de cable",
+        "Misma calidad de difusión Edge-Lit y CRI > 94 que el Key Light grande",
+        "Formato compacto de 20,5×20,5 cm fácil de colocar a ambos lados del monitor"
+      ],
+      "pros": [
+        "No necesita borde de mesa libre para sujetar mordazas",
+        "1400 lúmenes son más que suficientes para distancias de cámara de 60 a 100 cm",
+        "Fácil de mover entre habitaciones o guardar cuando no grabas"
+      ],
+      "cons": [
+        "La peana ocupa superficie útil en escritorios estrechos",
+        "Al igual que el modelo grande, depende de la app o Wi-Fi para regularse (sin botones en el cuerpo)"
+      ],
+      "analysis": "Muchos escritorios modernos tienen tableros con cajones perimetrales, bordes biselados o van pegados a la pared sin hueco para apretar una pinza. El Elgato Key Light Air resuelve ese bloqueo sustituyendo la mordaza por una base metálica compacta y estable. Con 1400 lúmenes (la mitad que el modelo grande) y un tamaño cuadrado de 20,5 cm, entrega luz de sobra para iluminación principal o de relleno en puestos de escritorio cercanos. Mantiene intacta la excelente fidelidad cromática CRI > 94 y la suavidad óptica que evita ojeras marcadas, además de integrarse en el mismo ecosistema Wi-Fi de Elgato Control Center.",
+      "queryES": "Elgato Key Light Air",
+      "queryUS": "Elgato Key Light Air"
+    },
+    {
+      "name": "Elgato Key Light Neo",
+      "badge": "Mejor Para Teletrabajo y Portátiles",
+      "bestFor": "Videollamadas en Teams/Zoom, escritorios minimalistas y creadores que quieren botones físicos + Wi-Fi",
+      "powerAndLumens": "USB-C · 400 lm (puerto PC) / hasta 1000 lm (cargador 5V/3A)",
+      "kelvinAndCri": "2900K–7000K · CRI 94",
+      "protocolOrSocket": "USB-C + Wi-Fi opcional (Control Center / Stream Deck)",
+      "priceRange": "79–95 € / $",
+      "keySpecs": [
+        "Botones físicos frontales y dial lateral para regular brillo/Kelvin sin abrir ninguna app",
+        "Se alimenta por USB-C del PC (400 lm) o alcanza 1000 lm conectado a un cargador PD de 5V/3A",
+        "Pinza integrada para apoyar encima del monitor o portátil y rosca universal 1/4\"",
+        "Modo Wi-Fi opcional para sincronizarse con el ecosistema Elgato"
+      ],
+      "pros": [
+        "Solución híbrida brillantísima: funciona al instante por USB sin software y escala a 1000 lm con cargador",
+        "Controles físicos directos que echaban en falta los usuarios del Key Light original",
+        "Diseño muy cuidado con difusor amplio que no deslumbra a corta distancia"
+      ],
+      "cons": [
+        "Para desbloquear los 1000 lm máximos necesitas aportar un cargador USB-C de 15W (no siempre incluido)",
+        "Sobre portátiles de tapa muy fina la pinza puede resultar algo pesada"
+      ],
+      "analysis": "El Elgato Key Light Neo recoge todo el feedback que la comunidad llevaba años pidiendo: un foco compacto con botones físicos directos, alimentación USB-C sencilla para videollamadas diarias y compatibilidad opcional por Wi-Fi con Stream Deck. Su detalle técnico más inteligente es la gestión energética: enchufado a un puerto USB estándar del ordenador entrega 400 lúmenes limpios, pero si lo conectas a un cargador USB-C de 5V/3A (15W), desbloquea hasta 1000 lúmenes reales. Eso lo convierte en una herramienta camaleónica tanto para reuniones de oficina en casa como para grabaciones rápidas en YouTube.",
+      "queryES": "Elgato Key Light Neo",
+      "queryUS": "Elgato Key Light Neo"
+    },
+    {
+      "name": "Logitech Litra Glow",
+      "badge": "Mejor Opción Compacta Económica",
+      "bestFor": "Videollamadas diarias, streaming ocasional y monitores con poco espacio alrededor",
+      "powerAndLumens": "USB 5V · 250 lm (tecnología TrueSoft)",
+      "kelvinAndCri": "2700K–6500K · CRI 93",
+      "protocolOrSocket": "USB-A a USB-C · Botones traseros + App Logi Tune / G Hub",
+      "priceRange": "55–69 € / $",
+      "keySpecs": [
+        "Difusor sin marco TrueSoft patentado que suaviza sombras duras en el rostro",
+        "Certificación UL de seguridad ocular para exposición prolongada durante toda la jornada",
+        "Botones físicos traseros de encendido, brillo y temperatura en 5 pasos + control por USB en PC",
+        "Soporte articulado con guía de cable trasero y rosca estándar 1/4\" para trípodes"
+      ],
+      "pros": [
+        "Precio muy competitivo frente a la gama Elgato con excelente calidad de piel (CRI 93)",
+        "Ligera, diminuta y compatible con cualquier puerto USB-A del monitor o portátil",
+        "No requiere configuración Wi-Fi ni fuente de alimentación externa en la pared"
+      ],
+      "cons": [
+        "Sus 250 lúmenes se quedan cortos si la habitación está muy oscura o la cámara queda a más de 1 metro",
+        "El alcance de inclinación del soporte sobre monitores curvos gruesos es limitado"
+      ],
+      "analysis": "La Logitech Litra Glow es la compra más sencilla y efectiva para mejorar radicalmente tu aspecto en Zoom, Teams o Twitch sin llenar la mesa de mástiles ni cables de corriente. Aunque 250 lúmenes parezcan modestos sobre el papel, la cercanía al rostro sobre el borde del monitor (a unos 50–70 cm) y su difusor frontal TrueSoft producen una luz sorprendentemente favorecedora que elimina las ojeras causadas por la lámpara de techo. Se enchufa por USB, incluye botones físicos detrás para ajustarla al vuelo y también obedece al software Logi Tune o Logitech G Hub cuando estás en el escritorio.",
+      "queryES": "Logitech Litra Glow",
+      "queryUS": "Logitech for Creators Litra Glow"
+    },
+    {
+      "name": "Logitech Litra Beam LX",
+      "badge": "Mejor Doble Luz (Frontal + RGB)",
+      "bestFor": "Setups gaming, streaming con estética de color trasera y mesas estrechas junto al monitor",
+      "powerAndLumens": "Barra dual: 400 lm frontal + luz RGB trasera LIGHTSYNC",
+      "kelvinAndCri": "2700K–6500K · CRI 93 + 16 millones de colores RGB",
+      "protocolOrSocket": "Bluetooth + USB (Logi G Hub) + Botones físicos · Fuente 100–240V",
+      "priceRange": "139–159 € / $",
+      "keySpecs": [
+        "Diseño vertical u horizontal en barra delgada con doble cara emisora (blanca frontal + RGB trasera)",
+        "Soporte de escritorio articulado en tres puntos incluido en la caja",
+        "Sincronización LIGHTSYNC RGB con periféricos Logitech G desde G Hub o Bluetooth",
+        "Certificación de confort visual para uso continuo frente a cámara"
+      ],
+      "pros": [
+        "Combina luz clave de rostro (400 lm, CRI 93) y baño de color ambiental en la pared trasera en un solo equipo",
+        "Su formato alargado ocupa poquísimo espacio lateral junto al monitor",
+        "Control triple: botones físicos superiores, Bluetooth móvil y USB en PC"
+      ],
+      "cons": [
+        "Su fuente de alimentación externa ocupa un enchufe adicional además de su cable USB opcional",
+        "Con 400 lm frontales tiene menos potencia bruta que el Key Light Air (1400 lm) por un precio parecido"
+      ],
+      "analysis": "La Logitech Litra Beam LX apuesta por un enfoque distinto al panel cuadrado tradicional: una barra estilizada de doble cara que ilumina tu rostro hacia adelante con tecnología TrueSoft (CRI 93, 400 lm) y baña la pared detrás del monitor con iluminación ambiental RGB LIGHTSYNC hacia atrás. Para creadores que buscan mejorar su fondo de cámara añadiendo un toque de color azul o magenta en la pared sin comprar tiras LED aparte, simplifica mucho el montaje. Además, su soporte articulado permite colocarla tanto en vertical junto al monitor como en horizontal encima o debajo de la pantalla.",
+      "queryES": "Logitech Litra Beam LX",
+      "queryUS": "Logitech G Litra Beam LX"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Edge-Lit y TrueSoft: por qué estas luces no cansan la vista frente a los aros LED",
+      "level": 2,
+      "paragraphs": [
+        "Quien ha probado un aro de luz barato (ring light) delante del escritorio conoce el problema: al mirar hacia la cámara durante dos horas, los diodos LED apuntan directamente hacia tus pupilas, provocando escozor ocular y dejando un reflejo circular muy artificial en el iris y en las gafas. Tanto la tecnología Edge-Lit de Elgato como TrueSoft de Logitech evitan ese efecto.",
+        "En un panel Edge-Lit, los LEDs están montados en el marco lateral mirando hacia el centro, donde una lámina guía y varias capas difusoras desvían la luz hacia tu rostro de forma homogénea. Al distribuir la misma cantidad de lúmenes sobre una superficie diez veces mayor y difuminada, la luminancia puntual cae drásticamente, logrando sombras suaves en la cara y cero deslumbramiento."
+      ],
+      "callout": {
+        "label": "Truco para quienes usan gafas",
+        "text": "Nunca pongas el foco justo detrás de la webcam a la altura de tus ojos. Elévalo unos 30–40 cm por encima de la pantalla y desplázalo 30 grados hacia un lateral: la luz rebotará hacia abajo fuera del ángulo de la cámara y tus gafas se verán limpias."
+      }
+    },
+    {
+      "heading": "Cuántos lúmenes necesitas según tu cámara, webcam o DSLR",
+      "level": 2,
+      "paragraphs": [
+        "No todas las cámaras piden la misma cantidad de luz. Las webcams modernas (como Logitech Brio o Elgato Facecam) trabajan con sensores pequeños que generan mucho ruido digital en la imagen si la sala está oscura; sin embargo, a 60 centímetros de distancia les basta una fuente suave de 250 a 600 lúmenes (Litra Glow o Key Light Neo) para fijar el ISO bajo y ofrecer una imagen nítida.",
+        "En cambio, si grabas con una cámara réflex o mirrorless situada a más de un metro detrás del escritorio, usas un objetivo poco luminoso (f/4 o f/5.6) o iluminas una tela verde croma sin sombras detrás de la silla, necesitarás entre 1400 y 2800 lúmenes (Key Light Air o Key Light estándar) para exponer correctamente sin forzar la ganancia."
+      ],
+      "bullets": [
+        "Webcam / Portátil a 50–70 cm: 250 a 600 lm (Logitech Litra Glow o Elgato Key Light Neo).",
+        "Setup intermedio o dos luces cruzadas: 1000 a 1400 lm (Elgato Key Light Air o Litra Beam LX).",
+        "Cámara DSLR alejada / Croma verde / Estudio amplio: 2800 lm (Elgato Key Light)."
+      ]
+    },
+    {
+      "heading": "Control desde PC (Wi-Fi vs USB/Bluetooth) y compatibilidad eléctrica",
+      "level": 2,
+      "paragraphs": [
+        "Una gran ventaja de ambas marcas frente a los paneles de vídeo genéricos (como Neewer o Godox de estudio) es la automatización desde el ordenador. Con Elgato Control Center puedes vincular los paneles a tu red Wi-Fi para que se enciendan automáticamente al abrir OBS Studio o entrar en una llamada, o controlar brillo y Kelvin desde un Stream Deck.",
+        "Logitech apuesta por conexión directa USB o Bluetooth mediante G Hub y Logi Tune, lo que evita peleas con redes Wi-Fi de doble banda 2.4/5 GHz en oficinas corporativas con cortafuegos estrictos. En el apartado eléctrico, todas las fuentes de Elgato Key Light y Logitech Litra Beam LX son universales (100–240V AC), mientras que Litra Glow y Key Light Neo se alimentan directamente por USB estándar de 5V."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Elgato y Logitech según tu escritorio y cámara",
+    "paragraphs": [
+      "Si tu prioridad es el teletrabajo diario, la sencillez de enchufar por USB y un presupuesto ajustado bajo los 70–90 euros, la decisión está entre Logitech Litra Glow y Elgato Key Light Neo. Elige Litra Glow si quieres gastar lo mínimo y te basta con 250 lúmenes pegados al monitor; sube al Key Light Neo si prefieres llegar hasta 1000 lúmenes con un cargador USB-C y poder integrarlo por Wi-Fi más adelante.",
+      "Para streaming dedicado, grabación de vídeo en YouTube o setups con fondo croma, Elgato sigue por delante en potencia bruta y accesorios incluidos. Compra el Elgato Key Light grande si tu mesa admite la mordaza trasera y buscas máxima potencia con cero espacio ocupado en el tablero; opta por el Key Light Air si tu mesa está pegada a la pared o por la Litra Beam LX si deseas añadir iluminación RGB trasera hacia la pared sin instalar tiras adicionales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor un solo foco frontal o dos luces (Key Light + luz de relleno)?",
+      "answer": "Un solo foco frontal ligeramente ladeado a 30°–45° ofrece muy buen resultado y volumen natural en el rostro para videollamadas y streaming diario. Añadir una segunda luz más suave en el lado opuesto (o usar la luz trasera de la Litra Beam LX para separarte del fondo) da un acabado mucho más cinematográfico."
+    },
+    {
+      "question": "¿Puedo usar Elgato Key Light sin tener un Stream Deck ni Wi-Fi?",
+      "answer": "Los modelos Key Light y Key Light Air originales no tienen botones físicos y requieren Wi-Fi y la aplicación gratuita Control Center en PC, Mac o móvil para encenderse y regularse. Si necesitas botones físicos sin depender del Wi-Fi, elige el Elgato Key Light Neo o cualquier modelo de Logitech Litra."
+    },
+    {
+      "question": "¿Qué temperatura Kelvin favorece más el tono de piel en cámara?",
+      "answer": "El rango más natural para la mayoría de tonos de piel está entre 4200K y 5000K (blanco neutro limpio). Si tu habitación tiene luz natural fría de ventana, sube hacia 5200K–5600K para igualar los colores; si grabas de noche con lámparas cálidas de fondo, baja a 3500K–4000K para evitar caras azuladas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "que-es-deslumbramiento-ugr-19-oficinas-y-estudios",
+    "normativa-iluminacion-oficinas-comercios-talleres-lux",
+    "que-son-par-ppfd-dli-lamparas-led-plantas-interior"
+  ]
+}

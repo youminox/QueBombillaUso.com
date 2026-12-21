@@ -1,0 +1,213 @@
+{
+  "id": 225,
+  "slug": "xiaomi-mi-led-desk-lamp-1s-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Xiaomi Mi LED Desk Lamp 1S: Análisis del Flexo Minimalista CRI 90",
+  "metaDescription": "Analizamos el icónico flexo metálico de Xiaomi con Apple HomeKit, 520 lúmenes reales, lente Fresnel sin parpadeo y 4 modos de enfoque.",
+  "primaryKeyword": "xiaomi mi led desk lamp 1s opiniones",
+  "secondaryKeywords": [
+    "xiaomi mi led desk lamp 1s opiniones amazon",
+    "xiaomi mi led desk lamp 1s opiniones opiniones",
+    "xiaomi mi led desk lamp 1s opiniones especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Mi LED Desk Lamp 1S",
+    "Xiaomi Mi Smart LED Desk Lamp Pro",
+    "BenQ e-Reading Desk Lamp"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Flexo LED de escritorio integrado",
+    "lumensRange": "520 lm reales (hasta 1250 lux a 30 cm)",
+    "kelvinRange": "2600K – 5000K (regulación continua)",
+    "criOrIp": "CRI Ra 90 · Lente óptica Fresnel sin flicker",
+    "keyAlert": "Su brazo tiene un único eje de inclinación vertical (135°); no permite girar el cabezal lateralmente ni elevarlo por encima de 44 cm."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1607,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "La Xiaomi Mi LED Desk Lamp 1S destaca en su rango de precio (35–48 €/$) por combinar un cuerpo metálico muy estable, óptica Fresnel libre de parpadeo con CRI Ra 90 y 520 lúmenes reales, además de integración nativa con Apple HomeKit mediante dial giratorio físico. Su única limitación importante es la rigidez de su brazo de un solo eje frente a modelos articulados.",
+  "comparisonTable": {
+    "caption": "Xiaomi Mi LED Desk Lamp 1S frente a su hermana Pro y la referencia de BenQ",
+    "headers": [
+      "Modelo",
+      "Flujo y CRI",
+      "Rango Kelvin",
+      "Articulación",
+      "Smart Home"
+    ],
+    "rows": [
+      [
+        "Xiaomi Mi LED Desk Lamp 1S",
+        "520 lm · CRI Ra 90",
+        "2600K – 5000K",
+        "1 eje vertical (hasta 135°)",
+        "Apple HomeKit, Alexa, Google, Mi Home"
+      ],
+      [
+        "Xiaomi Mi Smart LED Desk Lamp Pro",
+        "700 lm · CRI Ra 90",
+        "2500K – 4800K",
+        "3 ejes (brazo + cabezal giratorio)",
+        "Apple HomeKit, Alexa, Google, Mi Home"
+      ],
+      [
+        "BenQ e-Reading Desk Lamp",
+        "1000 lm · CRI > 95",
+        "2700K – 5700K",
+        "Brazo articulado + rótula esférica",
+        "Sensor de luz ambiental automático (sin Wi-Fi)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Mi LED Desk Lamp 1S",
+      "badge": "Modelo Analizado · Mejor Diseño Calidad-Precio",
+      "bestFor": "Escritorios compactos, mesas de estudio y setups minimalistas con Apple HomeKit",
+      "powerAndLumens": "9W (adaptador 12V 0.8A) · 520 lm reales",
+      "kelvinAndCri": "2600K–5000K · CRI Ra 90",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz · Apple HomeKit, Alexa, Google Assistant y Mi Home",
+      "priceRange": "38–49 € / $",
+      "keySpecs": [
+        "Lente Fresnel texturizada que distribuye la luz de forma uniforme evitando puntos calientes",
+        "Regulación de corriente continua (DC Dimming) libre de parpadeo visible en cámara o vista",
+        "Dial único físico en la base: pulsa para encender, gira para brillo, pulsa y gira para Kelvin",
+        "4 modos preconfigurados incluyendo Modo Enfoque (técnica Pomodoro con aviso luminoso)"
+      ],
+      "pros": [
+        "Construcción metálica con bisagra probada para más de 10.000 ciclos y acabado impecable",
+        "Compatibilidad nativa con Apple HomeKit a un precio muy por debajo de la competencia",
+        "El dial físico permite ajustar brillo y temperatura en segundos sin abrir ninguna app"
+      ],
+      "cons": [
+        "No gira lateralmente sobre la base ni permite inclinar el cabezal hacia los lados",
+        "El adaptador de corriente es externo y propietario (clavija coaxial fina de 12V)"
+      ],
+      "analysis": "La Xiaomi Mi LED Desk Lamp 1S mantiene prácticamente intacto el diseño galardonado de la primera generación, pero mejora dos aspectos decisivos frente al modelo original: eleva el flujo luminoso de 300 a 520 lúmenes reales manteniendo un consumo de apenas 9W, e incorpora un índice de reproducción cromática Ra 90 certificado junto a conectividad nativa con Apple HomeKit. En el uso diario sobre un escritorio estándar de 120x60 cm, su lente Fresnel proyecta una huella luminosa amplia y homogénea sin deslumbramiento directo siempre que mantengas la barra por debajo del nivel de los ojos. El dial giratorio de la base es uno de los controles físicos mejor resueltos del mercado: con un simple giro cambias de 2600K cálidos para lectura nocturna a 5000K neutros para estudiar. Eso sí, al contar con una sola bisagra en L, no es un flexo pensado para mesas de dibujo técnico gigante o monitores ultrawide altos.",
+      "queryES": "Xiaomi Mi LED Desk Lamp 1S",
+      "queryUS": "Xiaomi Mi LED Desk Lamp 1S"
+    },
+    {
+      "name": "Xiaomi Mi Smart LED Desk Lamp Pro",
+      "badge": "Alternativa Articulada de la Marca",
+      "bestFor": "Mesas grandes (>140 cm), arquitectos, ilustradores o quienes necesitan elevar la lámpara sobre el monitor",
+      "powerAndLumens": "14W · 700 lm reales",
+      "kelvinAndCri": "2500K–4800K · CRI Ra 90",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz · Apple HomeKit, Alexa, Google Assistant",
+      "priceRange": "69–85 € / $",
+      "keySpecs": [
+        "Brazo multiarticulado de 3 ejes con alcance vertical de hasta 66 cm",
+        "Cabezal circular orientable que cubre superficies de hasta 1,2 m²",
+        "Certificación TÜV Rheinland de baja luz azul y ausencia de parpadeo"
+      ],
+      "pros": [
+        "Cobertura mucho más amplia y altura regulable para evitar reflejos en pantallas",
+        "Misma integración excelente con Apple HomeKit y dial giratorio"
+      ],
+      "cons": [
+        "Ocupa más espacio visual en escritorios pequeños y cuesta casi el doble que la 1S",
+        "El cabezal circular concentra algo menos de intensidad puntual en lectura cercana"
+      ],
+      "analysis": "Si te atrae la estética y el ecosistema de la 1S pero necesitas iluminar un escritorio grande o trabajar sobre láminas y teclados amplios, la versión Pro aporta 700 lúmenes y un brazo de tres articulaciones que sube hasta 66 cm de altura. Permite apartar el cabezal hacia un lado cuando no la usas y orientar el haz sin mover la base, justificando la diferencia de precio en escritorios profesionales.",
+      "queryES": "Xiaomi Mi Smart LED Desk Lamp Pro",
+      "queryUS": "Xiaomi Mi Smart LED Desk Lamp Pro"
+    },
+    {
+      "name": "BenQ e-Reading Desk Lamp",
+      "badge": "Alternativa Gama Profesional",
+      "bestFor": "Lectura prolongada, edición fotográfica o usuarios que priorizan máxima amplitud óptica sin apps",
+      "powerAndLumens": "18W · 1000 lm reales",
+      "kelvinAndCri": "2700K–5700K · CRI > 95",
+      "protocolOrSocket": "Control físico en anillo táctil + sensor ambiental (sin Wi-Fi)",
+      "priceRange": "189–219 € / $",
+      "keySpecs": [
+        "Cabezal curvo ancho que ilumina uniformemente un escritorio de hasta 90 cm de ancho",
+        "Sensor de luz ambiental integrado que ajusta el brillo automáticamente",
+        "Índice de reproducción cromática CRI > 95 para fidelidad de color profesional"
+      ],
+      "pros": [
+        "Uniformidad óptica y potencia luminosa muy superiores a cualquier flexo doméstico",
+        "Rótula esférica robusta que permite cualquier ángulo sin ceder con el tiempo"
+      ],
+      "cons": [
+        "Cuesta cuatro veces más que la Xiaomi 1S",
+        "No tiene Wi-Fi ni compatibilidad con asistentes de voz"
+      ],
+      "analysis": "La BenQ e-Reading juega en la liga profesional: duplica en potencia a la Xiaomi 1S con 1000 lúmenes, supera el CRI 95 y sustituye la conectividad inteligente por un sensor fotométrico que equilibra automáticamente el brillo de la mesa respecto a la luz de la habitación. Es la compra superior si pasas 8–10 horas leyendo papel físico o trabajando con color, aunque para estudio estándar la Xiaomi 1S ofrece una relación valor-precio difícil de batir.",
+      "queryES": "BenQ e-Reading Desk Lamp",
+      "queryUS": "BenQ e-Reading LED Desk Lamp"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diseño industrial, bisagra metálica y ergonomía del dial",
+      "level": 2,
+      "paragraphs": [
+        "Nada más sacarla de la caja, la Xiaomi Mi LED Desk Lamp 1S transmite solidez gracias a su mástil y brazo en aleación de aluminio lacado en blanco mate, con el característico cable trenzado rojo que aporta un punto de contraste en la bisagra. La base circular pesa lo suficiente para mantener la estabilidad en todo el recorrido del brazo (hasta 135° de apertura).",
+        "El control físico recae en un único botón giratorio minimalista. Una pulsación corta enciende o apaga; girar regula el brillo de forma suave del 1 % al 100 %; pulsar mientras giras cambia progresivamente la temperatura de color desde 2600K hasta 5000K; y una doble pulsación activa el Modo Enfoque configurable."
+      ],
+      "bullets": [
+        "Dimensiones: 445 mm de alto × 150 mm de diámetro de base × 445 mm de brazo.",
+        "Peso aproximado: 800 gramos con centro de gravedad bajo."
+      ]
+    },
+    {
+      "heading": "Fotometría real: lente Fresnel, 520 lúmenes y ausencia de parpadeo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos flexos económicos sufren un defecto molesto: crean un círculo de luz cegadora en el centro del cuaderno mientras los bordes quedan en penumbra. Xiaomi incorpora en la 1S una lente óptica Fresnel con microestructuras concéntricas que refractan el haz de sus LEDs para repartir los 520 lúmenes de manera homogénea sobre la mesa.",
+        "Su driver regula la intensidad reduciendo la corriente continua (DC Dimming) en lugar de usar modulación por ancho de pulso (PWM) de baja frecuencia. Eso significa que incluso al 10 % de brillo de madrugada, la lámpara no produce parpadeo estroboscópico perceptible ni rayas al grabar con la cámara del móvil, reduciendo la fatiga ocular."
+      ],
+      "callout": {
+        "label": "Dato fotométrico",
+        "text": "Con una iluminancia de hasta 1.250 lux en el centro a 30 cm y un CRI Ra 90, cumple con holgura los 500 lux recomendados por la norma europea EN 12464-1 para lectura y escritura."
+      }
+    },
+    {
+      "heading": "Integración con Apple HomeKit, modos de enfoque y consumo",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la primera generación, la 1S añade soporte oficial para Apple HomeKit mediante código QR impreso en la base, además de funcionar con Google Home, Amazon Alexa y la app Xiaomi Home (Wi-Fi 2.4 GHz). Puedes crear escenas automáticas como encender la lámpara al 40 % en 2700K al atardecer o apagarla al salir de casa.",
+        "En la app destacan cuatro perfiles rápidos: Lectura (4000K al 100 %), Ordenador (2700K suave para reducir luz azul frente a pantallas), Infantil (limita el límite superior a 4000K para proteger la vista de los niños) y Enfoque (temporizador Pomodoro que hace parpadear suavemente la luz para recordarte descansar cada 45 minutos). Su consumo máximo es de 9W: usada 4 horas diarias supone apenas 1,1 kWh al mes."
+      ]
+    },
+    {
+      "heading": "Para quién sí y para quién no es la Xiaomi Mi LED Desk Lamp 1S",
+      "level": 2,
+      "paragraphs": [
+        "Es la opción ideal para estudiantes, opositores y profesionales con escritorios de tamaño estándar que buscan una lámpara elegante, fiable para la vista (Ra 90, sin flicker), con mando físico cómodo y compatibilidad con Apple HomeKit por menos de 50 €/$.",
+        "No te la recomendamos si tienes un monitor muy grande de 32\" o doble pantalla y quieres que la lámpara quede por encima del marco superior (para eso existe la Xiaomi Lamp Pro o una barra ScreenBar de monitor), ni si necesitas doblar el foco lateralmente para trabajar sobre planos grandes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La Xiaomi Mi LED Desk Lamp 1S funciona en 110V–120V (México/Colombia) y 230V (España)?",
+      "answer": "Sí. Su adaptador de corriente externo admite entrada universal de 100–240V AC 50/60 Hz y entrega 12V 0.8A a la lámpara. Solo debes asegurarte de comprar la versión con clavija europea o americana según tu país, o usar un adaptador físico de enchufe."
+    },
+    {
+      "question": "¿Se puede sustituir la tira LED cuando se funda con los años?",
+      "answer": "No es reemplazable por el usuario como una bombilla E27, ya que integra una placa LED SMD soldada bajo el difusor Fresnel. No obstante, tiene una vida útil estimada de 25.000 horas, lo que equivale a más de 13 años usándola 5 horas cada día."
+    },
+    {
+      "question": "¿Es mejor la Xiaomi Desk Lamp 1S o una barra de luz para monitor (ScreenBar)?",
+      "answer": "Si trabajas casi exclusivamente frente a un monitor externo, una ScreenBar ahorra espacio en la mesa y evita reflejos en la pantalla. Si lees libros físicos, tomas apuntes en papel o dibujas, la Xiaomi 1S es más versátil gracias a su mayor flujo puntual y ajuste manual directo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "tabla-temperatura-color-kelvin-1800k-a-6500k"
+  ]
+}

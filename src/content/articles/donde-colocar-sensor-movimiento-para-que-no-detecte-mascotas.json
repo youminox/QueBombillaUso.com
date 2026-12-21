@@ -1,0 +1,168 @@
+{
+  "id": 144,
+  "slug": "donde-colocar-sensor-movimiento-para-que-no-detecte-mascotas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Dónde Colocar un Sensor de Movimiento para que No Salte con Perros o Gatos",
+  "metaDescription": "Altura de montaje, inclinación del haz PIR, máscaras adhesivas de recorte de lente y filtros de zona en sensores mmWave como Aqara FP2.",
+  "primaryKeyword": "evitar que sensor movimiento detecte mascotas perros",
+  "secondaryKeywords": [
+    "evitar que sensor movimiento detecte mascotas perros guia",
+    "evitar que sensor movimiento detecte mascotas perros calculo",
+    "evitar que sensor movimiento detecte mascotas perros consejos"
+  ],
+  "amazonBrandsModels": [
+    "Aqara Presence Sensor FP2"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Sensor PIR / Radar mmWave",
+    "lumensRange": "Alcance 5–8 metros",
+    "kelvinRange": "Automatización 24/7",
+    "criOrIp": "Zona muerta inferior 0–90 cm",
+    "keyAlert": "No enfoques sensores PIR hacia abajo si tienes gatos que suben a muebles o sofás; limita la zona inferior con cinta o radar mmWave."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1484,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que un sensor de movimiento encienda las luces con perros o gatos, monta un sensor PIR estándar a 1,20–1,40 metros de altura totalmente horizontal (o ligeramente inclinado hacia arriba), creando un pasillo libre por debajo para tu mascota, o bien utiliza cinta aislante blanca sobre la mitad inferior de la lente Fresnel. Si tienes gatos que trepan a sofás, la solución definitiva es un sensor de radar mmWave con zonas de exclusión como el Aqara FP2.",
+  "comparisonTable": {
+    "caption": "Estrategias antimascotas según el tipo de sensor y animal doméstico",
+    "headers": [
+      "Tipo de mascota",
+      "Método más efectivo",
+      "Altura recomendada",
+      "Inclinación del sensor",
+      "Fiabilidad real"
+    ],
+    "rows": [
+      [
+        "Perro pequeño / mediano (hasta 25 kg)",
+        "PIR montado horizontal + cinta en lente inferior",
+        "1,10 – 1,30 m",
+        "0° (totalmente recto) o +5° arriba",
+        "Muy alta (95%)"
+      ],
+      [
+        "Perro grande (>30 kg)",
+        "PIR alto a 2,1 m con máscara inferior + orientación puerta",
+        "2,00 – 2,20 m",
+        "0° a -5°",
+        "Media-Alta (80%)"
+      ],
+      [
+        "Gatos (suben a mesas/sofás)",
+        "Radar mmWave con filtros de altura/zona (Aqara FP2)",
+        "1,40 – 1,80 m",
+        "Según mapa de zonas en app",
+        "Muy alta (90%)"
+      ],
+      [
+        "Cualquier mascota en pasillo nocturno",
+        "PIR invertido o sensor en marco superior de puerta",
+        "1,80 – 2,00 m",
+        "Horizontal a la altura del pecho humano",
+        "Muy alta (95%)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aqara Presence Sensor FP2 (Radar mmWave Wi-Fi + HomeKit)",
+      "badge": "Control por Zonas Antimascotas",
+      "bestFor": "Salones, dormitorios y pasillos con perros o gatos donde un sensor PIR tradicional provoca falsos encendidos constantes",
+      "powerAndLumens": "Alimentación USB-C 5V 1A · Sensor de luz integrado",
+      "kelvinAndCri": "Detección hasta 40 m² · Hasta 30 zonas independientes",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz · Apple HomeKit, Alexa, Google, Home Assistant",
+      "priceRange": "75–85 € / $",
+      "keySpecs": [
+        "Radar de ondas milimétricas (60 GHz) capaz de distinguir presencia estática",
+        "Mapeo de hasta 30 zonas y creación de 'zonas de interferencia' para ignorar áreas",
+        "Filtro integrado de detección de caídas o seguimiento multipersona (hasta 5 objetivos)",
+        "Sensor de iluminancia (lux) independiente para no encender luces si es de día"
+      ],
+      "pros": [
+        "Permite excluir la cama del perro, el rascador del gato o el pasillo bajo de paso",
+        "Detecta aunque estés completamente quieto leyendo o viendo una película",
+        "Exposición directa de cada zona como sensor independiente en Apple Home y Home Assistant"
+      ],
+      "cons": [
+        "Requiere cable USB-C conectado a un enchufe cercano (no funciona con pilas)",
+        "La calibración inicial del mapa de habitación lleva 10–15 minutos de ajustes"
+      ],
+      "analysis": "Los sensores infrarrojos pasivos (PIR) solo miden cambios bruscos de calor en su campo visual, por lo que no saben distinguir si el bulto caliente que cruza el salón es un niño de cinco años o un perro de veinte kilos. El Aqara FP2 cambia las reglas utilizando radar mmWave de 60 GHz: dibuja un plano bidimensional de la estancia en la app y permite configurar zonas de entrada, zonas de exclusión (interferencia) y altura de montaje. Si tu gato duerme siempre en el mismo sofá o tu perro pasa por debajo de la mesa del comedor, puedes aislar esas coordenadas o activar la compensación para mascotas pequeñas y hacer que las bombillas solo reaccionen cuando una persona entra en el área útil de la habitación.",
+      "queryES": "Aqara Presence Sensor FP2 mmWave",
+      "queryUS": "Aqara Presence Sensor FP2 mmWave radar"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La geometría del haz PIR: por qué el montaje alto inclinado empeora el problema",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de usuarios instala los sensores de movimiento en la esquina del techo (a 2,40 metros) apuntando hacia el centro de la habitación. Esa posición es perfecta para una alarma de intrusión, pero pésima si tienes mascotas: al inclinar el sensor hacia abajo, los lóbulos inferiores de la lente Fresnel barren directamente todo el suelo, convirtiendo cada paseo nocturno del perro en un encendido automático de las luces del pasillo o del salón.",
+        "Para lograr inmunidad física frente a animales que caminan por el suelo, hay que invertir el enfoque y crear una 'cortina horizontal'. Si colocas un sensor PIR estándar en la pared a entre 1,10 y 1,40 metros de altura mirando completamente paralelo al suelo (sin inclinarlo hacia abajo), la zona ciega inferior por debajo de 80–90 cm queda fuera del ángulo de detección cercano. Una persona adulta que pase a pie cortará el haz con el torso y activará la luz, mientras que un perro pequeño o un gato caminará por debajo sin disparar el circuito."
+      ],
+      "bullets": [
+        "Montaje ideal en pasillos: a 1,20 m de altura, totalmente horizontal, orientado perpendicularmente al paso.",
+        "Si el pasillo es muy largo y el haz se abre demasiado al final, gira el sensor ligeramente hacia arriba (+5°)."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Muchos sensores Zigbee (como Philips Hue Motion o Aqara P1) traen un soporte magnético esférico. Antes de atornillarlo, fíjalo con cinta de doble cara removible a 1,25 m y prueba una noche entera caminando tú y observando si tu perro logra dispararlo."
+      }
+    },
+    {
+      "heading": "El truco de la máscara adhesiva en la lente Fresnel",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no puedes cambiar la altura del sensor porque ya está cableado en la pared o empotrado en un mecanismo (por ejemplo, un interruptor con detector PIR a 1,10 m), el recorte óptico de la lente es el método más limpio y barato. La cúpula blanca translúcida de un sensor PIR es una lente Fresnel segmentada en múltiples facetas: las facetas superiores miran hacia arriba y lejos; las facetas inferiores miran hacia el suelo cercano.",
+        "Si pegas un trozo de cinta aislante blanca o vinilo opaco cubriendo exactamente la mitad inferior (o el tercio inferior) de la lente, bloqueas la radiación infrarroja procedente del suelo sin afectar en absoluto al alcance horizontal a la altura de tu cintura y pecho. Haz pruebas progresivas: cubre primero el 40% inferior, comprueba el historial de activaciones en la app durante 24 horas y ajusta milímetro a milímetro hasta que el perro deje de encender la luz."
+      ]
+    },
+    {
+      "heading": "Cómo lidiar con gatos que saltan a mesas, sofás y encimeras",
+      "level": 2,
+      "paragraphs": [
+        "Un gato doméstico plantea un reto mucho mayor que un perro porque no se limita al suelo: salta al sofá, camina por el respaldo, sube a la mesa del comedor o a la encimera de la cocina. En esos escenarios, ninguna altura de montaje PIR tradicional puede aislar al gato sin dejarte a ti también en zona ciega. Aquí existen dos soluciones prácticas realmente eficaces.",
+        "La primera es utilizar un sensor de presencia mmWave con mapeo de zonas como el Aqara FP2, situando zonas de exclusión sobre el rascador o el sofá favorito del gato y manteniendo la activación solo en las zonas de entrada o trabajo. La segunda opción, muy usada en iluminación nocturna automática, es combinar dos sensores (lógica AND en Home Assistant o Alexa): la luz solo se enciende si se activa el sensor de movimiento y además se abre un sensor de puerta o se detecta un umbral mínimo de masa térmica, o bien restringir la automatización nocturna a un pasillo estrecho con cortina infrarroja a 1,40 m de altura donde el gato no tiene muebles a los que trepar."
+      ]
+    },
+    {
+      "heading": "Sensores 'Pet Immune' de alarma frente a sensores de iluminación domótica",
+      "level": 2,
+      "paragraphs": [
+        "En seguridad residencial existen sensores certificados 'Pet Immune' (inmunes a mascotas de hasta 15, 25 o 35 kg), que emplean doble elemento piroeléctrico y algoritmos de análisis de señal para ignorar masas pequeñas. Sin embargo, los sensores domóticos de iluminación más rápidos (Philips Hue, Aqara P1, Sonoff SNZB-03P) priorizan la velocidad de encendido (<0,3 segundos) y la duración de la pila sobre ese filtrado complejo, por lo que no suelen incorporar inmunidad real por software.",
+        "Por eso, al automatizar luces en hogares con animales, la ubicación física y el recorte de lente importan mucho más que la sensibilidad en app. Bajar la sensibilidad de un sensor PIR en la aplicación suele hacer que tarde 2 segundos en encenderte la luz a ti cuando entras a oscuras, mientras sigue saltando si el perro corre rápido por el centro de la sala."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué altura exacta pongo el sensor para un perro mediano de 15 a 20 kg?",
+      "answer": "Colócalo a entre 1,15 y 1,30 metros del suelo totalmente nivelado (0° de inclinación) y cubre el tercio inferior de la lente con cinta opaca blanca. A esa altura el lomo del perro (unos 50–60 cm) queda por debajo del ángulo de visión útil del sensor."
+    },
+    {
+      "question": "¿La cinta aislante sobre la lente del sensor estropea el dispositivo?",
+      "answer": "En absoluto. Los sensores PIR solo reciben radiación infrarroja pasiva; no emiten calor ni láser. Tapar la parte inferior de la lente Fresnel con cinta aislante o vinilo opaco simplemente impide que esa zona envíe señal infrarroja al piroelemento interno y es 100% reversible."
+    },
+    {
+      "question": "¿Un sensor mmWave como el Aqara FP2 ignora automáticamente a las mascotas?",
+      "answer": "No por arte de magia nada más sacarlo de la caja: requiere configurar la habitación en la app, definir zonas de interferencia donde suelen estar las mascotas y ajustar la altura de montaje y el filtro de detección. Una vez calibrado el mapa, es mucho más preciso que cualquier PIR para evitar falsos positivos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "mejores-luces-nocturnas-sensor-movimiento-pasillos-armarios",
+    "mejores-sensores-presencia-humana-mmwave-domotica"
+  ]
+}

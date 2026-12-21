@@ -1,0 +1,169 @@
+{
+  "id": 206,
+  "slug": "por-que-tarda-en-encender-un-plafon-o-bombilla-led",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Por Qué un Plafón o Downlight LED Tarda 1 o 2 Segundos en Encender",
+  "metaDescription": "Explicación técnica del retardo de carga en drivers capacitivos o de corriente constante y cómo detectar cuándo anuncia el final del driver.",
+  "primaryKeyword": "por que tarda en encender luz led",
+  "secondaryKeywords": [
+    "por que tarda en encender luz led guia",
+    "por que tarda en encender luz led calculo",
+    "por que tarda en encender luz led consejos"
+  ],
+  "amazonBrandsModels": [
+    "Ledvance Downlight Slim"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Downlight / Plafón LED (Driver CC)",
+    "lumensRange": "900 – 2.400 lm (según diámetro)",
+    "kelvinRange": "3000K / 4000K",
+    "criOrIp": "CRI ≥ 80 · IP20 / IP44",
+    "keyAlert": "Un retardo nuevo de 2 a 5 segundos que antes no existía indica condensadores electrolíticos secos en el driver."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1274,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un plafón o downlight LED tarda entre 0,5 y 2 segundos en encender porque su driver interno (fuente de alimentación de corriente constante) necesita cargar los condensadores electrolíticos primarios y estabilizar la tensión antes de alimentar los diodos. Si el retardo siempre existió desde nuevo, es normal en drivers con arranque suave; si apareció de repente y supera los 2 segundos, anuncia el desgaste de los condensadores del driver.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el tiempo de retardo al pulsar el interruptor",
+    "headers": [
+      "Síntoma observado",
+      "Tiempo de retardo",
+      "Causa electrónica probable",
+      "Gravedad",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Encendido suave progresivo desde el primer día",
+        "0,3 – 0,8 s",
+        "Circuito Soft-Start integrado en driver de calidad",
+        "Normal",
+        "Ninguna; protege la vida útil de los LED"
+      ],
+      [
+        "Pausa negra breve y encendido repentino",
+        "1 – 1,5 s",
+        "Controlador inteligente (Wi-Fi/radar) arrancando microcontrolador",
+        "Normal en Smart/Sensor",
+        "Revisar si es luminaria con sensor o módulo Wi-Fi"
+      ],
+      [
+        "Retardo creciente + parpadeo inicial breve",
+        "2 – 5 s",
+        "Condensador electrolítico primario seco o hinchado (alta ESR)",
+        "Fallo inminente",
+        "Sustituir el driver externo o cambiar el downlight completo"
+      ],
+      [
+        "Tarda en encender y da luz muy tenue al inicio",
+        "> 5 s o intermitente",
+        "Rectificador o resistencia de arranque degradada en el driver",
+        "Crítico",
+        "Desconectar circuito y reemplazar luminaria o driver"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ledvance Downlight Slim 18W (150–200 mm)",
+      "badge": "Repuesto Profesional",
+      "bestFor": "Sustituir downlights empotrados con driver fatigado o retardo excesivo en pasillos, cocinas y baños",
+      "powerAndLumens": "18W · 1.530–1.620 lm (90 lm/W)",
+      "kelvinAndCri": "3000K o 4000K · CRI ≥ 80",
+      "protocolOrSocket": "Driver externo incluido (220–240V AC)",
+      "priceRange": "14–19 €",
+      "keySpecs": [
+        "Tiempo de encendido instantáneo inferior a 0,5 segundos",
+        "Driver externo separado con carcasa aislante clase II",
+        "Grado de protección IP44 frontal apto para baños y cocinas",
+        "Vida útil nominal L70 de 30.000 horas con baja tasa de parpadeo"
+      ],
+      "pros": [
+        "Arranque limpio y prácticamente instantáneo sin retrasos molestos",
+        "Al tener driver externo, la disipación térmica es mucho mejor que en plafones integrados",
+        "Disponible en corte de 150 mm y 200 mm para encajar en huecos estándar"
+      ],
+      "cons": [
+        "No es regulable (versión estándar On/Off)",
+        "El modelo europeo trabaja en 220–240V (verificar voltaje en América 110–127V)"
+      ],
+      "analysis": "Cuando un downlight antiguo empieza a tardar varios segundos en iluminar la cocina o el pasillo, cambiarlo por un Ledvance Downlight Slim con driver externo independiente es la solución más duradera. Su fuente de corriente constante arranca por debajo de 0,5 segundos, cumple con bajos niveles de rizado (flicker reducido) y mantiene separados los componentes electrónicos sensibles al calor respecto al disipador del módulo LED. Además, su frontal IP44 protege frente a humedad y vapor en baños.",
+      "queryES": "Ledvance Downlight Slim 18W",
+      "queryUS": "Ledvance LED Recessed Downlight 6 inch"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué ocurre dentro del driver durante ese segundo de espera",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una bombilla incandescente antigua —donde la corriente alterna calentaba el filamento de tungsteno casi al instante—, los chips LED funcionan con corriente continua de bajo voltaje y corriente constante (por ejemplo, 300 mA o 600 mA). El encargado de transformar los 230V AC de España o los 120V AC de México y Colombia en esa corriente continua estable es el driver.",
+        "Al accionar el interruptor, la corriente pasa primero por un puente rectificador de diodos y llena un condensador electrolítico de filtro. Muchos fabricantes económicos añaden una resistencia limitadora o un pequeño circuito integrado de arranque suave (Soft-Start) que tarda entre 0,4 y 1,2 segundos en alcanzar la tensión umbral del controlador PWM. Hasta que el condensador no alcanza ese voltaje mínimo, los LED permanecen completamente apagados."
+      ]
+    },
+    {
+      "heading": "Cuándo es un diseño normal y cuándo anuncia una avería",
+      "level": 2,
+      "paragraphs": [
+        "Para saber si debes preocuparte, fíjate en el historial de la luminaria. Si el plafón tardaba exactamente 0,8 segundos desde el día que lo sacaste de la caja, responde a la topología de su driver (muy común en luminarias con protección contra picos de red o en bombillas inteligentes que inicializan el chip Wi-Fi antes de dar corriente al LED).",
+        "Por el contrario, si un downlight que encendía de inmediato empieza a tardar 2, 3 o incluso 5 segundos en reaccionar tras varios años de uso, estás ante un síntoma clásico de envejecimiento térmico. El calor acumulado en el falso techo evapora poco a poco el electrolito interno del condensador principal. Al perder capacidad (microfaradios) y aumentar su resistencia serie equivalente (ESR), el condensador tarda mucho más en cargarse y acaba provocando parpadeos o la muerte súbita del driver."
+      ],
+      "callout": {
+        "label": "Prueba rápida de instalador",
+        "text": "Apaga la luz durante 30 segundos y vuelve a encenderla. Si tarda 3 segundos, apágala y vuélvela a encender en menos de 1 segundo: si esta segunda vez enciende al instante (porque el condensador aún retenía carga), confirma al 100 % que el condensador del driver está agotado."
+      }
+    },
+    {
+      "heading": "El papel oculto de los interruptores con piloto luminoso y dimmers",
+      "level": 2,
+      "paragraphs": [
+        "Otra causa frecuente de retardo o encendido errático en pasillos y dormitorios no está en el plafón, sino en la pared. Los interruptores antiguos con pequeño neón o LED testigo dejan pasar una corriente residual mínima (entre 0,5 y 2 mA) incluso cuando están apagados. Esa microcorriente va cargando lentamente el condensador del driver, creando destellos nocturnos o comportamientos anómalos al pulsar.",
+        "De forma similar, instalar un plafón LED no regulable detrás de un regulador de intensidad (dimmer) antiguo para halógenos provoca retardos severos, zumbidos y sobrecalentamiento del driver en pocos meses. En esos casos, es obligatorio sustituir el dimmer por un interruptor convencional o por un regulador LED de corte de fase descendente (Trailing Edge)."
+      ],
+      "bullets": [
+        "Desmonta el piloto neón del interruptor si notas destellos o retardos erráticos.",
+        "Comprueba que los bornes de la regleta de conexión en el techo estén bien apretados (un falso contacto genera microcortes).",
+        "Si sustituyes solo el driver externo, iguala exactamente la corriente de salida (mA) y el rango de voltaje (V DC) de la etiqueta."
+      ]
+    },
+    {
+      "heading": "Cómo evitar este problema al comprar un plafón o downlight nuevo",
+      "level": 2,
+      "paragraphs": [
+        "Al elegir luminarias de techo duraderas, revisa en la ficha técnica dos parámetros que casi nadie mira: el tiempo de arranque (Starting Time < 0,5 s según normativa europea ERP) y la temperatura máxima de la carcasa (Tc). Los downlights con driver externo separado del cuerpo de aluminio sufren menos estrés térmico que los plafones ultrafinos todo-en-uno donde el condensador está pegado a la placa de LEDs.",
+        "Además, prioriza drivers con factor de potencia elevado (FP > 0,9 en potencias medias) y condensadores especificados para 105 °C en lugar de 85 °C. Esa diferencia de calidad en los componentes internos alarga la vida útil real de 15.000 a más de 30.000 horas sin retardos ni parpadeos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligroso que una luz LED tarde 2 o 3 segundos en encender?",
+      "answer": "No suele ser un peligro inmediato de incendio porque la potencia es baja, pero indica que el driver electrónico está degradado y puede fallar en cualquier momento, provocar parpadeos molestos o disparar el diferencial si algún componente interno entra en cortocircuito. Conviene reemplazar el driver o la luminaria."
+    },
+    {
+      "question": "¿Puedo cambiar solo el driver de un downlight sin tirar el foco entero?",
+      "answer": "Sí, siempre que sea un downlight con driver externo y conector rápido. Debes comprar un driver nuevo que entregue exactamente los mismos miliamperios constantes (por ejemplo, 300 mA o 450 mA) y cubra el rango de voltaje en continua que aparece impreso en la etiqueta del driver viejo."
+    },
+    {
+      "question": "¿Por qué las bombillas inteligentes tardan más en encender desde el interruptor?",
+      "answer": "Al cortarles la corriente desde el interruptor de pared, su módulo Wi-Fi o Zigbee se apaga por completo. Al volver a darles tensión, el microprocesador tarda entre 0,8 y 1,5 segundos en arrancar antes de activar el flujo luminoso. Lo ideal es dejarlas siempre alimentadas y controlarlas por app, voz o pulsador inteligente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

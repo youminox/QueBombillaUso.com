@@ -1,0 +1,251 @@
+{
+  "id": 105,
+  "slug": "mejores-luces-led-permanentes-exterior-aleros",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "luces-solares-y-exterior-jardin",
+  "title": "Mejores Luces LED Permanentes de Exterior para Aleros y Fachadas",
+  "metaDescription": "Iluminación arquitectónica inteligente IP67 para dejar instalada los 365 días del año: Govee Permanent Outdoor Lights 2, Pro y alternativas RGBICW.",
+  "primaryKeyword": "mejores luces led permanentes exterior aleros",
+  "secondaryKeywords": [
+    "mejores luces led permanentes exterior aleros amazon",
+    "mejores luces led permanentes exterior aleros opiniones",
+    "mejores luces led permanentes exterior aleros especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Govee Permanent Outdoor Lights 2 H705A",
+    "Govee Permanent Outdoor Lights Pro H706A",
+    "Eufy Permanent Outdoor Lights E22",
+    "Enbrighten Eternity Permanent Lights"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Puntos LED Exterior IP67 · 24V/36V DC",
+    "lumensRange": "40 – 60 lm por foco (efecto baño de pared)",
+    "kelvinRange": "2700K – 6500K Blanco + RGBIC",
+    "criOrIp": "IP67 en luces · IP65 en caja de control · -20 °C a 60 °C",
+    "keyAlert": "Instala los puntos LED separados entre 5 y 10 cm de la pared vertical bajo el alero: así logras un cono arquitectónico limpio sin deslumbrar a la calle."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "10 min de lectura",
+  "wordCount": 2025,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores luces LED permanentes para aleros combinan protección IP67 contra lluvia y heladas, blanco cálido dedicado para iluminación arquitectónica diaria y efectos RGBIC para festivos. Govee Permanent Outdoor Lights 2 (H705A) lidera en relación calidad-precio; la versión Pro (H706A) es la única recomendable si necesitas cortar y empalmar tramos a medida, mientras que Eufy E22 destaca por su blanco cálido/frío RGBWW.",
+  "comparisonTable": {
+    "caption": "Comparativa de kits de luces LED permanentes para aleros y cornisas de fachada",
+    "headers": [
+      "Modelo",
+      "Longitud Kit Base",
+      "Brillo / Diodo Blanco",
+      "Protección IP",
+      "¿Se puede cortar y empalmar?"
+    ],
+    "rows": [
+      [
+        "Govee Permanent Outdoor Lights 2 (H705A)",
+        "15 m / 30 m / 45 m",
+        "40 lm/punto · RGBIC + Blanco",
+        "IP67 luces / IP65 adaptador",
+        "No (solo añadir extensiones oficiales)"
+      ],
+      [
+        "Govee Permanent Outdoor Lights Pro (H706A)",
+        "30 m / 45 m / 60 m",
+        "50 lm/punto · RGBICW (2700K–6500K)",
+        "IP67 luces / IP67 controlador",
+        "Sí (incluye kits de corte y empalme)"
+      ],
+      [
+        "Eufy Permanent Outdoor Lights E22",
+        "15 m / 30 m",
+        "60 lm/punto · Triple LED RGBWW",
+        "IP67 luces / IP65 adaptador",
+        "No (usa alargadores entre tramos)"
+      ],
+      [
+        "Enbrighten Eternity Permanent Lights",
+        "15 m / 30 m",
+        "~45 lm/punto · RGBW",
+        "IP67 luces / Uso exterior continuo",
+        "Sí (conectores de empalme compatibles)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee Permanent Outdoor Lights 2 (H705A / H705B / H705C)",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Chales y adosados que buscan iluminación diaria blanca y escenas navideñas sin complicarse con cortes",
+      "powerAndLumens": "40 lm por foco · 36V DC seguro · 36 LEDs por cada 15 m",
+      "kelvinAndCri": "2700K – 6500K + RGBIC · Mejora notable en blanco cálido frente a la v1",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz + Bluetooth + Matter (Alexa / Google / Apple Home)",
+      "priceRange": "150–290 € / $ (según longitud)",
+      "keySpecs": [
+        "Resistencia térmica de -20 °C a 60 °C con plástico anti-UV IP67",
+        "Lente curva que proyecta triángulos de luz de hasta 40 cm sobre la fachada",
+        "Adhesivo 3M VHB preinstalado + clips con tornillos incluidos en la caja",
+        "Certificación Matter nativa para automatización local"
+      ],
+      "pros": [
+        "Salto de brillo importante frente a la primera generación (40 lm vs 26 lm)",
+        "Compatible con Matter sin depender de hubs propietarios",
+        "App Govee con más de 100 escenas dinámicas y sincronización musical"
+      ],
+      "cons": [
+        "No admite cortar tiras sobrantes ni hacer empalmes caseros sin perder garantía",
+        "La fuente de alimentación es IP65 (conviene resguardarla bajo alero o caja estanca)"
+      ],
+      "analysis": "La segunda generación de las luces permanentes de Govee (H705) corrige los dos puntos débiles del modelo original: duplica prácticamente el flujo luminoso hasta alcanzar los 40 lúmenes por foco e incorpora compatibilidad nativa con Matter. Cada módulo incorpora un diodo blanco mejorado que permite utilizar la instalación durante todo el año como iluminación arquitectónica discreta en 2700K–3000K —por ejemplo, manteniendo encendido solo un foco cada tres encima de las columnas o ventanas— y activar escenas multicolor RGBIC en Navidad o Halloween desde el móvil. Al venir en tramos modulares de 5 metros con conectores estancos roscados, se monta en una tarde combinando el adhesivo VHB trasero con las grapas atornilladas.",
+      "queryES": "Govee Permanent Outdoor Lights 2 H705 exterior",
+      "queryUS": "Govee Permanent Outdoor Lights 2 H705A"
+    },
+    {
+      "name": "Govee Permanent Outdoor Lights Pro (H706A / H706B)",
+      "badge": "Mejor para Tejados Complejos",
+      "bestFor": "Fachadas con varios niveles, buhardillas y aleros a medida que exigen cortar tramos",
+      "powerAndLumens": "50 lm por foco · RGBICW con LED blanco cálido y frío dedicado",
+      "kelvinAndCri": "2700K – 6500K Blanco real + RGBIC",
+      "protocolOrSocket": "Wi-Fi + Bluetooth + Matter · Fuente IP67",
+      "priceRange": "320–550 € / $",
+      "keySpecs": [
+        "Único kit de Govee diseñado oficialmente para cortar y empalmar tramos a medida",
+        "Incluye conectores de empalme estancos y cables puente de extensión en la caja",
+        "Mayor potencia lumínica por punto (50 lm) con óptica triangular definida",
+        "Controlador y fuente de alimentación con sellado IP67 reforzado"
+      ],
+      "pros": [
+        "Permite adaptar cada tramo al centímetro exacto de cada tejado o porche",
+        "Blanco cálido de 2700K mucho más natural gracias al chip blanco independiente",
+        "Fuente de alimentación IP67 preparada para intemperie severa"
+      ],
+      "cons": [
+        "Precio notablemente superior al modelo estándar H705",
+        "El kit mínimo parte de 30 metros (demasiado largo para fachadas pequeñas)"
+      ],
+      "analysis": "Si tu casa tiene tejados a distintas alturas, buhardillas o un garaje separado, intentar encajar tramos fijos de 5 metros sin poder cortarlos suele dejar cables colgando o focos sobrantes escondidos. La versión Pro (H706) resuelve ese problema de raíz: incluye kits de corte y empalme rápidos en la caja para seccionar la línea entre cualquier par de luces y reanudar el recorrido con un cable puente liso sin LEDs. Además, sube la intensidad a 50 lúmenes por foco e integra diodos blancos dedicados reales (RGBICW) que evitan el tono azulado o rosado típico de los blancos simulados por mezcla RGB.",
+      "queryES": "Govee Permanent Outdoor Lights Pro H706",
+      "queryUS": "Govee Permanent Outdoor Lights Pro H706A"
+    },
+    {
+      "name": "Eufy Permanent Outdoor Lights E22",
+      "badge": "Mejor Blanco Arquitectónico",
+      "bestFor": "Usuarios que priorizan luz blanca cálida de alta calidad e integración con cámaras Eufy",
+      "powerAndLumens": "60 lm por foco · Triple LED RGBWW",
+      "kelvinAndCri": "1500K – 9000K regulable + RGB",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz + Bluetooth · Integración ecosistema Eufy",
+      "priceRange": "180–300 € / $",
+      "keySpecs": [
+        "Triple chip LED (RGB + Blanco cálido + Blanco frío) de 60 lúmenes reales",
+        "Protección IP67 en tira y resistencia UV certificada de hasta 50.000 horas",
+        "Vinculación automática con cámaras Eufy (enciende luces rojas o blancas al detectar intrusos)",
+        "Incluye alargadores lisos para saltar bajantes o huecos sin luz"
+      ],
+      "pros": [
+        "Los focos más brillantes de la comparativa (60 lm por unidad)",
+        "Rango de temperatura blanca amplísimo (1500K a 9000K) con tonos ámbar muy logrados",
+        "Automatización de seguridad si ya utilizas cámaras o timbres Eufy"
+      ],
+      "cons": [
+        "Menor variedad de efectos comunitarios que la app de Govee",
+        "No permite cortes libres en el cableado como el modelo Govee Pro"
+      ],
+      "analysis": "Eufy ha entrado en el mercado de luces permanentes de alero apostando por la potencia y la calidad del blanco mediante una arquitectura Triple LED (RGBWW). Sus 60 lúmenes por punto superan con claridad a la competencia cuando se instalan en casas de dos plantas con aleros altos a 6 o 7 metros del suelo, donde las tiras de 30–40 lúmenes llegan algo justas a la planta baja. Su otro punto diferenciador es la seguridad doméstica: mediante la app de Eufy puedes vincular las luces del alero con tus cámaras exteriores para que iluminen la fachada en blanco al 100 % cuando detectan una persona de noche.",
+      "queryES": "Eufy Permanent Outdoor Lights E22 exterior",
+      "queryUS": "Eufy Permanent Outdoor Lights E22"
+    },
+    {
+      "name": "Enbrighten Eternity Permanent Outdoor Lights",
+      "badge": "Fijación Mecánica Sólida",
+      "bestFor": "Zonas de viento fuerte y climas húmedos donde el adhesivo VHB tiende a despegarse",
+      "powerAndLumens": "~45 lm por foco · RGBW",
+      "kelvinAndCri": "2700K – 6500K + RGB",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz · Conectores roscados IP67",
+      "priceRange": "160–270 $ / €",
+      "keySpecs": [
+        "Soportes con dos orificios de atornillado integrados en cada módulo LED",
+        "Diseño en perfil compacto que queda muy discreto apagado bajo el alero",
+        "Compatible con extensiones y divisores en Y del fabricante",
+        "Resistencia certificada para intemperie permanente todo el año"
+      ],
+      "pros": [
+        "Cada punto de luz se atornilla directamente sin depender únicamente de cinta adhesiva",
+        "Conectores estancos muy robustos y fáciles de esconder en canalones",
+        "Iluminación blanca cálida uniforme apta para fachadas clásicas"
+      ],
+      "cons": [
+        "Disponibilidad más limitada en Amazon España frente a Amazon.com (EE. UU./México)",
+        "Aplicación móvil más sencilla y con menos animaciones musicales que Govee"
+      ],
+      "analysis": "Quienes han instalado luces permanentes en climas húmedos o con grandes cambios térmicos saben que la cinta adhesiva 3M termina cediendo en aleros de madera rugosa o pintura plástica exterior. Enbrighten Eternity destaca precisamente por su ingeniería de montaje: cada cápsula LED incorpora pestañas laterales diseñadas para atornillarse directamente al alero, complementando el adhesivo inicial y garantizando que ningún foco quede colgando tras una tormenta. Además, ofrece divisores en Y oficiales que facilitan bifurcar la línea desde una esquina central hacia dos alas distintas del tejado.",
+      "queryES": "Enbrighten Eternity luces permanentes exterior LED",
+      "queryUS": "Enbrighten Eternity Permanent Outdoor Lights"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A qué distancia de la pared colocarlas para lograr el efecto cono perfecto",
+      "level": 2,
+      "paragraphs": [
+        "El secreto estético de las luces permanentes de alero no está en mirar los puntos LED directamente, sino en el baño de luz en forma de cono invertido que proyectan hacia abajo sobre el ladrillo, el monocapa o la piedra de la fachada. Si pegas los módulos demasiado lejos del muro (a 25 o 30 cm bajo un alero ancho), la luz se pierde en el aire y apenas dibuja contraste en la pared.",
+        "La distancia óptima entre el centro del foco LED y el plano vertical de la fachada es de entre 5 cm y 10 cm (2 a 4 pulgadas). Antes de retirar el protector del adhesivo en los 30 metros, conecta el kit en el suelo y prueba dos o tres módulos de noche sujetándolos con cinta de pintor a 5 cm, 8 cm y 12 cm de la pared para elegir el dibujo de luz que mejor encaje con la textura de tu fachada."
+      ],
+      "bullets": [
+        "A 5 cm de la pared obtienes conos estrechos, muy definidos y con fuerte contraste arquitectónico.",
+        "A 10 cm de la pared los haces se abren antes, suavizando las sombras sobre revestimientos rugosos."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Limpia el alero con alcohol isopropílico antes de pegar y coloca siempre las grapas atornilladas cada 2 o 3 módulos: el calor del verano reblandece cualquier adhesivo sin fijación mecánica."
+      }
+    },
+    {
+      "heading": "Cómo calcular los metros necesarios y salvar huecos entre tejados",
+      "level": 2,
+      "paragraphs": [
+        "Mide el perímetro real de todos los aleros que quieras cubrir usando un metro láser o cinta métrica larga, sumando los tramos inclinados de los hastiales triangulares (que siempre miden más que la proyección horizontal del suelo). Añade un 10 % de margen para curvas y esquinas, y decide de antemano dónde estará el enchufe exterior estanco IP65/IP66.",
+        "Recuerda que el primer tramo desde el enchufe incluye un cable liso de alimentación de unos 3 a 4 metros hasta la caja controladora y el primer LED. Si necesitas saltar desde el alero del garaje hasta el porche de la planta superior sin dejar LEDs encendidos en la bajante, utiliza los cables de extensión lisos incluidos o asegúrate de comprar el modelo Pro si requieres cortes intermedios."
+      ]
+    },
+    {
+      "heading": "Grado IP67, rayos UV y seguridad eléctrica en exterior",
+      "level": 2,
+      "paragraphs": [
+        "Para sobrevivir los 365 días del año a la intemperie, las cápsulas LED deben contar como mínimo con certificación IP67 (inmersión temporal y polvo total) y carcasa de policarbonato con inhibidores de rayos UV para no amarillear ni quebrarse al sol. Sin embargo, presta atención a la letra pequeña de muchos kits: aunque la tira es IP67, el transformador de corriente suele ser IP65 o IP44.",
+        "Al trabajar en baja tensión continua (24V o 36V DC tras el transformador), el riesgo eléctrico en el alero es mínimo y los cables pueden ocultarse tras canaletas de PVC pintadas del mismo color que la fachada. Eso sí, el adaptador de enchufe de 230V/120V debe quedar alojado dentro de una caja estanca de exterior o en el interior del garaje."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir luces LED permanentes para aleros sin equivocarte",
+    "paragraphs": [
+      "El criterio número uno antes de comprar es decidir si tu tejado requiere cortes y empalmes a medida. Si es una línea continua sencilla de 15 o 30 metros, el Govee Permanent Outdoor Lights 2 (H705) o el Eufy E22 te ahorrarán casi la mitad del presupuesto. En cambio, si hay múltiples niveles, esquinas complicadas y saltos largos, pagar el extra por el Govee Pro (H706) evita chapuzas con rollos de cable sobrante escondidos bajo las tejas.",
+      "Comprueba también el voltaje de entrada del transformador si compras en Amazon: los kits vendidos en Amazon.es incluyen enchufe europeo tipo F/C para 220–240V, mientras que en Amazon.com vienen con clavija americana NEMA para 110–127V (aunque muchos adaptadores modernos son multivoltaje 100–240V, revisa la etiqueta antes de conectar)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se ven mucho durante el día cuando están apagadas?",
+      "answer": "Al instalarse pegadas en la parte inferior del alero (sofito) y tener cables finos en blanco o negro mate, pasan prácticamente desapercibidas desde la calle durante el día, especialmente si se ocultan los cables puente con canaleta fina del tono del techo."
+    },
+    {
+      "question": "¿Cuánto consumen si las dejo encendidas todas las noches en blanco cálido?",
+      "answer": "Un kit de 30 metros (unos 72 puntos LED) al 100 % en blanco consume alrededor de 45W–60W, pero en modo arquitectónico nocturno (al 30 % de brillo o encendiendo 1 de cada 3 focos) apenas gasta 10W–15W: unos 0,60 € al mes encendidas 5 horas diarias."
+    },
+    {
+      "question": "¿Puedo cortar un kit Govee Permanent Outdoor Lights 2 normal?",
+      "answer": "No es recomendable ni está soportado oficialmente: el modelo estándar H705A utiliza un chip direccionable por tramo y no incluye selladores ni conectores de corte, por lo que cortarlo anula la garantía y puede dañar el controlador. Si necesitas cortar, compra la versión Pro H706."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-focos-solares-exterior-sensor-movimiento",
+    "mejores-guirnaldas-luces-exterior-ip65-terraza",
+    "guia-grados-proteccion-ip-ip44-ip54-ip65-ip67-ip68-ik",
+    "por-que-luces-solares-jardin-duran-poco-invierno-solucion"
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "id": 83,
+  "slug": "mejores-lamparas-pie-ambiente-govee-lyra-floor",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Mejores Lámparas de Pie Govee: Floor Lamp 2, Lyra, Pro y Basic",
+  "metaDescription": "Comparativa completa de las lámparas de pie esquineras RGBICW de Govee en Amazon: brillo en lúmenes (1000 a 2100 lm), Matter, altavoz y altura.",
+  "primaryKeyword": "mejores lamparas de pie govee",
+  "secondaryKeywords": [
+    "mejores lamparas de pie govee amazon",
+    "mejores lamparas de pie govee opiniones",
+    "mejores lamparas de pie govee especificaciones"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Lámpara de pie LED RGBICW",
+    "lumensRange": "1000 – 2100 lm",
+    "kelvinRange": "2200K – 6500K + RGBIC",
+    "criOrIp": "CRI ≥ 80 · Uso interior IP20",
+    "keyAlert": "La Govee Basic (H6076) prescinde de LEDs blancos dedicados en algunos modos y no integra Matter; Floor Lamp 2 (H607C) sí incluye Matter y 1725 lm."
+  },
+  "amazonBrandsModels": [
+    "Govee Floor Lamp 2 H607C",
+    "Govee Lyra H6072",
+    "Govee Floor Lamp Pro H6079",
+    "Govee Basic Corner Floor Lamp H6076"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "10 min de lectura",
+  "wordCount": 1957,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de las lámparas de pie esquineras de Govee, la Govee Floor Lamp 2 (H607C) es la mejor opción equilibrada gracias a sus 1725 lúmenes reales, soporte Matter y base iluminada. La clásica Lyra (H6072) ofrece 1500 lm con diseño minimalista sin Matter; la Floor Lamp Pro (H6079) sube a 2100 lm con altavoz Bluetooth integrado y 300° de giro; y la Basic (H6076) es la alternativa económica de 1000 lm para dormitorios pequeños.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de las lámparas de pie esquineras Govee en Amazon",
+    "headers": [
+      "Modelo Govee",
+      "Flujo luminoso",
+      "Altura y Diseño",
+      "Matter / Conectividad",
+      "Extras destacados"
+    ],
+    "rows": [
+      [
+        "Govee Floor Lamp 2 (H607C)",
+        "1725 lm (RGBICWW)",
+        "152 cm · Base iluminada",
+        "Sí (Matter + Wi-Fi + BT)",
+        "Mando a distancia incluido y base RGB"
+      ],
+      [
+        "Govee Lyra (H6072)",
+        "1500 lm (RGBICWW)",
+        "145 cm · Base metálica fina",
+        "No (Wi-Fi + Bluetooth)",
+        "Mástil de aluminio satinado muy estable"
+      ],
+      [
+        "Govee Floor Lamp Pro (H6079)",
+        "2100 lm (RGBICWW)",
+        "172 cm · Mástil rotatorio 300°",
+        "Sí (Matter + Wi-Fi + BT)",
+        "Altavoz Bluetooth integrado en la base"
+      ],
+      [
+        "Govee Basic Corner (H6076)",
+        "1000 lm (RGBICW)",
+        "136 cm · Base triangular ligera",
+        "No (Wi-Fi + Bluetooth)",
+        "Precio muy ajustado y montaje rápido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee Floor Lamp 2 (H607C)",
+      "badge": "Mejor Calidad-Precio Global",
+      "bestFor": "Salones, habitaciones gaming y hogares con Apple Home, Alexa o Google Home vía Matter",
+      "powerAndLumens": "36W · 1725 lm (RGBICWW)",
+      "kelvinAndCri": "2200K–6500K + 16M colores · CRI ≥ 80",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth + Matter · Fuente 24V",
+      "priceRange": "119 – 149 € / $",
+      "keySpecs": [
+        "Salto de brillo hasta 1725 lúmenes reales capaces de iluminar una esquina amplia",
+        "Certificación Matter nativa para control local desde Apple Home, Alexa o Google",
+        "Base circular con anillo de luz RGBIC independiente sincronizado con el mástil",
+        "Incluye mando físico magnético además de control por aplicación"
+      ],
+      "pros": [
+        "Brillo excelente tanto en tonos blancos funcionales como en escenas de color",
+        "Integración Matter sin complicaciones en iOS y Android",
+        "Mástil de 152 cm con difusor de silicona continua sin juntas visibles"
+      ],
+      "cons": [
+        "La base con luz ocupa algo más de diámetro en el suelo que la Lyra original",
+        "El ángulo de emisión es fijo hacia un lado (hay que girar toda la base)"
+      ],
+      "analysis": "La Govee Floor Lamp 2 (H607C) es la sucesora directa de la popular Lyra y corrige sus dos únicas carencias: añade compatibilidad nativa con Matter y eleva el flujo luminoso hasta los 1725 lúmenes. En la práctica, esto significa que ya no es solo una barra decorativa de colores para el fondo de cámara, sino una lámpara de pie capaz de iluminar con comodidad todo un salón en blanco cálido (2200K–3000K) para ver la televisión o leer. El detalle de iluminar también la base inferior crea un efecto flotante muy vistoso sobre suelos de madera o tarima. Para la mayoría de compradores en Amazon, es la compra más equilibrada de toda la familia.",
+      "queryES": "Govee Floor Lamp 2 H607C Matter",
+      "queryUS": "Govee Floor Lamp 2 H607C 1725lm"
+    },
+    {
+      "name": "Govee Lyra (H6072)",
+      "badge": "Diseño Minimalista Clásico",
+      "bestFor": "Salones elegantes donde prefieres una base metálica discreta sin luz inferior",
+      "powerAndLumens": "24W–30W · 1500 lm (RGBICWW)",
+      "kelvinAndCri": "2200K–6500K + 16M colores · CRI ≥ 80",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth (sin Matter)",
+      "priceRange": "95 – 125 € / $ (frecuente en oferta)",
+      "keySpecs": [
+        "Estructura esbelta de aluminio anodizado en 4 tramos ensamblables",
+        "1500 lúmenes en blanco regulable desde 2200K hasta 6500K",
+        "Sincronización DreamView con kits de cámara TV Govee Envisual",
+        "Más de 64 modos de escena dinámicos y reactividad musical"
+      ],
+      "pros": [
+        "Acabado metálico sobrio que encaja en salones clásicos mejor que la Pro",
+        "Suele encontrarse con descuentos agresivos por debajo de 100 €",
+        "Buena estabilidad gracias a su base pesada de aluminio"
+      ],
+      "cons": [
+        "Sin soporte Matter para Apple HomeKit nativo",
+        "Los tramos del difusor de silicona requieren paciencia al encajar para no dejar pliegues"
+      ],
+      "analysis": "La Govee Lyra (H6072) fue el modelo que popularizó las lámparas de pie esquineras en el mercado de masas y sigue siendo una opción muy sólida cuando baja de precio respecto a la Floor Lamp 2. Su principal diferencia estética reside en la base de aluminio macizo sin iluminación propia, lo que la hace más discreta en salones de estilo nórdico o minimalista. Sus 1500 lúmenes con diodos blancos dedicados (WW) ofrecen una luz limpia y agradable sin tintes verdosos, y se sincroniza perfectamente con el ecosistema Govee DreamView para ampliar los colores del televisor. Solo debes descartarla si exiges Apple HomeKit o Matter sin puentes externos.",
+      "queryES": "Govee Lyra lampara de pie H6072",
+      "queryUS": "Govee Lyra RGBICWW corner floor lamp H6072"
+    },
+    {
+      "name": "Govee Floor Lamp Pro (H6079)",
+      "badge": "Máxima Potencia y Altura",
+      "bestFor": "Salones grandes, techos altos y usuarios que buscan audio ambiente + 2100 lm",
+      "powerAndLumens": "48W · 2100 lm (RGBICWW)",
+      "kelvinAndCri": "2200K–6500K + 16M colores · CRI ≥ 80",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth + Matter · Altavoz integrado",
+      "priceRange": "179 – 219 € / $",
+      "keySpecs": [
+        "Mástil extra alto de 172 cm con rotación de 300° sin mover la base",
+        "2100 lúmenes reales de salida luminosa (la más brillante de Govee)",
+        "Altavoz Bluetooth de 29 escenas sonoras integradas (ruido blanco, lluvia, música)",
+        "Base cilíndrica robusta con botones táctiles físicos en la parte superior"
+      ],
+      "pros": [
+        "Sus 172 cm de altura bañan la pared casi hasta el techo sin quedar bajas",
+        "Girar el mástil 300° permite usarla como luz indirecta de pared o directa de lectura",
+        "Potencia de 2100 lm suficiente para estancias de 25–30 m²"
+      ],
+      "cons": [
+        "Precio notablemente más alto y base más voluminosa que la Floor Lamp 2",
+        "La calidad del altavoz integrado es correcta para ambiente/podcasts, no sustituye a un equipo Hi-Fi"
+      ],
+      "analysis": "La Govee Floor Lamp Pro (H6079) juega en otra liga por tamaño y potencia luminosa. Al alcanzar 1.72 metros de altura y 2100 lúmenes reales, resuelve la sensación de 'lámpara corta' que dejan los modelos de 1.35 m en salones amplios o junto a sofás de respaldo alto. Su característica mecánica más práctica —por encima incluso del altavoz Bluetooth integrado en la base— es que el mástil luminoso gira 300 grados de forma independiente: puedes orientar el haz hacia la esquina para crear un baño de pared suave mientras ves cine, y girarlo hacia el sofá cuando quieras leer con luz blanca de 4000K. Incluye certificación Matter completa.",
+      "queryES": "Govee Floor Lamp Pro H6079 2100lm",
+      "queryUS": "Govee Floor Lamp Pro H6079 Matter"
+    },
+    {
+      "name": "Govee Basic Corner Floor Lamp (H6076)",
+      "badge": "Mejor Presupuesto Ajustado",
+      "bestFor": "Dormitorios juveniles, rincones de escritorio o como segunda lámpara simétrica",
+      "powerAndLumens": "24W · 1000 lm (RGBICW)",
+      "kelvinAndCri": "2200K–6500K + 16M colores · CRI ≥ 80",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth (sin Matter)",
+      "priceRange": "59 – 79 € / $",
+      "keySpecs": [
+        "Altura compacta de 136 cm con base ligera triangular/circular",
+        "1000 lúmenes pensados para acento cercano y dormitorios pequeños",
+        "Control por app Govee Home, Alexa, Google Assistant y botón en cable",
+        "Montaje en 5 minutos sin herramientas complejas"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que la Pro manteniendo efectos RGBIC fluidos",
+        "Ideal para comprar dos unidades y flanquear un televisor o cama",
+        "Muy ligera para mover de habitación cuando lo necesites"
+      ],
+      "cons": [
+        "Los 1000 lúmenes se quedan cortos como luz principal en un salón grande",
+        "Base menos pesada y acabados plásticos frente al aluminio de Lyra o Pro"
+      ],
+      "analysis": "La Govee Basic (H6076) es la puerta de entrada económica para quienes quieren el efecto esquinero multicolor sin superar la barrera de los 80 €. Con 1.36 metros de altura y 1000 lúmenes reales, cumple muy bien junto a una cama, detrás de un sillón individual o en una esquina de un despacho pequeño. Donde se nota el recorte de coste frente a Floor Lamp 2 y Lyra es en los materiales —mayor presencia de plástico ligero en la base— y en la ausencia de Matter. Sin embargo, para comprar una pareja y colocar una a cada lado del mueble del televisor sincronizadas con DreamView, resulta mucho más accesible para el bolsillo.",
+      "queryES": "Govee lampara de pie basica H6076",
+      "queryUS": "Govee RGBIC floor lamp basic H6076"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia real entre 1000 lm, 1500 lm, 1725 lm y 2100 lm en una esquina",
+      "level": 2,
+      "paragraphs": [
+        "Como las lámparas de pie esquineras proyectan su luz por reflexión contra dos paredes (iluminación indirecta), la pintura de tu muro absorbe entre un 20 % y un 40 % del flujo luminoso emitido, porcentaje aún mayor si la pared es gris oscuro o ladrillo visto. Por eso los lúmenes importan mucho más en este formato que en una bombilla abierta.",
+        "Con los 1000 lm de la Govee Basic obtendrás un resplandor ambiental agradable en un dormitorio de 10–12 m², pero insuficiente para leer en un salón. A partir de los 1500 lm de la Lyra y los 1725 lm de la Floor Lamp 2 la pared actúa como un gran difusor capaz de iluminar estancias de 18 m² en tono cálido; mientras que los 2100 lm de la Pro llenan sin esfuerzo salones amplios de 25 a 30 m²."
+      ],
+      "bullets": [
+        "Pared blanca mate: refleja ~80 % de la luz; 1500 lm rinden muy bien.",
+        "Pared gris, azul o madera: absorbe mucha luz; ve directo a Floor Lamp 2 (1725 lm) o Pro (2100 lm).",
+        "Uso en pareja a ambos lados del sofá/TV: dos Basic (2 x 1000 lm) suman 2000 lm con simetría visual."
+      ]
+    },
+    {
+      "heading": "Qué aporta Matter y la sincronización DreamView frente a modelos antiguos",
+      "level": 2,
+      "paragraphs": [
+        "La incorporación de Matter en las recientes Floor Lamp 2 (H607C) y Floor Lamp Pro (H6079) resuelve la histórica incompatibilidad de Govee con Apple HomeKit. Ahora puedes controlar el encendido, el brillo y la temperatura de color directamente desde la app Casa del iPhone o mediante automatizaciones locales sin depender de atajos de Siri.",
+        "Por otro lado, todas las lámparas de pie de la comparativa soportan DreamView dentro del ecosistema Govee. Si tienes una cámara de TV Govee Envisual (como la T2 o T3 Lite) en el salón, la lámpara de pie recibe los datos de color de los bordes de la pantalla en tiempo real y baña la esquina con el tono exacto de la película o videojuego."
+      ],
+      "callout": {
+        "label": "Detalle de montaje del difusor",
+        "text": "Al ensamblar el tubo de aluminio y encajar la tira de silicona blanca, empieza presionando desde el centro hacia los extremos; evitarás que sobre silicona en la punta superior."
+      }
+    },
+    {
+      "heading": "Consumo eléctrico y vida útil del bloque LED integrado",
+      "level": 2,
+      "paragraphs": [
+        "Estas lámparas utilizan bloques LED integrados alimentados mediante adaptador externo de 24V DC (multivoltaje 100–240V válido tanto en España como en toda Latinoamérica, cambiando únicamente la clavija según la tienda Amazon donde compres). En escenas de color ambiental consumen entre 10W y 18W reales, alcanzando su pico de 24W a 48W únicamente en blanco neutro al 100 % de brillo.",
+        "Su vida útil nominal ronda las 25.000 a 30.000 horas. Como los diodos están montados sobre un perfil de aluminio continuo que actúa como disipador pasivo de calor, no sufren sobrecalentamiento aunque permanezcan encendidas seis horas cada noche."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu lámpara de pie Govee en 30 segundos",
+    "paragraphs": [
+      "Si buscas la mejor compra general para un salón moderno, elige la Govee Floor Lamp 2 (H607C): tiene potencia sobrada (1725 lm), base iluminada muy estética y compatibilidad Matter para el futuro.",
+      "Si tu salón es muy grande o tiene techo alto y quieres orientar la luz hacia el sofá para leer, sube a la Floor Lamp Pro (H6079) de 2100 lm. En cambio, para presupuestos ajustados o dormitorios juveniles, la Basic (H6076) cumple con creces por menos de la mitad de precio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede cambiar la tira LED interna si se funde con los años?",
+      "answer": "No de forma oficial sin desmontar la electrónica, ya que es una luminaria LED integrada. Sin embargo, con una vida útil estimada de 25.000 a 30.000 horas, usándola 5 horas al día supera los 13 años de funcionamiento."
+    },
+    {
+      "question": "¿Sirve una lámpara de pie Govee para leer en el sofá?",
+      "answer": "Sí, especialmente la Floor Lamp 2 (1725 lm) y la Floor Lamp Pro (2100 lm) configuradas en blanco cálido o neutro (3000K–4000K). La Pro es la más cómoda para lectura porque su mástil gira 300° y puedes apuntar la luz ligeramente hacia tu libro en lugar de solo contra la esquina."
+    },
+    {
+      "question": "¿Necesito un puente o hub adicional para controlar las lámparas Govee?",
+      "answer": "No. Todas se conectan directamente a tu router Wi-Fi de 2.4 GHz (y por Bluetooth). Solo necesitarás un controlador Matter (como un Apple TV, HomePod mini o Echo compatible) si quieres usarlas dentro de Apple Home o rutinas Matter locales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "tabla-temperatura-color-kelvin-1800k-a-6500k"
+  ]
+}

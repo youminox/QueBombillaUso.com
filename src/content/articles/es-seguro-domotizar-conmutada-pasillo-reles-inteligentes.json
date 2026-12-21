@@ -1,0 +1,158 @@
+{
+  "id": 282,
+  "slug": "es-seguro-domotizar-conmutada-pasillo-reles-inteligentes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Cómo Domotizar una Conmutada o Cruzamiento de Pasillo y Dormitorio",
+  "metaDescription": "Esquema claro para instalar un solo relé oculto en la caja donde sale el retorno de lámpara sin romper la funcionalidad de los 2 o 3 interruptores existentes.",
+  "primaryKeyword": "domotizar conmutada pasillo interruptor inteligente",
+  "secondaryKeywords": [
+    "domotizar conmutada pasillo interruptor inteligente guia",
+    "domotizar conmutada pasillo interruptor inteligente calculo",
+    "domotizar conmutada pasillo interruptor inteligente consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Relé empotrable Zigbee / Wi-Fi (con o sin neutro)",
+    "lumensRange": "Carga LED máx. 150W–300W (según relé)",
+    "kelvinRange": "Compatible con cualquier bombilla LED 220V/110V",
+    "criOrIp": "Instalación en caja universal ≥ 50 mm · IP20",
+    "keyAlert": "Corta siempre el magnetotérmico de alumbrado (PIA 10A) y verifica ausencia de tensión con buscapolos o multímetro."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1287,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "amazonBrandsModels": [
+    "Sonoff ZBMINIL2 / Shelly 1 Mini Gen3"
+  ],
+  "directAnswer": "Sí es seguro y no necesitas cambiar los 2 o 3 mecanismos de la pared ni cablear de nuevo el pasillo. Basta instalar un único micro-relé inteligente (como Shelly 1 Mini Gen3 con neutro o Sonoff ZBMINIL2 sin neutro) oculto en la caja de mecanismo donde nace el cable de retorno hacia la bombilla, conectando el común de ese conmutador a la entrada SW/S1 del relé para conservar todos los interruptores físicos.",
+  "comparisonTable": {
+    "caption": "Opciones de relés empotrables para domotizar circuitos conmutados o de cruzamiento",
+    "headers": [
+      "Modelo de relé",
+      "Requiere cable neutro",
+      "Protocolo",
+      "Tamaño y ventaja en conmutada"
+    ],
+    "rows": [
+      [
+        "Sonoff ZBMINIL2 Extreme",
+        "No (solo fase y retorno)",
+        "Zigbee 3.0 (local)",
+        "Ultracompacto (39,5x32x18 mm); cabe tras conmutadores antiguos"
+      ],
+      [
+        "Shelly 1 Mini Gen3",
+        "Sí (L + N en caja)",
+        "Wi-Fi + Bluetooth + Matter (fw)",
+        "Muy pequeño (29x34x16 mm); soporta hasta 8A y scripting local"
+      ],
+      [
+        "Shelly 1L + Bypass",
+        "No (mín. 20W o bypass)",
+        "Wi-Fi",
+        "Alternativa sin neutro por Wi-Fi, exige condensador en LEDs bajos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sonoff ZBMINIL2 Extreme (Relé Zigbee Sin Neutro)",
+      "badge": "Más Fácil en Cajas Antiguas",
+      "bestFor": "Conmutadas de pasillo y dormitorio sin cable neutro en la caja de mecanismos",
+      "powerAndLumens": "Carga máx. 6A (hasta 1380W resistivos / ~300W LED)",
+      "kelvinAndCri": "Apto para LEDs desde 3W sin parpadeo ni bypass",
+      "protocolOrSocket": "Zigbee 3.0 · 100–240V AC 50/60Hz",
+      "priceRange": "14–19 € / $",
+      "keySpecs": [
+        "No necesita cable neutro ni condensador bypass adicional en cargas LED ≥ 3W",
+        "Dimensiones diminutas (39,5 x 32 x 18,4 mm) para cajas de empotrar estrechas",
+        "Entrada S1/S2 compatible con conmutadores existentes e interruptores basculantes",
+        "Compatible con Home Assistant (ZHA/Zigbee2MQTT), Sonoff ZBBridge y Alexa Echo con hub"
+      ],
+      "pros": [
+        "Funciona en el 95 % de las viviendas españolas y latinoamericanas sin pasar cables nuevos",
+        "Conserva intactos los marcos y teclas originales de tu casa",
+        "Respuesta instantánea en red Zigbee local aunque falle internet"
+      ],
+      "cons": [
+        "Requiere un coordinador o puente Zigbee 3.0 (no conecta directo por Wi-Fi)",
+        "No actúa como repetidor (router) de la malla Zigbee al no tener neutro"
+      ],
+      "analysis": "El Sonoff ZBMINIL2 Extreme se ha convertido en el estándar de facto entre electricistas y aficionados a la domótica para automatizar pasillos conmutados y dormitorios con cruzamiento. Su mayor ventaja frente a generaciones anteriores es doble: cabe prácticamente en cualquier caja universal detrás del mecanismo existente gracias a sus 18 mm de fondo, y no exige cable neutro ni instalar un bypass paralelo en la lámpara para bombillas LED a partir de 3W. Al conectarlo en la segunda caja de la conmutada —aquella donde el borne común envía la vuelta hacia el techo—, la cadena completa de conmutadores y cruzamientos pasa a alimentar la entrada de señal S2 del relé. Cada vez que alguien pulsa cualquiera de los 2, 3 o 4 interruptores del pasillo, el relé detecta el cambio de estado y conmuta la luz sin perder sincronía con la app.",
+      "queryES": "Sonoff ZBMINIL2 Extreme Zigbee sin neutro",
+      "queryUS": "Sonoff ZBMINIL2 Extreme Zigbee"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona una conmutada y dónde se coloca exactamente el relé",
+      "level": 2,
+      "paragraphs": [
+        "En una instalación eléctrica tradicional con dos puntos de encendido (por ejemplo, entrada del pasillo y puerta del salón), hay un primer conmutador que recibe la fase directa (L) y envía dos cables 'viajeros' o puentes hasta el segundo conmutador. De la borna común de ese segundo conmutador sale el cable de vuelta o retorno que sube directamente a la bombilla del techo. Si hay un tercer punto de encendido en medio (cruzamiento), simplemente intercepta esos dos cables viajeros.",
+        "Para domotizar todo el circuito con un único relé inteligente, no toques el primer interruptor ni el cruzamiento intermedio. Localiza la caja donde está el retorno de lámpara (o sube a la caja de registro del techo si tienes neutro allí) e instala el relé únicamente en ese punto final."
+      ],
+      "bullets": [
+        "Paso 1: Corta el interruptor automático (PIA) de alumbrado en el cuadro eléctrico y comprueba con multímetro que no hay 230V (o 120V en América).",
+        "Paso 2: Identifica qué caja lleva fase directa y qué caja lleva el retorno hacia la lámpara.",
+        "Paso 3: Si usas un relé sin neutro en la caja del retorno, necesitarás llevar fase permanente hasta L In (o instalar el relé en la caja de derivación superior donde coinciden Fase, Neutro y Retorno)."
+      ]
+    },
+    {
+      "heading": "Diferencia clave: relé en caja de mecanismo vs caja de registro",
+      "level": 2,
+      "paragraphs": [
+        "En muchas viviendas antiguas de España y Latinoamérica, la caja de mecanismos donde está el cable de retorno a la lámpara solo tiene los dos viajeros y el retorno, pero carece tanto de fase permanente como de cable neutro. Si intentas conectar ahí un relé Wi-Fi como el Shelly 1 Mini Gen3, el dispositivo no encenderá porque le faltan L y N continuos.",
+        "Tienes dos soluciones limpias y seguras: la primera es abrir la caja de derivación (registro) cercana al techo del pasillo; allí casi siempre conviven la fase directa, el neutro azul y el cable de vuelta de la lámpara, por lo que instalar un Shelly 1 Mini Gen3 toma 10 minutos sin pasar guía pasacables. La segunda solución es pasar un hilo de fase hasta la caja del interruptor final para alimentar un Sonoff ZBMINIL2 sin neutro."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica",
+        "text": "Nunca conectes cables de distinta fase o distintos magnetotérmicos a la entrada SW/S1 de un relé. Verifica que la fase que alimenta al relé y la que entra por los conmutadores pertenecen al mismo circuito de alumbrado de 10A."
+      }
+    },
+    {
+      "heading": "Alternativa sin obra: sustituir conmutadores por pulsadores",
+      "level": 2,
+      "paragraphs": [
+        "Si estás reformando el pasillo o vas a cambiar los mecanismos, muchos instaladores prefieren sustituir los conmutadores y cruzamientos por simples pulsadores conectados en paralelo hacia la entrada SW del relé (configurado en modo 'Momentary' o pulsador). Esta topología simplifica muchísimo el cableado futuro y permite añadir funciones avanzadas como doble pulsación o pulsación larga para regular brillo si usas un relé dimmer.",
+        "No obstante, si solo quieres domotizar sin gastar en mecanismos nuevos, mantener tus conmutadores originales configurando el relé en modo 'Edge' (cambio de estado en cada flanco) es 100 % funcional: tanto da si la tecla queda arriba o abajo, cada clic invierte el estado de la luz."
+      ]
+    },
+    {
+      "heading": "Por qué un relé es mejor que poner bombillas inteligentes en un pasillo",
+      "level": 2,
+      "paragraphs": [
+        "Colocar bombillas inteligentes Wi-Fi o Zigbee en un pasillo conmutado suele terminar en frustración familiar: en cuanto alguien apaga el interruptor físico de la pared al irse a dormir, corta la corriente de la bombilla y esta deja de responder a Alexa, a las rutinas nocturnas o a los sensores de movimiento.",
+        "Con un relé oculto detrás del mecanismo, el circuito inteligente siempre permanece alimentado y disponible en red, mientras que cualquiera puede seguir encendiendo y apagando desde la pared como toda la vida. Además, si el día de mañana quieres cambiar una lámpara de techo con LEDs integrados no reemplazables, el relé sigue sirviendo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es seguro meter un relé inteligente dentro de la caja del interruptor?",
+      "answer": "Sí, siempre que compres relés certificados (CE/UL) de marcas reconocidas como Shelly o Sonoff, respetes la carga máxima en amperios y no fuerces los cables aplastando el relé al atornillar el mecanismo. Si la caja es muy poco profunda (menos de 40 mm), es preferible alojarlo en la caja de registro del techo."
+    },
+    {
+      "question": "¿Los interruptores físicos seguirán funcionando si se cae el Wi-Fi o el hub?",
+      "answer": "Sí. La entrada física S1/S2 o SW actúa directamente sobre el relé interno por cable, de modo que las luces del pasillo siguen encendiéndose y apagándose desde cualquier interruptor aunque se corte internet o apagues el router."
+    },
+    {
+      "question": "¿Puedo usar esto en instalaciones de 110–127V como en México o Colombia?",
+      "answer": "Sí. Tanto el Sonoff ZBMINIL2 como el Shelly 1 Mini Gen3 admiten un rango amplio de 100–240V AC (50/60 Hz). Solo asegúrate de respetar el código de colores local y el calibre del conductor antes de empalmar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": 187,
+  "slug": "spider-farmer-sf1000-evo-led-cultivo-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Spider Farmer SF1000 (Samsung LM301H EVO): Análisis del Panel 100W",
+  "metaDescription": "Analizamos el Quantum Board de 100W con diodos Samsung LM301H EVO y regulador integrado: eficiencia PPE, cobertura real y comparativa con Mars Hydro.",
+  "primaryKeyword": "spider farmer sf1000 evo opiniones analisis",
+  "secondaryKeywords": [
+    "spider farmer sf1000 evo opiniones analisis amazon",
+    "spider farmer sf1000 evo opiniones analisis opiniones",
+    "spider farmer sf1000 evo opiniones analisis especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Spider Farmer SF1000 EVO 100W",
+    "Mars Hydro TS 1000 150W",
+    "ViparSpectra P1000"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Quantum Board Cultivo 100W",
+    "lumensRange": "PPF ~250–275 µmol/s · PPE 2,7–3,14 µmol/J",
+    "kelvinRange": "3000K + 5000K + 660nm + 730nm IR",
+    "criOrIp": "IP65 revestimiento placa · Samsung LM301H EVO",
+    "keyAlert": "No cubre con intensidad de floración un armario de 80x80 cm o 100x100 cm por sí solo; su zona óptima de floración es 60x60 cm (2x2 pies)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1748,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Spider Farmer SF1000 EVO (100W) es la referencia en paneles Quantum Board compactos para armarios de cultivo de 60x60 cm (floración) o 90x90 cm (vegetativo). Incorpora diodos Samsung LM301H EVO de altísima eficiencia fotónica, espectro completo con rojo profundo de 660 nm, regulación continua de 10% a 100% con conexión daisy-chain y disipación pasiva completamente silenciosa.",
+  "comparisonTable": {
+    "caption": "Spider Farmer SF1000 EVO frente a Mars Hydro TS 1000 y ViparSpectra P1000",
+    "headers": [
+      "Modelo",
+      "Potencia real / Diodos",
+      "Eficacia fotónica (PPE)",
+      "Cobertura floración",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Spider Farmer SF1000 EVO",
+        "100W · Samsung LM301H EVO + Osram 660nm",
+        "Hasta 2,75–3,14 µmol/J (diodo)",
+        "60 x 60 cm (2x2 ft)",
+        "125–155 € / $"
+      ],
+      [
+        "Mars Hydro TS 1000",
+        "150W · BridgeLux SMD",
+        "~2,3 µmol/J",
+        "70 x 70 a 80 x 80 cm",
+        "115–140 € / $"
+      ],
+      [
+        "ViparSpectra P1000",
+        "100W · Samsung LM281B+ Pro",
+        "~2,3–2,5 µmol/J",
+        "60 x 60 cm (2x2 ft)",
+        "85–110 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Spider Farmer SF1000 EVO 100W",
+      "badge": "Modelo Analizado",
+      "bestFor": "Armarios de 60x60 cm, cultivos domésticos silenciosos y plantas de interior exigentes",
+      "powerAndLumens": "100W reales (±5%) · PPF ~268 µmol/s · PPE sistema ~2,7 µmol/J",
+      "kelvinAndCri": "Espectro completo 3000K + 5000K + 660nm rojo + 730nm IR",
+      "protocolOrSocket": "100–277V universal · Dimmer 10–100% + Daisy-Chain RJ11",
+      "priceRange": "125–155 € / $",
+      "keySpecs": [
+        "Diodos Samsung LM301H EVO de última generación (mayor flujo azul-blanco por vatio)",
+        "Regulador integrado de 0–100% con función cadena para sincronizar hasta 20 paneles",
+        "Disipador de aluminio sin ventiladores (0 dB de ruido)",
+        "Placa protegida con revestimiento impermeable antihumedad"
+      ],
+      "pros": [
+        "Eficiencia eléctrica líder en 100W: genera más PPFD útil con menos calor residual que paneles de 150W antiguos",
+        "Funcionamiento 100% silencioso sin ventiladores móviles que fallen con el tiempo",
+        "Driver regulable con posibilidad de encadenar varios paneles desde un único mando",
+        "Espectro equilibrado válido desde germinación hasta floración densa"
+      ],
+      "cons": [
+        "Cuesta entre un 25% y un 40% más que alternativas de 100W con diodos LM281B+",
+        "En un armario de 80x80 cm o 100x100 cm la intensidad en las esquinas cae bastante en floración"
+      ],
+      "analysis": "La actualización del clásico Spider Farmer SF1000 a los diodos Samsung LM301H EVO coloca a este panel de 100W en la cima de eficiencia energética dentro del formato Quantum Board compacto. Mientras que muchos competidores económicos recurren a diodos Samsung LM281B o BridgeLux genéricos que necesitan consumir 130W–150W para igualar el flujo de fotones, el SF1000 EVO alcanza alrededor de 268 µmol/s de PPF real con apenas 100W de pared. En un armario de 60x60 cm con paredes reflectantes Mylar y colgado a 35–40 cm del dosel al 100% en floración, entrega mapas de PPFD muy homogéneos entre 650 y 900 µmol/m²/s en el centro y más de 500 µmol/m²/s en los bordes, sin disparar la temperatura del armario. La ausencia de ventiladores elimina por completo el ruido mecánico y las averías por polvo, y su placa de aluminio con recubrimiento protector resiste sin problemas humedades relativas del 70%–80% en fase vegetativa.",
+      "queryES": "Spider Farmer SF1000 EVO 100W",
+      "queryUS": "Spider Farmer SF1000 Samsung LM301H EVO"
+    },
+    {
+      "name": "Mars Hydro TS 1000 150W",
+      "badge": "Más potencia bruta",
+      "bestFor": "Armarios de 70x70 cm u 80x80 cm que priorizan mayor área cubierta por euro invertido",
+      "powerAndLumens": "150W reales · PPF ~343 µmol/s · PPE ~2,3 µmol/J",
+      "kelvinAndCri": "Espectro completo 3000K–5000K + 660nm + IR",
+      "protocolOrSocket": "100–277V · Dimmer integrado + Daisy-Chain",
+      "priceRange": "115–140 € / $",
+      "keySpecs": [
+        "150W de potencia real (50% más consumo que el SF1000)",
+        "Campana reflectora blanca que dirige la luz hacia abajo",
+        "Driver desmontable para sacarlo fuera del armario en verano",
+        "Sin ventiladores (refrigeración pasiva)"
+      ],
+      "pros": [
+        "Cubre mejor armarios de 80x80 cm gracias a sus 150W totales",
+        "Precio ligeramente inferior o similar al SF1000 EVO",
+        "Permite separar el driver fuera de la carpa para bajar 2–3 °C la temperatura"
+      ],
+      "cons": [
+        "Menor eficiencia por vatio (~2,3 frente a ~2,7 µmol/J) y mayor gasto eléctrico mensual",
+        "Diodos BridgeLux menos eficientes térmicamente que los LM301H EVO"
+      ],
+      "analysis": "El Mars Hydro TS 1000 ofrece más potencia bruta (150W) por un precio parecido al SF1000 EVO, por lo que gana en armarios de 80x80 cm donde 100W se quedan cortos en los bordes. No obstante, su menor eficiencia fotónica se traduce en un 50% más de consumo eléctrico en la factura y mayor disipación de calor dentro de la carpa, aunque compensa en parte permitiendo desmontar el driver al exterior.",
+      "queryES": "Mars Hydro TS 1000 150W",
+      "queryUS": "Mars Hydro TS 1000 LED grow light"
+    },
+    {
+      "name": "ViparSpectra P1000",
+      "badge": "Mejor precio en 100W",
+      "bestFor": "Presupuestos ajustados en armarios 60x60 cm o estanterías de plántulas y esquejes",
+      "powerAndLumens": "100W reales · PPF ~240 µmol/s",
+      "kelvinAndCri": "3000K + 5000K + 660nm + 730nm IR",
+      "protocolOrSocket": "100–277V · Regulador rotativo 5–100%",
+      "priceRange": "85–110 € / $",
+      "keySpecs": [
+        "Diodos Samsung LM281B+ Pro con cobertura de silicona",
+        "Disipador de aluminio sin ventiladores",
+        "Regulación continua desde el 5%",
+        "Chasis robusto y compacto"
+      ],
+      "pros": [
+        "Entre 35 y 45 € más barato que el Spider Farmer SF1000 EVO",
+        "Rendimiento muy sólido para 60x60 cm en cultivos ocasionales"
+      ],
+      "cons": [
+        "Diodos de gama media (LM281B+) con menor eficacia por vatio que LM301H EVO",
+        "Sin puerto daisy-chain en versiones estándar"
+      ],
+      "analysis": "El ViparSpectra P1000 es la alternativa económica más sensata al SF1000 EVO si no quieres superar los 100 euros. Utiliza diodos Samsung LM281B+ Pro en lugar de los LM301H EVO de gama alta, lo que supone alrededor de un 10%–12% menos de densidad PPFD a igualdad de vatios, una diferencia asumible en cultivos domésticos pequeños.",
+      "queryES": "ViparSpectra P1000 100W",
+      "queryUS": "ViparSpectra P1000 LED grow light"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diodos Samsung LM301H EVO y espectro completo: qué cambia en la práctica",
+      "level": 2,
+      "paragraphs": [
+        "La principal evolución del SF1000 actual reside en la transición hacia el chip Samsung LM301H EVO, cuyo pico de emisión azul se desplaza ligeramente a 437 nm (frente a los 450 nm tradicionales) combinado con un recubrimiento antisulfuración contra compuestos volátiles de fertilizantes y fungicidas. Este ajuste espectral no solo eleva la eficacia teórica del diodo hasta 3,14 µmol/J, sino que favorece tallos más compactos y menor estiramiento internodal durante las primeras semanas.",
+        "Spider Farmer complementa los blancos cálidos (3000K) y fríos (5000K) con diodos dedicados de rojo profundo a 660 nm y un toque de infrarrojo cercano (730 nm) para estimular la fotosíntesis completa mediante el efecto Emerson. El resultado a simple vista es una luz blanco-cálida muy natural (aproximadamente 3500K–3800K visuales) que permite inspeccionar el color real de las hojas para detectar carencias o plagas sin el molesto tono morado de los focos antiguos."
+      ]
+    },
+    {
+      "heading": "Cobertura real, distancias de colgado y consumo mensual en kWh",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la ficha comercial mencione hasta 90x90 cm para fase vegetativa, la superficie real donde el SF1000 EVO mantiene densidad fotónica suficiente para floración exigente es de 60x60 cm (2x2 pies). Para germinación y plántulas, cuélgalo a 55–60 cm regulado al 30%–40% de potencia; en crecimiento vegetativo baja a 45 cm y sube al 60%–75%; y en floración acércalo a 30–35 cm al 100% vigilando que las puntas no muestren blanqueamiento por exceso de luz.",
+        "En términos de factura eléctrica, 100W reales de consumo suponen exactamente 1,8 kWh al día en ciclo de crecimiento (18 horas encendido) o 1,2 kWh al día en floración (12 horas). Con una tarifa media de 0,15 €/kWh en España, mantener el panel a máxima potencia cuesta apenas 8,10 € al mes en vegetativo y 5,40 € al mes en floración."
+      ],
+      "bullets": [
+        "60x60 cm en floración: 1 panel SF1000 EVO es la medida exacta.",
+        "80x80 cm en floración: necesitarás dos SF1000 EVO en cadena o subir al modelo SF2000 (200W).",
+        "120x60 cm rectangular: dos SF1000 EVO conectados por cable RJ11 ofrecen mejor reparto uniforme que un solo foco central."
+      ]
+    },
+    {
+      "heading": "Disipación pasiva, ruido cero y caja de regulación Daisy-Chain",
+      "level": 2,
+      "paragraphs": [
+        "Al repartir los 214 diodos sobre una placa de aluminio de 32,5 x 29 cm, el calor se disipa de forma pasiva sin necesidad de ventiladores. El panel funciona con 0 dB reales de ruido, un punto decisivo si el armario está en un dormitorio o despacho. Durante jornadas de 18 horas en verano, la placa trasera alcanza unos 48–54 °C al tacto, una temperatura segura que no sobrecarga el extractor del armario.",
+        "La caja de control integrada incluye un dial giratorio preciso del 10% al 100% y dos puertos RJ11 para encadenar varios paneles. Conectando el cable telefónico incluido entre dos o más SF1000 EVO, el regulador del primer panel actúa como maestro y atenúa simultáneamente toda la sala sin tener que ajustar cada lámpara por separado."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica y humedad",
+        "text": "El panel admite voltaje universal de 100V a 277V (válido tanto en Europa 230V como en México/EE. UU. 120V según enchufe incluido) y cuenta con revestimiento transparente sobre los diodos frente a salpicaduras accidentales al pulverizar."
+      }
+    },
+    {
+      "heading": "Veredicto: para quién merece la pena el sobrecoste del SF1000 EVO",
+      "level": 2,
+      "paragraphs": [
+        "El Spider Farmer SF1000 EVO es la compra más equilibrada si buscas un panel de 100W duradero, silencioso y de máxima eficiencia para un armario de 60x60 cm o para una colección de plantas tropicales exigentes en estantería. Su eficiencia con diodos Samsung LM301H EVO amortiza la diferencia de precio frente a paneles de 150W antiguos en pocos ciclos de cultivo gracias al menor gasto eléctrico y menor calor.",
+        "En cambio, si tu carpa mide 80x80 cm o 100x100 cm y tu presupuesto no permite comprar dos unidades ni dar el salto al SF2000 (200W), te resultará más práctico optar por un Mars Hydro TS 1000 de 150W para no quedarte corto de PPFD en las esquinas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre SF1000 EVO y otros paneles de cultivo de 100W–150W",
+    "paragraphs": [
+      "Mide primero la base interior de tu armario o espacio de cultivo. La regla práctica con LED de alta eficiencia es calcular entre 30W y 35W reales por cada pie cuadrado (o unos 280–350W por metro cuadrado) para floración intensa. Para 60x60 cm (0,36 m²), 100W reales de diodos LM301H EVO son ideales.",
+      "Comprueba también en la ficha del vendedor en Amazon que se trata de la versión actualizada con diodos Samsung LM301H EVO y regulador integrado (algunas tiendas liquidan stock antiguo sin EVO o sin regulador a precios similares)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas plantas caben bajo un Spider Farmer SF1000 EVO?",
+      "answer": "En un armario estándar de 60x60 cm, lo más habitual y manejable son de 1 a 2 plantas grandes en macetas de 11 litros, o hasta 4 plantas compactas en macetas de 7 litros con poda apical para aprovechar toda la huella uniforme de luz."
+    },
+    {
+      "question": "¿Se puede usar el SF1000 EVO para plantas de interior ornamentales (monstera, cactus, orquídeas)?",
+      "answer": "Sí, aunque al 100% tiene muchísima intensidad para plantas de sombra parcial. Para ornamentales de salón o estantería conviene colocarlo a 50–70 cm de distancia y regular el dial entre el 25% y el 50% para evitar quemaduras en las hojas."
+    },
+    {
+      "question": "¿Tiene enchufe compatible con España (230V) o América (120V)?",
+      "answer": "La fuente de alimentación interna es universal (100–277V, 50/60 Hz). Comprando en Amazon.es llega con cable de alimentación europeo Schuko; comprando en Amazon.com llega con clavija americana NEMA 5-15P."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "que-es-deslumbramiento-ugr-19-oficinas-y-estudios",
+    "normativa-iluminacion-oficinas-comercios-talleres-lux",
+    "que-son-par-ppfd-dli-lamparas-led-plantas-interior"
+  ]
+}

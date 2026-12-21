@@ -1,0 +1,174 @@
+{
+  "id": 168,
+  "slug": "diferencia-rgb-rgbw-rgbww-y-rgbic-iluminacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Diferencia entre RGB, RGBW, RGBWW y RGBIC en Bombillas y Tiras LED",
+  "metaDescription": "Por qué las bombillas RGB puras generan un blanco azulado artificial y por qué los diodos blancos cálidos y fríos dedicados (RGBWW) marcan la diferencia.",
+  "primaryKeyword": "diferencia entre rgb rgbw rgbww y rgbic",
+  "secondaryKeywords": [
+    "diferencia entre rgb rgbw rgbww y rgbic guia",
+    "diferencia entre rgb rgbw rgbww y rgbic calculo",
+    "diferencia entre rgb rgbw rgbww y rgbic consejos"
+  ],
+  "amazonBrandsModels": [
+    "Govee H6008 RGBWW / Philips Hue"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Chips SMD / COB 3, 4, 5 canales + IC",
+    "lumensRange": "806 – 1600 lm (en bombillas E27/E26)",
+    "kelvinRange": "2000K – 6500K (según arquitectura)",
+    "criOrIp": "CRI ≥ 80 (RGBW/RGBWW) vs CRI < 65 (RGB puro)",
+    "keyAlert": "Una tira o bombilla solo RGB mezcla rojo, verde y azul para simular blanco: el resultado es verdoso o azulado y cansa la vista."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1400,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia radica en los diodos incluidos: RGB solo tiene chips rojo, verde y azul (blanco artificial de mala calidad); RGBW añade un chip blanco dedicado (cálido o frío fijo); RGBWW (o RGB+CCT) suma dos chips blancos independientes para regular de 2700K a 6500K con buen CRI; y RGBIC integra microchips que permiten mostrar varios colores simultáneos en una misma tira.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de arquitecturas de color LED para iluminación doméstica y decorativa",
+    "headers": [
+      "Tecnología",
+      "Canales de diodos",
+      "Calidad de luz blanca",
+      "Efectos multicolores",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "RGB",
+        "3 (Rojo, Verde, Azul)",
+        "Mala (blanco frío azulado, CRI < 65)",
+        "Un solo color sólido a la vez",
+        "Solo decoración secundaria o gaming básico"
+      ],
+      [
+        "RGBW",
+        "4 (RGB + 1 Blanco fijo)",
+        "Buena en un tono fijo (ej. 3000K o 6000K)",
+        "Un solo color sólido a la vez",
+        "Muebles, cocinas o luces nocturnas con blanco fijo"
+      ],
+      [
+        "RGBWW / RGB+CCT",
+        "5 (RGB + Blanco Cálido + Blanco Frío)",
+        "Excelente (2200K–6500K regulable, CRI ≥ 80–90)",
+        "Un solo color sólido a la vez",
+        "Bombillas principales de salón, dormitorio y estudio"
+      ],
+      [
+        "RGBIC / RGBWIC",
+        "RGB (+W) + Chip IC direccionable",
+        "Baja en RGBIC / Buena en RGBWIC",
+        "Múltiples colores y degradados simultáneos",
+        "Tiras LED tras TV, estanterías, setups y cornisas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee H6008 RGBWW Wi-Fi + Bluetooth (Pack 2 / 4 uds.)",
+      "badge": "Estándar RGBWW Calidad-Precio",
+      "bestFor": "Usuarios que quieren luz blanca diaria cálida/fría de calidad más colores para cine o ambiente",
+      "powerAndLumens": "9W · 806 lm (equiv. 60W)",
+      "kelvinAndCri": "2700K–6500K · CRI ≥ 80",
+      "protocolOrSocket": "E27 (220–240V ES) / E26 (120V US) · Wi-Fi 2.4 GHz + BLE",
+      "priceRange": "18–24 € (pack 2 uds.)",
+      "keySpecs": [
+        "Arquitectura real de 5 canales RGBWW con blanco regulable",
+        "Sincronización musical y escenas dinámicas desde app Govee Home",
+        "Compatible con Alexa y Google Assistant sin hub adicional",
+        "Regulación de brillo del 1% al 100% sin zumbido"
+      ],
+      "pros": [
+        "Blanco cálido de 2700K limpio sin tintes rosados ni verdosos",
+        "Precio muy competitivo frente a ecosistemas con puente Zigbee",
+        "Mantiene buena intensidad luminosa en modos blancos (806 lm reales)"
+      ],
+      "cons": [
+        "Requiere red Wi-Fi de 2.4 GHz (no funciona en 5 GHz)",
+        "No incluye chip IC para varios colores en una sola bombilla"
+      ],
+      "analysis": "La Govee H6008 ejemplifica por qué conviene mirar las siglas antes de comprar una bombilla inteligente. Al incorporar diodos dedicados de blanco cálido y blanco frío junto al trío RGB, ofrece 806 lúmenes reales cuando trabajas o cenas con luz blanca, algo imposible en bombillas RGB baratas que apenas rondan los 300–400 lúmenes efectivos al intentar mezclar colores para imitar el blanco. Su compatibilidad directa por Wi-Fi 2.4 GHz permite usarla tanto en España con casquillo E27 (230V) como en México o EE. UU. en su versión E26 (120V) sin comprar pasarelas externas.",
+      "queryES": "Govee Bombilla LED Inteligente E27 RGBWW H6008",
+      "queryUS": "Govee Smart Light Bulbs RGBWW E26"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el RGB puro falla al iluminar una habitación en blanco",
+      "level": 2,
+      "paragraphs": [
+        "Las siglas RGB corresponden a los tres colores primarios aditivos: rojo (Red), verde (Green) y azul (Blue). Cuando enciendes los tres diodos al 100% de potencia en una tira o bombilla RGB pura, el ojo humano interpreta la mezcla como luz blanca. Sin embargo, al faltar por completo las longitudes de onda intermedias (amarillos, naranjas y cianes reales), el espectro resultante presenta picos muy estrechos.",
+        "En la práctica, ese «blanco RGB» luce frío, azulado o ligeramente violáceo, y su índice de reproducción cromática (CRI) suele caer por debajo de 65. Si intentas leer un libro, cocinar o maquillarte bajo luz RGB mezclada, los colores de la comida o la piel se verán apagados y artificiales. Por eso el RGB puro ha quedado relegado a retroiluminación decorativa de bajo coste."
+      ],
+      "bullets": [
+        "Además de la mala calidad cromática, generar blanco encendiendo tres chips a la vez consume más energía y calienta más el encapsulado que usar un único chip blanco de fósforo."
+      ]
+    },
+    {
+      "heading": "RGBW frente a RGBWW (o RGB+CCT): el salto a la iluminación principal",
+      "level": 2,
+      "paragraphs": [
+        "Para corregir el problema del blanco artificial, los fabricantes añadieron un cuarto diodo recubierto de fósforo blanco dentro del mismo encapsulado o justo al lado: así nació el estándar RGBW. Dependiendo del modelo, ese cuarto chip puede ser blanco cálido (unos 2700K–3000K) o blanco frío (6000K), pero es fijo. Si compras una tira RGBW con blanco cálido, tendrás un salón acogedor de noche, pero no podrás cambiarla a luz blanca neutra de 4000K para trabajar por la mañana.",
+        "La solución definitiva para bombillas principales y tiras de uso diario es el formato RGBWW (también etiquetado como RGB+CCT, donde CCT significa temperatura de color correlacionada). Este sistema integra cinco canales independientes: rojo, verde, azul, blanco cálido (~2200K–2700K) y blanco frío (~6500K). Al mezclar los dos diodos blancos entre sí, la luminaria reproduce cualquier temperatura intermedia con un CRI superior a 80 o 90 y un flujo luminoso completo."
+      ],
+      "callout": {
+        "label": "Cuidado con el marketing engañoso",
+        "text": "Algunas marcas genéricas usan 'RGBWW' para referirse simplemente a 'RGB + Warm White' (4 canales: RGB + un solo blanco cálido). Verifica siempre en la ficha técnica que especifique rango regulable '2700K–6500K' o '5 canales / RGB+CCT'."
+      }
+    },
+    {
+      "heading": "Qué aporta la tecnología RGBIC y cuándo tiene sentido elegirla",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las anteriores, la sigla IC en RGBIC no añade un nuevo color de luz, sino un 'Independent Control' (microchip controlador integrado en cada segmento de la tira LED). En una tira RGB o RGBWW convencional, toda la tira comparte los mismos cables de señal: si eliges azul, los cinco metros completos se vuelven azules a la vez.",
+        "Con una tira RGBIC, cada grupo de tres LEDs (o cada LED individual en modelos avanzados de 5V/24V) recibe instrucciones digitales propias. Eso permite dibujar arcoíris fluidos, efectos de fuego en movimiento, persecuciones al ritmo de la música o sincronización Ambilight detrás del televisor donde la esquina izquierda brilla en rojo y la derecha en verde simultáneamente. Eso sí: recuerda que una tira RGBIC estándar no tiene diodo blanco dedicado, salvo que compres versiones superiores etiquetadas como RGBWIC."
+      ]
+    },
+    {
+      "heading": "Cómo identificar qué tipo necesitas en cada estancia de casa",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a sustituir la lámpara de techo del salón, los focos de la cocina o las mesillas del dormitorio, prioriza siempre bombillas RGBWW (RGB+CCT) o incluso bombillas solo blancas regulables en temperatura (Tunable White). La prioridad en iluminación general es el confort visual, la ausencia de parpadeo y el CRI alto, dejando los colores RGB como un extra ocasional.",
+        "En cambio, si buscas iluminar el borde de un escritorio gaming, la trasera de un televisor o el contorno de una estantería flotante donde nunca necesitas luz blanca funcional para leer, una tira RGBIC ofrece un impacto visual muy superior sin disparar el presupuesto. Y si quieres instalar una tira LED en el foseado de escayola del techo para que sustituya a las lámparas de pie, busca específicamente tiras RGBWIC o RGB+CCT de 24V."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Tres comprobaciones rápidas en la ficha del producto antes de pagar",
+    "paragraphs": [
+      "Primero, revisa los lúmenes declarados en modo blanco frente al consumo en vatios: una bombilla RGBWW decente entrega al menos 806 lúmenes con 8–9W (unos 90–100 lm/W). Si ves una bombilla de 10W que apenas declara 450 lúmenes, es casi seguro una RGB pura disfrazada que mezcla los tres colores para simular blanco.",
+      "Segundo, si compras tiras LED RGBIC, ten en cuenta que no se pueden cortar y empalmar libremente en cualquier punto como una tira analógica de 12V: cortar una tira direccionable por fuera de las marcas de cobre o alterar la longitud cambia el direccionamiento de los efectos en la app, y algunas marcas como Govee o Philips Hue Gradient prohíben recortar sus tiras RGBIC."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una tira RGBIC puede emitir luz blanca cálida?",
+      "answer": "Puede imitar un tono blanco cálido mezclando rojo, verde y algo de azul, pero la calidad será pobre, con tintes rosáceos o verdosos y muy poca potencia para iluminar una habitación. Si necesitas blanco real y efectos multicolores, busca tiras etiquetadas como RGBWIC."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre RGBWW y RGB+CCT?",
+      "answer": "En el mercado actual de domótica (Philips Hue, Tapo, WiZ, Govee), ambos términos suelen usarse como sinónimos para describir luminarias de 5 canales (Rojo, Verde, Azul, Blanco Cálido y Blanco Frío) capaces de ajustar la temperatura desde 2200K/2700K hasta 6500K."
+    },
+    {
+      "question": "¿Consumen más electricidad las bombillas RGBWW que una bombilla LED normal?",
+      "answer": "Cuando las usas en modo blanco, su consumo es prácticamente idéntico al de una bombilla LED estándar (8W–9W para 806 lm). Únicamente añaden un consumo residual en espera (standby) de unos 0,3W a 0,5W mientras el chip Wi-Fi o Zigbee escucha órdenes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

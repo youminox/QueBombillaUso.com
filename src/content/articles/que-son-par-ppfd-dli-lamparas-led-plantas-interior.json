@@ -1,0 +1,161 @@
+{
+  "id": 60,
+  "slug": "que-son-par-ppfd-dli-lamparas-led-plantas-interior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "PAR, PPFD y DLI en Luces para Plantas: Por Qué los Lúmenes No Sirven",
+  "metaDescription": "Entiende qué espectro aprovecha realmente la clorofila y cuántos µmol/m²/s necesitan tus plantas de interior para crecer sanas sin quemarse.",
+  "primaryKeyword": "que es ppfd par dli luces cultivo plantas",
+  "secondaryKeywords": [
+    "que es ppfd par dli luces cultivo plantas guia",
+    "que es ppfd par dli luces cultivo plantas calculo",
+    "que es ppfd par dli luces cultivo plantas consejos"
+  ],
+  "amazonBrandsModels": [
+    "SANSI 36W Bombilla LED Cultivo"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Espectro PAR (400–700 nm) Full Spectrum",
+    "lumensRange": "Medir en PPFD (µmol/m²/s)",
+    "kelvinRange": "3000K – 5000K + 660 nm rojo",
+    "criOrIp": "CRI ≥ 90 (Espectro completo)",
+    "keyAlert": "Los lúmenes están ponderados para el ojo humano (verde/amarillo), NO para la fotosíntesis de las plantas."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1067,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los lúmenes miden el brillo percibido por el ojo humano, pero las plantas realizan la fotosíntesis usando fotones de la banda PAR (400–700 nm). Para elegir una lámpara de cultivo LED debes fijarte en el PPFD (µmol/m²/s que llegan a las hojas) y el DLI (total diario de luz acumulada): las plantas de interior ornamentales necesitan 100–300 µmol/m²/s, mientras que hortalizas y frutales exigen 400–800 µmol/m²/s.",
+  "comparisonTable": {
+    "caption": "Requerimientos de PPFD (µmol/m²/s) y DLI diario según tipo de planta de interior",
+    "headers": [
+      "Tipo de planta",
+      "PPFD recomendado",
+      "Horas de luz / día",
+      "DLI objetivo (mol/m²/d)",
+      "Distancia típica LED"
+    ],
+    "rows": [
+      [
+        "Sombra (Potos, Calathea, Helechos)",
+        "50 – 150 µmol/m²/s",
+        "10 – 12 horas",
+        "3 – 6 mol/m²/día",
+        "50 – 80 cm"
+      ],
+      [
+        "Interior media (Monstera, Ficus, Orquídea)",
+        "150 – 300 µmol/m²/s",
+        "12 – 14 horas",
+        "6 – 14 mol/m²/día",
+        "35 – 50 cm"
+      ],
+      [
+        "Aromáticas y hojas (Albahaca, Lechuga)",
+        "250 – 450 µmol/m²/s",
+        "14 – 16 horas",
+        "14 – 20 mol/m²/día",
+        "25 – 35 cm"
+      ],
+      [
+        "Fructificación / sol (Tomate, Chile, Suculentas)",
+        "500 – 800 µmol/m²/s",
+        "12 – 16 horas",
+        "22 – 35 mol/m²/día",
+        "20 – 30 cm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SANSI 36W Bombilla LED Cultivo Full Spectrum (E27)",
+      "badge": "Mejor Bombilla Cultivo E27",
+      "bestFor": "Plantas tropicales de salón (Monstera, Strelitzia, Ficus), bonsáis o macetas individuales en casa",
+      "powerAndLumens": "36 W reales · PPFD ~265 µmol/s/m² a 30 cm",
+      "kelvinAndCri": "4000K Full Spectrum natural · CRI ~95",
+      "protocolOrSocket": "Casquillo E27 (220–240V) · Cuerpo cerámico sin ventilador",
+      "priceRange": "28–38 € / $",
+      "keySpecs": [
+        "Disipación cerámica patentada sin ventiladores ruidosos ni plástico recalentado",
+        "Espectro completo blanco natural (400–780 nm) agradable a la vista en el salón",
+        "Lente óptica secundaria de 60° que concentra los fotones hacia la planta",
+        "Flujo equivalente fotónico muy superior a las tiras moradas USB de 10 W"
+      ],
+      "pros": [
+        "Se enrosca en cualquier lámpara de pie o flexo E27 estándar sin estética de invernadero",
+        "Entrega PPFD real suficiente para mantener sanas plantas exigentes en habitaciones oscuras",
+        "Garantía amplia y funcionamiento totalmente silencioso"
+      ],
+      "cons": [
+        "Es una bombilla pesada (~380 g) y voluminosa: requiere portalámparas firme",
+        "Cobertura focalizada (ideal para 1 a 3 macetas juntas, no para un huerto de 1 m²)"
+      ],
+      "analysis": "La gran mayoría de luces baratas con cuello de cisne USB que se venden en Amazon apenas entregan 15 a 30 µmol/m²/s a 20 cm, insuficientes para casi cualquier planta más allá de un poto. La SANSI de 36W demuestra la diferencia entre juguetes decorativos y luminotecnia hortícola real: su lente de 60° concentra unos 265 µmol/m²/s a 30 cm y alrededor de 115 µmol/m²/s a 50 cm, con un espectro blanco de 4000K y CRI cercano a 95 que permite disfrutar de tus plantas en el salón sin bañar la habitación en luz morada artificial.",
+      "queryES": "SANSI 36W bombilla LED cultivo plantas E27",
+      "queryUS": "SANSI 36W LED grow light bulb E26 full spectrum"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "PAR, PPF, PPFD y DLI explicados sin tecnicismos innecesarios",
+      "level": 2,
+      "paragraphs": [
+        "En luminotecnia tradicional medimos lúmenes porque la curva fotópica del ojo humano tiene su pico máximo en el verde-amarillo (555 nm) y apenas percibe los extremos rojo y azul. En cambio, la clorofila A y B de las plantas absorbe con máxima eficiencia los fotones situados entre los 400 y 700 nanómetros, franja denominada PAR (Radiación Fotosintéticamente Activa).",
+        "Para comparar lámparas de cultivo necesitas tres métricas basadas en fotones reales (µmol): el PPF (Flujo de Fotones Fotosintéticos, cuántos micromoles por segundo emite la lámpara en total), el PPFD (Densidad de Flujo de Fotones Fotosintéticos, cuántos µmol/m²/s aterrizan realmente sobre la hoja a una distancia concreta) y el DLI (Integral de Luz Diaria, la suma de fotones acumulados en 24 horas)."
+      ],
+      "bullets": [
+        "PAR (400–700 nm): el 'tipo de luz' útil para la fotosíntesis.",
+        "PPFD (µmol/m²/s): la intensidad instantánea que recibe la hoja (depende de la altura de la lámpara).",
+        "DLI (mol/m²/día): la 'dosis diaria' total = PPFD × segundos de luz ÷ 1.000.000."
+      ],
+      "callout": {
+        "label": "Fórmula rápida de DLI",
+        "text": "DLI = PPFD × horas de encendido × 0,0036. Por ejemplo, una bombilla dando 200 µmol/m²/s durante 12 horas al día aporta 200 × 12 × 0,0036 = 8,64 mol/m²/día, perfecto para una Monstera o Ficus."
+      }
+    },
+    {
+      "heading": "Por qué las luces moradas (Blurple) cedieron ante el Full Spectrum blanco",
+      "level": 2,
+      "paragraphs": [
+        "Hace unos años casi todas las lámparas de cultivo mezclaban únicamente LEDs azules (450 nm) y rojos (660 nm), generando esa luz violeta intensa apodada 'blurple'. Aunque eficaces sobre el papel, hoy sabemos que la luz verde (500–600 nm) penetra más profundamente a través del dosel de hojas inferiores y mejora la estructura de la planta.",
+        "Los paneles y bombillas actuales Full Spectrum (como Samsung LM301H o los chips cerámicos de SANSI) combinan diodos blancos de 3000K–4000K con un refuerzo de rojo profundo de 660 nm. El resultado ofrece mayor eficiencia fotónica (µmol/J), permite detectar a simple vista plagas o carencias de hierro en las hojas y resulta agradable dentro de una vivienda."
+      ]
+    },
+    {
+      "heading": "Cómo evitar quemaduras por exceso de luz o ahilamiento por falta de PPFD",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una planta recibe menos PPFD del que necesita, sus tallos se estiran largos y débiles buscando la ventana (etiolación), las hojas nuevas nacen pequeñas y las variedades variegadas pierden sus manchas blancas para producir más clorofila verde.",
+        "En el extremo opuesto, acercar demasiado un panel LED potente supera la capacidad de la planta para procesar fotones, provocando puntas secas, decoloración amarillenta en las hojas superiores (fotoinhibición) y estrés térmico. Respeta siempre la distancia de fabricante de 25 a 50 cm según la potencia y recuerda que las plantas necesitan al menos 6–8 horas de oscuridad nocturna para respirar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una bombilla LED doméstica normal de 4000K o 6500K para plantas?",
+      "answer": "Sí puede ayudar a sobrevivir a plantas de sombra o interior poco exigentes (como potos o sansevierias) si se coloca muy cerca (15–25 cm) y tiene al menos 1500 lúmenes reales. Sin embargo, su eficiencia fotosintética es menor que una bombilla de cultivo dedicada con óptica concentradora y espectro reforzado en rojo 660 nm."
+    },
+    {
+      "question": "¿Cuántas horas al día debo dejar encendida la luz LED para plantas?",
+      "answer": "Lo habitual en plantas de interior ornamentales y aromáticas es entre 10 y 14 horas diarias conectadas a un enchufe temporizador. Dejarlas encendidas 24 horas seguidas es perjudicial porque muchas especies requieren oscuridad para completar procesos metabólicos."
+    },
+    {
+      "question": "¿Puedo medir el PPFD con una app del móvil como Photone?",
+      "answer": "Apps como Photone ofrecen una orientación útil en casa si seleccionas el tipo de luz correcto (LED Full Spectrum) y colocas un difusor de papel blanco sobre la cámara frontal del teléfono, aunque no sustituyen a un sensor cuántico calibrado como Apogee para ajustes profesionales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "mejores-lamparas-led-cultivo-plantas-interior",
+    "mejores-luces-streaming-elgato-key-light-logitech-litra",
+    "mejores-paneles-led-cultivo-sansi-spider-farmer-mars-hydro"
+  ]
+}

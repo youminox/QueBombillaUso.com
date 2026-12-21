@@ -1,0 +1,251 @@
+{
+  "id": 103,
+  "slug": "mejores-interruptores-pared-sensor-movimiento-integrado",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Mejores Interruptores de Pared con Sensor de Movimiento Integrado",
+  "metaDescription": "Sustituye el interruptor clásico de trastero, despensa o garaje por un detector empotrado en caja universal: Steinel IR 180, Garza y modelos de 2/3 hilos.",
+  "primaryKeyword": "mejores interruptores pared sensor movimiento",
+  "secondaryKeywords": [
+    "mejores interruptores pared sensor movimiento amazon",
+    "mejores interruptores pared sensor movimiento opiniones",
+    "mejores interruptores pared sensor movimiento especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Steinel IR 180 UP Empotrado",
+    "Garza Interruptor Sensor PIR 160°",
+    "Orbis Orbimat Interruptor Sensor",
+    "Legrand / Simon Detector Caja Universal"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Empotrado Caja Universal · 2 Hilos o 3 Hilos",
+    "lumensRange": "Soporta 50W–400W en carga LED",
+    "kelvinRange": "Ajuste Crepuscular 2 – 2.000 lux",
+    "criOrIp": "IP20 Interior · Detección PIR 160°–180°",
+    "keyAlert": "Si tu caja de mecanismo solo tiene fase y vuelta de lámpara (sin cable neutro azul), debes comprar obligatoriamente un detector de 2 hilos compatible con cargas LED bajas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "10 min de lectura",
+  "wordCount": 2082,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para automatizar un trastero, despensa, pasillo o garaje sin instalar detectores en el techo, sustituye el interruptor actual por un mecanismo empotrado con sensor PIR integrado. El Steinel IR 180 UP es el referente alemán en precisión y detección de cargas LED pequeñas; para instalaciones antiguas sin cable neutro, el Orbis Orbimat o modelos específicos de 2 hilos evitan tener que pasar cable nuevo.",
+  "comparisonTable": {
+    "caption": "Comparativa de interruptores de pared empotrables con sensor de movimiento PIR",
+    "headers": [
+      "Modelo",
+      "Cableado Requerido",
+      "Ángulo / Alcance",
+      "Carga LED Mín. / Máx.",
+      "Botón Manual (ON/OFF/AUTO)"
+    ],
+    "rows": [
+      [
+        "Steinel IR 180 UP Easy / Classic",
+        "3 hilos (requiere Neutro) o versión 2 hilos",
+        "180° · hasta 8 metros",
+        "Desde 1W hasta 200W LED",
+        "Sí (palanca o pulsador integrado)"
+      ],
+      [
+        "Orbis Orbimat / Dicromat Empotrado",
+        "2 hilos (sin Neutro) o 3 hilos según ref.",
+        "160° · hasta 8–9 metros",
+        "Desde 5W hasta 150W LED",
+        "Sí (selector frontal)"
+      ],
+      [
+        "Garza Interruptor Sensor PIR 160°",
+        "3 hilos (Fase + Neutro + Vuelta)",
+        "160° · hasta 9 metros",
+        "Hasta 300W LED (500W máx.)",
+        "Sí (interruptor ON/OFF/PIR)"
+      ],
+      [
+        "Legrand Valena / Simon 270 Detector",
+        "2 hilos (sin Neutro) o 3 hilos",
+        "120°–160° · hasta 8 metros",
+        "Desde 3W hasta 100W LED",
+        "Sí (estética idéntica a la serie)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinel IR 180 UP Sensor de Movimiento Empotrado",
+      "badge": "Referencia Profesional",
+      "bestFor": "Viviendas y oficinas con caja universal y cable neutro que buscan cero falsos disparos",
+      "powerAndLumens": "Soporta 1W – 200W LED (relé de alta durabilidad)",
+      "kelvinAndCri": "Sensor crepuscular ajustable 2 – 1.000 lux · Temporizador 5 s – 15 min",
+      "protocolOrSocket": "230V · Caja empotrar estándar Ø 60 mm (versión 3 hilos)",
+      "priceRange": "45–65 €",
+      "keySpecs": [
+        "Lente Fresnel de 180° con 8 metros de alcance radial y detección tangencial precisa",
+        "Apto para cargas LED muy bajas desde 1W sin parpadeos residuales",
+        "Pulsador frontal integrado para forzar encendido o apagado manual 4 horas",
+        "Fabricación alemana con potenciómetros protegidos tras el embellecedor"
+      ],
+      "pros": [
+        "Óptica PIR muy superior a modelos genéricos: detecta al abrir la puerta al instante",
+        "No requiere condensador antiparpadeo en instalaciones con neutro",
+        "Permite anular la detección temporalmente cuando necesitas luz fija"
+      ],
+      "cons": [
+        "La versión estándar UP exige cable neutro en la caja de pared",
+        "Estética técnica propia que no encaja en marcos de otras series sin adaptador"
+      ],
+      "analysis": "El Steinel IR 180 UP es el estándar de referencia entre electricistas cuando se quiere sustituir un interruptor de pared por un detector fiable. Frente a sensores económicos que tardan un segundo en reaccionar o ignoran pasos lentos, su lente piroeléctrica de 180 grados cubre hasta 8 metros con una respuesta casi instantánea al cruzar el umbral de la puerta. Incorpora un relé mecánico capaz de conmutar desde una pequeña bombilla LED de 1W hasta conjuntos de pantallas estancas de 200W sin quedarse pegado por las corrientes de arranque capacitivo de los drivers. Además, incluye botón manual integrado para dejar la luz fija si estás ordenando el trastero sin moverte.",
+      "queryES": "Steinel IR 180 UP interruptor sensor movimiento empotrado",
+      "queryUS": "Steinel IR 180 flush wall motion sensor switch"
+    },
+    {
+      "name": "Orbis Orbimat Interruptor con Sensor de Movimiento 2 Hilos",
+      "badge": "Mejor Sin Neutro (2 Hilos)",
+      "bestFor": "Reformas rápidas en cajas antiguas donde solo llegan dos cables (fase y vuelta)",
+      "powerAndLumens": "5W – 150W en carga LED (hasta 500W en incandescencia)",
+      "kelvinAndCri": "Ajuste crepuscular 5 – 1.000 lux · Tiempo 10 s – 7 min",
+      "protocolOrSocket": "230V · 2 hilos (no requiere Neutro) · Caja universal",
+      "priceRange": "28–40 €",
+      "keySpecs": [
+        "Conexión directa sustituyendo un interruptor normal de 2 cables",
+        "Selector frontal deslizante de 3 posiciones: ON / OFF / AUTO",
+        "Cobertura horizontal de 160° hasta 9 metros de distancia",
+        "Montaje con garras metálicas o tornillos en caja estándar"
+      ],
+      "pros": [
+        "Evita pasar un cable neutro desde la caja de registro en pisos antiguos",
+        "Selector físico frontal muy intuitivo para invitados o familiares",
+        "Marca española con repuestos y soporte técnico consolidado"
+      ],
+      "cons": [
+        "Si conectas una única bombilla LED menor de 5W puede sufrir un leve destello apagada (requiere carga mínima o condensador)",
+        "Diseño clásico algo más prominente que un mecanismo plano moderno"
+      ],
+      "analysis": "En más del 70 % de las cajas de interruptores de viviendas construidas antes de 2010 solo llegan dos cables: la fase directa y el retorno hacia la lámpara. El Orbis Orbimat en su versión de 2 hilos resuelve ese obstáculo sin necesidad de guías pasacables ni obras. Solo tienes que desconectar los dos cables del interruptor viejo, atornillarlos en los bornes del detector y fijarlo a la caja universal. Su selector frontal ON/OFF/AUTO resulta muy práctico en despensas, cuartos de calderas o garajes comunitarios, permitiendo bloquear la luz encendida cuando haces mantenimiento o dejarla en automático el resto del año.",
+      "queryES": "Orbis Orbimat interruptor sensor movimiento 2 hilos",
+      "queryUS": "Orbis motion sensor wall switch 2 wire"
+    },
+    {
+      "name": "Garza Interruptor de Pared con Sensor PIR 160° Empotrable",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Trasteros, pasillos interiores y aseos con neutro disponible y presupuesto ajustado",
+      "powerAndLumens": "Soporta hasta 300W LED / 500W halógena",
+      "kelvinAndCri": "Regulación de luz ambiental 3 – 2.000 lux · Tiempo 10 s – 7 min",
+      "protocolOrSocket": "220-240V · 3 hilos (requiere Neutro) · Caja 60 mm",
+      "priceRange": "15–22 €",
+      "keySpecs": [
+        "Ángulo de detección de 160° y alcance frontal de hasta 9 metros",
+        "Interruptor físico integrado para modo encendido fijo, apagado o automático",
+        "Potenciómetros de TIME y LUX ocultos bajo la tapa frontal",
+        "Marco blanco neutro compatible con cajas cuadradas y redondas universales"
+      ],
+      "pros": [
+        "Precio muy competitivo para automatizar varias zonas de la casa a la vez",
+        "Ajuste de umbral crepuscular muy amplio hasta 2.000 lux (permite funcionar de día)",
+        "Relé limpio y silencioso válido para tubos y paneles LED"
+      ],
+      "cons": [
+        "Necesita obligatoriamente cable neutro para funcionar",
+        "Acabado plástico más sencillo que el de fabricantes como Simon o Legrand"
+      ],
+      "analysis": "El interruptor con sensor de movimiento de Garza es una de las opciones más vendidas en Amazon España para automatizar cuartos de lavadora, trasteros o pasillos sin gastar 50 euros por mecanismo. Aunque exige contar con cable neutro en la caja de pared, ofrece prestaciones completas: detección infrarroja de 160 grados, temporizador regulable de 10 segundos a 7 minutos y un ajuste crepuscular que llega hasta los 2.000 lux, imprescindible en sótanos o baños ciegos donde quieres que se encienda a cualquier hora. Su pestaña frontal permite alternar manualmente entre apagado total, automático o encendido continuo.",
+      "queryES": "Garza interruptor pared sensor movimiento PIR 160 empotrable",
+      "queryUS": "Garza recessed PIR motion sensor wall switch"
+    },
+    {
+      "name": "Legrand Valena Next / Simon 270 Detector de Movimiento Empotrado",
+      "badge": "Mejor Estética Integrada",
+      "bestFor": "Pasillos principales, recibidores y baños donde quieres mantener los marcos de la casa",
+      "powerAndLumens": "3W – 100W LED (modelo 2 hilos) o hasta 250W LED (modelo 3 hilos)",
+      "kelvinAndCri": "Umbral crepuscular 5 – 1.275 lux · Temporizador 10 s – 10 min",
+      "protocolOrSocket": "230V · Disponible en versiones 2 hilos (sin neutro) y 3 hilos",
+      "priceRange": "40–62 €",
+      "keySpecs": [
+        "Se integra dentro de los marcos múltiples de la serie (junto a otros interruptores o enchufes)",
+        "Disponible en blanco, aluminio y negro mate",
+        "Versiones específicas de 2 hilos diseñadas para LED sin parpadeo",
+        "Construcción robusta con garras y bastidor metálico"
+      ],
+      "pros": [
+        "No rompe la estética de la vivienda al compartir marco con el resto de mecanismos",
+        "Fiabilidad eléctrica certificada para uso intensivo en zonas de paso",
+        "Versiones de 2 hilos con compensación electrónica para cargas LED bajas"
+      ],
+      "cons": [
+        "El marco embellecedor suele venderse por separado del mecanismo",
+        "Precio superior al de sensores independientes de superficie o empotrar"
+      ],
+      "analysis": "Cuando el interruptor que quieres automatizar está en un pasillo principal, un recibidor o un aseo de cortesía compartiendo un marco doble o triple con un enchufe, instalar un sensor genérico rompe la estética de la pared. Tanto Legrand (en sus gamas Valena Next o Niloe) como Simon (en Simon 270 o Simon 82) ofrecen mecanismos detectores de movimiento que encajan exactamente en sus propios bastidores y marcos múltiples. Sus versiones de 2 hilos están calibradas específicamente para cargas LED modernas desde 3W, evitando los molestos parpadeos nocturnos habituales cuando se sustituye un interruptor tradicional.",
+      "queryES": "Legrand detector movimiento empotrado 2 hilos caja universal",
+      "queryUS": "Legrand motion sensor wall switch single pole"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El filtro decisivo: instalación de 2 hilos (sin neutro) frente a 3 hilos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir cualquier interruptor con sensor al carrito, quita el embellecedor de tu interruptor actual (con el magnetotérmico general bajado) y observa cuántos cables llegan a la caja. En la inmensa mayoría de viviendas en España y Latinoamérica solo verás dos cables conectados al interruptor: la fase (negro, marrón o gris) y la vuelta de lámpara.",
+        "Un sensor de 3 hilos necesita obligatoriamente un cable neutro (azul) para alimentar su circuito electrónico interno; si no lo tienes, no funcionará a menos que pases un cable nuevo desde la caja de derivación superior. En cambio, un detector de 2 hilos se alimenta robando una corriente mínima a través de la propia bombilla, lo que simplifica la instalación a cinco minutos aunque exige respetar una potencia mínima de carga (normalmente 3W–5W LED) para que la luz no parpadee apagada."
+      ],
+      "bullets": [
+        "Si hay cable azul (neutro) pasando por el fondo de la caja de pared aunque no esté conectado al interruptor viejo, puedes usar modelos de 3 hilos.",
+        "En América (110–127V, como México, Colombia o EE. UU.), verifica siempre que el mecanismo sea compatible con 120V/60Hz y formato de caja rectangular NEMA."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si instalas un sensor de 2 hilos con una bombilla LED muy pequeña (< 5W) y notas un ligero brillo fantasma cuando está apagada, añade un condensador de derivación (bypass) en paralelo en los bornes de la lámpara."
+      }
+    },
+    {
+      "heading": "Por qué falla un sensor de pared si lo tapas con muebles o puertas",
+      "level": 2,
+      "paragraphs": [
+        "Los interruptores con sensor integrado utilizan tecnología infrarroja pasiva (PIR), que detecta variaciones de calor en movimiento en línea directa de visión. A diferencia de un sensor de techo de 360 grados, un interruptor de pared está situado a 1,10 metros del suelo y mira hacia delante con un ángulo de 160° a 180°.",
+        "Si el interruptor queda justo detrás de la hoja de la puerta al abrirla, la luz no se encenderá hasta que entres completamente en la habitación y cierres la puerta. Del mismo modo, en baños con mampara de cristal opaco o ducha tras un tabique, el sensor PIR de pared perderá tu rastro y apagará la luz mientras te duchas: para esos casos es preferible un sensor de presencia radar/mmWave o un detector de techo."
+      ]
+    },
+    {
+      "heading": "Cómo ajustar los potenciómetros TIME y LUX correctamente",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los interruptores con sensor incorporan dos pequeñas ruletas bajo la tapa: TIME (tiempo que permanece encendida la luz tras el último movimiento) y LUX (umbral de luminosidad ambiental a partir del cual se activa). Para un trastero o baño interior sin ventanas, gira el ajuste LUX al máximo (símbolo del sol) para que el sensor dispare tanto de día como de noche.",
+        "En pasillos con ventanas que reciben luz natural, ajusta el potenciómetro LUX alrededor de 20–50 lux (cerca del símbolo de la luna) para no desperdiciar electricidad a mediodía. En cuanto al temporizador, 1 a 2 minutos es óptimo para pasillos y escaleras, mientras que en cocinas o vestidores conviene subirlo a 4 o 5 minutos para evitar que la luz se corte mientras estás quieto eligiendo ropa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu interruptor con sensor de movimiento sin equivocarte",
+    "paragraphs": [
+      "Empieza comprobando dos datos físicos de tu pared: si existe cable neutro en la caja y si el interruptor actual es simple o conmutado (es decir, si esa misma luz se enciende desde dos puertas distintas, como en un pasillo largo). La mayoría de interruptores con sensor de pared estándar sustituyen interruptores simples de un único punto; si tu pasillo es conmutado desde dos extremos, necesitarás un modelo maestro/esclavo específico o cambiar a detectores de techo.",
+      "Verifica también la carga total de las bombillas conectadas al circuito. Aunque el consumo de los LED actuales es bajo, sus drivers generan un pico de corriente en el instante del encendido. Asegúrate de que el modelo elegido especifique claramente su potencia máxima admisible para cargas LED (y no solo para halógenas) para evitar que los contactos del relé queden soldados tras unos meses de uso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un interruptor con sensor de movimiento si mi luz es conmutada desde dos sitios?",
+      "answer": "Un interruptor con sensor estándar de 2 o 3 hilos no funciona en un circuito conmutado convencional porque el otro conmutador cortaría la alimentación del sensor. Para pasillos con dos puertas necesitas instalar detectores específicos compatibles con conmutación en paralelo o colocar un sensor de movimiento en el techo."
+    },
+    {
+      "question": "¿Consumen mucha electricidad estos interruptores en espera?",
+      "answer": "No: su circuito electrónico PIR consume entre 0,1W y 0,4W en reposo, lo que equivale a menos de 3,5 kWh al año (alrededor de 0,50 € o 0,40 USD anuales), compensado de sobra la primera semana que evita que alguien deje la luz del trastero encendida toda la noche."
+    },
+    {
+      "question": "¿Puedo desactivar el sensor y dejar la luz fija cuando quiera?",
+      "answer": "Sí, siempre que elijas un modelo con selector manual integrado (ON / OFF / AUTO), como los de Steinel, Orbis o Garza. Así podrás forzar el encendido continuo cuando limpies o hagas tareas sin movimiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "sensor-pir-vs-radar-microondas-hf-vs-presencia-mmwave",
+    "como-regular-sensor-movimiento-time-lux-sens"
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": 214,
+  "slug": "diferencia-voltaje-220v-e27-vs-110v-e26-espana-latam",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Voltaje 220V E27 vs 110V E26 en España y Latinoamérica: Qué Revisar",
+  "metaDescription": "Guía imprescindible para evitar quemar bombillas importadas de Amazon: qué países usan 110–127V o 220–240V y cuándo funciona una LED multivoltaje.",
+  "primaryKeyword": "diferencia voltaje 220v e27 vs 110v e26",
+  "secondaryKeywords": [
+    "diferencia voltaje 220v e27 vs 110v e26 guia",
+    "diferencia voltaje 220v e27 vs 110v e26 calculo",
+    "diferencia voltaje 220v e27 vs 110v e26 consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips LED Multivoltaje / E27"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 (27 mm) vs E26 (26 mm)",
+    "lumensRange": "470 – 1521 lm",
+    "kelvinRange": "2700K – 6500K",
+    "criOrIp": "50 Hz (220-240V) vs 60 Hz (110-127V)",
+    "keyAlert": "Conectar una bombilla de 110V (Amazon.com) en un enchufe de 220–240V (España, Argentina, Chile) quema el driver al instante."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1300,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre 220V E27 y 110V E26 combina tensión eléctrica y diámetro de rosca. España, Argentina, Chile, Perú y Uruguay usan 220–240V (50/60 Hz) con casquillo E27 (27 mm), mientras que México, Colombia, EE. UU. y Centroamérica usan 110–127V (60 Hz) con rosca E26 (26 mm). Aunque físicamente suelen enroscar, una bombilla fija de 120V explota a 230V salvo que sea multivoltaje (100–240V).",
+  "comparisonTable": {
+    "caption": "Mapa eléctrico y de casquillos por país (España y Latinoamérica)",
+    "headers": [
+      "País / Región",
+      "Tensión Nominal",
+      "Frecuencia",
+      "Casquillo Estándar",
+      "Compatibilidad Amazon.com (120V E26)"
+    ],
+    "rows": [
+      [
+        "España y Unión Europea",
+        "230 V (220–240 V)",
+        "50 Hz",
+        "E27 (27 mm)",
+        "Solo si la caja indica 100–240V / Multivoltaje"
+      ],
+      [
+        "Argentina, Chile, Uruguay, Paraguay",
+        "220 V",
+        "50 Hz",
+        "E27 (27 mm)",
+        "Solo si la caja indica 100–240V / Multivoltaje"
+      ],
+      [
+        "Perú y Bolivia",
+        "220 V (220–230 V)",
+        "60 Hz (PE) / 50 Hz (BO)",
+        "E27 (27 mm)",
+        "Solo si la caja indica 100–240V / Multivoltaje"
+      ],
+      [
+        "México, Colombia, Ecuador, Venezuela",
+        "110–127 V",
+        "60 Hz",
+        "E26 / E27",
+        "Totalmente compatible (revisar ancho de rosca)"
+      ],
+      [
+        "Estados Unidos y Centroamérica",
+        "120 V",
+        "60 Hz",
+        "E26 (26 mm)",
+        "Nativo (estándar del mercado norteamericano)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips LED A19 / A60 Multivoltaje 100-240V (9W 800 lm)",
+      "badge": "Compra Segura Sin Riesgo de Voltaje",
+      "bestFor": "Usuarios que compran lámparas o bombillas entre EE. UU., Latinoamérica y Europa sin querer quemar drivers",
+      "powerAndLumens": "9W · 806 lm (89 lm/W)",
+      "kelvinAndCri": "2700K / 3000K / 6500K · CRI ≥ 80",
+      "protocolOrSocket": "E26/E27 · 100-240V AC · 50/60 Hz",
+      "priceRange": "8–14 € / $ (pack)",
+      "keySpecs": [
+        "Fuente conmutada de rango amplio 100–240V AC",
+        "Compatible con redes de 50 Hz y 60 Hz sin parpadeo",
+        "Casquillo Edison estándar apto para portalámparas E26 y E27",
+        "Certificación EyeComfort libre de parpadeo perceptible"
+      ],
+      "pros": [
+        "Funciona exactamente igual en Madrid (230V), Buenos Aires (220V) o Ciudad de México (127V)",
+        "Protección frente a fluctuaciones de red comunes en zonas rurales",
+        "Encendido instantáneo sin retardo"
+      ],
+      "cons": [
+        "No regulable mediante dimmer tradicional de pared",
+        "Hay que verificar en la ficha técnica que sea la variante 100-240V y no la 120V fija"
+      ],
+      "analysis": "Cuando importas luminarias de diseño desde Estados Unidos o compras bombillas en Amazon.com para usar en países de 220V, el driver multivoltaje (100–240V, 50/60 Hz) es tu único seguro de vida eléctrico. Los modelos multivoltaje de Philips utilizan un circuito rectificador conmutado capaz de adaptar la corriente al LED independientemente de que la pared entregue 110V o 230V. Su casquillo de 26,5 mm tolera sin holgura excesiva tanto el portalámparas E26 norteamericano como el E27 europeo y sudamericano, ofreciendo 806 lúmenes estables (equivalentes a una incandescente de 60W) con un consumo real de 9W.",
+      "queryES": "Philips bombilla LED E27 multivoltaje 100-240V",
+      "queryUS": "Philips LED A19 100-240V dual voltage bulb"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia física entre casquillo E27 y E26: ¿encajan realmente?",
+      "level": 2,
+      "paragraphs": [
+        "La letra 'E' hace referencia a la rosca Edison estándar y el número indica el diámetro exterior en milímetros: 27 mm para el estándar europeo/sudamericano (E27) y 26 mm para el estándar norteamericano (E26). Ese milímetro de diferencia hace que muchas personas piensen que son intercambiables sin consecuencias.",
+        "En la práctica, una bombilla E26 entra en un portalámparas E27, aunque queda ligeramente suelta en la última vuelta si la lengüeta metálica central está hundida; al revés, una bombilla E27 entra un poco más justa en un casquillo E26. Sin embargo, el verdadero problema nunca es el milímetro mecánico de la rosca, sino el aislamiento interno del portalámparas y el voltaje de la red eléctrica que circula por detrás."
+      ],
+      "bullets": [
+        "E27 (IEC 60061): diseñado con mayor distancia de aislamiento interno para soportar hasta 250V de forma segura.",
+        "E26 (ANSI C81.61): certificado normalmente hasta 120V–130V en EE. UU., con rosca ligeramente más corta en algunos modelos.",
+        "Riesgo de arco eléctrico: si el contacto central de una E26 no presiona bien en un casquillo E27 flojo, puede generar chisporroteo y calentamiento."
+      ]
+    },
+    {
+      "heading": "Qué pasa si pones una bombilla de 110V en 220V (y viceversa)",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso al comprar en Amazon.com desde España, Chile, Perú o Argentina es adquirir bombillas inteligentes o focos LED pensados exclusivamente para el mercado estadounidense (etiquetados como '120V AC 60Hz'). Si enroscas una bombilla de 120V en una red de 220–240V, el condensador de entrada y el chip driver reciben el doble de tensión nominal. En cuestión de milisegundos se produce una sobrecorriente que quema el puente rectificador, dispara el magnetotérmico y, en casos graves, revienta el cuerpo plástico.",
+        "El caso inverso (poner una bombilla europea de 220–240V en una casa de México o Colombia a 110–127V) es menos peligroso pero igual de frustrante. Si la bombilla tiene driver lineal simple para 230V, directamente no encenderá o emitirá un parpadeo tenue al no alcanzar el umbral mínimo de cebado del circuito."
+      ],
+      "callout": {
+        "label": "Regla de oro para lámparas importadas",
+        "text": "Si traes una lámpara de pie o colgante de EE. UU. (E26) a España o Argentina (230V/220V), la lámpara en sí funciona perfectamente porque es solo cable y casquillo; el único elemento que debes cambiar es la bombilla por una E27/E26 de 220V o multivoltaje (y revisar que el cable soporte 250V)."
+      }
+    },
+    {
+      "heading": "Cómo leer la etiqueta del casquillo y evitar la trampa del 50/60 Hz",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar cualquier bombilla en línea, busca la serigrafía impresa en el cuello cerámico o plástico blanco de la bombilla o en la ficha técnica del fabricante. Si lees 'AC 100-240V 50/60Hz', estás ante un driver universal conmutado apto para todo el mundo. Si en cambio pone '220-240V ~ 50Hz' (muy habitual en bombillas de IKEA, Osram o Tapo vendidas en Amazon.es) o '120V ~ 60Hz' (habitual en Amazon.com), el producto está restringido a su región.",
+        "La frecuencia (50 Hz frente a 60 Hz) también importa en bombillas LED económicas sin condensador de filtrado o en reguladores de intensidad antiguos. Usar una bombilla de 50 Hz en una red de 60 Hz (como Perú, que combina 220V con 60 Hz) suele ser tolerado por la mayoría de drivers conmutados modernos, pero las bombillas baratas de filamento con driver capacitivo simple pueden mostrar un ligero parpadeo visible al grabar vídeo con el móvil."
+      ]
+    },
+    {
+      "heading": "Cuidado especial en países con doble tensión: Colombia, México y Brasil",
+      "level": 2,
+      "paragraphs": [
+        "En México y Colombia la iluminación residencial estándar trabaja a 110–127V entre fase y neutro, pero muchas viviendas modernas, naves industriales y oficinas cuentan con acometidas bifásicas o trifásicas donde coexisten líneas de 220V para aires acondicionados o alumbrado comercial. Si un electricista conecta por error una línea de iluminación entre dos fases (220V) en lugar de fase-neutro (127V), fundirá todas las bombillas E26 estándar.",
+        "En Brasil la complejidad es mayor porque conviven estados con 127V (como Río de Janeiro o São Paulo en redes residenciales) y estados con 220V (como Brasilia o el noreste). Por eso casi el 90 % de las bombillas LED vendidas en el mercado brasileño son obligatoriamente 'Bivolt' (100–240V), una solución que conviene imitar siempre que compres iluminación por internet."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un adaptador de E26 a E27 para cambiar el voltaje?",
+      "answer": "No. Un adaptador físico de casquillo (E26 a E27 o viceversa) solo modifica el tamaño de la rosca mecánica, pero deja pasar exactamente el mismo voltaje de la red eléctrica. Si pones una bombilla de 110V con adaptador en un enchufe de 220V, se quemará igual."
+    },
+    {
+      "question": "¿Las bombillas inteligentes Philips Hue o TP-Link Tapo son multivoltaje?",
+      "answer": "La mayoría no lo son. Philips Hue y TP-Link Tapo fabrican versiones regionales separadas: las vendidas en Amazon.es son 220–240V (E27) y las vendidas en Amazon.com son 110–130V (E26). Siempre revisa la etiqueta técnica antes de importarlas."
+    },
+    {
+      "question": "¿Qué pasa si compro una tira LED de 12V o 24V en otro país?",
+      "answer": "La tira LED en sí funciona siempre a 12V o 24V en corriente continua en cualquier país del mundo. Lo único que debes comprobar es el transformador (fuente de alimentación) que se enchufa a la pared: casi todas las fuentes modernas de marcas como BTF-Lighting o Govee aceptan 100–240V, necesitando solo un adaptador de clavija física."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

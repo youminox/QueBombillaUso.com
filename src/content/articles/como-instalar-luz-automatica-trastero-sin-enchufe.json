@@ -1,0 +1,164 @@
+{
+  "id": 96,
+  "slug": "como-instalar-luz-automatica-trastero-sin-enchufe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Cómo Iluminar un Trastero, Despensa o Armario Sin Enchufe ni Obra",
+  "metaDescription": "Comparativa práctica entre barras USB-C recargables, plafones a pilas con sensor PIR y autonomía real según encendidos diarios.",
+  "primaryKeyword": "luz con sensor para trastero o armario sin enchufe",
+  "secondaryKeywords": [
+    "luz con sensor para trastero o armario sin enchufe guia",
+    "luz con sensor para trastero o armario sin enchufe calculo",
+    "luz con sensor para trastero o armario sin enchufe consejos"
+  ],
+  "amazonBrandsModels": [
+    "OUILA Pack Luces LED Sensor USB-C"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Batería Litio USB-C / Pilas AA-D",
+    "lumensRange": "120 – 450 lm",
+    "kelvinRange": "3000K – 4500K (Neutro recomendado)",
+    "criOrIp": "Sensor PIR 120° · 3–5 metros",
+    "keyAlert": "En trasteros fríos (< 5 °C) o de uso muy esporádico, las pilas alcalinas o litio no recargables duran más meses en reposo que una batería Li-ion barata."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1235,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminar un trastero, despensa o armario sin enchufe ni obra, la mejor solución en interiores de uso diario son las barras LED magnéticas con sensor PIR y batería USB-C (1.000–2.200 mAh), que ofrecen entre 30 y 60 días de autonomía; para trasteros exteriores o de visitas semanales, conviene un plafón de techo a pilas (4x D o AA) con hasta 6 meses en espera.",
+  "comparisonTable": {
+    "caption": "Comparativa de tecnologías autónomas sin cables para trasteros, despensas y armarios",
+    "headers": [
+      "Tipo de luminaria",
+      "Flujo típico",
+      "Alimentación",
+      "Autonomía real (5 encendidos/día)",
+      "Mejor ubicación"
+    ],
+    "rows": [
+      [
+        "Barra LED magnética USB-C",
+        "120 – 250 lm",
+        "Batería Li-ion 1.000–2.000 mAh",
+        "30 – 50 días por carga",
+        "Interior de armarios y despensas"
+      ],
+      [
+        "Plafón de techo a pilas PIR",
+        "250 – 450 lm",
+        "4 pilas tipo D o 4x AA",
+        "4 – 8 meses (según pilas)",
+        "Trasteros comunitarios y sótanos"
+      ],
+      [
+        "Foco solar con panel separado",
+        "400 – 800 lm",
+        "Panel solar exterior + cable 3–5 m",
+        "Ilimitada con sol directo",
+        "Cobertizos o trasteros de jardín"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OUILA Luz Armario LED Sensor Movimiento USB-C (Pack 2 uds)",
+      "badge": "Referencia Práctica para Armarios y Despensas",
+      "bestFor": "Estanterías de despensa, roperos sin luz y bajo mueble sin toma eléctrica",
+      "powerAndLumens": "2W–3W · ~180–220 lm por barra (36 LEDs / modelo)",
+      "kelvinAndCri": "3000K / 4500K / 6000K seleccionable · CRI ≥ 80",
+      "protocolOrSocket": "Batería recargable 1.000–1.500 mAh · Carga USB-C",
+      "priceRange": "18–26 € / $ (pack 2)",
+      "keySpecs": [
+        "Fijación magnética con placas metálicas adhesivas 3M para desmontar y cargar",
+        "Sensor infrarrojo PIR de 120° con alcance de 3 metros y autoapagado a los 20 s",
+        "Modo Día/Noche (detecta siempre o solo en oscuridad)",
+        "Tres temperaturas de color integradas y regulación de brillo"
+      ],
+      "pros": [
+        "Se desengancha en un segundo por imán para recargarla por USB-C",
+        "Ilumina justo el interior del estante sin deslumbrar desde arriba",
+        "Selector de modo nocturno/continuo muy útil en armarios cerrados"
+      ],
+      "cons": [
+        "No basta por sí sola para iluminar desde el techo un trastero de 6 m²",
+        "En trasteros muy húmedos el adhesivo 3M puede despegarse sin tornillos"
+      ],
+      "analysis": "Las barras LED recargables de OUILA resuelven de forma limpia el problema de armarios profundos, despensas y zonas de almacenaje sin punto de luz. Su acierto mecánico está en las pletinas magnéticas: pegas la base en el marco superior del armario y despegas la barra entera cada mes o mes y medio para recargarla con el mismo cable USB-C del teléfono. Conviene elegir el modo blanco neutro (~4500K) en despensas y vestidores para distinguir bien etiquetas y colores de ropa, y ajustar el modo 'solo en oscuridad' para que el sensor PIR no desperdicie batería si entra luz de la habitación.",
+      "queryES": "OUILA luz armario LED sensor movimiento USB-C",
+      "queryUS": "OUILA LED closet light motion sensor USB-C"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cálculo real de autonomía: batería recargable frente a pilas",
+      "level": 2,
+      "paragraphs": [
+        "Las fichas de Amazon suelen prometer 'hasta 90 días de autonomía', pero esa cifra asume apenas 2 o 3 encendidos de 15 segundos al día a medio brillo. En una despensa familiar abierta 12 veces al día durante 25 segundos (5 minutos diarios de luz continua), una barra USB-C de 1.200 mAh (4,4 Wh) que consume 2,2W reales se agotará en unos 18 a 24 días, descontando el pequeño consumo en reposo del sensor PIR.",
+        "Por el contrario, un plafón de techo alimentado con 4 pilas alcalinas tipo D (aproximadamente 12.000 mAh a 1,5V cada una, unos 72 Wh en total) almacena más de diez veces la energía de una barra USB-C pequeña. Si solo entras al trastero dos veces por semana durante 3 minutos, un juego de pilas de calidad puede durar entre 6 y 10 meses sin apenas autodescarga."
+      ],
+      "bullets": [
+        "Usa barras USB-C cuando el punto de recarga esté dentro de tu propia vivienda (armario, despensa, zapatero).",
+        "Usa plafones a pilas AA o D cuando el trastero esté en el garaje comunitario o sótano donde bajar a cargar baterías resulta incómodo."
+      ]
+    },
+    {
+      "heading": "Sensor PIR vs sensor de puerta vs radar microondas",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de luces autónomas sin enchufe emplean sensores infrarrojos pasivos (PIR), que detectan cambios rápidos de calor corporal dentro de un cono de 100° a 120° y un alcance de 3 a 5 metros. Su consumo en espera es mínimo (apenas microamperios), lo que los hace ideales para funcionar con batería. Sin embargo, si el trastero supera los 3 metros de profundidad y te quedas quieto ordenando cajas detrás de una estantería, la luz se apagará a los 20–30 segundos.",
+        "Para puertas batientes de armario existe una alternativa aún más precisa: los sensores de proximidad magnéticos o infrarrojos de puerta corta distancia. Se encienden instantáneamente al abrir la hoja del armario y se apagan al cerrarla, evitando encendidos falsos si pasas por delante con la puerta entreabierta."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "En un trastero de más de 4 m², coloca el plafón PIR sobre el dintel interior mirando hacia el centro de la estancia y no en una esquina ciega; así detectará tu entrada nada más abrir la puerta."
+      }
+    },
+    {
+      "heading": "Cómo fijar luces sin dañar muebles ni paredes húmedas",
+      "level": 2,
+      "paragraphs": [
+        "Las cintas adhesivas de doble cara incluidas en los packs funcionan bien sobre melamina lisa, aluminio o vidrio limpio con alcohol isopropílico, pero fallan con frecuencia sobre paredes de ladrillo pintado al temple o en trasteros con humedad por condensación. Si instalas un plafón en techo de hormigón o yeso en un garaje, dedica cinco minutos a poner dos tacos de 5 mm y tornillos en la base trasera.",
+        "Si necesitas iluminar un armario ropero oscuro, evita colocar la barra LED en el fondo mirando hacia ti porque te deslumbrará. Colócala siempre en el borde delantero interior del marco o balda, orientada hacia adentro en ángulo de 45° para bañar la ropa desde el frente."
+      ],
+      "bullets": [
+        "Temperatura recomendada: 4000K–4500K en trasteros y despensas para ver con claridad cajas y etiquetas.",
+        "En trasteros de jardín exteriores, valora un foco solar con placa exterior y cable de 5 metros hacia el interior: cero cambios de pilas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de elegir tu luz sin cables",
+    "paragraphs": [
+      "Mide primero el espacio: un armario ropero de 1 metro necesita una barra de 30–40 cm (150–200 lm), mientras que un trastero de 5 m² requiere un plafón de al menos 300–400 lm en el techo para ver hasta las esquinas bajas. Desconfía de barras diminutas de 20 cm que prometen iluminar garajes enteros.",
+      "Comprueba también si la luminaria incluye modo dual 'Auto Nocturno / Auto Todo el Día'. En un armario interior siempre oscuro ambos modos sirven, pero en una despensa con ventana o trastero con luz de rellano, el modo nocturno evita encendidos innecesarios durante el día y duplica la autonomía."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos lúmenes necesito para iluminar un trastero de 4 a 6 m² sin enchufe?",
+      "answer": "Para ver con comodidad estanterías y cajas sin depender de la linterna del móvil necesitas entre 300 y 450 lúmenes en el techo (aproximadamente 80–100 lm/m²). Si solo pones una barra pequeña de 120 lm, tendrás que acompañarla de una segunda unidad."
+    },
+    {
+      "question": "¿Es mejor una luz con sensor USB-C o con pilas AA/D?",
+      "answer": "Las de batería USB-C son más baratas a medio plazo y perfectas dentro de casa (armarios, despensa). Las de pilas tipo D o AA (preferiblemente recargables NiMH de baja autodescarga como Eneloop) ganan en trasteros de sótano donde prefieres olvidarte de recargar durante 6 meses."
+    },
+    {
+      "question": "¿Por qué se enciende sola la luz de sensor dentro de mi armario?",
+      "answer": "Suele ocurrir por tres motivos: la puerta no cierra herméticamente y capta movimiento exterior, hay corrientes de aire caliente/frío cerca del sensor PIR o la batería está muy baja, lo que provoca reinicios falsos del circuito."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "mejores-luces-nocturnas-sensor-movimiento-pasillos-armarios",
+    "mejores-sensores-presencia-humana-mmwave-domotica"
+  ]
+}

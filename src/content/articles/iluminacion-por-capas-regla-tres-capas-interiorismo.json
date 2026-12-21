@@ -1,0 +1,194 @@
+{
+  "id": 108,
+  "slug": "iluminacion-por-capas-regla-tres-capas-interiorismo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Iluminación por Capas en Interiorismo: General, Puntual y de Acento",
+  "metaDescription": "La técnica que usan los arquitectos para que un salón parezca de revista combinando luz base difusa, focos de tarea y acentos cálidos en paredes.",
+  "primaryKeyword": "iluminacion por capas interiorismo casa",
+  "secondaryKeywords": [
+    "iluminacion por capas interiorismo casa guia",
+    "iluminacion por capas interiorismo casa calculo",
+    "iluminacion por capas interiorismo casa consejos"
+  ],
+  "amazonBrandsModels": [
+    "Govee Floor Lamp 2 H607C"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / GU10 / Tira LED 24V / Lámpara de pie",
+    "lumensRange": "150 – 300 lx (general) · 500 lx (tarea)",
+    "kelvinRange": "2700K – 3000K (salón) · 4000K (cocina/estudio)",
+    "criOrIp": "CRI ≥ 90 · UGR < 19 en zonas de lectura",
+    "keyAlert": "Evita iluminar toda la estancia con un único plafón central a máxima potencia: aplana volúmenes y genera sombras duras."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "9 min de lectura",
+  "wordCount": 1763,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La iluminación por capas divide la luz de una estancia en tres niveles independientes: iluminación general (100–200 lux difusos para orientarse), iluminación puntual o de tarea (300–500 lux focalizados para leer, cocinar o trabajar) e iluminación de acento (3 veces más intensa que la base sobre cuadros, cortinas o texturas). Controlar cada capa en circuitos separados permite adaptar el espacio de trabajo diurno a descanso nocturno sin deslumbramientos.",
+  "comparisonTable": {
+    "caption": "Parámetros fotométricos recomendados por capa de iluminación en vivienda",
+    "headers": [
+      "Capa lumínica",
+      "Nivel objetivo (lux)",
+      "Temperatura (K)",
+      "Ángulo de haz típico",
+      "Luminarias habituales"
+    ],
+    "rows": [
+      [
+        "1. General (Ambiental)",
+        "100 – 200 lx",
+        "2700K – 3000K",
+        "100° – 120° (difusa)",
+        "Plafón opal, foseado perimetral, downlight ancho"
+      ],
+      [
+        "2. Puntual (Tarea)",
+        "300 – 500 lx",
+        "3000K – 4000K",
+        "36° – 60° (dirigida)",
+        "Lámpara de lectura, regleta bajo mueble, colgante mesa"
+      ],
+      [
+        "3. Acento (Escenografía)",
+        "3:1 respecto al fondo",
+        "2200K – 2700K",
+        "15° – 24° (concentrada)",
+        "Proyector de carril, bañador de pared, lámpara de pie"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee Floor Lamp 2 H607C (Lámpara de Pie RGBICW con Matter)",
+      "badge": "Mejor Recurso para Capa de Acento",
+      "bestFor": "Salones y dormitorios que necesitan luz ambiental indirecta en esquina sin obra eléctrica",
+      "powerAndLumens": "24W · 1725 lm (71,8 lm/W)",
+      "kelvinAndCri": "2200K–6500K · CRI ≥ 80 (blanco dedicado)",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz + Bluetooth + Matter · 100–240V",
+      "priceRange": "110–140 € / $",
+      "keySpecs": [
+        "Altura de 152 cm con base iluminada independiente",
+        "Flujo de 1725 lm capaz de bañar dos paredes en esquina",
+        "Compatible con Matter para Apple Home, Alexa y Google Home",
+        "Cabezal blanco cálido/frío separado de los diodos RGBIC"
+      ],
+      "pros": [
+        "Permite crear una capa ambiental indirecta muy suave rebotando en la pared",
+        "Regulación continua hasta el 1 % sin parpadeo visible en cámara",
+        "Sustituye obras de foseado perimetral en pisos de alquiler"
+      ],
+      "cons": [
+        "Su perfil lineal no sirve como luz de lectura directa sobre un libro",
+        "Precio superior al de una lámpara de pie tradicional con bombilla E27"
+      ],
+      "analysis": "En un esquema de tres capas, el error más común en salones y salas de estar ya construidos es depender exclusivamente de los puntos de techo. La Govee Floor Lamp 2 H607C resuelve la capa ambiental y de acento de forma simultánea gracias a sus 1725 lúmenes orientados hacia el vértice de dos paredes. Al proyectar el flujo contra el revestimiento vertical en lugar de apuntar hacia los ojos, elimina el índice de deslumbramiento (UGR) y amplía visualmente la esquina. A diferencia de la primera generación (Lyra), incorpora blanco dedicado regulable desde 2200K hasta 6500K y soporte nativo Matter, lo que facilita integrarla en escenas nocturnas junto a apliques o bombillas inteligentes sin depender de una sola aplicación.",
+      "queryES": "Govee Floor Lamp 2 H607C",
+      "queryUS": "Govee Floor Lamp 2 H607C"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué un único punto de luz central arruina la percepción del espacio",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una habitación depende de una sola lámpara en el centro del techo, toda la energía luminosa cae desde arriba en dirección vertical. Ese esquema aplana las texturas de las paredes, proyecta sombras duras bajo las cejas y los muebles, y obliga a subir la potencia de la bombilla para poder leer o trabajar en una esquina alejada. El resultado es un ambiente plano parecido al de una oficina antigua, aunque el mobiliario sea cálido.",
+        "La regla de las tres capas corrige este problema repartiendo los lúmenes en distintas alturas y ángulos. En lugar de concentrar 2400 lúmenes en un solo casquillo E27 central, un diseño profesional reparte ese mismo flujo entre un foseado o plafón suave (800 lm), una lámpara de lectura junto al sofá (450 lm) y dos acentos cálidos hacia cortinas o estanterías (2 × 400 lm). El consumo eléctrico total en vatios es prácticamente idéntico, pero la sensación de profundidad y confort visual cambia por completo."
+      ],
+      "bullets": [
+        "Evita sombras marcadas bajo muebles altos, mesas de centro y estanterías.",
+        "Permite apagar la luz general por la noche dejando encendidas solo las capas bajas.",
+        "Mejora la reproducción cromática percibida al iluminar materiales en ángulo rasante."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si tu salón tiene un solo interruptor en la pared, usa enchufes inteligentes o bombillas conectadas en las lámparas auxiliares para encender cada capa por separado sin picar tabiques."
+      }
+    },
+    {
+      "heading": "Capa 1: Iluminación general para orientarse con seguridad",
+      "level": 2,
+      "paragraphs": [
+        "La capa general cumple una función práctica: proporcionar luz uniforme suficiente para circular, limpiar o recoger sin tropezar. En viviendas de España y Latinoamérica, el nivel recomendado para zonas de paso, salones y dormitorios oscila entre 100 y 200 lux sobre el plano útil. Para calcular los lúmenes necesarios, basta multiplicar los metros cuadrados de la estancia por esos lux: un salón de 20 m² necesita entre 2000 y 4000 lúmenes globales, aunque no todos deben salir del techo.",
+        "Para que la luz general no resulte agresiva, conviene elegir luminarias con difusor opal o ángulo de apertura amplio (100° a 120°) y empotrados con óptica rehundida que oculten la fuente LED a la vista directa. En techos bajos (2,40 a 2,55 metros), los plafones extraplanos o los focos de haz ancho espaciados cada 1,5 metros evitan el efecto cueva en las esquinas sin crear deslumbramiento."
+      ],
+      "bullets": [
+        "Temperatura recomendada: 2700K–3000K en descanso y salón; 4000K en cocina y lavadero.",
+        "Separación de focos empotrados respecto a la pared: mínimo 50–60 cm para evitar arcos de luz irregulares salvo que busques bañar la pared."
+      ]
+    },
+    {
+      "heading": "Capa 2: Iluminación puntual o de tarea donde trabajan tus ojos",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde la fotometría marca la diferencia frente a la fatiga ocular. Leer un libro, cortar verduras sobre la encimera o teclear frente al monitor exige entre 300 y 500 lux concentrados sobre la superficie de trabajo, con un índice de reproducción cromática CRI ≥ 90 para distinguir matices y evitar cansancio visual. Intentar alcanzar 500 lux con la luz general del techo dispararía el consumo y encandilaría al resto de personas en la sala.",
+        "La solución consiste en acercar la fuente de luz a la tarea usando ópticas cerradas (36° a 60°) o pantallas opacas orientables. Una lámpara de lectura junto al sillón equipada con una bombilla de 400 a 500 lúmenes a 3000K ofrece más claridad sobre la página que un plafón de 2000 lúmenes a dos metros de distancia, porque la iluminancia disminuye con el cuadrado de la distancia (ley inversa del cuadrado)."
+      ],
+      "bullets": [
+        "Encimera de cocina: tira LED bajo mueble alto en 4000K con difusor opal (800–1000 lm/metro).",
+        "Mesa de comedor: luminaria colgante situada entre 70 y 85 cm por encima del tablero para no tapar rostros.",
+        "Escritorio: barra de luz asimétrica sobre el monitor o flexo articulado colocado en el lado contrario a la mano dominante."
+      ]
+    },
+    {
+      "heading": "Capa 3: Iluminación de acento y contraste 3:1 en paredes",
+      "level": 2,
+      "paragraphs": [
+        "La capa de acento es la responsable de que un interior parezca diseñado por un estudio de arquitectura. Su objetivo no es iluminar tareas, sino destacar puntos focales: un cuadro, una pared de piedra o ladrillo, una librería o las cortinas. Los diseñadores aplican la regla de contraste 3:1, haciendo que el objeto destacado reciba aproximadamente tres veces más iluminancia que el fondo circundante.",
+        "Para lograr ese contraste limpio sin manchar toda la pared, se utilizan proyectores de carril con ángulo estrecho (15° a 24°), tiras LED ocultas en candilejas o cornisas, y lámparas de pie verticales situadas en esquinas muertas. Reducir la temperatura de color a 2200K–2700K en esta capa refuerza la sensación de calidez nocturna y prepara el ritmo circadiano antes de dormir."
+      ],
+      "bullets": [
+        "Iluminación de cuadros: coloca el foco a una distancia de la pared equivalente a 1/3 de la altura del techo, apuntando en un ángulo de 30° para evitar reflejos en el cristal.",
+        "Luz rasante en texturas: sitúa tiras LED en perfil de aluminio a 5–10 cm del muro para resaltar relieve de madera o revoco."
+      ]
+    },
+    {
+      "heading": "Cómo combinar las tres capas en un salón o dormitorio paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar bombillas o luminarias, dibuja un plano rápido de la habitación marcando dónde te sientas, dónde lees y qué paredes quedan libres. Asigna primero la capa puntual a los puntos críticos (sofá, mesa, cabecero de cama), después define la capa de acento en las zonas visuales principales (mueble de TV, estantería, cortinero) y deja la capa general como respaldo regulable.",
+        "Si vives en una casa con instalación antigua de 220–240V (España, Argentina, Chile, Perú) o 110–127V (México, Colombia, Estados Unidos), verifica siempre que los reguladores de pared (dimmers) sean compatibles con LED de corte de fase (Trailing Edge) o utiliza bombillas inteligentes con regulación interna. De ese modo, podrás bajar la capa general al 25 % mientras mantienes la capa puntual al 80 % y el acento al 60 %."
+      ],
+      "callout": {
+        "label": "Regla rápida de equilibrio",
+        "text": "Nunca mezcles temperaturas separadas por más de 1000K dentro de la misma habitación (por ejemplo, 2700K en lámparas y 6500K en el techo): el ojo percibe el contraste como sucio o artificial."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista de comprobación antes de comprar luminarias por capas",
+    "paragraphs": [
+      "Revisa tres datos en la caja o ficha técnica de cada luminaria: temperatura de color coherente (2700K o 3000K para zonas de estar), índice de reproducción cromática CRI ≥ 90 en focos puntuales y posibilidad de regulación sin parpadeo. Comprar tres luminarias con el mismo tono Kelvin de distintos fabricantes garantiza que los blancos coincidan cuando estén encendidas a la vez.",
+      "Si no puedes abrir rozas para añadir interruptores independientes en la pared, apóyate en tiras LED con mando o protocolos Matter/Zigbee/Wi-Fi agrupados en escenas (‘Día’, ‘Lectura’, ‘Cine’). Así aprovecharás la regla de las tres capas desde el primer día con inversión mínima y sin obras."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas lámparas hacen falta en un salón de 20 m² para cumplir la regla de las tres capas?",
+      "answer": "En un salón estándar de 20 m² suele bastar con cuatro o cinco puntos bien repartidos: una fuente general en techo (plafón o cuatro empotrables difusos), una lámpara de lectura junto al sofá, una luminaria colgante sobre la mesa de comedor y una o dos luces de acento (lámpara de pie en esquina o tira LED trasera en el mueble del televisor)."
+    },
+    {
+      "question": "¿Se pueden mezclar bombillas de 2700K y 3000K en la misma habitación?",
+      "answer": "Sí, esa diferencia de 300K es sutil y funciona muy bien en interiorismo: puedes usar 3000K en la luz general o de lectura para mantener nitidez, y 2700K o 2200K en lámparas de mesa y acentos nocturnos para aportar calidez sin que parezcan colores discordantes."
+    },
+    {
+      "question": "¿Qué porcentaje de lúmenes debe aportar cada capa?",
+      "answer": "Como referencia práctica en vivienda, la capa general aporta entre el 40 % y el 50 % del flujo total disponible (usándose regulada al 30–50 % por la noche), la capa puntual cubre un 30–35 % en zonas concretas y la capa de acento representa el 15–25 % restante para dar profundidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "mejores-lamparas-mesita-noche-tactiles-inteligentes"
+  ]
+}

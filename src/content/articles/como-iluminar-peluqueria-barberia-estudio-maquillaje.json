@@ -1,0 +1,184 @@
+{
+  "id": 148,
+  "slug": "como-iluminar-peluqueria-barberia-estudio-maquillaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Cómo Iluminar una Peluquería, Barbería o Estudio de Maquillaje (CRI 95+)",
+  "metaDescription": "Por qué elegir 4000K–4500K con CRI ≥ 95 y R9 alto es vital para evaluar tintes rubios, degradados y tonos de piel sin sorpresas a la salida.",
+  "primaryKeyword": "como iluminar peluqueria barberia estudio maquillaje",
+  "secondaryKeywords": [
+    "como iluminar peluqueria barberia estudio maquillaje guia",
+    "como iluminar peluqueria barberia estudio maquillaje calculo",
+    "como iluminar peluqueria barberia estudio maquillaje consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips CoreLine Panel CRI 90+"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Panel LED / Aplique vertical / Aro difusión",
+    "lumensRange": "500 – 1000 lux en plano de trabajo",
+    "kelvinRange": "4000K – 4500K (Blanco neutro fiel)",
+    "criOrIp": "CRI ≥ 90–95 · R9 > 60 · UGR < 19",
+    "keyAlert": "Evita tubos o paneles de 6000K con CRI 80: apagan los matices cobrizos, enfrían los rubios y generan sombras duras bajo ojos y barbilla."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1424,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminar correctamente una peluquería, barbería o estudio de maquillaje necesitas entre 500 y 750 lux en zona de corte y hasta 1000 lux en tocadores de coloración o maquillaje, usando luz blanca neutra de 4000K a 4500K con índice CRI ≥ 90 (ideal CRI 95+ y R9 > 60). Combina iluminación general difusa de bajo deslumbramiento (UGR < 19) con luz vertical bilateral a la altura del rostro para eliminar sombras.",
+  "comparisonTable": {
+    "caption": "Parámetros fotométricos recomendados por zona en salones de belleza",
+    "headers": [
+      "Zona del salón",
+      "Iluminancia objetivo",
+      "Temperatura (Kelvin)",
+      "CRI / R9 mínimo",
+      "Tipo de luminaria ideal"
+    ],
+    "rows": [
+      [
+        "Tocadores de corte y coloración",
+        "750 – 1000 lux",
+        "4000K – 4500K",
+        "CRI ≥ 95 · R9 > 60",
+        "Paneles CRI 90+ y apliques verticales laterales"
+      ],
+      [
+        "Sillón de barbería (degradados/fade)",
+        "700 – 900 lux",
+        "4000K – 4500K",
+        "CRI ≥ 90 · R9 > 50",
+        "Luz cenital uniforme + foco lineal lateral"
+      ],
+      [
+        "Estudio de maquillaje profesional",
+        "800 – 1000 lux",
+        "4000K – 5000K",
+        "CRI ≥ 95 · R9 > 75",
+        "Dos tiras/apliques verticales a 45° + difusor"
+      ],
+      [
+        "Zona de lavacabezas y espera",
+        "200 – 300 lux",
+        "3000K",
+        "CRI ≥ 85",
+        "Downlights regulables o luz indirecta cálida"
+      ],
+      [
+        "Escaparate y recepción",
+        "500 – 750 lux",
+        "3500K – 4000K",
+        "CRI ≥ 90",
+        "Proyectores de carril con haz de 24°–36°"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips CoreLine Panel RC132V LED 60x60 CRI 90+",
+      "badge": "Estándar Profesional Salón",
+      "bestFor": "Techo técnico de peluquerías, barberías y cabinas estéticas",
+      "powerAndLumens": "34W · 3600–4300 lm (hasta 126 lm/W)",
+      "kelvinAndCri": "4000K · CRI ≥ 90 · UGR < 19",
+      "protocolOrSocket": "220–240V AC (driver integrado sin parpadeo)",
+      "priceRange": "55–75 € / $",
+      "keySpecs": [
+        "Óptica microprismática UGR < 19 sin deslumbramiento en espejo",
+        "Índice de reproducción cromática CRI ≥ 90 real",
+        "Driver flicker-free apto para grabación en móvil/cámara",
+        "Vida útil L80 de 50.000 horas"
+      ],
+      "pros": [
+        "Uniformidad excelente para evaluar tintes y degradados",
+        "No genera parpadeo (banding) en vídeos de redes sociales",
+        "Instalación rápida en falso techo estándar de 60x60 cm"
+      ],
+      "cons": [
+        "Versión estándar no regulable (requiere versión DALI para dimmer)",
+        "En 110–127V (México/EE. UU.) debe verificarse referencia multivoltaje"
+      ],
+      "analysis": "El panel Philips CoreLine RC132V en versión de 4000K y óptica UGR < 19 resuelve el problema principal de los paneles baratos de 60x60 cm: el deslumbramiento molesto reflejado en los espejos frontales y la deriva verdosa en fotografías. Su flujo de hasta 4300 lúmenes permite alcanzar 750 lux en el plano de trabajo con una densidad moderada de luminarias, manteniendo una fidelidad cromática consistente entre rubios fríos, cobrizos y castaños. Al incorporar driver libre de parpadeo, las barberías y estilistas que graban el resultado final con el móvil evitan líneas negras horizontales en vídeo. Es una base sólida para iluminación general que conviene complementar con apliques verticales en cada tocador.",
+      "queryES": "Philips CoreLine Panel 60x60 4000K UGR19",
+      "queryUS": "Philips CoreLine LED Panel 4000K CRI 90"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué 4000K–4500K y CRI ≥ 95 deciden el éxito de un tinte o maquillaje",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso al reformar una peluquería o barbería es instalar tubos LED o paneles comerciales de 6000K–6500K con CRI 80 porque dan sensación de mayor brillo. Un espectro con CRI 80 recorta la banda roja profunda (valor R9 cercano a 0 o negativo), lo que apaga los tonos piel, convierte los rubios cálidos en tonos verdosos o ceniza artificiales y oculta matices cobrizos o violáceos hasta que el cliente sale a la calle bajo luz solar.",
+        "La temperatura de color ideal para trabajo técnico de coloración y maquillaje se sitúa entre 4000K y 4500K. Este blanco neutro reproduce con equilibrio la luz diurna de media mañana sin teñir el rostro de amarillo (como ocurre a 2700K–3000K) ni de azul clínico (6000K+). Exigir un CRI ≥ 90 como mínimo —y CRI 95+ con R9 > 60 en estaciones de color y maquillaje— garantiza que la carta de tintes y las bases fluidas se lean igual dentro del local que en exterior."
+      ],
+      "bullets": [
+        "CRI ≥ 90 (Ra): mínimo exigible para corte, barbería y peinado general.",
+        "CRI ≥ 95 con R9 > 60: imprescindible en colorimetría, mechas balayage y maquillaje social o nupcial.",
+        "Flicker-free (PstLM < 1): evita fatiga visual tras 8 horas de jornada y elimina parpadeos al grabar Reels o TikToks."
+      ],
+      "callout": {
+        "label": "Regla de oro en colorimetría",
+        "text": "Si mezclas tintes en un rincón con 3000K y aplicas bajo un foco de 6000K, tu ojo perderá la referencia del matiz. Mantén exactamente los mismos Kelvin y CRI en la zona de laboratorio y en los tocadores."
+      }
+    },
+    {
+      "heading": "Geometría de la luz: cómo evitar sombras bajo ojos, nariz y barbilla",
+      "level": 2,
+      "paragraphs": [
+        "Colocar un downlight potente justo encima de la cabeza del cliente es el fallo geométrico más habitual en barberías y estudios de maquillaje. La luz estrictamente cenital proyecta sombras duras debajo de las cejas, la nariz, los pómulos y el mentón, dificultando la precisión al perfilar barbas, corregir ojeras o detectar pequeños saltos en un degradado (fade).",
+        "La solución técnica consiste en combinar dos capas: una iluminación general uniforme en techo (paneles UGR < 19 o luminarias lineales suspendidas situadas ligeramente por delante del espejo, nunca detrás de la silla) y dos fuentes verticales situadas a izquierda y derecha del espejo a la altura del rostro. Esta iluminación bilateral rellena el rostro de forma homogénea sin generar brillos especulares en la piel."
+      ],
+      "bullets": [
+        "Distancia en tocador: separa los apliques verticales entre 70 y 90 cm entre sí, centrados en el espejo.",
+        "Altura del centro óptico: alinea el centro de la luz vertical a unos 145–155 cm del suelo para cubrir clientes sentados.",
+        "Difusor opal obligatorio: nunca dejes diodos LED SMD a la vista junto al espejo; el deslumbramiento directo contrae la pupila del cliente y del profesional."
+      ]
+    },
+    {
+      "heading": "Cálculo rápido de lúmenes y consumo para tu local",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular cuántos lúmenes totales necesita la zona de trabajo, multiplica la superficie útil en metros cuadrados por la iluminancia objetivo (750 lux en peluquería o barbería) y divide entre un factor de utilización realista de 0.70 (descontando pérdidas por paredes oscuras o muebles). En una barbería de 30 m² con paredes gris antracita, necesitarás: (30 × 750) / 0.70 = 32.140 lúmenes efectivos.",
+        "Con paneles LED eficientes de 120 lm/W, esos 32.140 lúmenes suponen apenas 268W de potencia instalada (por ejemplo, 8 paneles de 34W y 4000 lm cada uno). Con una tarifa eléctrica media de 0,18 €/kWh en España o equivalente en Latinoamérica y 10 horas diarias de apertura (25 días al mes), el consumo mensual de toda la iluminación principal será de 67 kWh, unos 12 € al mes. En contraste, el lavacabezas conviene separarlo en un circuito independiente regulable a 3000K y 200 lux para favorecer la relajación."
+      ],
+      "callout": {
+        "label": "Paredes oscuras en barberías",
+        "text": "Las barberías con paredes negras, ladrillo visto o madera oscura absorben hasta un 40% de la luz reflejada. Aumenta un 25% los lúmenes calculados frente a un salón de paredes blancas."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist de compra antes de encargar las luminarias del salón",
+    "paragraphs": [
+      "Antes de comprar paneles o espejos con luz integrada, solicita siempre la ficha fotométrica completa al fabricante o verifica en Amazon las especificaciones de CRI, temperatura en Kelvin y factor de deslumbramiento. Desconfía de luminarias económicas que solo indican 'luz día' o 'alta luminosidad' sin especificar el índice Ra ni el valor R9.",
+      "Verifica también la tensión de red según tu país: 220–240V a 50Hz en España, Argentina, Chile o Perú frente a 110–127V a 60Hz en México o Colombia, aunque la mayoría de drivers profesionales actuales admiten rango universal 100–277V. Por último, separa los encendidos por zonas (escaparate, tocadores, lavacabezas y almacén) para ahorrar energía en horas de baja afluencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor 4000K o 5000K para maquillaje y peluquería?",
+      "answer": "4000K–4500K es el punto más equilibrado para uso mixto porque mantiene fidelidad en tintes rubios, cobrizos y tonos piel sin enfriar el ambiente. 5000K puede usarse en estudios de maquillaje editorial o fotografía si cuenta con CRI ≥ 95 real, pero a menudo resulta demasiado frío y clínico si el CRI es inferior a 90."
+    },
+    {
+      "question": "¿Sirven los aros de luz (ring light) como iluminación principal del puesto?",
+      "answer": "No como iluminación única. Un aro de luz sirve para grabación puntual de vídeo o fotografía frontal de belleza, pero si se usa durante horas frente al espejo cansa la vista por contraste excesivo con el fondo y proyecta un reflejo circular antinatural en el iris y en las gafas."
+    },
+    {
+      "question": "¿Qué valor de CRI necesito como mínimo para no fallar con los tintes?",
+      "answer": "El mínimo aceptable en zona de corte es CRI 90, pero en tocadores de colorimetría, mechas y maquillaje deberías exigir CRI ≥ 95 con R9 superior a 60. La diferencia es inmediata al distinguir subtonos ceniza, beige, rosados y cobrizos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "mejores-lamparas-led-cultivo-plantas-interior",
+    "mejores-luces-streaming-elgato-key-light-logitech-litra",
+    "mejores-paneles-led-cultivo-sansi-spider-farmer-mars-hydro"
+  ]
+}

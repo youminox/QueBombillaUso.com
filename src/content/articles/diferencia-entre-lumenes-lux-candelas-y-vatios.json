@@ -1,0 +1,176 @@
+{
+  "id": 24,
+  "slug": "diferencia-entre-lumenes-lux-candelas-y-vatios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Diferencia entre Lúmenes, Lux, Candelas y Vatios Explicada Fácil",
+  "metaDescription": "Aprende a interpretar cualquier caja de bombillas LED en 2 minutos: qué mide cada unidad fotométrica y por qué ya no debes comprar solo por vatios.",
+  "primaryKeyword": "diferencia entre lumenes lux candelas y vatios",
+  "secondaryKeywords": [
+    "diferencia entre lumenes lux candelas y vatios guia",
+    "diferencia entre lumenes lux candelas y vatios calculo",
+    "diferencia entre lumenes lux candelas y vatios consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips LED Classic E27 EyeComfort"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Unidades Fotométricas SI",
+    "lumensRange": "lm · lx · cd · W",
+    "kelvinRange": "Independiente del color",
+    "criOrIp": "Fórmula clave: 1 lx = 1 lm / m²",
+    "keyAlert": "Los vatios (W) solo miden consumo eléctrico, nunca cantidad de luz; una LED de 7W puede dar los mismos 806 lúmenes que una incandescente de 60W."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1322,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los vatios (W) miden únicamente la electricidad que consume la bombilla, mientras que los lúmenes (lm) miden la cantidad total de luz emitida en todas direcciones. Las candelas (cd) indican la intensidad concentrada en un haz direccional (como un foco GU10) y los lux (lx) miden cuánta luz llega realmente a una superficie concreta (1 lux = 1 lumen por metro cuadrado).",
+  "comparisonTable": {
+    "caption": "Resumen técnico de unidades fotométricas y eléctricas en iluminación LED",
+    "headers": [
+      "Unidad",
+      "Símbolo",
+      "Qué mide exactamente",
+      "Dónde aparece",
+      "Ejemplo práctico"
+    ],
+    "rows": [
+      [
+        "Lumen",
+        "lm",
+        "Flujo luminoso total emitido por la bombilla",
+        "Caja de cualquier bombilla o tira LED",
+        "806 lm (equivale a una bombilla clásica de 60W)"
+      ],
+      [
+        "Lux",
+        "lx",
+        "Iluminancia recibida sobre 1 m² de superficie",
+        "Normativas, luxómetros y cálculo de salas",
+        "300–500 lx recomendados sobre un escritorio"
+      ],
+      [
+        "Candela",
+        "cd",
+        "Intensidad luminosa en una dirección concreta",
+        "Focos direccionales GU10, MR16, linternas",
+        "850 cd en un foco GU10 de 36° de apertura"
+      ],
+      [
+        "Vatio",
+        "W",
+        "Potencia eléctrica consumida (gasto en factura)",
+        "Etiqueta energética y casquillo máximo",
+        "7.5W LED vs 60W incandescente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips LED Classic E27 EyeComfort 7W (806 lm)",
+      "badge": "Referencia Práctica 806 lm",
+      "bestFor": "Comprobar en casa la relación real entre bajo consumo (7W) y flujo estándar (806 lm)",
+      "powerAndLumens": "7W · 806 lm (115 lm/W)",
+      "kelvinAndCri": "2700K · CRI 80",
+      "protocolOrSocket": "E27 · 220–240V · Filamento transparente/esmerilado",
+      "priceRange": "5–8 € / unidad",
+      "keySpecs": [
+        "Flujo omnidireccional de 806 lúmenes con solo 7 vatios de potencia",
+        "Eficacia de 115 lm/W (ahorra casi un 88 % frente a una de 60W)",
+        "Cumple el estándar EyeComfort sin parpadeo perceptible",
+        "Ángulo de apertura de 300° ideal para lámparas de techo o pantallas"
+      ],
+      "pros": [
+        "Ejemplo perfecto de cómo 7W generan la misma luz que 60W antiguos",
+        "Distribución homogénea en 300° sin zonas oscuras en el techo",
+        "Encendido instantáneo al 100 % del flujo luminoso"
+      ],
+      "cons": [
+        "No regulable en intensidad en su versión básica",
+        "En lámparas sin pantalla el filamento desnudo puede deslumbrar si se mira directo"
+      ],
+      "analysis": "La Philips LED Classic E27 de 7W ilustra a la perfección por qué comprar bombillas por vatios quedó obsoleto. Con apenas 7W de consumo eléctrico entrega exactamente 806 lúmenes en un ángulo casi esférico de 300°, replicando el flujo útil de una bombilla incandescente tradicional de 60W. Si la instalas en un dormitorio de 10 m² sin pérdidas por pantalla opaca, esos 806 lúmenes repartidos sobre la superficie equivalen a una iluminancia media de unos 80 lux brutos (suficientes para descanso y circulación, aunque necesitarás una lámpara auxiliar de lectura para alcanzar los 300 lux sobre el libro). Su consumo mensual con 4 horas de uso diario es de apenas 0.84 kWh.",
+      "queryES": "Philips LED Classic E27 7W 806 lm",
+      "queryUS": "Philips LED A19 Filament 800 lm E26"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Vatios (W) vs Lúmenes (lm): el error más común al comprar bombillas",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas, la potencia eléctrica medida en vatios (W) fue un atajo fiable para saber cuánta luz daba una bombilla incandescente porque todas tenían una eficacia similar (unos 12–15 lúmenes por vatio). Con la tecnología LED, esa relación directa desapareció: hoy conviven en el mercado bombillas LED económicas de 90 lm/W con modelos de alta eficiencia Clase A que alcanzan los 210 lm/W.",
+        "Esto significa que dos bombillas de exactamente 7W pueden emitir cantidades de luz muy distintas: una de gama básica entregará unos 630 lúmenes, mientras que una de última generación superará los 1,400 lúmenes con el mismo gasto en el recibo eléctrico. Por eso el único dato válido para comparar brillo total en la caja es el número de lúmenes (lm), mientras que los vatios solo sirven para calcular el consumo en kWh y verificar que no superas el límite térmico del portalámparas."
+      ],
+      "bullets": [
+        "Equivalencia 40W antigua: busca 470 lúmenes (consume 4W–5W en LED).",
+        "Equivalencia 60W antigua: busca 806 lúmenes (consume 4W–8W en LED).",
+        "Equivalencia 100W antigua: busca 1,521 lúmenes (consume 10W–15W en LED)."
+      ]
+    },
+    {
+      "heading": "Qué miden los Lux (lx) y cómo calcularlos en tu habitación",
+      "level": 2,
+      "paragraphs": [
+        "Mientras el lumen mide la luz que sale de la bombilla, el lux (lx) mide la luz que aterriza sobre una superficie útil (una mesa, el suelo o una encimera de cocina). Matemáticamente, 1 lux equivale a 1 lumen distribuido uniformemente sobre 1 metro cuadrado. Esta diferencia explica por qué una misma bombilla de 1,000 lúmenes ilumina con mucha fuerza un aseo de 3 m² y se queda completamente corta en un salón de 25 m².",
+        "Para calcular rápidamente los lúmenes que necesitas en una estancia, multiplica los metros cuadrados de la habitación por el nivel de lux recomendado y añade un 20–30 % extra si tienes paredes oscuras o pantallas de tela densa que absorben luz. Por ejemplo, un despacho de 12 m² que requiere 300 lux en la zona de trabajo necesitará al menos 3,600 lúmenes totales combinando la luz de techo y el flexo de escritorio."
+      ],
+      "callout": {
+        "label": "Regla rápida de cálculo",
+        "text": "Lúmenes necesarios = Superficie (m²) × Lux objetivo × 1.25 (factor de absorción de paredes y difusores)."
+      }
+    },
+    {
+      "heading": "Para qué sirven las Candelas (cd) en focos y dicroicas",
+      "level": 2,
+      "paragraphs": [
+        "Las candelas (cd) miden la intensidad luminosa concentrada en un ángulo sólido determinado. Es el parámetro fundamental en focos empotrables GU10, proyectores de carril y linternas, donde no solo importa cuánta luz total sale del chip, sino hasta dónde llega proyectada gracias a la lente o reflector.",
+        "Dos focos GU10 de 400 lúmenes tendrán un comportamiento muy distinto según su óptica: uno con haz abierto de 110° repartirá esos 400 lm por toda la habitación (pocas candelas, en torno a 150 cd), mientras que uno con lente cerrada de 24° concentrará los mismos 400 lm en un cono estrecho superando las 1,500 candelas, ideal para destacar un cuadro o iluminar una mesa desde un techo de 3.5 metros de altura."
+      ]
+    },
+    {
+      "heading": "Cómo leer la etiqueta de cualquier bombilla paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Al coger una caja en tienda o revisar la ficha técnica en Amazon, sigue este orden lógico para no fallar nunca: primero verifica el casquillo y voltaje (E27/GU10 a 230V en Europa/Cono Sur o E26 a 120V en México/Colombia/EE. UU.); segundo comprueba los lúmenes totales (lm) según el tamaño de la estancia; tercero elige el ángulo de apertura (200°–300° para luz general, 36°–60° para focos puntuales).",
+        "Solo al final mira los vatios (W) para confirmar la eficiencia real dividiendo los lúmenes entre los vatios (lm/W). Cualquier bombilla LED moderna de calidad debería situarse por encima de los 100 lm/W en modelos estándar, o a partir de 160 lm/W si buscas la máxima clase energética A."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico para no volver a dudar",
+    "paragraphs": [
+      "Recuerda siempre esta analogía de fontanería: los lúmenes son el caudal total de agua que sale por la boquilla de una manguera; las candelas son la presión del chorro cuando cierras la boquilla para llegar más lejos; los lux son cuánta agua moja finalmente un metro cuadrado de césped; y los vatios son únicamente el precio de la factura del agua.",
+      "Si dominas estas cuatro magnitudes podrás dimensionar con precisión cualquier habitación sin depender de etiquetas ambiguas ni de equivalencias comerciales infladas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos lúmenes tiene una bombilla de 100 vatios?",
+      "answer": "Según el estándar oficial europeo, una bombilla incandescente clásica de 100W equivale a 1,521 lúmenes. En tecnología LED actual, ese mismo flujo de 1,521 lm se consigue consumiendo entre 10W y 14W (o incluso 7.5W en modelos Clase A ultraeficientes)."
+    },
+    {
+      "question": "¿Cuántos lux necesito en un dormitorio o en un salón?",
+      "answer": "Para iluminación general de ambiente, un dormitorio necesita entre 100 y 150 lux (con puntos de 300 lux en las mesillas si lees), mientras que un salón se mueve entre 150 y 250 lux. En cocinas, baños frente al espejo y zonas de estudio conviene alcanzar entre 300 y 500 lux."
+    },
+    {
+      "question": "¿Puedo convertir directamente lúmenes a lux sin saber la distancia?",
+      "answer": "No de forma exacta, porque los lux dependen del área sobre la que se reparte la luz y de la distancia a la fuente (ley del inverso del cuadrado). Como aproximación rápida para luz general en techos estándar de 2.5 metros, divide los lúmenes totales entre los metros cuadrados de la habitación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": 228,
+  "slug": "como-iluminar-vitrinas-colecciones-y-acuarios-plantados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Cómo Iluminar Vitrinas, Colecciones y Acuarios sin Calor ni Algas",
+  "metaDescription": "Ventajas de los LED sin radiación UV/infrarroja para no decolorar figuras ni libros y cómo dosificar fotoperiodo y Kelvin (6500K) en acuarios.",
+  "primaryKeyword": "como iluminar vitrinas colecciones y acuarios led",
+  "secondaryKeywords": [
+    "como iluminar vitrinas colecciones y acuarios led guia",
+    "como iluminar vitrinas colecciones y acuarios led calculo",
+    "como iluminar vitrinas colecciones y acuarios led consejos"
+  ],
+  "amazonBrandsModels": [
+    "BTF-Lighting COB 24V / Pantalla LED Acuario"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tira LED 24V COB / Pantalla WRGB",
+    "lumensRange": "400 – 900 lm/m (vitrinas) · 30–50 lm/L (acuarios)",
+    "kelvinRange": "3000K–4000K (colecciones) · 6500K (acuarios)",
+    "criOrIp": "CRI ≥ 90 · IP20 (vitrina) / IP67 (acuario)",
+    "keyAlert": "Superar las 8 horas de luz intensa en un acuario sin CO2 dispara las algas filamentosas; en vitrinas evita los halógenos por su emisión IR y UV."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1361,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminar vitrinas y colecciones sin decolorar PVC, resina o papel, utiliza tiras LED COB de 24V con CRI ≥ 90 y 3000K–4000K en perfil de aluminio, ya que carecen de radiación UV e infrarroja. En acuarios plantados, emplea pantallas LED de 6500K o espectro WRGB con 25 a 45 lm/litro y un fotoperiodo controlado de 6 a 8 horas mediante temporizador para evitar brotes de algas.",
+  "comparisonTable": {
+    "caption": "Parámetros fotométricos recomendados según el tipo de vitrina o acuario",
+    "headers": [
+      "Aplicación",
+      "Temperatura (K)",
+      "Flujo o Intensidad",
+      "CRI / Espectro",
+      "Grado IP y Fotoperiodo"
+    ],
+    "rows": [
+      [
+        "Vitrina de figuras (PVC / resina / LEGO)",
+        "4000K (blanco neutro)",
+        "400 – 650 lm/m",
+        "CRI ≥ 90 (sin UV)",
+        "IP20 · Encendido bajo demanda"
+      ],
+      [
+        "Librería y cómics antiguos",
+        "2700K – 3000K",
+        "300 – 450 lm/m",
+        "CRI ≥ 90 (R9 > 50)",
+        "IP20 · Sensor de puerta o dimmer"
+      ],
+      [
+        "Acuario plantado low-tech (sin CO2)",
+        "6500K (luz día)",
+        "20 – 30 lm/litro",
+        "Full Spectrum + pico 450/660 nm",
+        "IP67 · 6 a 7 horas diarias"
+      ],
+      [
+        "Acuario plantado high-tech (con CO2)",
+        "6500K – 7500K WRGB",
+        "40 – 60 lm/litro",
+        "WRGB regulable por canal",
+        "IP67 · 7 a 8 horas con rampa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BTF-LIGHTING Tira LED COB 24V 4000K CRI90+ (5m)",
+      "badge": "Estándar de Vitrinas Sin Puntos",
+      "bestFor": "Coleccionistas de figuras, maquetas, relojes o libros que buscan una línea de luz continua y fiel",
+      "powerAndLumens": "10W/m · ~950 lm/m (95 lm/W)",
+      "kelvinAndCri": "4000K neutro (o 3000K cálido) · CRI ≥ 90",
+      "protocolOrSocket": "24V DC · Corte cada 50 mm · Dimmer PWM",
+      "priceRange": "18–26 € / $",
+      "keySpecs": [
+        "320 a 480 chips por metro con fósforo continuo",
+        "Sin emisión UV ni calor radiante frontal",
+        "Ancho de PCB de 8 mm compatible con perfil estándar",
+        "Regulable del 5 % al 100 % con controlador de 24V"
+      ],
+      "pros": [
+        "Elimina el efecto punteado al reflejarse sobre baldas de cristal o metacrilato",
+        "Reproducción cromática CRI 90+ que respeta los pigmentos originales de las piezas",
+        "Baja caída de tensión en tiradas de hasta 5 metros gracias a los 24V"
+      ],
+      "cons": [
+        "Requiere fuente de alimentación de 24V y perfil de aluminio vendidos aparte",
+        "No es sumergible (IP20); para acuarios exige pantalla estanca específica"
+      ],
+      "analysis": "La tira COB de 24V de BTF-LIGHTING resuelve el problema clásico de las vitrinas con estantes de vidrio: el reflejo de decenas de puntos SMD individuales sobre las figuras. Gracias a su densidad de diodos encapsulados bajo una banda continua de fósforo, emite un haz uniforme de 180 grados sin radiación ultravioleta ni calor infrarrojo hacia el objeto. Al trabajar a 24V y 10W por metro, puedes recortarla cada 5 centímetros, alojarla en un perfil angular de 45° y regularla al 40 %–50 % de brillo para obtener una iluminación museística con un consumo inferior a 15W en una vitrina completa.",
+      "queryES": "BTF-LIGHTING COB 24V 4000K CRI90 tira LED",
+      "queryUS": "BTF-LIGHTING COB LED Strip 24V 4000K CRI90"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los LED protegen tus figuras, libros y maquetas frente a halógenos",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, las vitrinas de salón montaron dicroicas halógenas de 20W o 35W que alcanzaban más de 150 °C en el frontal y emitían radiación infrarroja (IR) y pequeñas dosis de ultravioleta (UV). Esa combinación acelera el amarilleamiento del plástico ABS, reseca las juntas de PVC de las figuras de colección y degrada las tintas de cómics o portadas antiguas en pocos meses.",
+        "Un diodo LED blanco de calidad (fósforo azul excitado a 450 nm) prácticamente no emite en la banda UV (<380 nm) ni proyecta calor radiante en el haz luminoso. El calor generado en la unión semiconductora se disipa hacia atrás a través del perfil de aluminio. Aun así, conviene mantener la potencia contenida: entre 4W y 8W por metro lineal dentro de una vitrina cerrada basta para destacar detalles sin elevar la temperatura interior más de 2 °C."
+      ],
+      "bullets": [
+        "Elige siempre CRI ≥ 90 (idealmente R9 > 50) para que los rojos, pieles y dorados no se vean apagados.",
+        "Usa 3000K en muebles de madera oscura o libros; reserva 4000K para vitrinas blancas, metálicas o maquetas técnicas.",
+        "Evita instalar tiras LED pegadas directamente sobre melamina o cristal sin perfil disipador."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si tu vitrina tiene puertas batientes de cristal, añade un microinterruptor magnético en el marco o un sensor PIR en la base para que las tiras solo enciendan cuando estás delante, reduciendo horas de exposición innecesarias."
+      }
+    },
+    {
+      "heading": "Cálculo térmico y de fuentes de alimentación en muebles cerrados",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el LED no proyecte calor frontal, una tira de 14W/m instalada en cuatro baldas de 80 cm suma 3,2 metros y casi 45W disipados dentro de una caja casi hermética. Con un regulador PWM de 24V bajando el brillo al 50 %, el consumo cae a 22W y la vida útil de los diodos se duplica.",
+        "Para dimensionar el transformador (driver de 24V DC), multiplica los vatios por metro de la tira por la longitud total instalada y añade un margen de seguridad del 20 %. Por ejemplo, 4 metros de tira de 9,6W/m equivalen a 38,4W nominales, por lo que una fuente silenciosa de 24V y 50W (aprox. 2,1A) trabajará fría y sin zumbidos."
+      ],
+      "bullets": [
+        "Trabaja a 24V en lugar de 12V para usar cables más finos (0,5 mm²) y ocultarlos en la ranura trasera.",
+        "Coloca la fuente de alimentación fuera de la vitrina (encima o detrás del zócalo) para evacuar su propio calor."
+      ]
+    },
+    {
+      "heading": "Cómo dosificar Kelvin, lúmenes y fotoperiodo en acuarios plantados",
+      "level": 2,
+      "paragraphs": [
+        "En un acuario plantado el objetivo cambia por completo: las plantas acuáticas necesitan energía fotosintéticamente activa (PAR) en las bandas azul (440–460 nm) y roja (650–670 nm), además de una luz blanca nítida de 6500K que simule la luz solar de mediodía y realce el verde de la flora.",
+        "El error más habitual al pasar a LED es dejar la pantalla encendida 10 o 12 horas seguidas a máxima potencia. Sin inyección de CO2 ni abonado equilibrado, ese exceso de fotones no puede ser aprovechado por las plantas superiores y alimenta de inmediato a las algas punto verde, diatomeas o filamentosas."
+      ],
+      "bullets": [
+        "Acuario de 60 litros sin CO2: apunta a 1.500–1.800 lúmenes totales (25–30 lm/L) y 6,5 horas diarias.",
+        "Acuario de 100 litros con CO2 y plantas tapizantes: sube a 4.000–5.000 lúmenes (40–50 lm/L) en 7–8 horas.",
+        "Programa una rampa de amanecer/anochecer de 30 minutos para no estresar a los peces al encender."
+      ]
+    },
+    {
+      "heading": "Seguridad eléctrica y protección frente a humedad (IP65 vs IP67)",
+      "level": 2,
+      "paragraphs": [
+        "La evaporación constante y las salpicaduras del filtro o burbujeador degradan rápidamente cualquier tira doméstica IP20. Sobre un acuario abierto o bajo tapa cerrada debes utilizar exclusivamente pantallas certificadas IP65 o IP67 alimentadas a baja tensión de seguridad (12V o 24V DC), dejando el transformador lejos del nivel del agua.",
+        "En zonas de 220–240V (España, Argentina, Chile, Perú) y 110–127V (México, Colombia, Estados Unidos), instala siempre un bucle de goteo en el cable antes de llegar al enchufe o regleta para que ninguna gota de condensación resbale hacia la toma de corriente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido antes de comprar",
+    "paragraphs": [
+      "Antes de elegir iluminación, separa ambos mundos: para vitrinas y librerías prioriza tiras COB de 24V con CRI ≥ 90, perfiles de aluminio y dimmer para mantener baja la carga térmica; para acuarios exige pantallas estancas IP67 de 6500K o WRGB con temporizador fijo de 6 a 8 horas y potencia ajustada a los litros reales del tanque."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los LED decoloran las figuras de colección o los cómics?",
+      "answer": "No de forma significativa si usas LED blancos de calidad sin emisión UV y mantienes una intensidad moderada (400–600 lm/m). La decoloración se produce sobre todo por luz solar directa, tubos fluorescentes antiguos con pico UV o calor acumulado de lámparas halógenas."
+    },
+    {
+      "question": "¿Qué temperatura de color evita mejor las algas en un acuario?",
+      "answer": "Las algas no aparecen por usar 6500K o 7000K en sí, sino por exceso de horas de luz (más de 8 horas) o demasiada potencia sin CO2 ni nutrientes equilibrados. Un espectro de 6500K bien temporizado a 6–7 horas es el más seguro para empezar."
+    },
+    {
+      "question": "¿Puedo usar una tira LED IP65 normal de cocina dentro de un acuario con tapa?",
+      "answer": "No es recomendable. La silicona barata de las tiras IP65 domésticas se amarillea y agrieta con el vapor cálido continuo del acuario en pocos meses, reduciendo los lúmenes y oxidando las soldaduras. Usa pantallas encapsuladas en aluminio anodizado o resina epoxi IP67 diseñadas para acuariofilia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "mejores-lamparas-led-cultivo-plantas-interior",
+    "mejores-luces-streaming-elgato-key-light-logitech-litra",
+    "mejores-paneles-led-cultivo-sansi-spider-farmer-mars-hydro"
+  ]
+}

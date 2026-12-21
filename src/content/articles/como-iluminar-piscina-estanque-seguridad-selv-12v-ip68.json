@@ -1,0 +1,168 @@
+{
+  "id": 98,
+  "slug": "como-iluminar-piscina-estanque-seguridad-selv-12v-ip68",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-solares-y-exterior-jardin",
+  "title": "Cómo Iluminar una Piscina o Estanque con Seguridad (SELV 12V e IP68)",
+  "metaDescription": "Por qué es obligatorio el transformador de aislamiento 12V fuera del vaso, diferencia entre 12V AC y DC en focos PAR56 y sellado de pasamuros.",
+  "primaryKeyword": "como iluminar piscina seguridad 12v ip68",
+  "secondaryKeywords": [
+    "como iluminar piscina seguridad 12v ip68 guia",
+    "como iluminar piscina seguridad 12v ip68 calculo",
+    "como iluminar piscina seguridad 12v ip68 consejos"
+  ],
+  "amazonBrandsModels": [
+    "Foco LED Piscina PAR56 12V IP68"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "PAR56 / Superficie 12V SELV",
+    "lumensRange": "1400 – 3600 lm",
+    "kelvinRange": "3000K – 6000K / RGB",
+    "criOrIp": "IP68 (sumergible) · SELV 12V",
+    "keyAlert": "Nunca conectes ni pruebes un foco de piscina de 12V directamente a 230V/120V ni utilices fuentes electrónicas sin aislamiento galvánico certificado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1234,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Iluminar una piscina o estanque con seguridad exige emplear luminarias sumergibles IP68 alimentadas exclusivamente en Muy Baja Tensión de Seguridad (SELV) a 12V mediante un transformador de aislamiento certificado situado fuera del volumen de protección (a más de 2–3,5 metros del borde), utilizando cable sumergible H07RN8-F y prensaestopas estancos.",
+  "comparisonTable": {
+    "caption": "Requisitos eléctricos y fotométricos para iluminación subacuática segura (SELV 12V)",
+    "headers": [
+      "Parámetro",
+      "Estándar obligatorio",
+      "Riesgo si se incumple",
+      "Recomendación práctica"
+    ],
+    "rows": [
+      [
+        "Tensión en el vaso (Zona 0)",
+        "12V AC o 12V DC (SELV)",
+        "Electrocución mortal en agua",
+        "Nunca superar 12V AC / 30V DC"
+      ],
+      [
+        "Transformador",
+        "Aislamiento de seguridad (EN 61558-2-6)",
+        "Derivación de 230V/120V al agua",
+        "Instalar en caseta seca o cuadro > 2 m"
+      ],
+      [
+        "Grado de protección",
+        "IP68 (inmersión continua)",
+        "Entrada de agua y cortocircuito",
+        "Cuerpo resinado completo o junta nueva"
+      ],
+      [
+        "Tipo de corriente (AC vs DC)",
+        "Según ficha del foco PAR56",
+        "Parpadeo o avería del puente LED",
+        "12V AC para sustitución de halógenos"
+      ],
+      [
+        "Cableado sumergido",
+        "H07RN8-F neopreno / sección 2x2,5–6 mm²",
+        "Degradación por cloro y caída de tensión",
+        "Dimensionar por distancia al foco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Foco LED Piscina PAR56 12V AC/DC 35W IP68 Resinado",
+      "badge": "Estándar Seguro de Sustitución PAR56",
+      "bestFor": "Reemplazar antiguos focos halógenos de 300W en nichos estándar de piscina",
+      "powerAndLumens": "35W · ~3200–3500 lm (blanco frío 6000K / cálido 3000K)",
+      "kelvinAndCri": "3000K / 6000K (o RGB con mando) · CRI ≥ 80",
+      "protocolOrSocket": "PAR56 · 12V AC/DC · IP68 encapsulado en resina",
+      "priceRange": "38–65 € / $",
+      "keySpecs": [
+        "Formato universal PAR56 (177 mm diámetro) compatible con nichos existentes",
+        "Interior totalmente relleno de resina epoxi impermeable (IP68 real)",
+        "Ahorro cercano al 88 % frente al halógeno clásico de 300W",
+        "Admite entrada tanto 12V AC (transformador toroidal antiguo) como 12V DC"
+      ],
+      "pros": [
+        "Aprovecha el transformador toroidal 12V AC existente si está en buen estado",
+        "El resinado integral evita condensación interna aunque falle una junta frontal",
+        "Flujo superior a 3.000 lm suficiente para vasos de hasta 8 x 4 metros"
+      ],
+      "cons": [
+        "Si es RGB, la sincronización de varios focos por pulsos puede desajustarse con el tiempo",
+        "No incluye nicho ni transformador de seguridad"
+      ],
+      "analysis": "Al sustituir un antiguo foco halógeno de 300W en una piscina existente, el formato PAR56 de 35W encapsulado en resina epoxi es la opción más fiable. A diferencia de los focos económicos con carcasa hueca que dependen únicamente de una junta tórica de goma, el bloque resinado impide que el agua clorada alcance la placa LED aunque haya variaciones de presión o temperatura. Su compatibilidad dual 12V AC/DC permite conectarlo directamente al transformador toroidal de seguridad ya instalado en la caseta de depuración, reduciendo el consumo de 300W a solo 35W con una luminosidad muy similar.",
+      "queryES": "Foco LED piscina PAR56 12V IP68 resinado",
+      "queryUS": "PAR56 12V IP68 LED pool light"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es el sistema SELV y por qué exige transformador de aislamiento",
+      "level": 2,
+      "paragraphs": [
+        "En el interior del vaso de una piscina o estanque (clasificado como Zona 0 en el Reglamento Electrotécnico de Baja Tensión REBT ITC-BT-31 en España y equivalente NEC 680 en América), el cuerpo humano sumergido presenta una resistencia eléctrica mínima. Por esta razón está estrictamente prohibido llevar tensión de red (230V o 120V) hasta el foco, e incluso utilizar autotransformadores convencionales.",
+        "La normativa exige alimentación SELV (Separated Extra-Low Voltage) a un máximo de 12V en corriente alterna o 30V en corriente continua sin ripple. Esto se logra mediante un transformador de seguridad con doble aislamiento galvánico entre el bobinado primario y el secundario: si ocurre un fallo interno, es físicamente imposible que la tensión de red pase al agua. Además, el transformador debe ubicarse fuera de las zonas de seguridad (normalmente en la caseta técnica o a más de 2 metros del borde) y protegido aguas arriba por un interruptor diferencial de alta sensibilidad (30 mA)."
+      ],
+      "bullets": [
+        "Nunca conectes un foco de piscina a un cargador o fuente conmutada barata sin certificación SELV (EN 61558-2-6).",
+        "En estanques de jardín con peces, respeta idéntico estándar 12V SELV para poder introducir las manos en mantenimiento."
+      ]
+    },
+    {
+      "heading": "Diferencia crítica entre 12V AC y 12V DC en focos LED de piscina",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al comprar focos LED subacuáticos es ignorar si trabajan en corriente alterna (AC) o continua (DC). Las piscinas construidas hace más de diez años llevan un transformador toroidal bobinado en la caseta que entrega 12V en corriente alterna (12V AC). Si conectas un foco diseñado exclusivamente para 12V DC a ese transformador AC, el foco parpadeará violentamente o quemará sus diodos en minutos.",
+        "Por el contrario, los focos PAR56 marcados como '12V AC/DC' incorporan un puente rectificador interno y pueden trabajar con ambos tipos de fuente. Si vas a instalar focos de superficie ultrafinos que exigen 12V DC pura, deberás sustituir el transformador toroidal antiguo por una fuente de alimentación estanca SELV de 12V DC específica para LED."
+      ],
+      "callout": {
+        "label": "Regla de cálculo de cable",
+        "text": "A 12V la caída de tensión es crítica: si el foco está a más de 10 metros de la caseta, usa cable sumergible de 2x4 mm² o 2x6 mm²; con cable fino de 1,5 mm² perderás brillo y los colores RGB fallarán."
+      }
+    },
+    {
+      "heading": "Sellado de pasamuros, nicho y mantenimiento sin vaciar la piscina",
+      "level": 2,
+      "paragraphs": [
+        "Cuando instalas un foco PAR56 en un nicho empotrado, el cable de alimentación entra por la parte trasera a través de un prensaestopas y sube por un tubo corrugado hasta la caja de registro estanca situada por encima del nivel máximo del agua (nunca por debajo del nivel de lámina de agua). Si la caja de conexiones queda enterrada bajo el nivel del agua sin resina de gel aislante, la presión hidrostática acabará inundándola.",
+        "Deja siempre entre 80 y 100 cm de cable enrollado dentro del nicho detrás del foco. Gracias a ese bucle de reserva podrás sacar el foco a la superficie sobre el borde de la piscina para cambiarlo en el futuro sin necesidad de vaciar ni una gota de agua."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist de seguridad antes de encender las luces del agua",
+    "paragraphs": [
+      "Verifica antes de nada la etiqueta de tu transformador actual en la caseta: comprueba la potencia en VA (un transformador de 100 VA puede alimentar cómodamente dos focos LED de 35W) y si la salida es 12V AC o 12V DC. Asegúrate también de que el cuadro eléctrico de la piscina cuente con diferencial de 30 mA operativo.",
+      "Para el color de la luz, el blanco frío (6000K) hace que el agua sobre gresite azul parezca más cristalina y turquesa, mientras que el blanco cálido (3000K) resulta más elegante en estanques naturales, revestimientos de piedra oscura o piscinas con acabado arena."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos focos LED necesito para iluminar una piscina de 8 x 4 metros?",
+      "answer": "Para una piscina estándar de 8 x 4 metros bastan dos focos LED PAR56 de 25W–35W (unos 2.500–3.500 lm cada uno) instalados en el lado largo mirando hacia el lado opuesto de la zona de estar, para evitar deslumbrar a quienes están fuera del agua."
+    },
+    {
+      "question": "¿Se puede probar un foco de piscina de 12V fuera del agua?",
+      "answer": "Solo durante unos pocos segundos (máximo 15–30 segundos) para comprobar que enciende antes de cerrarlo en el nicho. Los focos de piscina de alta potencia utilizan el propio agua como disipador térmico; encendidos al aire durante varios minutos pueden sobrecalentarse y dañarse."
+    },
+    {
+      "question": "¿Qué diferencia hay entre IP67 e IP68 en luces de estanque?",
+      "answer": "IP67 soporta únicamente inmersión accidental o temporal (hasta 1 metro durante 30 minutos). Para focos sumergidos de forma permanente en piscinas o estanques es obligatorio el grado IP68 especificado para inmersión continua a la profundidad de trabajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-focos-solares-exterior-sensor-movimiento",
+    "mejores-guirnaldas-luces-exterior-ip65-terraza",
+    "mejores-proyectores-led-exterior-cableados-ip66",
+    "mejores-luces-solares-jardin-caminos-vallas"
+  ]
+}

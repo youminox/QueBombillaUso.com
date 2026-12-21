@@ -1,0 +1,247 @@
+{
+  "id": 131,
+  "slug": "mejores-lamparas-pie-esquineras-rgbic-salon",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Mejores Lámparas de Pie Esquineras LED RGBIC para Salón y Setup",
+  "metaDescription": "Iluminación indirecta minimalista en esquina que transforma cualquier salón: comparativa de Govee Floor Lamp 2, Philips Hue Signe y alternativas económicas.",
+  "primaryKeyword": "mejores lamparas pie esquineras rgbic salon",
+  "secondaryKeywords": [
+    "mejores lamparas pie esquineras rgbic salon amazon",
+    "mejores lamparas pie esquineras rgbic salon opiniones",
+    "mejores lamparas pie esquineras rgbic salon especificaciones"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Lámpara Pie Vertical LED RGBIC / RGBICWW",
+    "lumensRange": "1000 lm – 2550 lm (iluminación indirecta)",
+    "kelvinRange": "2000K – 6500K + Gradiente Multicolor RGBIC",
+    "criOrIp": "CRI ≥ 80–90 · Altura 140–152 cm · Matter / Zigbee / Wi-Fi",
+    "keyAlert": "Evita modelos RGB básicos sin LEDs blancos dedicados (RGBICWW): sus blancos cálidos salen verdosos o rosados e inutilizan la lámpara para lectura o ambiente diario."
+  },
+  "amazonBrandsModels": [
+    "Govee Floor Lamp 2 H607C",
+    "Philips Hue Gradient Signe Pie",
+    "Govee Basic Floor Lamp H6076",
+    "Lepro Lámpara Esquinera RGBIC"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1702,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores lámparas de pie esquineras RGBIC proyectan un degradado de color o blanco cálido hacia la pared sin deslumbrar. La Govee Floor Lamp 2 (H607C) es la compra más equilibrada gracias a sus 1.725 lúmenes, LEDs blancos dedicados y soporte Matter; la Philips Hue Gradient Signe lidera en acabados de aluminio y sincronización Ambilight/Sync Box; la Govee Basic (H6076) y la Lepro RGBIC son las mejores alternativas económicas por debajo de 80 €.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores lámparas de pie esquineras RGBIC en Amazon",
+    "headers": [
+      "Modelo",
+      "Flujo luminoso",
+      "Tecnología LED",
+      "Conectividad",
+      "Altura y base"
+    ],
+    "rows": [
+      [
+        "Govee Floor Lamp 2 (H607C)",
+        "1.725 lm",
+        "RGBICWW (2200K–6500K)",
+        "Wi-Fi + Bluetooth + Matter",
+        "152 cm · Base iluminada"
+      ],
+      [
+        "Philips Hue Gradient Signe",
+        "2.550 lm",
+        "RGBW Gradiente (2000K–6500K)",
+        "Zigbee (Hue Bridge) + BT",
+        "146 cm · Aluminio slim"
+      ],
+      [
+        "Govee Basic Floor Lamp (H6076)",
+        "1.000 lm",
+        "RGBICW (2200K–6500K)",
+        "Wi-Fi + Bluetooth",
+        "136 cm · Base metálica"
+      ],
+      [
+        "Lepro Lámpara Esquinera RGBIC",
+        "~1.000 lm",
+        "RGBIC + Blanco cálido",
+        "Wi-Fi + Bluetooth + Mando",
+        "145 cm · Base circular"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee Floor Lamp 2 (H607C)",
+      "badge": "Mejor Calidad-Precio y Brillo",
+      "bestFor": "Salones principales y cuartos gaming que buscan luz útil real más efectos RGBIC y Matter",
+      "powerAndLumens": "36W · 1.725 lm (RGBICWW)",
+      "kelvinAndCri": "2200K – 6500K + RGBIC · Blanco cálido dedicado",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth + Matter (HomeKit/Alexa/Google)",
+      "priceRange": "129–149 € / $",
+      "keySpecs": [
+        "1.725 lúmenes reales (72% más brillante que la generación anterior H6076)",
+        "Base circular con anillo LED independiente sincronizable",
+        "Certificación Matter nativa para Apple Home, Alexa y Google Home",
+        "Altura mejorada de 152 cm en aluminio y difusor de silicona"
+      ],
+      "pros": [
+        "Sus 1.725 lm en blanco cálido (2700K) iluminan de verdad medio salón",
+        "Compatible con Matter sin necesidad de bridge propietario",
+        "Transiciones suaves entre colores y base con iluminación propia"
+      ],
+      "cons": [
+        "El mástil viene desmontado en varios tramos (las uniones se notan de cerca)",
+        "Más voluminosa en base que la Philips Hue Signe"
+      ],
+      "analysis": "La Govee Floor Lamp 2 (H607C) corrige la principal limitación de la primera generación: la falta de potencia en blanco cálido para usarla como lámpara de salón cotidiana. Al subir hasta los 1.725 lúmenes con diodos blancos dedicados (RGBICWW) de 2200K a 6500K, deja de ser un mero adorno de neón para convertirse en una fuente de luz indirecta capaz de sustituir a una lámpara de pie tradicional por la noche. Además, añade 16 cm extra de altura (152 cm totales), una base retroiluminada y compatibilidad nativa con Matter, integrándose sin esfuerzo en Apple HomeKit.",
+      "queryES": "Govee Floor Lamp 2 H607C",
+      "queryUS": "Govee Floor Lamp 2 H607C"
+    },
+    {
+      "name": "Philips Hue Gradient Signe Pie",
+      "badge": "Mejor Diseño Premium y Ecosistema",
+      "bestFor": "Salones de diseño minimalista y usuarios con Philips Hue Bridge o Sync Box",
+      "powerAndLumens": "29W · 2.550 lm",
+      "kelvinAndCri": "2000K – 6500K + Gradiente multicolor · CRI ≥ 80",
+      "protocolOrSocket": "Zigbee (Hue Bridge) + Bluetooth · 220-240V / 110-120V",
+      "priceRange": "279–329 € / $",
+      "keySpecs": [
+        "Cuerpo monopieza de aluminio extruido sin juntas visibles",
+        "2.550 lúmenes de potencia máxima en blanco cálido o frío",
+        "Sincronización ultrarrápida con televisores mediante Hue Sync Box o app TV",
+        "Regulación ultra baja y estable sin parpadeo hasta el 1%"
+      ],
+      "pros": [
+        "Construcción de una sola pieza impecable, sin tornillos ni cortes en el mástil",
+        "2.550 lúmenes con la mejor transición cromática del mercado",
+        "Respuesta instantánea por Zigbee incluso sin internet"
+      ],
+      "cons": [
+        "Precio muy elevado frente a alternativas Govee",
+        "Para explotar escenas dinámicas y sincronización TV requiere el Hue Bridge"
+      ],
+      "analysis": "La Philips Hue Gradient Signe juega en otra liga tanto en precio como en acabado arquitectónico. A diferencia de las lámparas económicas que llegan en cuatro tramos atornillables, la Signe cuenta con un mástil continuo de aluminio anodizado (negro o blanco, y una edición con base de roble) que parece una escultura minimalista incluso apagada. Sus 2.550 lúmenes permiten bañar de luz toda una esquina del salón en un blanco cálido de 2200K perfecto, o proyectar tres zonas de color simultáneas sincronizadas con películas y videojuegos sin latencia gracias al protocolo Zigbee.",
+      "queryES": "Philips Hue Gradient Signe lampara pie",
+      "queryUS": "Philips Hue Gradient Signe floor lamp"
+    },
+    {
+      "name": "Govee Basic Floor Lamp (H6076)",
+      "badge": "Mejor Opción Económica Fiable",
+      "bestFor": "Dormitorios juveniles, despachos pequeños o presupuestos ajustados bajo 80 €",
+      "powerAndLumens": "24W · 1.000 lm",
+      "kelvinAndCri": "2200K – 6500K + RGBICW",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth · Alexa / Google Home",
+      "priceRange": "65–85 € / $",
+      "keySpecs": [
+        "Incluye LEDs blancos cálidos y fríos reales (RGBICW)",
+        "Más de 60 escenas dinámicas y modo música con micrófono en cable",
+        "Mástil ligero de 136 cm con montaje en 5 minutos",
+        "Control completo desde la app Govee Home"
+      ],
+      "pros": [
+        "Muy económica manteniendo buena calidad de blanco cálido",
+        "App Govee muy pulida con sincronización entre varios productos de la marca",
+        "Ocupa poquísimo espacio en cualquier rincón"
+      ],
+      "cons": [
+        "Sus 1.000 lm y 136 cm de altura se quedan algo cortos en salones grandes",
+        "Sin soporte Matter ni Apple HomeKit nativo"
+      ],
+      "analysis": "Si quieres probar la iluminación esquinera indirecta sin gastar más de cien euros, la Govee Basic H6076 sigue siendo una compra muy sensata frente a marcas blancas sin app estable. Aunque es más baja (136 cm) y menos potente (1.000 lm) que la Floor Lamp 2, conserva el chip blanco dedicado RGBICW para ofrecer un 2700K agradable por las noches, evitando el tinte azulado de las lámparas baratas de solo 3 colores.",
+      "queryES": "Govee Basic Floor Lamp H6076",
+      "queryUS": "Govee RGBIC Floor Lamp H6076"
+    },
+    {
+      "name": "Lepro Lámpara Esquinera RGBIC (Con Mando y App)",
+      "badge": "Mejor Alternativa con Mando Físico",
+      "bestFor": "Quienes prefieren mando a distancia dedicado además del control por voz y app",
+      "powerAndLumens": "20W · ~1.000 lm",
+      "kelvinAndCri": "2700K – 6500K + RGBIC",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth + Mando RF",
+      "priceRange": "55–75 € / $",
+      "keySpecs": [
+        "Altura de 145 cm en aluminio negro con base circular estable",
+        "Incluye mando físico inalámbrico además de la app Lepro",
+        "Modos de gradiente segmentado y sincronización musical",
+        "Compatible con Alexa y Google Assistant"
+      ],
+      "pros": [
+        "Tener mando físico facilita encenderla a visitas o sin usar el móvil",
+        "Buena altura de 145 cm para el precio que cuesta",
+        "Base pesada que evita vuelcos accidentales"
+      ],
+      "cons": [
+        "El ecosistema de escenas de la app es más sencillo que el de Govee",
+        "Uniones entre los 4 segmentos de aluminio visibles de cerca"
+      ],
+      "analysis": "La lámpara esquinera de Lepro compite directamente en el tramo de entrada ofreciendo un equilibrio práctico: suma 145 cm de altura, un blanco cálido utilizable y un mando a distancia físico en la caja para quienes no quieren depender exclusivamente del teléfono o los altavoces inteligentes. Su flujo ronda los 1.000 lúmenes, suficiente para crear luz ambiental detrás del sofá o junto al escritorio sin ocupar más de 20 cm de radio.",
+      "queryES": "Lepro lampara pie esquinera RGBIC",
+      "queryUS": "Lepro corner floor lamp RGBIC"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué es obligatorio que sea RGBICWW (y no solo RGB)",
+      "level": 2,
+      "paragraphs": [
+        "Muchas lámparas esquineras económicas de Amazon anuncian '16 millones de colores' utilizando únicamente diodos rojos, verdes y azules (RGB). Cuando intentas poner luz blanca cálida en una lámpara así, la electrónica mezcla los tres colores básicos al mismo tiempo, produciendo un blanco artificial con tonos verdosos o rosáceos, un CRI paupérrimo (< 60) y una pérdida enorme de brillo.",
+        "Las siglas RGBICWW (o RGBW en Philips Hue) indican que la tira interna incorpora, además de los chips de color direccionables por segmentos (IC), diodos blancos cálidos y blancos fríos dedicados. Solo así podrás usar la lámpara en 2700K para ver una serie o charlar en el salón con luz natural y confortable, reservando los gradientes de color para fiestas o sesiones de juego."
+      ]
+    },
+    {
+      "heading": "Dónde colocar una lámpara esquinera para maximizar el baño de luz",
+      "level": 2,
+      "paragraphs": [
+        "Al tratarse de luminarias de emisión unidireccional (120°–180° hacia un lado), el resultado visual depende por completo de la pared sobre la que rebotan. La distancia óptima entre la lámpara y el vértice de la esquina se sitúa entre 15 y 30 centímetros: si la pegas a 2 cm verás una línea muy estrecha y brillante; si la separas unos 25 cm, el haz se abre suavemente cubriendo casi un metro de cada pared adyacente.",
+        "Procura orientarla hacia paredes lisas pintadas en tonos blancos, grises claros o piedra suave. Si la colocas frente a una pared oscura (azul marino o negro) o con papel pintado brillante, la superficie absorberá hasta el 70% de la luz o devolverá un reflejo especular molesto."
+      ],
+      "callout": {
+        "label": "Truco de colocación",
+        "text": "Coloca la lámpara detrás del extremo del sofá o junto al mueble de la TV orientada hacia la pared trasera: eliminarás la fatiga visual al ver la tele a oscuras."
+      }
+    },
+    {
+      "heading": "Mástil desmontable vs cuerpo único y compatibilidad eléctrica",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de precio entre una lámpara de 70 € y una de 300 € no está solo en la app, sino en la logística y el montaje. Los modelos económicos viajan en cajas compactas divididos en 3 o 4 tubos de aluminio que se atornillan entre sí y requieren encajar la tira difusora de silicona manualmente. Al montarlos, asegúrate de alinear bien los conectores internos para no pellizcar los cables.",
+        "En el apartado eléctrico, casi todas estas lámparas funcionan mediante un adaptador externo de 12V o 24V CC con rango universal de entrada (100–240V 50/60Hz), por lo que el módulo LED interno es idéntico en Europa y América y solo cambia el enchufe del transformador."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu lámpara esquinera RGBIC sin equivocarte",
+    "paragraphs": [
+      "Fíjate en tres cifras antes de comprar: lúmenes reales (busca al menos 1.500 lm si va en un salón de más de 18 m², y 1.000 lm si es para dormitorio o setup), presencia de LEDs blancos dedicados (RGBICWW/RGBW) y altura mínima de 140 cm para que el baño de luz alcance bien la parte alta de la pared.",
+      "Si ya usas Apple HomeKit o quieres domótica sin depender de nubes propietarias, prioriza la Govee Floor Lamp 2 con Matter o da el salto a Philips Hue Signe si ya tienes el Bridge."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una lámpara de pie esquinera RGBIC sirve para leer o iluminar todo el salón?",
+      "answer": "Sirve como luz ambiental o de apoyo muy confortable, especialmente los modelos de más de 1.700 lúmenes como la Govee Floor Lamp 2 o la Hue Signe (2.550 lm). Sin embargo, al proyectar luz indirecta contra la pared, no sustituye a una lámpara de lectura focalizada junto al sillón."
+    },
+    {
+      "question": "¿Qué significa RGBIC frente a RGB?",
+      "answer": "RGB significa que toda la lámpara muestra un único color a la vez. RGBIC (Independent Control) permite dividir la barra vertical en múltiples segmentos independientes para mostrar degradados simultáneos (por ejemplo, azul abajo y naranja arriba) y efectos dinámicos."
+    },
+    {
+      "question": "¿Puedo recortar la tira difusora si sobra un poco al montarla?",
+      "answer": "En algunos modelos económicos de mástil segmentado, el difusor de silicona viene ligeramente más largo para ajustarlo al final; puedes recortar el sobrante del difusor de silicona con tijeras, pero nunca cortes la tira LED electrónica interna."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "tabla-temperatura-color-kelvin-1800k-a-6500k"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": 84,
+  "slug": "esquema-iluminacion-3-puntos-videollamadas-youtube-streaming",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Esquema de Iluminación de 3 Puntos para Zoom, YouTube y Streaming en Casa",
+  "metaDescription": "Cómo colocar Key Light a 45°, Fill Light suave y luz de recorte trasera en una habitación pequeña sin parecer quemado ni reflejar en las gafas.",
+  "primaryKeyword": "iluminacion 3 puntos videollamadas streaming",
+  "secondaryKeywords": [
+    "iluminacion 3 puntos videollamadas streaming guia",
+    "iluminacion 3 puntos videollamadas streaming calculo",
+    "iluminacion 3 puntos videollamadas streaming consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Panel LED Edge-Lit + Softbox / Tira RGB",
+    "lumensRange": "800 – 1400 lm (Key Light)",
+    "kelvinRange": "3200K – 5600K (Ajuste 4500K–5200K)",
+    "criOrIp": "CRI ≥ 95 · TLCI ≥ 95 · Sin parpadeo",
+    "keyAlert": "Evita los aros de luz frontales si usas gafas graduadas; angula el Key Light a 45° lateral y 30° por encima de la línea ocular."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1528,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El esquema de iluminación de 3 puntos divide la escena en una luz principal (Key Light) situada a 45° lateral y por encima de los ojos, una luz de relleno (Fill Light) al lado opuesto al 30-50 % de intensidad para suavizar sombras, y una luz de recorte trasera (Back/Rim Light) que separa tus hombros y cabello del fondo. En habitaciones pequeñas, usar paneles difusos de 4500K-5200K con CRI ≥ 95 evita brillos quemados y reflejos en las gafas.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos recomendados por cada punto de luz en escritorio pequeño",
+    "headers": [
+      "Punto de luz",
+      "Ángulo horizontal",
+      "Altura respecto a ojos",
+      "Intensidad / Ratio",
+      "Temperatura recomendada"
+    ],
+    "rows": [
+      [
+        "Key Light (Principal)",
+        "35° a 45° lateral",
+        "+25° a +35° arriba",
+        "100 % (400–600 lux en rostro)",
+        "4500K – 5200K (Neutra/Día)"
+      ],
+      [
+        "Fill Light (Relleno)",
+        "-35° a -45° opuesto",
+        "Altura ocular (0° a +15°)",
+        "25 % – 50 % del Key Light",
+        "Igual que Key Light (±200K)"
+      ],
+      [
+        "Back / Rim Light (Recorte)",
+        "135° – 160° trasero",
+        "+40° desde atrás o techo",
+        "40 % – 70 % (borde definido)",
+        "Igual o contraste cálido/RGB"
+      ],
+      [
+        "Práctica de fondo (Opcional)",
+        "Detrás en estantería",
+        "Nivel medio de plano",
+        "10 % – 20 % ambiental",
+        "2700K cálida o acento de color"
+      ]
+    ]
+  },
+  "amazonBrandsModels": [
+    "Elgato Key Light Air"
+  ],
+  "products": [
+    {
+      "name": "Elgato Key Light Air",
+      "badge": "Referencia en Escritorios Compactos",
+      "bestFor": "Creadores, teletrabajo y streamers con escritorio pegado a la pared",
+      "powerAndLumens": "20W · 1400 lm regulables (1 %–100 %)",
+      "kelvinAndCri": "2900K–7000K · CRI > 94",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz (App PC/Mac/Stream Deck) · Base telescópica",
+      "priceRange": "115–135 € / $",
+      "keySpecs": [
+        "Óptica Edge-Lit multicapa que difumina los LED sin deslumbrar",
+        "Mástil telescópico de 60 a 88 cm con base pesada compacta",
+        "Control directo desde ordenador sin levantarse del asiento",
+        "Cero parpadeo (flicker-free) a 60 fps y velocidades altas de obturación"
+      ],
+      "pros": [
+        "Ocupa muy poco fondo en escritorios de 60 cm de profundidad",
+        "Calidad cromática estable sin tintes verdosos en pieles claras u oscuras",
+        "Integración nativa con Stream Deck y atajos de teclado"
+      ],
+      "cons": [
+        "Precio elevado frente a paneles chinos sin control Wi-Fi",
+        "La base de pie ocupa algo de superficie si no usas pinza de mesa"
+      ],
+      "analysis": "El Elgato Key Light Air resuelve el principal problema de las habitaciones pequeñas: conseguir una fuente amplia y suave sin tener espacio para un softbox de 60 cm con trípode de estudio. Gracias a su diseño Edge-Lit, los diodos apuntan hacia el marco lateral y rebotan en un difusor opalino multicapa, eliminando puntos calientes en la frente y reduciendo la fatiga ocular tras varias horas de videollamada. Sus 1400 lúmenes permiten trabajar cómodamente entre el 35 % y el 55 % de potencia a 80 cm de distancia, dejando margen de sobra si usas cámaras sin espejo con aperturas f/2.8 o f/4. Al permitir ajustar la temperatura entre 2900K y 7000K desde el ordenador, igualas en segundos la luz artificial con la claridad que entra por la ventana sin alterar el balance de blancos.",
+      "queryES": "Elgato Key Light Air panel LED streaming",
+      "queryUS": "Elgato Key Light Air Wi-Fi LED panel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Key Light (Luz principal): el ángulo exacto para evitar reflejos en gafas",
+      "level": 2,
+      "paragraphs": [
+        "La luz principal define el volumen del rostro y marca la exposición base de tu webcam o cámara. El error más frecuente en casa es colocar un aro de luz justo detrás del monitor apuntando en línea recta hacia la cara: aplana las facciones, genera sombras duras en la pared trasera y crea dos círculos blancos permanentes en los cristales de las gafas graduadas.",
+        "Para corregirlo, desplaza el Key Light entre 35° y 45° hacia un lateral del monitor y elévalo entre 25° y 35° por encima de la altura de tus ojos, inclinando el panel ligeramente hacia abajo. Por ley física de reflexión (ángulo de incidencia igual al ángulo de reflexión), ese desplazamiento desvía el rebote luminoso fuera del eje de la lente, manteniendo tus ojos limpios y dibujando un triángulo suave de luz en la mejilla opuesta."
+      ],
+      "bullets": [
+        "Distancia recomendada: entre 60 cm y 100 cm del rostro para maximizar la suavidad por tamaño aparente.",
+        "Si tu escritorio está pegado a la pared, rebota un foco potente contra la pared blanca frontal en ángulo para duplicar la superficie emisora."
+      ],
+      "callout": {
+        "label": "Regla fotométrica rápida",
+        "text": "Busca entre 400 y 600 lux medidos en tu rostro con la app del móvil; superar los 1000 lux quema las altas luces en webcams con rango dinámico limitado."
+      }
+    },
+    {
+      "heading": "2. Fill Light (Luz de relleno): cómo usar una pared o reflector sin gastar",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que el Key Light ilumina un lado de tu cara, el lado contrario queda en penumbra. En cine dramático se busca un contraste alto (ratio 4:1 o 8:1), pero en videollamadas corporativas, clases online o streaming conviene un contraste amable de 2:1 o 3:1 para transmitir cercanía y mantener detalle en el rostro.",
+        "En una habitación estándar de 9 a 12 m² no siempre necesitas comprar un segundo panel LED costoso. Si tienes una pared blanca a menos de un metro del lado opuesto al Key Light, actuará como relleno pasivo natural. Cuando la pared está lejos o pintada de color oscuro, coloca una lámina de cartón pluma blanco (50x70 cm) o un reflector plegable 5-en-1 justo fuera de cuadro para devolver el 30 % de la luz hacia la mejilla en sombra."
+      ],
+      "bullets": [
+        "Si usas segundo foco LED como Fill Light, bájalo al 25 %-40 % de brillo respecto al principal y colócalo más cerca del eje de la cámara.",
+        "Mantén exactamente los mismos grados Kelvin en Key y Fill (por ejemplo, ambos a 5000K) para evitar mitades de cara azuladas y anaranjadas."
+      ]
+    },
+    {
+      "heading": "3. Back Light y luces prácticas: separar tu silueta del fondo",
+      "level": 2,
+      "paragraphs": [
+        "El tercer punto marca la diferencia entre una imagen plana de portátil y un plano con profundidad tridimensional. La luz de recorte (Back Light o Hair Light) se sitúa detrás de ti, fuera del encuadre, apuntando hacia la nuca y la parte superior de los hombros. Basta una pequeña barra LED magnética o un foco direccional de 5W a 8W para dibujar un halo fino en el contorno del pelo y despegar tu ropa oscura de la pared.",
+        "Puedes complementar el recorte con una luz práctica visible dentro del plano —como una lámpara de mesa con bombilla E27 cálida de 2700K o una tira LED trasera en la estantería— que aporte textura sin competir con tu rostro. En streaming nocturno, usar 5000K en el rostro y un baño suave azul o ámbar en la pared trasera crea separación cromática inmediata sin necesidad de subir la potencia."
+      ],
+      "callout": {
+        "label": "Cuidado con el balance de blancos automático",
+        "text": "Fija el balance de blancos manual en tu webcam o software (OBS / Logi Tune) en el mismo valor Kelvin de tu Key Light; si lo dejas en automático, una luz RGB trasera alterará el tono de tu piel."
+      }
+    },
+    {
+      "heading": "4. Ajuste de cámara y control de parpadeo en 50 Hz / 60 Hz",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve instalar un esquema de tres puntos si la exposición automática de la cámara sobrecompensa un fondo oscuro y sobreexpone tu frente. Activa la compensación de exposición manual en tu aplicación de cámara, bloquea el ISO lo más bajo posible (ISO 100 a 400) y regula el brillo directamente desde el regulador del panel LED.",
+        "Si grabas en Europa o Cono Sur (red de 50 Hz) o en México/Estados Unidos (60 Hz) y combinas paneles de estudio con lámparas domésticas baratas, pueden aparecer bandas horizontales en movimiento (banding). Ajusta la velocidad de obturación de la cámara a 1/50 s o 1/100 s en zonas de 50 Hz, y a 1/60 s o 1/120 s en zonas de 60 Hz, y verifica que tu Key Light cuente con driver de corriente continua libre de parpadeo PWM."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué temperatura de color es mejor para videollamadas: 3200K, 4500K o 5600K?",
+      "answer": "Entre 4500K y 5200K es el rango más equilibrado para la mayoría de tonos de piel y webcams. Si grabas de día junto a una ventana, iguala los paneles a 5500K-5600K para no mezclar luz fría solar con luz cálida interior. De noche, 4000K-4500K resulta más descansado para la vista y evita el aspecto clínico."
+    },
+    {
+      "question": "¿Cuántos lúmenes necesita un Key Light para escritorio?",
+      "answer": "Para una distancia de 60 a 90 cm entre el foco y tu rostro, un panel difuso de entre 800 y 1400 lúmenes es más que suficiente. Normalmente trabajarás entre el 30 % y el 60 % de su capacidad, lo que alarga la vida útil de los LED, reduce el calor generado y evita que tengas que entrecerrar los ojos."
+    },
+    {
+      "question": "¿Puedo hacer iluminación de 3 puntos con bombillas domésticas E27 o GU10?",
+      "answer": "Sí, siempre que utilices bombillas LED con CRI ≥ 90 y sin parpadeo perceptible, montadas dentro de flexos con pantalla difusora o frente a papel vegetal resistente al calor. No obstante, un panel plano Edge-Lit ofrece una dispersión mucho más uniforme y regulable en intensidad y Kelvin sin cambiar bombillas."
+    },
+    {
+      "question": "¿Cómo evito que la luz principal caliente la habitación en verano?",
+      "answer": "Elige paneles LED de alta eficacia con fuente externa y carcasa de aluminio que trabajen por debajo del 60 % de carga. Un panel de 15W-20W emite apenas una fracción del calor de antiguos focos halógenos o fluorescentes de estudio, permitiendo sesiones de streaming de 4 horas sin subir la temperatura ambiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "mejores-lamparas-led-cultivo-plantas-interior",
+    "mejores-luces-streaming-elgato-key-light-logitech-litra",
+    "mejores-paneles-led-cultivo-sansi-spider-farmer-mars-hydro"
+  ]
+}

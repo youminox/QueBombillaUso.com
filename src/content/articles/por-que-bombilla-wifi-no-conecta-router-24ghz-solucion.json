@@ -1,0 +1,176 @@
+{
+  "id": 120,
+  "slug": "por-que-bombilla-wifi-no-conecta-router-24ghz-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Por Qué una Bombilla Inteligente Wi-Fi No se Conecta al Router (Solución)",
+  "metaDescription": "Cómo resolver conflictos de doble banda 2.4 GHz / 5 GHz (Band Steering), cifrado WPA3, aislamiento AP y secuencia exacta de reseteo de fábrica.",
+  "primaryKeyword": "bombilla inteligente wifi no se conecta solucion",
+  "secondaryKeywords": [
+    "bombilla inteligente wifi no se conecta solucion guia",
+    "bombilla inteligente wifi no se conecta solucion calculo",
+    "bombilla inteligente wifi no se conecta solucion consejos"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo L530E"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Wi-Fi IEEE 802.11 b/g/n (Solo 2.4 GHz)",
+    "lumensRange": "806 – 1055 lm habituales",
+    "kelvinRange": "2200K – 6500K + RGB",
+    "criOrIp": "Cifrado WPA2-PSK (AES) · Canal 1–11",
+    "keyAlert": "Ninguna bombilla Wi-Fi doméstica opera en 5 GHz; si tu router unifica 2.4 y 5 GHz bajo el mismo nombre (Band Steering), el emparejamiento suele fallar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1552,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El 85% de los fallos al vincular una bombilla inteligente Wi-Fi ocurre porque el router usa un único nombre de red (Band Steering) para 2.4 GHz y 5 GHz, obligando al móvil a negociar en 5 GHz mientras la bombilla solo soporta 2.4 GHz. Separa temporalmente las bandas o desactiva 5 GHz, usa seguridad WPA2-PSK (AES) y reinicia la bombilla hasta que parpadee rápido.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido de errores de conexión en bombillas Wi-Fi y su solución exacta",
+    "headers": [
+      "Síntoma en la app o bombilla",
+      "Causa técnica habitual",
+      "Ajuste necesario en router o móvil",
+      "Tiempo estimado de solución"
+    ],
+    "rows": [
+      [
+        "La app se queda al 50–80% y da Timeout",
+        "Band Steering (2.4 GHz y 5 GHz con mismo SSID)",
+        "Desactivar 5 GHz temporalmente o crear SSID distinto para 2.4 GHz",
+        "3 minutos"
+      ],
+      [
+        "Error de contraseña o rechazo inmediato",
+        "Cifrado WPA3 puro o caracteres especiales raros",
+        "Cambiar seguridad Wi-Fi a WPA2-PSK (AES) o modo mixto WPA2/WPA3",
+        "2 minutos"
+      ],
+      [
+        "La bombilla no parpadea al encender",
+        "No entró en modo emparejamiento (EZ/AP Mode)",
+        "Ejecutar ciclo On-Off de 3 a 5 veces con pausas de 1 segundo",
+        "1 minuto"
+      ],
+      [
+        "Se conecta pero aparece 'Sin conexión' luego",
+        "Aislamiento AP activo o interruptor de pared apagado",
+        "Desactivar AP Isolation / Red de Invitados y revisar DHCP",
+        "3 minutos"
+      ],
+      [
+        "Falla en el canal Wi-Fi en routers europeos",
+        "Router en canal 12 o 13 y chip Wi-Fi en región US",
+        "Fijar el canal de 2.4 GHz manualmente en 1, 6 u 11",
+        "2 minutos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo L530E Bombilla LED Wi-Fi Multicolor",
+      "badge": "Emparejamiento más estable",
+      "bestFor": "Usuarios que buscan configuración rápida sin hub y alta compatibilidad con routers actuales",
+      "powerAndLumens": "8.7W · 806 lm (92 lm/W)",
+      "kelvinAndCri": "2500K–6500K + RGB · CRI ≥ 80",
+      "protocolOrSocket": "E27 · Wi-Fi 2.4 GHz + Bluetooth de asistencia inicial",
+      "priceRange": "10–14 € / $",
+      "keySpecs": [
+        "Onboarding asistido por Bluetooth para enviar credenciales Wi-Fi sin errores de banda",
+        "Compatible con Amazon Alexa, Google Home y automatizaciones locales en red",
+        "Consumo en espera muy contenido (< 0,3W)",
+        "Regulación continua del 1% al 100% desde la app Tapo"
+      ],
+      "pros": [
+        "El Bluetooth inicial reduce drásticamente los fallos de Band Steering presentes en bombillas Tuya económicas",
+        "La app detecta la bombilla automáticamente sin obligar a cambiar el móvil a la red Wi-Fi temporal del dispositivo",
+        "Soporta recuperación ante cortes de luz configurando el último estado encendido/apagado"
+      ],
+      "cons": [
+        "No es compatible con Apple HomeKit ni Matter nativo (para eso existe la versión L535E)",
+        "Requiere mantener el interruptor físico de la pared siempre en posición encendida"
+      ],
+      "analysis": "Gran parte de los dolores de cabeza al conectar bombillas económicas proviene de usar exclusivamente el método antiguo de emparejamiento por paquetes Wi-Fi (EZ Mode). La TP-Link Tapo L530E integra una radio Bluetooth de bajo consumo dedicada exclusivamente a la puesta en marcha inicial: el teléfono se comunica con la bombilla por Bluetooth, le entrega el nombre y la contraseña de tu red de 2.4 GHz y la bombilla se conecta directamente al router sin que el móvil tenga que abandonar los 5 GHz. Una vez vinculada, funciona por Wi-Fi estándar con una reconexión muy fiable tras cortes de suministro eléctrico.",
+      "queryES": "TP-Link Tapo L530E E27",
+      "queryUS": "TP-Link Tapo L530E smart bulb"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El culpable número uno: Band Steering (2.4 GHz y 5 GHz con el mismo nombre)",
+      "level": 2,
+      "paragraphs": [
+        "Las bombillas inteligentes Wi-Fi utilizan microcontroladores económicos (como los chips ESP8266, ESP32 o BK7231) que operan exclusivamente en la banda de 2.4 GHz porque esta frecuencia atraviesa mejor las paredes y tabiques hasta llegar a lámparas alejadas del router. Los routers modernos de fibra óptica suelen activar de fábrica el llamado Band Steering, un sistema que unifica las redes de 2.4 GHz y 5 GHz bajo un único nombre Wi-Fi.",
+        "Cuando intentas emparejar una bombilla desde la app del móvil, el teléfono suele estar conectado a la banda rápida de 5 GHz. Al intentar transferir las credenciales mediante paquetes de difusión (broadcast), la bombilla no puede escuchar en 5 GHz y el proceso agota el tiempo de espera. Si tu bombilla no tiene asistente Bluetooth inicial, la solución definitiva consiste en entrar al panel del router (normalmente 192.168.1.1 o 192.168.0.1) y desactivar temporalmente la red de 5 GHz durante cinco minutos o asignarle un sufijo distinto como 'MiWiFi_5G'."
+      ],
+      "bullets": [
+        "Una vez que la bombilla se conecta a 2.4 GHz, puedes volver a activar el Band Steering o la banda de 5 GHz sin que pierda la conexión.",
+        "En sistemas Mesh (como Eero, Deco o Google Nest Wifi), busca en la app del router la opción 'Pausar 5 GHz temporalmente para dispositivos IoT'."
+      ]
+    },
+    {
+      "heading": "Cifrado WPA3, canales 12/13 y aislamiento de clientes (AP Isolation)",
+      "level": 2,
+      "paragraphs": [
+        "Si ya has separado las bandas y la bombilla sigue rechazando la conexión, revisa tres ajustes de seguridad del router que bloquean dispositivos de domótica. El primero es el cifrado WPA3 exclusivo: muchas bombillas fabricadas antes de 2024 solo admiten WPA2-PSK (AES). Configurar el router en modo mixto 'WPA2/WPA3' o 'WPA2-PSK' resuelve el bloqueo al instante.",
+        "El segundo ajuste crítico es el canal inalámbrico. En España y gran parte de Europa los routers permiten los canales 12 y 13 en 2.4 GHz, pero algunas bombillas con firmware configurado para estándares estadounidenses (FCC) solo escanean del canal 1 al 11. Fijar manualmente el canal del router en 1, 6 u 11 evita que la bombilla sea incapaz de ver tu red. Por último, nunca vincules bombillas en una 'Red de Invitados' porque estas redes activan el aislamiento AP, impidiendo que el teléfono y la bombilla se comuniquen localmente."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Evita contraseñas de Wi-Fi con emojis, tildes o símbolos poco comunes como ñ, € o comillas; algunos firmwares de bombillas no codifican bien caracteres UTF-8 extendidos."
+      }
+    },
+    {
+      "heading": "Secuencia exacta de reseteo de fábrica y modo AP alternativo",
+      "level": 2,
+      "paragraphs": [
+        "Muchas bombillas nuevas salen de fábrica en modo reposo tras haber sido probadas en la cadena de montaje, o han quedado bloqueadas tras un primer intento fallido. Para forzar el reseteo completo, utiliza el interruptor de pared (no la app) y realiza una secuencia limpia de encendido y apagado: enciende 1 segundo, apaga 1 segundo, repite de 3 a 5 veces según el fabricante (3 veces en Philips Wiz/Tuya, 5 veces en TP-Link Tapo) y deja finalmente el interruptor encendido.",
+        "Sabrás que el reseteo funcionó cuando la bombilla parpadee rápidamente (unas dos veces por segundo). Si el modo rápido (EZ Mode) sigue fallando, repite la secuencia de 3 o 5 encendidos sobre la bombilla ya parpadeando para pasarla al 'Modo AP' (parpadeo lento cada 2 segundos). En Modo AP la bombilla crea su propia red Wi-Fi temporal (ej. 'SmartLife-XXXX'); conéctate a ella desde los ajustes Wi-Fi del móvil y regresa a la app para completar el vínculo sin interferencias."
+      ]
+    },
+    {
+      "heading": "Cómo evitar que aparezca 'Desconectada' tras instalarla",
+      "level": 2,
+      "paragraphs": [
+        "Si logras conectarla pero a los pocos días aparece como 'Offline' en Google Home, Alexa o su propia aplicación, comprueba dos factores físicos antes de culpar al router. El primero es que ningún miembro de la familia esté apagando el interruptor de pared tradicional, lo cual corta la corriente del chip Wi-Fi. El segundo es la atenuación de señal dentro de luminarias metálicas cerradas o plafones con base de acero: el metal actúa como jaula de Faraday reduciendo la cobertura a menos de la mitad.",
+        "Para instalaciones con más de 15 bombillas inteligentes, los routers básicos de operadora suelen saturar su tabla de clientes en 2.4 GHz. En ese escenario, conviene reservar IPs fijas por dirección MAC en el DHCP del router o migrar progresivamente hacia bombillas Zigbee o Thread/Matter con puente dedicado para no congestionar la red Wi-Fi."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista de verificación rápida antes de devolver una bombilla",
+    "paragraphs": [
+      "Antes de tramitar una devolución por fallo de conectividad, prueba a compartir internet desde otro teléfono creando un punto de acceso móvil configurado temporalmente con el mismo nombre y contraseña de tu Wi-Fi en 2.4 GHz, o acerca la lámpara a menos de dos metros del router usando una lámpara de sobremesa.",
+      "Si la bombilla se conecta sin problemas al punto de acceso móvil pero no a tu router doméstico, el hardware de la bombilla está sano y el bloqueo reside en el Band Steering, el canal 12/13, el cifrado WPA3 o un filtrado MAC activo en tu router."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar una bombilla Wi-Fi de 2.4 GHz a un router con fibra de 5G o 600 Mb?",
+      "answer": "Sí. La velocidad de tu fibra óptica no tiene relación con la frecuencia inalámbrica de la bombilla. Todos los routers de fibra actuales siguen emitiendo una red de 2.4 GHz además de la de 5 GHz o 6 GHz; solo necesitas asegurarte de que esa banda de 2.4 GHz esté activa y accesible."
+    },
+    {
+      "question": "¿Por qué la bombilla se conecta en una habitación pero no en el jardín o terraza?",
+      "answer": "La señal de 2.4 GHz pierde mucha potencia al atravesar muros de carga, ladrillo doble o cristales con rotura de puente térmico. Si la bombilla recibe menos de -75 dBm de señal, sufrirá desconexiones constantes y requerirá un repetidor Mesh o un punto de acceso más cercano."
+    },
+    {
+      "question": "¿Es mejor comprar bombillas Wi-Fi con Bluetooth o directamente Zigbee/Matter?",
+      "answer": "Si solo vas a poner de 1 a 5 bombillas, una Wi-Fi con asistencia Bluetooth como Tapo resulta muy práctica y no exige comprar un puente aparte. Si planeas domotizar toda la vivienda (10 o más puntos de luz), Zigbee o Matter sobre Thread ofrecen menor latencia y cero saturación del router."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

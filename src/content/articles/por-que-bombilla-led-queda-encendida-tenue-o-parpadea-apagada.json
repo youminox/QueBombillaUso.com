@@ -1,0 +1,167 @@
+{
+  "id": 86,
+  "slug": "por-que-bombilla-led-queda-encendida-tenue-o-parpadea-apagada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Por Qué una Bombilla LED Queda Encendida Tenue o Parpadea Apagada",
+  "metaDescription": "Causas eléctricas reales (corriente residual inducida, piloto de neón, corte de neutro) y cómo solucionarlo definitivamente con condensador antiparpadeo.",
+  "primaryKeyword": "por que una bombilla led se queda encendida apagada",
+  "secondaryKeywords": [
+    "por que una bombilla led se queda encendida apagada guia",
+    "por que una bombilla led se queda encendida apagada calculo",
+    "por que una bombilla led se queda encendida apagada consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / GU10 / Plafones LED (230V o 120V)",
+    "lumensRange": "Cualquier flujo (efecto fantasma 1–5 lm)",
+    "kelvinRange": "Cualquier temperatura",
+    "criOrIp": "Condensador X2 0.1µF–0.47µF · 275V/400V",
+    "keyAlert": "Desconecta siempre el magnetotérmico general en el cuadro eléctrico antes de manipular interruptores o portalámparas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1323,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una bombilla LED queda encendida tenue o parpadea con el interruptor apagado porque los diodos necesitan apenas miliamperios para iluminarse y cualquier corriente residual los activa. Las cuatro causas habituales son: interruptores con piloto luminoso de neón, inducción electromagnética entre cables paralelos, interruptores mal cableados que cortan el neutro en vez de la fase, o interruptores inteligentes sin neutro. Se resuelve instalando un condensador antiparpadeo en paralelo.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el síntoma de la bombilla LED apagada",
+    "headers": [
+      "Síntoma observado",
+      "Causa eléctrica probable",
+      "Nivel de riesgo",
+      "Solución definitiva"
+    ],
+    "rows": [
+      [
+        "Brillo tenue continuo toda la noche",
+        "Interruptor con piloto luminoso o corte de neutro",
+        "Bajo / Medio (revisar fase)",
+        "Retirar piloto o corregir fase en interruptor"
+      ],
+      [
+        "Destello breve cada pocos segundos",
+        "Inducción capacitiva en cables largos / conmutadas",
+        "Bajo",
+        "Instalar condensador antiparpadeo en paralelo"
+      ],
+      [
+        "Parpadeo fuerte tras poner regulador",
+        "Dimmer antiguo para halógenas o LED no regulable",
+        "Medio (daña el driver)",
+        "Cambiar a dimmer LED de corte de fase o bombilla dimmable"
+      ],
+      [
+        "Parpadeo con interruptor Wi-Fi sin neutro",
+        "El módulo roba energía a través de la bombilla",
+        "Bajo",
+        "Instalar el bypass (condensador) incluido con el módulo"
+      ]
+    ]
+  },
+  "amazonBrandsModels": [
+    "Condensador Antiparpadeo LED / Philips LED"
+  ],
+  "products": [
+    {
+      "name": "Condensador Antiparpadeo LED (Módulo Bypass X2 275V/400V)",
+      "badge": "Solución Eléctrica Definitiva",
+      "bestFor": "Eliminar el efecto fantasma o parpadeo residual en bombillas y plafones LED",
+      "powerAndLumens": "Consumo nulo (< 0.1W) · Soporta 220-240V / 110-127V",
+      "kelvinAndCri": "Compatible con cualquier bombilla LED E27, E14, GU10 o panel",
+      "protocolOrSocket": "Conexión en paralelo (L y N) en el portalámparas o caja de registro",
+      "priceRange": "6–12 € / $ (pack 2–4 uds)",
+      "keySpecs": [
+        "Condensador de seguridad clase X2 (0.1 µF a 0.47 µF, 275V–400V AC) encapsulado",
+        "Carcasa ignífuga con dos cables aislados listos para regleta",
+        "Compatible con instalaciones 50 Hz y 60 Hz",
+        "Imprescindible en interruptores inteligentes sin cable neutro"
+      ],
+      "pros": [
+        "Elimina al instante tanto la luz tenue fija como los destellos nocturnos",
+        "Evita tener que abrir rozas o cambiar todo el cableado de una casa antigua",
+        "Válido para todo el circuito si se coloca en una de las luminarias del grupo"
+      ],
+      "cons": [
+        "Requiere desconectar la luz y acceder a la regleta del techo o portalámparas",
+        "No corrige averías graves de derivación a tierra en la vivienda"
+      ],
+      "analysis": "Un condensador antiparpadeo —también llamado módulo bypass o compensador de carga— es una pieza diminuta que se conecta en paralelo justo en la entrada de corriente del portalámparas o del plafón LED (entre el cable de vuelta de fase y el neutro). Su función eléctrica es derivar las microcorrientes parásitas de apenas 0,5 a 2 miliamperios antes de que carguen el condensador interno del driver de la bombilla LED. Con las antiguas bombillas incandescentes, esa corriente diminuta se disipaba en el filamento de tungsteno sin llegar a calentarlo, pero en un LED de alta eficiencia basta para provocar destellos cada 5 segundos o un resplandor fantasma molesto en el dormitorio. Al instalar un módulo X2 certificado con resistencia de descarga integrada, las cargas residuales circulan por el bypass sin activar los diodos y la bombilla se apaga por completo al instante.",
+      "queryES": "condensador antiparpadeo LED bypass 230V",
+      "queryUS": "LED anti flicker bypass capacitor adapter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Pilotos luminosos en el interruptor: el culpable más frecuente",
+      "level": 2,
+      "paragraphs": [
+        "Si el interruptor de tu pasillo o dormitorio tiene una pequeña luz naranja o azul para localizarlo en la oscuridad, acabas de encontrar la causa más habitual. Ese piloto (normalmente una lámpara de neón o un pequeño LED con resistencia) suele conectarse en serie con la luminaria para cerrarse a través del neutro cuando el interruptor está abierto.",
+        "Con una bombilla halógena de 50W, la diminuta corriente que atraviesa el piloto era incapaz de encender el filamento. Sin embargo, una bombilla LED de 7W tiene un driver electrónico con condensadores internos que van acumulando esa pequeña fuga hasta alcanzar el umbral de arranque, produciendo un parpadeo cíclico cada pocos segundos o una luz tenue permanente."
+      ],
+      "bullets": [
+        "Solución rápida: abre el mecanismo (sin tensión) y retira la pastilla del piloto luminoso.",
+        "Si quieres conservar la luz guía del interruptor, instala un condensador antiparpadeo en la lámpara del techo."
+      ]
+    },
+    {
+      "heading": "2. Corte de neutro en lugar de corte de fase (error de cableado)",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas con instalaciones antiguas o reformas mal ejecutadas, es relativamente común encontrar que el interruptor corta el cable neutro en lugar de cortar la fase viva. Cuando esto ocurre, aunque pulses el interruptor para apagar la luz, la fase con 230V (o 120V en México/Colombia) sigue llegando permanentemente hasta el casquillo de la bombilla.",
+        "Esa tensión viva busca un camino mínimo de fuga capacitiva hacia tierra o a través del cuerpo de la luminaria, haciendo que los chips LED brillen débilmente en la oscuridad. Además de molesto, es peligroso al cambiar una bombilla porque el casquillo conserva tensión incluso con el interruptor apagado."
+      ],
+      "callout": {
+        "label": "Cómo comprobarlo con seguridad",
+        "text": "Con un buscapolos o multímetro, comprueba si llega tensión al portalámparas con el interruptor apagado. Si marca fase continua, un electricista debe invertir los cables en la caja de derivación para que el interruptor corte siempre la fase."
+      }
+    },
+    {
+      "heading": "3. Inducción electromagnética en pasillos largos y llaves conmutadas",
+      "level": 2,
+      "paragraphs": [
+        "En pasillos largos, escaleras o dormitorios con dos o tres interruptores conmutados (o de cruzamiento), los cables viajan juntos y paralelos dentro del mismo tubo corrugado durante 10 o 15 metros. Por efecto capacitivo e inductivo, un cable con fase continua induce una pequeña tensión fantasma (a veces de 20V a 50V sin carga) en el cable de retorno que va hacia la bombilla.",
+        "Esta corriente inducida no supone peligro ni dispara el consumo del contador eléctrico —apenas representa unos céntimos al año—, pero basta para cargar lentamente el driver de luminarias económicas. Al colocar un condensador antiparpadeo X2 en paralelo junto a la bombilla, esa tensión fantasma cae a cero voltios al instante."
+      ]
+    },
+    {
+      "heading": "4. Interruptores inteligentes sin neutro y reguladores (dimmers) antiguos",
+      "level": 2,
+      "paragraphs": [
+        "Los interruptores Wi-Fi o Zigbee que no requieren cable neutro necesitan seguir alimentando su chip inalámbrico aunque la luz esté apagada. Para lograrlo, dejan pasar una corriente de mantenimiento constante a través de la propia bombilla del techo. Si la suma de potencia de las bombillas es baja (por ejemplo, una sola LED de 6W), esa corriente la hace parpadear sin parar hasta que añades el módulo bypass que suele venir en la caja del interruptor.",
+        "Un caso distinto es cuando la bombilla parpadea al encenderse o al bajar la intensidad con un regulador de pared antiguo (TRIAC pensado para halógenas de 40W-300W). La carga mínima del regulador es demasiado alta para el LED; en ese escenario un condensador no basta y debes sustituir el regulador por un dimmer LED compatible de corte de fase descendente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Consume electricidad o dispara la factura una bombilla LED que queda tenue apagada?",
+      "answer": "El consumo real es prácticamente despreciable: entre 0,1 y 0,5 vatios como máximo, lo que equivale a menos de 1 euro o dólar al año incluso si estuviera así las 24 horas. El problema es principalmente de confort visual al dormir y de desgaste prematuro de los condensadores internos del driver."
+    },
+    {
+      "question": "¿Se puede dañar la bombilla LED si parpadea toda la noche?",
+      "answer": "Sí, especialmente cuando hace destellos intermitentes cada pocos segundos. Cada destello implica un ciclo de carga y descarga del condensador electrolítico del driver, lo que reduce la vida útil de la bombilla de 15.000 horas a apenas unos meses."
+    },
+    {
+      "question": "¿Dónde se conecta exactamente el condensador antiparpadeo?",
+      "answer": "Se conecta en paralelo justo en la luminaria: una pata al cable de fase conmutada (vuelta del interruptor) y la otra al cable neutro, en la misma regleta donde conectas el portalámparas o el plafón. Si hay varias bombillas controladas por el mismo interruptor, basta con instalar un solo condensador en la primera luminaria."
+    },
+    {
+      "question": "¿Cambiar a una bombilla de marca (Philips u Osram/Ledvance) soluciona el problema sin condensador?",
+      "answer": "A veces sí. Las bombillas de gama alta suelen incorporar mejores filtros de entrada y resistencias internas que absorben pequeñas corrientes de piloto de neón sin llegar a encender el LED. Sin embargo, si la causa es una fuerte inducción en cables largos o un interruptor inteligente sin neutro, seguirás necesitando el condensador antiparpadeo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

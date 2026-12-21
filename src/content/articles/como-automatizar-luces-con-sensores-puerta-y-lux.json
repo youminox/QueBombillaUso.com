@@ -1,0 +1,164 @@
+{
+  "id": 280,
+  "slug": "como-automatizar-luces-con-sensores-puerta-y-lux",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Cómo Encender Luces Automáticamente al Abrir Puertas Solo de Noche",
+  "metaDescription": "Combina sensores de apertura magnéticos con la condición de atardecer o sensor de lux para automatizar recibidores, despensas y vestidores.",
+  "primaryKeyword": "automatizar luces con sensor de puerta y lux",
+  "secondaryKeywords": [
+    "automatizar luces con sensor de puerta y lux guia",
+    "automatizar luces con sensor de puerta y lux calculo",
+    "automatizar luces con sensor de puerta y lux consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Sensor contacto magnético + Sensor Lux / Horario solar",
+    "lumensRange": "Umbral recomendado: < 15–30 lux interiores",
+    "kelvinRange": "2200K – 3000K (encendido nocturno confortable)",
+    "criOrIp": "Zigbee 3.0 / Matter · Batería CR2032 (~2 años)",
+    "keyAlert": "Evita usar solo horarios fijos (ej. 20:00 h) porque en invierno anochece horas antes que en verano."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1243,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "amazonBrandsModels": [
+    "TP-Link Tapo T110 + Tapo L535E"
+  ],
+  "directAnswer": "Para encender una luz al abrir una puerta únicamente de noche, crea una automatización con dos elementos: un disparador (sensor magnético de apertura cambia a 'Abierto') y una condición previa (que sea entre la puesta y salida del sol, o que un sensor de iluminancia mida menos de 20 lux). Añade una segunda regla para apagar la bombilla tras cerrar la puerta o tras 3–5 minutos de seguridad.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos para detectar 'noche' o falta de luz en automatizaciones domésticas",
+    "headers": [
+      "Método de condición",
+      "Precisión real",
+      "Hardware necesario",
+      "Escenario ideal"
+    ],
+    "rows": [
+      [
+        "Horario fijo (ej. 20:00–07:00)",
+        "Baja (cambia cada estación)",
+        "Ninguno extra",
+        "No recomendado salvo sótano sin ventanas"
+      ],
+      [
+        "Horario astronómico (Ocaso–Orto)",
+        "Media-Alta (sigue latitud)",
+        "App domótica con GPS",
+        "Recibidores con luz natural moderada"
+      ],
+      [
+        "Sensor de iluminancia (Lux)",
+        "Muy Alta (mide luz real)",
+        "Sensor PIR/Lux (ej. Tapo T100 / Aqara)",
+        "Pasillos interiores o días muy nublados"
+      ],
+      [
+        "Puerta + Modo Noche (brillo 20 %)",
+        "Máxima comodidad visual",
+        "Sensor puerta + bombilla regulable",
+        "Baños, vestidores y pasillos nocturnos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pack TP-Link Tapo T110 (Sensor Puerta) + Bombilla Tapo L535E Matter",
+      "badge": "Combinación Más Sencilla y Rápida",
+      "bestFor": "Recibidores, despensas, armarios y pasillos sin obra",
+      "powerAndLumens": "Bombilla 8,6W · 1055 lm (122 lm/W)",
+      "kelvinAndCri": "2500K–6500K + RGB · CRI ≥ 80",
+      "protocolOrSocket": "E27 · Wi-Fi + Matter (L535E) · Sub-GHz (T110 vía Hub H100)",
+      "priceRange": "28–36 € / $ (pack + hub)",
+      "keySpecs": [
+        "Sensor magnético T110 con separación máxima de detección de 15 mm",
+        "Respuesta de encendido por debajo de 1 segundo mediante Hub Tapo H100",
+        "Condición nativa 'Desde el atardecer hasta el amanecer' en la app Tapo",
+        "Bombilla L535E regulable de 1 % a 100 % compatible con Matter"
+      ],
+      "pros": [
+        "Configuración guiada en menos de 5 minutos sin programar código",
+        "El sensor T110 usa frecuencia Sub-GHz de bajo consumo (~2 años de pila)",
+        "Permite encender al 100 % al anochecer y al 15 % cálido de madrugada"
+      ],
+      "cons": [
+        "El sensor T110 requiere el pequeño Hub Tapo H100 para hablar con la bombilla",
+        "El sensor T110 no mide lux por sí mismo (usa reloj solar o un sensor T100)"
+      ],
+      "analysis": "La combinación del sensor de apertura TP-Link Tapo T110 junto a la bombilla Tapo L535E (y el Hub H100) resuelve con fiabilidad profesional la automatización de puertas de entrada, armarios vestidores o despensas. A diferencia de los sensores Wi-Fi directos que tardan 3 o 4 segundos en despertar de su modo ahorro y conectarse al router, el Tapo T110 trabaja en banda Sub-GHz (868/915 MHz) y dispara el encendido en menos de medio segundo al abrir la hoja de la puerta. En la app Tapo puedes apilar condiciones por franja solar ('del atardecer al amanecer') y definir un temporizador de apagado tras cerrar la puerta o tras 5 minutos si alguien se la dejó abierta. La bombilla L535E aporta 1055 lúmenes en casquillo E27 (220–240V en Europa/Cono Sur; existe versión E26 120V en Norteamérica/México) con atenuación suave para no deslumbrar de madrugada.",
+      "queryES": "TP-Link Tapo T110 sensor puerta",
+      "queryUS": "TP-Link Tapo T110 contact sensor"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Anatomía de la regla: Disparador (Trigger) vs Condición (Condition)",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al crear tu primera automatización es confundir el evento que lanza la orden con las condiciones que deben cumplirse en ese instante. Un disparador es un cambio de estado instantáneo: el sensor magnético pasa de 'Cerrado' a 'Abierto' cuando separas el imán del cuerpo principal más de 15–20 mm.",
+        "La condición, en cambio, actúa como un filtro pasivo que bloquea la acción durante el día. En la app de domótica (Tapo, Apple Home, Alexa o Home Assistant) debes colocar la lectura de noche o lux dentro del bloque 'Si además se cumple' (Condición), nunca como disparador secundario, porque de lo contrario la luz se encendería sola al caer la tarde aunque la puerta llevara horas cerrada."
+      ],
+      "bullets": [
+        "Disparador (Cuando): Sensor Puerta Entrada cambia a Abierto.",
+        "Condición (Solo si): Iluminancia del sensor < 20 lux (o entre Puesta de sol y Salida de sol).",
+        "Acción (Entonces): Encender Luz Recibidor al 70 % en blanco cálido 2700K."
+      ]
+    },
+    {
+      "heading": "Cuántos lux elegir como umbral para encender la luz",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un sensor de movimiento/presencia que incluye fotómetro (luxómetro) como el Aqara Motion Sensor P1, el Philips Hue Motion Sensor o un sensor Zigbee de luminancia, obtendrás un comportamiento mucho más preciso que con la hora del atardecer. En una tarde de tormenta muy cerrada a las 16:00 h, el reloj solar diría que es de día y te dejaría a oscuras; el sensor de lux medirá 12 lux y encenderá la lámpara.",
+        "Como referencia práctica de instalador: un salón con luz solar indirecta mide entre 150 y 400 lux; un pasillo interior al atardecer ronda los 25 a 40 lux; y por debajo de 15 lux la percepción humana ya necesita apoyo artificial. Ajusta el umbral de disparo entre 15 y 25 lux para pasillos y recibidores, y en 5 a 10 lux si el sensor apunta hacia una ventana."
+      ],
+      "callout": {
+        "label": "Regla de histéresis",
+        "text": "Sitúa el sensor de lux fuera del haz directo de la bombilla que va a encender, o usa la lectura de lux solo como condición de encendido, nunca para apagar, evitando bucles de encendido/apagado."
+      }
+    },
+    {
+      "heading": "Cómo automatizar el apagado sin quedarte a oscuras dentro",
+      "level": 2,
+      "paragraphs": [
+        "En una despensa o un armario vestidor pequeño, lo más cómodo es crear una segunda automatización inversa: cuando el sensor de puerta pasa a 'Cerrado' (o tras mantenerse cerrado 10 segundos), apagar la luz. Así nunca se queda encendida por descuido.",
+        "Sin embargo, en un recibidor o un cuarto de baño la dinámica cambia: entras, cierras la puerta detrás de ti y permaneces dentro. En esos casos, no apagues la luz al cerrar la puerta. Configura un retraso de apagado automático de 3 a 5 minutos tras el último movimiento, o combina el sensor de puerta (encendido instantáneo al abrir) con un sensor de presencia mmWave o PIR interior para mantener la luz mientras sigas en la estancia."
+      ]
+    },
+    {
+      "heading": "Instalación física del sensor magnético sin fallos de lectura",
+      "level": 2,
+      "paragraphs": [
+        "Para garantizar un disparo fiable, pega el bloque electrónico (el que aloja la pila) en el marco fijo de la puerta y el imán pequeño en la hoja móvil. De este modo evitas que los portazos diarios golpeen la placa electrónica y aflojen la pila de botón CR2032 o CR1632.",
+        "Alinea las marcas laterales de ambos módulos dejando una separación máxima de 5 a 10 mm con la puerta cerrada. Si la puerta es metálica o blindada, los campos magnéticos y la atenuación de señal RF pueden reducir el alcance Zigbee o interferir con el interruptor reed interno; prueba pegando el sensor con cinta de carrocero durante 24 horas antes de fijar el adhesivo 3M definitivo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no usar solo un sensor de movimiento en lugar de un sensor de puerta?",
+      "answer": "El sensor de puerta dispara en cuanto abres la hoja unos centímetros, antes incluso de cruzar el umbral, y no genera falsos encendidos si tienes mascotas caminando por el pasillo cuando la puerta está cerrada."
+    },
+    {
+      "question": "¿Se puede hacer que la luz se encienda más tenue de madrugada que al atardecer?",
+      "answer": "Sí. Basta duplicar la automatización en dos franjas horarias: de la puesta de sol a las 23:30 h enciende al 80 % y 3000K; de 23:30 h al amanecer enciende al 15 % y 2200K para proteger el descanso."
+    },
+    {
+      "question": "¿Funciona esta automatización si se corta internet en casa?",
+      "answer": "Si usas dispositivos Zigbee o Thread/Matter con ejecución local (Philips Hue Bridge, Aqara Hub, Home Assistant o Apple HomePod), la regla sigue ejecutándose en local sin internet. Las automatizaciones basadas únicamente en la nube Wi-Fi dejan de responder si cae el router."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

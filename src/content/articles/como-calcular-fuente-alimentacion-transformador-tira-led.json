@@ -1,0 +1,176 @@
+{
+  "id": 33,
+  "slug": "como-calcular-fuente-alimentacion-transformador-tira-led",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiras-led-rgbic-y-ambilight-tv",
+  "title": "Cómo Calcular la Fuente de Alimentación (Vatios y Amperios) de una Tira LED",
+  "metaDescription": "Fórmula exacta con margen de seguridad del 20% (W/m × metros × 1,2) para evitar que el transformador arda, zumbe o acorte la vida de tu tira LED.",
+  "primaryKeyword": "como calcular fuente alimentacion transformador tira led",
+  "secondaryKeywords": [
+    "como calcular fuente alimentacion transformador tira led guia",
+    "como calcular fuente alimentacion transformador tira led calculo",
+    "como calcular fuente alimentacion transformador tira led consejos"
+  ],
+  "amazonBrandsModels": [
+    "Mean Well LPV-100-24 Fuente 24V"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Driver DC 12V o 24V (Tensión constante)",
+    "lumensRange": "Fórmula: W/m × m × 1,20",
+    "kelvinRange": "Compatible Blanco / CCT / RGBW",
+    "criOrIp": "IP20 interior · IP67 sellado",
+    "keyAlert": "Nunca hagas trabajar una fuente LED al 100 % continuo; deja siempre un 20 % de reserva térmica."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1282,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular el transformador de una tira LED, multiplica los vatios por metro (W/m) por la longitud total instalada en metros y añade un margen de seguridad del 20 % (Potencia = W/m × metros × 1,2). Después divide esos vatios resultantes entre el voltaje de la tira (12V o 24V) para obtener los amperios (A) mínimos que debe entregar la fuente de alimentación.",
+  "comparisonTable": {
+    "caption": "Tabla rápida de cálculo de fuente de alimentación según longitud y potencia (con margen +20 % incluido)",
+    "headers": [
+      "Tira LED (W/m)",
+      "Longitud",
+      "Consumo real",
+      "Fuente recomendada (+20 %)",
+      "Amperios en 24V / 12V"
+    ],
+    "rows": [
+      [
+        "4,8 W/m (decorativa)",
+        "5 metros",
+        "24 W",
+        "30 W",
+        "1,25 A (24V) / 2,5 A (12V)"
+      ],
+      [
+        "10 W/m (COB / foseado)",
+        "5 metros",
+        "50 W",
+        "60 W",
+        "2,5 A (24V) / 5 A (12V)"
+      ],
+      [
+        "14,4 W/m (SMD 5050 / RGBW)",
+        "5 metros",
+        "72 W",
+        "90–100 W",
+        "4,2 A (24V) / 8,3 A (12V)"
+      ],
+      [
+        "10 W/m (COB / cocina)",
+        "10 metros",
+        "100 W",
+        "120 W",
+        "5 A (24V) / 10 A (12V)"
+      ],
+      [
+        "14,4 W/m (alto brillo)",
+        "10 metros",
+        "144 W",
+        "180–200 W",
+        "8,3 A (24V) / No usar 12V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mean Well LPV-100-24 (Fuente 24V 100W IP67)",
+      "badge": "Referencia Profesional Sin Zumbido",
+      "bestFor": "Instalaciones de tiras LED de 24V hasta 80W reales en cocinas, foseados y baños húmedos",
+      "powerAndLumens": "100,8 W máximos (24V DC · 4,2 A)",
+      "kelvinAndCri": "Entrada universal 90–264V AC (50/60 Hz)",
+      "protocolOrSocket": "Tensión constante 24V · Encapsulado IP67",
+      "priceRange": "24–34 € / $",
+      "keySpecs": [
+        "Encapsulado completo IP67 resistente a humedad y condensación en techos",
+        "Refrigeración pasiva por convección sin ventiladores ruidosos",
+        "Protección electrónica contra cortocircuitos, sobrecarga y sobretensión",
+        "Rango de entrada universal válido tanto en España (230V) como en México/EE. UU. (110–127V)"
+      ],
+      "pros": [
+        "Fiabilidad industrial superior a los transformadores genéricos sin marca",
+        "Cero zumbido eléctrico audible en dormitorios silenciosos",
+        "Admite picos de arranque sin disparar protecciones falsas"
+      ],
+      "cons": [
+        "No es regulable por corte de fase Triac en pared (requiere dimmer 24V en salida)",
+        "Llega con cables desnudos para regleta o clema de conexión"
+      ],
+      "analysis": "Cuando calculas una instalación de tira LED de 24V de entre 50W y 80W reales (por ejemplo, 5 metros de tira COB de 14 W/m o 8 metros de tira de 10 W/m), la fuente Mean Well LPV-100-24 es la opción más segura que puedes esconder en un falso techo o encima de un mueble de cocina. Su encapsulado epoxi IP67 elimina cualquier zumbido de bobina y disipa el calor de forma pasiva sin ventiladores que acumulen polvo. Frente a los adaptadores plásticos económicos que declaran 100W pero se desploman a los 65W continuos, Mean Well entrega los 4,2 A reales de forma estable durante más de 50.000 horas.",
+      "queryES": "Mean Well LPV-100-24 fuente alimentacion 24V 100W",
+      "queryUS": "Mean Well LPV-100-24 24V 100W LED power supply"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La fórmula paso a paso: vatios, margen del 20 % y amperios",
+      "level": 2,
+      "paragraphs": [
+        "Dimensionar mal una fuente de alimentación es la causa número uno de parpadeos, zumbidos agudos y fallos prematuros en tiras LED. Para acertar a la primera solo necesitas conocer dos datos de la etiqueta o ficha técnica de tu tira: su tensión nominal (habitualmente 12V DC o 24V DC) y su consumo lineal expresado en vatios por metro (W/m).",
+        "Multiplica los vatios por metro por los metros exactos que vas a cortar e instalar. A esa potencia real súmale un 20 % multiplicando por 1,20. Ese colchón evita que los condensadores electrolíticos de la fuente trabajen al 100 % de temperatura máxima de diseño y compensa el pequeño consumo extra de controladores Wi-Fi o Zigbee intercalados."
+      ],
+      "bullets": [
+        "Paso 1 (Consumo nominal): 7 metros × 12 W/m = 84 W reales.",
+        "Paso 2 (Margen de seguridad +20 %): 84 W × 1,20 = 100,8 W mínimos recomendados.",
+        "Paso 3 (Conversión a Amperios): 100,8 W ÷ 24 V = 4,2 A (elige una fuente de 24V y 4,2 A o 5 A)."
+      ],
+      "callout": {
+        "label": "Error típico con los amperios",
+        "text": "Si una fuente entrega más amperios de los que pide la tira (por ejemplo, usar una fuente de 24V 5A para una tira que solo consume 2A), NO se quema la tira LED: la tira solo absorbe la corriente que necesita. Lo que sí la destruye al instante es equivocarse de voltaje (meter 24V en una tira de 12V)."
+      }
+    },
+    {
+      "heading": "Ejemplo práctico completo: tira COB de 24V en cocina y foseado de 12 metros",
+      "level": 2,
+      "paragraphs": [
+        "Supongamos que vas a iluminar un foseado rectangular de salón de 12 metros perimetrales usando una tira LED COB de 24V y 10 W/m. El consumo total de los 12 metros asciende a 120 W reales. Al aplicar el factor de seguridad del 20 % (120 × 1,20), necesitas una fuente de al menos 144 W, por lo que el escalón comercial correcto es un driver de 24V y 150 W (6,25 A).",
+        "Sin embargo, en tiradas superiores a 5 o 10 metros aparece otro límite físico: la caída de tensión en la propia pista de cobre de la tira. Aunque tengas una fuente de 150 W, si conectas los 12 metros en serie desde una sola punta, el último tramo recibirá menos de 21 V y lucirá más tenue. La solución correcta es cablear dos tramos de 6 metros en paralelo desde la misma fuente de 150 W."
+      ]
+    },
+    {
+      "heading": "Tipos de transformadores: fuente estándar vs regulable Triac / 0-10V",
+      "level": 2,
+      "paragraphs": [
+        "No todas las fuentes de alimentación se regulan igual. Si vas a controlar la intensidad desde un mando a distancia RF o un módulo Zigbee/Wi-Fi colocado después del transformador (en el lado de 12V/24V), debes comprar una fuente de tensión constante estándar (no regulable en entrada), como la serie Mean Well LPV.",
+        "Por el contrario, si quieres atenuar la tira LED directamente desde un regulador rotativo o pulsador de pared conectado a la red eléctrica de 220–240V (o 110–127V), necesitarás obligatoriamente una fuente regulable compatible con corte de fase Triac (Leading/Trailing Edge). Conectar un dimmer de pared a una fuente estándar provoca destellos violentos y avería el circuito."
+      ]
+    },
+    {
+      "heading": "Ventilación, grado IP y ubicación segura del driver",
+      "level": 2,
+      "paragraphs": [
+        "Las fuentes de alimentación con carcasa metálica perforada tipo rejilla ofrecen mucha potencia por poco dinero, pero están pensadas para cuadros ventilados o techos amplios lejos del polvo y la humedad; nunca deben quedar sueltas sobre lana de roca o aislante térmico sin espacio de aire alrededor.",
+        "Para foseados cerrados, cuartos de baño o muebles bajos de cocina, elige fuentes selladas IP65 o IP67 con protección térmica automática (OTP). Deja al menos 5 centímetros libres alrededor del cuerpo del transformador y utiliza cables de sección mínima de 1,5 mm² para los tramos de baja tensión si la fuente queda a más de 3 metros de la tira LED."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué pasa si pongo una fuente de alimentación con menos vatios de los que necesita la tira?",
+      "answer": "Si la fuente es de buena calidad y tiene protección contra sobrecarga, entrará en modo hipo: la tira LED parpadeará o se apagará a los pocos segundos de encenderse. Si es un transformador barato sin protección, se sobrecalentará peligrosamente, emitirá un zumbido continuo y acabará quemándose o fundiendo el conector."
+    },
+    {
+      "question": "¿Puedo conectar dos tiras LED a la misma fuente de alimentación?",
+      "answer": "Sí, siempre que ambas tiras trabajen exactamente al mismo voltaje (ambas de 12V o ambas de 24V), se conecten en paralelo a la salida del transformador y la suma total de sus vatios multiplicada por 1,20 no supere la potencia máxima de la fuente."
+    },
+    {
+      "question": "¿Qué grosor de cable necesito entre la fuente de 24V y la tira LED?",
+      "answer": "Para distancias cortas de hasta 2 metros y potencias inferiores a 100W en 24V, un cable paralelo de 0,75 mm² o 1 mm² (AWG 18) es suficiente. Si el transformador está escondido en un registro a 5–10 metros de la tira, sube a 1,5 mm² o 2,5 mm² (AWG 14–16) para evitar caídas de voltaje en el cableado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiras-led-inteligentes-rgbic",
+    "mejores-tiras-led-cob-24v-sin-puntos",
+    "govee-envisual-t2-h605c-analisis-opiniones",
+    "mejores-sistemas-ambilight-tv-cualquier-televisor"
+  ]
+}

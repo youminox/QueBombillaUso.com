@@ -1,0 +1,161 @@
+{
+  "id": 150,
+  "slug": "que-es-cri-ra-indice-reproduccion-cromatica-iluminacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Qué es el CRI (Ra) en Iluminación LED y Cuándo Importa CRI 90+",
+  "metaDescription": "Diferencia visual real entre CRI 80, CRI 90 y CRI 97 (valor R9 en tonos piel y madera) para no equivocarte en baños, cocinas, vestidores y comercios.",
+  "primaryKeyword": "que es cri indice reproduccion cromatica",
+  "secondaryKeywords": [
+    "que es cri indice reproduccion cromatica guia",
+    "que es cri indice reproduccion cromatica calculo",
+    "que es cri indice reproduccion cromatica consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips Master LEDspot ExpertColor CRI 97"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Estándar fotométrico CIE (Ra / R1–R15)",
+    "lumensRange": "Independiente del flujo (lm)",
+    "kelvinRange": "Aplicable a 2700K – 6500K",
+    "criOrIp": "CRI 80 (estándar) · CRI 90+ (hogar) · CRI 97 (pro)",
+    "keyAlert": "Una bombilla de 4000K puede tener CRI 70 o CRI 97: los grados Kelvin indican el tono de la luz, pero el CRI mide la fidelidad con la que ves los colores."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1167,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El CRI (Color Rendering Index) o Ra mide en una escala de 0 a 100 la capacidad de una fuente de luz para reproducir los colores de los objetos con fidelidad frente a una luz natural de referencia (100). En iluminación LED doméstica, CRI 80 es suficiente para pasillos o garajes, mientras que CRI ≥ 90 (y valor R9 alto para rojos) es clave en baños, cocinas, vestidores y comercios.",
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre niveles de CRI en iluminación LED",
+    "headers": [
+      "Nivel de CRI (Ra)",
+      "Valor R9 típico (rojos)",
+      "Fidelidad visual percibida",
+      "Eficacia típica (lm/W)",
+      "Estancias recomendadas"
+    ],
+    "rows": [
+      [
+        "CRI 70 – 79",
+        "Negativo o < 0",
+        "Colores apagados, piel grisácea",
+        "130 – 160 lm/W",
+        "Almacenes industriales, alumbrado público"
+      ],
+      [
+        "CRI 80 – 84 (Estándar)",
+        "0 – 20",
+        "Aceptable, rojos y maderas algo planos",
+        "110 – 140 lm/W",
+        "Pasillos, garajes, trasteros, escaleras"
+      ],
+      [
+        "CRI 90 – 94 (Alto)",
+        "50 – 75",
+        "Colores vivos, madera y piel naturales",
+        "90 – 115 lm/W",
+        "Salones, cocinas, baños, vestidores, oficinas"
+      ],
+      [
+        "CRI 95 – 98 (Expert)",
+        "80 – 95",
+        "Casi indistinguible de halógena o sol",
+        "75 – 95 lm/W",
+        "Peluquerías, maquillaje, arte, tiendas de moda"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Master LEDspot ExpertColor GU10 5.5W CRI 97",
+      "badge": "Referencia CRI 97",
+      "bestFor": "Vestidores, baños, cuadros, cocinas de diseño y comercio textil",
+      "powerAndLumens": "5.5W · 355–400 lm (equiv. halógena 50W)",
+      "kelvinAndCri": "2700K / 3000K / 4000K · CRI 97 (R9 > 85)",
+      "protocolOrSocket": "GU10 · 220–240V AC (regulable Triac)",
+      "priceRange": "11–15 € / $ por unidad",
+      "keySpecs": [
+        "Índice de reproducción cromática CRI 97 real certificado",
+        "Espectro personalizado que emula la curva halógena",
+        "Óptica de 24°, 36° o 60° con corte limpio sin halo amarillo",
+        "Compatible con la mayoría de reguladores de pared (dimmers)"
+      ],
+      "pros": [
+        "Reproducción espectacular de tonos piel, carne, fruta y maderas nobles",
+        "Regulación suave hasta niveles muy bajos sin parpadeo",
+        "Construcción térmica sólida con vida útil de 40.000 horas"
+      ],
+      "cons": [
+        "Menor flujo por vatio que una GU10 estándar CRI 80",
+        "Precio notablemente superior a bombillas multipack genéricas"
+      ],
+      "analysis": "La gama Philips Master LEDspot ExpertColor es el ejemplo perfecto de por qué los lúmenes no lo son todo al comprar una bombilla. Aunque sobre el papel sus 355–400 lúmenes parecen modestos frente a focos baratos de 500 lúmenes, la riqueza de su espectro CRI 97 con R9 superior a 85 hace que la estancia parezca mucho más nítida, tridimensional y natural. En un baño o vestidor, elimina por completo ese matiz verdoso o pálido que dejan los LED convencionales sobre la cara y permite distinguir sin esfuerzo un pantalón azul marino de uno negro. Merece totalmente la inversión en puntos focales clave donde la calidad visual importa más que ahorrar un par de vatios.",
+      "queryES": "Philips Master LEDspot ExpertColor GU10 CRI 97",
+      "queryUS": "Philips Master LEDspot ExpertColor GU10 CRI 97"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se calcula el CRI (Ra) y qué es el olvidado valor R9",
+      "level": 2,
+      "paragraphs": [
+        "El índice Ra (General Color Rendering Index) se calcula midiendo cómo refleja una fuente de luz ocho muestras de color pastel estandarizadas por la CIE (R1 a R8) en comparación con un iluminante de referencia de la misma temperatura de color (luz solar para 5000K+ o cuerpo negro/incandescente para tonos cálidos). La media aritmética de esas ocho muestras da el valor Ra que aparece impreso en las cajas como 'CRI 80' o 'CRI 90'.",
+        "El problema técnico es que las muestras R1 a R8 no incluyen colores saturados intensos. Los colores vivos se evalúan en las muestras R9 a R15, siendo el R9 (rojo saturado) el más crítico en LED. Como los LED azules con fósforo amarillo estándar son pobres en emisión roja profunda, muchas bombillas CRI 80 tienen un R9 cercano a 0. En la práctica, eso apaga el color de la sangre bajo la piel humana, haciendo que las personas parezcan cansadas y que alimentos como tomates o carne fresca pierdan apetito visual."
+      ],
+      "bullets": [
+        "Ra = promedio de R1 a R8 (colores pastel suaves).",
+        "R9 = rojo saturado (clave en tonos piel, labios, madera de cerezo y alimentos).",
+        "R13 y R15 = tonos piel caucásica y asiática respectivamente."
+      ]
+    },
+    {
+      "heading": "Diferencia entre Temperatura de Color (Kelvin) y CRI",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común confundir los grados Kelvin con el CRI, pero miden propiedades completamente distintas. La temperatura de color (2700K cálido, 4000K neutro, 6500K frío) describe el aspecto cromático de la propia luz emitida, es decir, si el ambiente se ve amarillento o azulado. El CRI, en cambio, mide la calidad del espectro continuo dentro de ese tono.",
+        "Puedes tener una bombilla muy cálida de 2700K con un CRI 75 pésimo que haga que un sofá rojo parezca marrón sucio, y una bombilla de 5000K con CRI 97 que muestre cada matiz textil con exactitud quirúrgica. Para lograr un espacio confortable y fiel, necesitas acertar con ambos parámetros: los Kelvin adecuados al uso de la habitación y un CRI ≥ 90 donde haya actividad visual exigente."
+      ],
+      "callout": {
+        "label": "Por qué las bombillas CRI 95+ dan algo menos de lúmenes",
+        "text": "Para rellenar el espectro rojo (R9) y cian, los fabricantes usan mezclas de fósforo más densas que absorben parte de la energía azul del chip. Por eso un LED CRI 97 rinde unos 85 lm/W frente a 130 lm/W de un CRI 80. Ese pequeño extra de consumo (1–2W por bombilla) se compensa con una calidad de luz muy superior."
+      }
+    },
+    {
+      "heading": "Cuándo merece la pena pagar por CRI 90+ y cuándo basta con CRI 80",
+      "level": 2,
+      "paragraphs": [
+        "No tiene sentido económico instalar bombillas CRI 97 en un trastero, el hueco de la escalera o un garaje comunitario donde solo buscas orientación segura y máxima eficiencia energética (lm/W). En esas zonas de paso, una bombilla estándar CRI 80 de marca fiable como Philips, Osram o Ledvance cumple perfectamente.",
+        "En cambio, deberías exigir CRI ≥ 90 de forma sistemática en el espejo del cuarto de baño (maquillaje y afeitado), la encimera de la cocina (preparación de alimentos), el vestidor (distinguir colores oscuros de ropa), la mesa de estudio de los niños y cualquier zona de trabajo creativo, dibujo o fotografía."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todas las bombillas LED de marcas conocidas tienen CRI 90?",
+      "answer": "No. La mayoría de bombillas LED económicas y multipacks de supermercado (incluso de marcas conocidas como Philips CorePro o Ledvance Value) tienen CRI 80 para ofrecer más lúmenes por vatio a menor precio. Debes buscar explícitamente 'CRI 90', 'Ra ≥ 90' o gamas específicas como Philips ExpertColor o EyeComfort High CRI."
+    },
+    {
+      "question": "¿Qué es el estándar TM-30-15 y por qué empieza a sustituir al CRI?",
+      "answer": "El método IES TM-30 evalúa 99 muestras de color reales en lugar de solo 8, ofreciendo dos métricas: Rf (fidelidad, de 0 a 100) y Rg (gamut o saturación). Aunque en cajas domésticas sigue dominando el CRI (Ra), el TM-30 evita que un fabricante 'haga trampas' optimizando solo los 8 colores clásicos."
+    },
+    {
+      "question": "¿Las bombillas inteligentes RGB suelen tener buen CRI?",
+      "answer": "Los modelos de gama media-alta que incluyen diodos blancos dedicados (RGBWW o RGBCCT, como Philips Hue White & Color) alcanzan CRI 80–90 en blanco puro. Sin embargo, las bombillas RGB baratas que mezclan rojo, verde y azul para simular blanco tienen un CRI nefasto (50–65) y deforman todos los colores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

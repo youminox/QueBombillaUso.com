@@ -1,0 +1,188 @@
+{
+  "id": 78,
+  "slug": "como-medir-hueco-corte-pladur-downlight-empotrable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Cómo Medir el Hueco de Corte en Techo de Pladur Antes de Comprar Downlights",
+  "metaDescription": "Diferencia entre diámetro exterior del aro y diámetro de corte interior, profundidad libre de cámara en techo y solución con downlights ajustables.",
+  "primaryKeyword": "como medir hueco corte downlight empotrable",
+  "secondaryKeywords": [
+    "como medir hueco corte downlight empotrable guia",
+    "como medir hueco corte downlight empotrable calculo",
+    "como medir hueco corte downlight empotrable consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Downlight LED Empotrable",
+    "lumensRange": "600 – 2200 lm",
+    "kelvinRange": "3000K / 4000K / CCT",
+    "criOrIp": "IP44 (baño) · IP20 (salón/pasillo)",
+    "keyAlert": "Nunca compres guiándote por el diámetro exterior del aro embellecedor; mide siempre el diámetro interior del agujero en el pladur."
+  },
+  "amazonBrandsModels": [
+    "Ledvance Downlight Slim Ajustable"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1471,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir correctamente el hueco de un downlight empotrable, retira el foco antiguo y mide con un flexómetro el diámetro interior exacto de pared a pared del agujero en el pladur (diámetro de corte o cut-out), nunca el borde exterior del embellecedor. Comprueba también la altura libre entre la placa de yeso y el forjado para asegurarte de que caben el cuerpo y el driver.",
+  "comparisonTable": {
+    "caption": "Medidas estándar habituales en downlights LED de pladur y tolerancias de corte",
+    "headers": [
+      "Diámetro de corte (Hueco)",
+      "Diámetro exterior típico",
+      "Potencia y flujo habitual",
+      "Profundidad mínima",
+      "Estancia recomendada"
+    ],
+    "rows": [
+      [
+        "68 – 75 mm",
+        "82 – 90 mm",
+        "5W – 8W (450 – 700 lm)",
+        "40 – 65 mm (según GU10/COB)",
+        "Pasillos, estanterías y focos puntuales"
+      ],
+      [
+        "100 – 120 mm",
+        "120 – 145 mm",
+        "9W – 12W (800 – 1150 lm)",
+        "25 – 35 mm (extraplano)",
+        "Baños pequeños, vestidores y recibidores"
+      ],
+      [
+        "150 – 170 mm",
+        "170 – 190 mm",
+        "15W – 18W (1400 – 1750 lm)",
+        "25 – 35 mm (extraplano)",
+        "Dormitorios y cocinas medianas"
+      ],
+      [
+        "200 – 215 mm",
+        "220 – 240 mm",
+        "20W – 24W (1900 – 2400 lm)",
+        "25 – 40 mm",
+        "Cocinas amplias, salones y oficinas"
+      ],
+      [
+        "Ajustable (65 – 210 mm)",
+        "170 – 225 mm",
+        "12W – 22W (1100 – 2200 lm)",
+        "28 – 40 mm",
+        "Reposición de huecos irregulares antiguos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ledvance Downlight Slim Ajustable",
+      "badge": "Solución Huecos Irregulares",
+      "bestFor": "Sustituir downlights antiguos con medidas no estándar sin tener que masillar ni repintar el techo",
+      "powerAndLumens": "14W – 22W · 1300 – 2100 lm (95 lm/W)",
+      "kelvinAndCri": "3000K / 4000K / 6500K · CRI ≥ 80",
+      "protocolOrSocket": "220–240V AC · Driver integrado/externo · Muelles deslizantes",
+      "priceRange": "14 – 24 € por unidad",
+      "keySpecs": [
+        "Pinzas traseras deslizantes sobre guías para huecos desde 65 mm hasta 205 mm",
+        "Perfil extraplano de apenas 28–32 mm de profundidad total",
+        "Aro exterior amplio (hasta 225 mm) que tapa desconchados del pladur",
+        "Difusor opalino de policarbonato con luz uniforme sin deslumbramiento"
+      ],
+      "pros": [
+        "Evita ampliar agujeros con sierra de corona si el hueco antiguo es raro",
+        "Fácil instalación con driver preparado para conexión rápida",
+        "Disponible en versiones con selector CCT trasero"
+      ],
+      "cons": [
+        "El cuerpo queda ligeramente por debajo del ras del techo en instalaciones sin empotrado profundo",
+        "No ofrece protección IP65 en todas sus variantes (revisar IP44 para zona de ducha)"
+      ],
+      "analysis": "El Ledvance Downlight Slim Ajustable resuelve el quebradero de cabeza más común al renovar un falso techo: descubrir que los downlights halógenos o de bajo consumo instalados hace quince años tienen un hueco de 135 mm o 185 mm que no coincide con ningún estándar moderno. Gracias a sus dos muelles montados sobre carriles correderos, puedes fijar la distancia exacta de agarre entre 65 mm y 205 mm con un simple destornillador. Además, su perfil extraplano inferior a 32 mm permite montarlo incluso cuando pasa un perfil metálico o un tubo corrugado muy cerca de la placa de yeso. Es la opción más limpia para evitar obras de albañilería y pintura.",
+      "queryES": "Ledvance Downlight Slim ajustable corte variable",
+      "queryUS": "Ledvance slim downlight adjustable cutout"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diámetro de corte vs diámetro exterior: el error más frecuente",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar un recambio en Amazon, cada ficha técnica muestra dos cifras de diámetro expresadas en milímetros. La primera es el diámetro de corte (cut-out o hueco de empotramiento), que indica el tamaño exacto del agujero perforado en la placa de yeso laminado. La segunda es el diámetro exterior total, que incluye el borde o bisel decorativo que apoya por debajo del techo para tapar el corte.",
+        "Medir el aro exterior con la luminaria puesta en el techo es el motivo principal de devoluciones. Por ejemplo, un downlight clásico de 18W suele tener un diámetro exterior de 225 mm, pero su hueco real en el pladur es de 200 mm. Si compras un modelo cuyo corte sea de 225 mm esperando que encaje, no entrará en el techo y te obligará a agrandar todos los agujeros con el consiguiente polvo de escayola."
+      ],
+      "bullets": [
+        "Desconecta siempre el magnetotérmico de iluminación antes de bajar el foco antiguo.",
+        "Tira suavemente hacia abajo sujetando los dos lados; cuidado con los muelles metálicos al salir, pueden golpear los dedos.",
+        "Mide de borde a borde pasando por el centro exacto del círculo con un metro rígido o pie de rey."
+      ],
+      "callout": {
+        "label": "Margen de seguridad en el corte",
+        "text": "El diámetro del cuerpo trasero del nuevo downlight debe ser al menos 5–10 mm menor que el hueco, y el aro exterior debe ser como mínimo 15 mm mayor que el hueco para garantizar apoyo."
+      }
+    },
+    {
+      "heading": "Cómo medir la profundidad libre de la cámara del techo",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve acertar con el diámetro del círculo si el techo no tiene altura suficiente para alojar el foco y su transformador (driver). En reformas antiguas con falso techo pegado al forjado o en viviendas donde pasan conductos de aire acondicionado y vigas, la cámara de aire puede reducirse a apenas 3 o 4 centímetros.",
+        "Introduce el flexómetro hacia arriba por el hueco ya abierto hasta tocar la bovedilla o el forjado superior. Anota la distancia libre desde la cara inferior del pladur hasta el techo real. Si dispones de menos de 45 mm libres, descarta por completo los downlights con casquillo GU10 o bombilla reemplazable (suelen necesitar entre 65 y 95 mm) y elige downlights LED integrados extraplanos de 20 a 30 mm de grosor, colocando el driver lateralmente sobre la placa de yeso."
+      ],
+      "bullets": [
+        "Cámara < 35 mm: obligatorio downlight LED Slim extraplano con driver externo lateral.",
+        "Cámara 45–65 mm: caben la mayoría de focos integrados de aluminio con disipador medio.",
+        "Cámara > 80 mm: permite aros empotrables con bombilla GU10 intercambiable y casquillo cerámico."
+      ]
+    },
+    {
+      "heading": "Obstáculos ocultos: perfilería metálica, lana de roca y cables",
+      "level": 2,
+      "paragraphs": [
+        "Cuando vayas a realizar un hueco nuevo en un techo de pladur que no tenía focos, nunca taladres a ciegas con la corona. La estructura de un falso techo utiliza perfiles metálicos galvanizados (maestras o montantes) cada 40 o 60 centímetros. Si la sierra de corona muerde un perfil de acero, además de mellar los dientes de la herramienta, te impedirá fijar los muelles del downlight.",
+        "Utiliza un detector de metales o un imán potente de neodimio deslizándolo por la superficie del techo para localizar los tornillos que sujetan el pladur a los perfiles. Una vez trazada la línea de la perfilería, marca el centro del nuevo hueco a mitad de camino entre dos perfiles. Si encuentras manta de lana de roca encima del techo, apártala unos centímetros alrededor del driver para evitar que se sobrecaliente y reduzca su vida útil."
+      ]
+    },
+    {
+      "heading": "Qué hacer si el hueco es demasiado grande o está desconchado",
+      "level": 2,
+      "paragraphs": [
+        "En techos de escayola antigua o pladur manipulado varias veces, es habitual que los bordes del agujero estén rotos o que la medida no coincida con los estándares actuales (70, 105, 155 o 205 mm). Antes de recurrir a pastas de relleno, tienes dos soluciones rápidas y limpias.",
+        "La primera consiste en instalar un aro adaptador o anillo reductor metálico blanco, que reduce un hueco de 210 mm a uno de 150 mm cubriendo las imperfecciones. La segunda —más estética porque queda enrasada sin doble bisel— es montar un downlight con muelles deslizantes ajustables como el Ledvance Slim Ajustable, capaz de sujetarse en prácticamente cualquier abertura intermedia sin holguras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido antes de hacer el pedido en Amazon",
+    "paragraphs": [
+      "Anota en un papel tres medidas reales tras desmontar un foco existente: diámetro interior del agujero (ej. 155 mm), altura libre hasta el forjado (ej. 50 mm) y grosor de la placa de pladur (normalmente 12.5 mm o 15 mm). Con esos tres datos confirmarás en segundos si el modelo elegido encaja sin obras.",
+      "Si el downlight va instalado en un cuarto de baño o terraza cubierta, añade un requisito más: grado de protección mínimo IP44 en la parte frontal para impedir que el vapor de la ducha condense dentro de la electrónica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo recortar el pladur para meter un downlight más grande?",
+      "answer": "Sí, pero hacerlo con un agujero ya existente requiere centrar una sierra de corona mayor usando una plantilla de madera atornillada temporalmente o cortar a mano con un serrucho de punta para pladur (serrucho de aguja). Corta siempre con mascarilla y gafas protectoras tras confirmar que no hay cables ni perfiles metálicos."
+    },
+    {
+      "question": "¿Cuántos milímetros de diferencia toleran los muelles de un downlight?",
+      "answer": "Por norma general, un downlight estándar admite entre 5 mm y 10 mm de margen sobre su diámetro de corte nominal. Si el hueco es 15 mm o más grande que el indicado por el fabricante, las pestañas no harán fuerza contra el borde del pladur y el foco quedará suelto o caído."
+    },
+    {
+      "question": "¿Qué medida es la más estándar en casas modernas?",
+      "answer": "En obra nueva residencial de España y gran parte de Latinoamérica, las tres medidas más extendidas son 68–75 mm para focos dicroicos GU10 de acento, 150–160 mm para downlights de pasillo/dormitorio y 200–210 mm para cocinas y baños."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

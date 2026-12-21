@@ -1,0 +1,192 @@
+{
+  "id": 220,
+  "slug": "como-iluminar-piso-interior-oscuro-sin-luz-natural",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Cómo Iluminar un Piso Interior Oscuro para que Parezca Más Amplio",
+  "metaDescription": "Técnicas de bañado vertical de paredes, espejos estratégicos y transición de 3500K–4000K de día a 2700K de noche para eliminar la sensación de cueva.",
+  "primaryKeyword": "como iluminar casa oscura sin luz natural",
+  "secondaryKeywords": [
+    "como iluminar casa oscura sin luz natural guia",
+    "como iluminar casa oscura sin luz natural calculo",
+    "como iluminar casa oscura sin luz natural consejos"
+  ],
+  "amazonBrandsModels": [
+    "Yeelight Arwen 450S / WiZ Circadian"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Plafón CCT + Tiras LED 24V + Apliques",
+    "lumensRange": "200 – 300 lm/m² según estancia",
+    "kelvinRange": "2700K (noche) – 4000K (día)",
+    "criOrIp": "CRI ≥ 90 · UGR < 19",
+    "keyAlert": "Evita concentrar toda la luz en un único plafón central; genera sombras duras en las esquinas y achica visualmente la habitación."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1458,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Para iluminar un piso interior oscuro y ampliarlo visualmente, sustituye el punto de luz central único por tres capas: bañado vertical de paredes perimetrales (wall washing) con tiras LED de 3500K–4000K de día, iluminación puntual en zonas de uso y una transición circadiana a 2700K al anochecer. Usa luminarias con CRI ≥ 90 y pinturas mates con un LRV superior al 70 %.",
+  "comparisonTable": {
+    "caption": "Parámetros fotométricos recomendados por estancia en pisos sin luz natural",
+    "headers": [
+      "Estancia",
+      "Iluminancia objetivo",
+      "Lúmenes por m²",
+      "Temperatura de color",
+      "Estrategia principal"
+    ],
+    "rows": [
+      [
+        "Salón / Sala de estar",
+        "150 – 250 lux",
+        "200 – 300 lm/m²",
+        "4000K día / 2700K noche",
+        "Bañado perimetral en techo + lámpara de pie indirecta"
+      ],
+      [
+        "Cocina interior",
+        "300 – 500 lux",
+        "350 – 450 lm/m²",
+        "4000K fijo (CRI ≥ 90)",
+        "Plafón de alta difusión + regleta LED bajo mueble"
+      ],
+      [
+        "Pasillo / Recibidor",
+        "100 – 150 lux",
+        "150 – 200 lm/m²",
+        "3000K – 3500K",
+        "Apliques de doble haz arriba/abajo + espejo retroiluminado"
+      ],
+      [
+        "Dormitorio / Recámara",
+        "100 – 180 lux",
+        "150 – 220 lm/m²",
+        "2700K – 3000K (regulable)",
+        "Luz indirecta en cabecero + lámparas de lectura focales"
+      ],
+      [
+        "Zona de teletrabajo",
+        "400 – 500 lux",
+        "450 lm/m² en plano",
+        "4000K – 4500K",
+        "Barra de monitor asimétrica + luz ambiental suave detrás"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yeelight Arwen Ceiling Light 450S",
+      "badge": "Plafón Circadiano Recomendado",
+      "bestFor": "Salones, dormitorios y estancias interiores de 15 a 25 m² sin ventana exterior",
+      "powerAndLumens": "50W · 3500 lm (70 lm/W reales en difusor)",
+      "kelvinAndCri": "2700K–6500K · CRI Ra 95",
+      "protocolOrSocket": "Instalación directa 220–240V · Wi-Fi + Bluetooth (Apple HomeKit)",
+      "priceRange": "95–125 € / $",
+      "keySpecs": [
+        "Doble emisión: luz principal frontal + retroiluminación RGB ambiental hacia el techo",
+        "Índice de reproducción cromática Ra 95 para colores fieles sin luz solar",
+        "Regulación continua del brillo desde 1 % (modo luna) hasta 3500 lúmenes",
+        "Compatible con rutinas circadianas automáticas por horario"
+      ],
+      "pros": [
+        "Su luz trasera hacia el techo reduce el contraste duro y eleva visualmente el forjado",
+        "Ra 95 evita el aspecto grisáceo en maderas, textiles y tonos de piel",
+        "Sellado antipolvo e insectos IP50 que mantiene el difusor limpio durante años"
+      ],
+      "cons": [
+        "Modelo de 220–240V pensado para mercado europeo y Cono Sur (no compatible con 110–127V sin versión regional)",
+        "No admite regulador de pared tradicional (requiere interruptor fijo o mando propio)"
+      ],
+      "analysis": "En viviendas interiores que dan a patios de luces estrechos, un plafón convencional proyecta luz únicamente hacia abajo, dejando el perímetro superior en penumbra y acentuando la sensación de techo bajo. El Yeelight Arwen 450S resuelve este cuello de botella óptico combinando una matriz frontal de 3500 lúmenes reales con una tira superior RGB que baña el techo. Al programar la transición de 4000K durante la jornada laboral a 2700K por la noche mediante Apple HomeKit o Mi Home, el espacio mantiene ritmo circadiano sin exigir cableado adicional en viviendas de alquiler.",
+      "queryES": "Yeelight Arwen 450S plafon LED techo",
+      "queryUS": "Yeelight Arwen ceiling light smart LED"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué un único punto de luz central encoge la vivienda",
+      "level": 2,
+      "paragraphs": [
+        "El ojo humano evalúa el tamaño de una habitación por la luminosidad de sus superficies verticales, no por la cantidad de luz que cae sobre el suelo. Cuando dependemos de una sola lámpara colgante o un plafón central en un piso interior, el centro de la estancia recibe entre 200 y 300 lux mientras las paredes perimetrales apenas alcanzan 40 lux. Esa caída abrupta genera esquinas oscuras que el cerebro interpreta como límites próximos, produciendo sensación de encierro.",
+        "Además, las fuentes puntuales sin difusor crean sombras duras debajo de sofás, estanterías y mesas. Para revertir este efecto en pisos de España o Latinoamérica con poca entrada solar, es necesario desplazar al menos el 50 % del flujo luminoso hacia las paredes y el techo mediante luminarias lineales, apliques de haz rasante o lámparas de pie con pantalla abierta hacia arriba."
+      ],
+      "bullets": [
+        "Luz directa central: concentra el flujo en el plano horizontal y oscurece las esquinas.",
+        "Luz vertical perimetral: ilumina el 100 % del contorno y duplica la amplitud percibida.",
+        "Difusión amplia (>120°): suaviza la transición entre zonas iluminadas y sombras."
+      ],
+      "callout": {
+        "label": "Dato técnico de reflectancia",
+        "text": "Una pared pintada en blanco roto mate (LRV 80–85 %) devuelve cuatro veces más luz ambiental hacia la estancia que una pared en gris medio o terracota (LRV 20 %)."
+      }
+    },
+    {
+      "heading": "Técnica de bañado vertical de paredes (wall washing) y falsas ventanas",
+      "level": 2,
+      "paragraphs": [
+        "El bañado vertical consiste en situar una tira LED continua (preferiblemente COB de 24V para evitar puntos visibles) a una distancia de entre 15 y 25 cm del plano de la pared, oculta dentro de un foseado de pladur o tras una moldura de poliuretano. Al deslizarse la luz de arriba hacia abajo de manera uniforme, la pared adquiere presencia propia y parece retroceder visualmente.",
+        "Si la vivienda es de alquiler y no permite rozas ni molduras, se puede replicar un efecto equivalente con bañadores de suelo portátiles o tiras LED instaladas detrás de muebles altos, cabeceros y cortineros. En estancias totalmente ciegas, colocar un perfil de aluminio con difusor opal detrás de un estor traslúcido en tono blanco neutro (4000K) recrea la entrada de luz natural de un ventanal sin necesidad de obra."
+      ],
+      "bullets": [
+        "Separación ideal del foseado respecto al muro: 15 a 25 cm.",
+        "Densidad recomendada en tira LED: ≥ 120 LED/m o tecnología COB continua.",
+        "Índice CRI mínimo para interiores sin sol: CRI ≥ 90 (R9 > 50)."
+      ]
+    },
+    {
+      "heading": "Transición circadiana: 3500K–4000K de día y 2700K al anochecer",
+      "level": 2,
+      "paragraphs": [
+        "Vivir en un piso sin luz solar directa altera el ciclo melatonina-cortisol si se mantiene una iluminación fija todo el día. Usar 2700K desde las diez de la mañana provoca somnolencia y fatiga visual; por el contrario, mantener 5000K o 6500K a las nueve de la noche bloquea la relajación y aporta un aspecto clínico e inhóspito.",
+        "La solución más equilibrada es emplear bombillas o plafones CCT regulables (Tunable White). Entre las 08:30 y las 18:00 conviene trabajar con un tono neutro de 3500K a 4000K al 80–100 % de potencia, que imita la claridad de un día nublado sin resultar azulado. A partir de las 19:30, una escena automática debe descender hacia los 2700K y reducir el brillo al 40–60 %, apoyándose en lámparas de mesa o pie a la altura de los ojos."
+      ],
+      "callout": {
+        "label": "Consumo eléctrico real",
+        "text": "Iluminar un salón de 20 m² con 4.500 lúmenes LED de alta eficacia (110 lm/W) consume unos 41W. Encendido 8 horas diarias supone 0,33 kWh/día, menos de 2 € al mes en tarifa doméstica."
+      }
+    },
+    {
+      "heading": "Espejos estratégicos y control del deslumbramiento (UGR)",
+      "level": 2,
+      "paragraphs": [
+        "Un espejo grande colocado frente a una fuente de luz indirecta duplica la profundidad visual, pero situado frente a un foco desnudo o un downlight sin apantallar multiplica el deslumbramiento. Coloca los espejos en perpendicular a las zonas más iluminadas o integra retroiluminación LED perimetral de 3000K detrás del propio marco para que actúe como ventana luminosa.",
+        "Respecto al voltaje e instalación, en España, Argentina, Chile y Perú las luminarias trabajan a 220–240V (casquillo E27 habitual), mientras que en México y Colombia la red residencial es de 110–127V (rosca E26). Comprueba siempre el rango de entrada multivoltaje (100–240V) si adquieres fuentes de alimentación para tiras LED o lámparas importadas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista de verificación rápida antes de comprar luminarias para un piso oscuro",
+    "paragraphs": [
+      "Calcula primero el flujo total necesario multiplicando los metros cuadrados de cada habitación por 250 lúmenes (salón/dormitorio) o 400 lúmenes (cocina/estudio). Reparte ese total entre al menos tres puntos distintos: un plafón o luz general difusa, un bañado de pared o techo y una luminaria de apoyo a media altura.",
+      "Prioriza siempre el índice de reproducción cromática (CRI ≥ 90) sobre la potencia bruta en vatios. Una bombilla barata de CRI 80 apaga los tonos rojos y convierte los muebles de madera o el rostro en superficies pálidas, reforzando la sensación de espacio interior sin vida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor usar luz fría de 6000K para que un piso oscuro parezca más claro?",
+      "answer": "No. La luz de 6000K–6500K genera un tono azulado frío que acentúa la falta de sol en viviendas interiores y produce fatiga visual. El rango ideal para simular claridad diurna natural en interiores es de 3500K a 4000K con CRI ≥ 90, pasando a 2700K por la noche."
+    },
+    {
+      "question": "¿Cuántos lúmenes necesito para iluminar un salón interior de 20 m² sin ventanas?",
+      "answer": "Necesitas entre 4.500 y 6.000 lúmenes totales repartidos en varias fuentes. Un plafón difuso de 3.000–3.500 lm combinado con dos lámparas de pie o mesa (800 lm cada una) y una tira LED trasera de 1.000 lm elimina sombras y equilibra el contraste."
+    },
+    {
+      "question": "¿Qué pintura ayuda más a multiplicar la luz artificial en pisos oscuros?",
+      "answer": "Las pinturas mates o satinadas suaves en blanco roto, arena muy clara o piedra pálida con un valor de reflectancia de luz (LRV) entre 75 % y 85 %. Evita los acabados muy brillantes porque crean reflejos especulares molestos frente a las lámparas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "mejores-lamparas-mesita-noche-tactiles-inteligentes"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": 278,
+  "slug": "diferencia-led-smd-filamento-cog-y-cob",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Diferencia entre Tecnología LED SMD, COB y Filamento COG",
+  "metaDescription": "Comparamos ángulo de emisión, disipación térmica, deslumbramiento y vida útil de los tres formatos de diodo presentes en bombillas y focos actuales.",
+  "primaryKeyword": "diferencia led smd cob y filamento",
+  "secondaryKeywords": [
+    "diferencia led smd cob y filamento guia",
+    "diferencia led smd cob y filamento calculo",
+    "diferencia led smd cob y filamento consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Chips SMD / COB / Filamento COG",
+    "lumensRange": "80 – 210 lm/W según encapsulado",
+    "kelvinRange": "1800K – 6500K",
+    "criOrIp": "CRI ≥ 80 a 97 · Vida útil 15.000–50.000 h",
+    "keyAlert": "Evita filamentos COG de cristal visto sin pantalla a la altura de los ojos por su alto deslumbramiento."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1293,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "amazonBrandsModels": [
+    "OSRAM Vintage 1906 Filamento COG"
+  ],
+  "directAnswer": "Los LED SMD (Surface Mounted Device) montan múltiples diodos planos sobre una placa y destacan en bombillas estándar y tiras LED por su gran disipación. Los LED COB (Chip on Board) agrupan decenas de microdiodos bajo una única capa de fósforo para lograr un haz concentrado de alta potencia en focos GU10 o proyectores. El filamento COG (Chip on Glass) encapsula diodos en barras transparentes que imitan la estética incandescente con emisión de 300° a 360°.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de tecnologías de encapsulado LED: SMD vs COB vs Filamento COG",
+    "headers": [
+      "Parámetro técnico",
+      "LED SMD (2835 / 5050)",
+      "LED COB (Chip on Board)",
+      "Filamento COG (Chip on Glass)"
+    ],
+    "rows": [
+      [
+        "Eficacia luminosa típica",
+        "100 – 145 lm/W",
+        "110 – 160 lm/W",
+        "120 – 210 lm/W (Clase A)"
+      ],
+      [
+        "Ángulo de apertura habitual",
+        "120° – 240° (con difusor)",
+        "15° – 60° (con lente/reflector)",
+        "300° – 360° (omnidireccional)"
+      ],
+      [
+        "Disipación térmica",
+        "Muy buena (PCB aluminio)",
+        "Excelente (base cerámica/cobre)",
+        "Moderada (gas helio interno)"
+      ],
+      [
+        "Riesgo de deslumbramiento",
+        "Bajo (difusor opal)",
+        "Medio-Alto (si UGR > 19)",
+        "Alto en cristal transparente"
+      ],
+      [
+        "Uso recomendado",
+        "Plafones, tiras, E27 estándar",
+        "Focos GU10, downlights, carriles",
+        "Lámparas colgantes, apliques abiertos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OSRAM Vintage 1906 LED Filamento COG E27 (4,5W / 470 lm)",
+      "badge": "Referencia en Filamento COG",
+      "bestFor": "Lámparas colgantes decorativas, pantallas de tela y apliques de pared",
+      "powerAndLumens": "4,5W · 470 lm (104 lm/W)",
+      "kelvinAndCri": "2400K (Blanco muy cálido) · CRI ≥ 80",
+      "protocolOrSocket": "E27 (220–240V) · Cristal ámbar",
+      "priceRange": "6–9 € / $",
+      "keySpecs": [
+        "Cuatro filamentos COG rectos visibles en ampolla de vidrio dorado",
+        "Ángulo de emisión de 300° sin zonas de sombra trasera",
+        "Encendido instantáneo al 100 % (< 0,5 s)",
+        "Vida útil nominal de 15.000 horas (hasta 100.000 ciclos)"
+      ],
+      "pros": [
+        "Estética clásica fiel a las bombillas Edison de filamento de carbono",
+        "Cristal tintado en dorado que suaviza el deslumbramiento directo",
+        "Consumo mínimo (~0,0045 kWh/hora) para iluminación ambiental nocturna"
+      ],
+      "cons": [
+        "No es regulable por triac (necesita versión dimmable específica)",
+        "Flujo de 470 lm insuficiente como luz única de trabajo en cocina o estudio"
+      ],
+      "analysis": "La serie OSRAM Vintage 1906 ejemplifica cómo aprovechar la tecnología COG sin caer en el error de instalar una bombilla deslumbrante. Al utilizar un vidrio ligeramente ambarino y una temperatura de 2400K, los filamentos de zafiro/vidrio recubiertos de fósforo emiten una luz homogénea en 300 grados que baña pantallas textiles o jaulas metálicas sin dejar el cono oscuro inferior típico de las bombillas SMD de cuello plástico. Con 4,5W ofrece 470 lúmenes (equivalente a una incandescente de 40W), consumiendo apenas 1,64 kWh al año si se enciende una hora diaria. Es compatible con casquillos E27 europeos (220–240V); en países de 110–127V como México o Colombia debe adquirirse la variante E26 equivalente.",
+      "queryES": "OSRAM Vintage 1906 LED E27 filamento",
+      "queryUS": "OSRAM Vintage 1906 LED filament bulb"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "LED SMD: versatilidad, control térmico y luz difusa",
+      "level": 2,
+      "paragraphs": [
+        "Las siglas SMD corresponden a Surface Mounted Device (dispositivo montado en superficie). En este formato, pequeños chips planos —como los populares SMD 2835 de 0,2W a 0,5W o los SMD 5050 multicolor— se sueldan directamente sobre una placa de circuito impreso (PCB) con base de aluminio. Al repartir los puntos emisores por toda la superficie de la placa, el calor no se concentra en un único punto, lo que facilita la refrigeración pasiva y protege el driver electrónico interno.",
+        "En una bombilla E27 o E26 estándar, los diodos SMD apuntan hacia delante y se cubren con una cúpula de policarbonato opal. Este diseño ofrece un ángulo de apertura de 180° a 240° y una luz suave sin sombras duras, ideal para luminarias cerradas, plafones de baño, tiras LED de 12V/24V y habitaciones donde se busca iluminación general uniforme."
+      ],
+      "bullets": [
+        "Ejemplo real: una bombilla SMD de 8,5W suele integrar entre 12 y 18 chips SMD 2835 para entregar 806 lúmenes con una vida útil de 15.000 a 25.000 horas.",
+        "Desventaja principal: la base blanca de plástico/aluminio bloquea la luz hacia atrás, creando sombras si se usa en lámparas de araña con casquillos apuntando hacia arriba."
+      ]
+    },
+    {
+      "heading": "LED COB: potencia concentrada y óptica de precisión",
+      "level": 2,
+      "paragraphs": [
+        "COB significa Chip on Board. En lugar de encapsular cada diodo por separado, el fabricante agrupa entre 20 y 100 microchips semiconductores pegados directamente sobre un sustrato cerámico o de cobre de alta conductividad térmica, y los recubre con una única gota circular de silicona y fósforo amarillo. Visualmente se reconoce al instante como un disco amarillo uniforme sin puntos individuales.",
+        "Esta concentración en pocos milímetros cuadrados convierte al LED COB en una fuente puntual casi perfecta para trabajar junto a reflectores parabólicos o lentes ópticas. Por eso domina en focos empotrables GU10, proyectores de carril en tiendas, campanas industriales y focos exteriores. Además, elimina el efecto de 'múltiples sombras' que provocan los chips SMD separados sobre objetos cercanos."
+      ],
+      "callout": {
+        "label": "Dato fotométrico",
+        "text": "Si necesitas iluminar un cuadro, una encimera o una mesa de comedor desde el techo, elige un foco COB con óptica de 24° a 36° y CRI ≥ 90: obtendrás un haz limpio y colores fieles sin dispersar luz innecesaria."
+      }
+    },
+    {
+      "heading": "Filamento COG: 360 grados reales y récord de eficiencia (Clase A)",
+      "level": 2,
+      "paragraphs": [
+        "El filamento LED o COG (Chip on Glass) nació para resolver el problema estético de las bombillas SMD con cuello opaco. Cada 'hilo' dorado contiene decenas de microdiodos azules montados en serie sobre una fina lámina transparente de vidrio o zafiro artificial, recubierta íntegramente de fósforo. La ampolla se sella al vacío y se rellena con gas helio o mezcla de gases ligeros para transferir el calor del filamento hacia el cristal exterior.",
+        "Gracias a que la luz sale en todas direcciones (300°–360°) sin atravesar gruesos difusores opales que absorben hasta un 15 % del flujo, la tecnología COG permite alcanzar eficacias superiores a los 200 lm/W, base de las actuales bombillas de Clase Energética A. Su punto débil es el confort visual: mirar directamente un filamento transparente de 806 o 1521 lúmenes provoca deslumbramiento severo, por lo que conviene usarlas dentro de pantallas traslúcidas o en versiones con cristal mate/esmerilado."
+      ]
+    },
+    {
+      "heading": "Cómo saber qué tecnología te conviene según la lámpara",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre SMD, COB y COG no debe basarse solo en el precio, sino en la geometría de la luminaria y la altura de instalación. En una lámpara de techo con tulipa abierta hacia abajo o en un aplique de pared donde la bombilla queda a la vista, un filamento COG mate o ámbar ofrece mejor reparto espacial sin sombras en el techo. En cambio, en un plafón cerrado de cocina o baño con poca ventilación, una placa SMD con buen disipador soporta mejor la temperatura acumulada.",
+        "Para techos altos (más de 2,8 metros) o iluminación de acento con focos empotrables, el LED COB supera claramente a los SMD antiguos de múltiples lentes porque proyecta el flujo útil hacia el plano de trabajo sin desperdiciar lúmenes en las paredes laterales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál dura más años: una bombilla SMD, COB o de filamento COG?",
+      "answer": "En igualdad de calidad del driver electrónico, los LED COB y SMD sobre PCB de aluminio suelen alcanzar entre 25.000 y 50.000 horas por su mayor masa disipadora. Los filamentos COG estándar rondan las 15.000 horas, salvo modelos de gama alta Clase A con más filamentos trabajando a menor corriente que llegan a 50.000 horas."
+    },
+    {
+      "question": "¿Por qué las bombillas de filamento COG a veces parpadean al grabar con el móvil?",
+      "answer": "Para caber en el casquillo E27/E14 sin cuello de plástico, muchas bombillas de filamento baratas usan drivers capacitivos simples en lugar de fuentes conmutadas estabilizadas. Busca siempre modelos etiquetados como 'Flicker-Free' o 'EyeComfort' para evitar fatiga visual y parpadeo en cámara."
+    },
+    {
+      "question": "¿Las tiras LED COB son mejores que las tiras LED SMD?",
+      "answer": "Para instalaciones donde el perfil de aluminio queda a la vista o cerca de superficies brillantes (encimeras de mármol, espejos), las tiras COB de 320 a 528 LEDs/m eliminan por completo el efecto punteado. Las tiras SMD 2835 siguen siendo más económicas para foseados ocultos de techo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

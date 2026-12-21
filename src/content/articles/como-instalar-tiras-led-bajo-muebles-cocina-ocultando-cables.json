@@ -1,0 +1,178 @@
+{
+  "id": 122,
+  "slug": "como-instalar-tiras-led-bajo-muebles-cocina-ocultando-cables",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiras-led-rgbic-y-ambilight-tv",
+  "title": "Cómo Instalar Tiras LED Bajo Muebles de Cocina Ocultando Cables y Fuente",
+  "metaDescription": "Distancia ideal desde el frente del mueble para evitar reflejos en encimeras de granito o silestone, grado IP cerca del fregadero y paso de cables.",
+  "primaryKeyword": "como instalar tiras led bajo muebles cocina",
+  "secondaryKeywords": [
+    "como instalar tiras led bajo muebles cocina guia",
+    "como instalar tiras led bajo muebles cocina calculo",
+    "como instalar tiras led bajo muebles cocina consejos"
+  ],
+  "amazonBrandsModels": [
+    "PAUTIX COB 24V 4000K + Perfil 45°"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tira LED COB 24V + Perfil Aluminio 45°",
+    "lumensRange": "900 – 1.200 lm/metro",
+    "kelvinRange": "3000K – 4000K (óptimo cocina)",
+    "criOrIp": "CRI ≥ 90 · IP65 sobre fregadero/placa",
+    "keyAlert": "Nunca pegues tiras LED sin perfil de aluminio ni las coloques pegadas al azulejo trasero: el aluminio disipa el calor y evitarás reflejos molestos en encimeras pulidas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1562,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar tiras LED bajo los muebles de cocina con acabado profesional, monta una tira COB de 24V (CRI ≥ 90) dentro de un perfil de aluminio colocado a 3–5 cm del borde delantero del mueble, ocultando la fuente de alimentación encima del mueble alto o tras el copete de la campana extractora.",
+  "comparisonTable": {
+    "caption": "Especificaciones técnicas recomendadas para iluminación bajo mueble alto de cocina",
+    "headers": [
+      "Parámetro técnico",
+      "Recomendación profesional",
+      "Qué evitar",
+      "Motivo práctico en cocina"
+    ],
+    "rows": [
+      [
+        "Voltaje de trabajo",
+        "24V DC (o 12V en tramos < 2 m)",
+        "Tiras directas a 220V/110V sin perfil",
+        "24V reduce caída de tensión y permite cortes precisos cada 5 cm"
+      ],
+      [
+        "Tecnología LED",
+        "COB (Chip on Board) continua",
+        "SMD 5050 espaciados sin difusor",
+        "Evita el efecto 'puntos reflejados' en encimeras de granito o Silestone"
+      ],
+      [
+        "Reproducción cromática",
+        "CRI ≥ 90",
+        "CRI < 80",
+        "Muestra el color real de carnes, verduras y maderas sin tonos verdosos"
+      ],
+      [
+        "Grado de protección",
+        "IP65 (silicona) o perfil sellado",
+        "IP20 desnudo sobre zona de cocción",
+        "Protege los diodos frente a vapor de agua, grasa y salpicaduras"
+      ],
+      [
+        "Posición bajo el mueble",
+        "A 3 – 5 cm del borde frontal",
+        "Pegada al fondo contra el azulejo",
+        "Ilumina toda la zona de corte y evita sombras de las manos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "PAUTIX Kit Tira LED COB 24V 4000K CRI 90+ 5m + Regulador",
+      "badge": "Sin puntos de luz (COB)",
+      "bestFor": "Encimeras de cuarzo, granito pulido o mármol donde los LED tradicionales crean reflejos punteados",
+      "powerAndLumens": "10W/m · 1.000 lm/m (100 lm/W)",
+      "kelvinAndCri": "4000K Blanco Neutro (disponible en 3000K) · CRI ≥ 90",
+      "protocolOrSocket": "24V DC · Fuente de alimentación incluida + Dimmer táctil/RF",
+      "priceRange": "30–42 € / $",
+      "keySpecs": [
+        "320 o 480 LEDs/metro en banda continua COB sin puntos visibles",
+        "Índice CRI > 90 para fidelidad cromática en alimentos",
+        "Adhesivo 3M de alta adherencia térmica en el reverso",
+        "Cortable cada 4,5–5 cm para ajustar a la medida exacta del mueble"
+      ],
+      "pros": [
+        "Haz de luz completamente homogéneo incluso antes de colocar el difusor opal",
+        "El formato 24V mantiene el mismo brillo desde el primer centímetro hasta el final de 5 metros",
+        "Incluye regulador para bajar la intensidad por la noche como luz de cortesía"
+      ],
+      "cons": [
+        "No incluye los perfiles de aluminio ni las grapas (se adquieren por separado según longitud)",
+        "La versión estándar de interior es IP20, por lo que sobre la zona de fuegos conviene usar difusor cerrado"
+      ],
+      "analysis": "El mayor fallo estético al iluminar una cocina nueva es instalar tiras SMD convencionales de 30 o 60 LEDs por metro: al mirar la encimera de granito negro o Silestone pulido se ve el reflejo exacto de cada puntito luminoso. La PAUTIX COB de 24V sustituye los diodos separados por una línea continua de fósforo que emite un haz uniforme desde el primer momento. Combinada con un perfil de aluminio de superficie o de esquina a 45° y un difusor opal, ofrece unos 1.000 lúmenes por metro con CRI superior a 90, potencia suficiente para picar y cocinar con total precisión sin encender la luz general del techo.",
+      "queryES": "PAUTIX tira LED COB 24V 4000K CRI 90",
+      "queryUS": "PAUTIX COB LED strip light 24V 4000K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Dónde colocar el perfil: borde delantero vs parte trasera",
+      "level": 2,
+      "paragraphs": [
+        "Casi todo el mundo tiende a pegar la tira LED en el rincón trasero donde el mueble alto se une con la pared de azulejos. Ese error provoca dos problemas inmediatos: primero, ilumina intensamente el salpicadero vertical creando deslumbramiento en los azulejos brillantes y dejando la zona frontal de corte en penumbra; segundo, cualquier bote o cafetera apoyado contra la pared proyecta una sombra larga hacia el cocinero.",
+        "La ubicación correcta es entre 3 y 5 centímetros hacia atrás desde la puerta delantera del mueble alto, o justo detrás del faldón inferior si el mueble tiene visera. Si usas un perfil plano estándar, dirígelo verticalmente hacia abajo en esa línea delantera. Si prefieres un perfil angular de 45°, instálalo en la esquina delantera apuntando ligeramente hacia atrás y hacia abajo para bañar tanto la encimera como el salpicadero sin que el ojo vea directamente la tira al estar sentado."
+      ],
+      "bullets": [
+        "Muebles con visera inferior: oculta el perfil plano justo detrás del listón frontal.",
+        "Muebles lisos sin visera: usa perfil extraplano anodizado negro o plata (8 mm de alto) a 4 cm del borde.",
+        "Encimeras muy brillantes (granito negro, cristal o cuarzo pulido): combina tira COB con difusor opal para eliminar reflejos puntuales."
+      ]
+    },
+    {
+      "heading": "Cómo ocultar la fuente de alimentación y cruzar huecos como la campana",
+      "level": 2,
+      "paragraphs": [
+        "El transformador o fuente de alimentación de 24V DC nunca debe quedar colgando a la vista ni pegado debajo del mueble. El mejor escondite técnico es la parte superior de los muebles altos (encima del techo del mueble), donde normalmente ya existe una toma de corriente para la campana extractora o se puede derivar una línea con regleta estanca. Si los muebles llegan hasta el techo con tapajuntas, puedes alojar una fuente compacta en el interior de un armario alto, en la parte superior trasera o dentro del mueble de la campana extractora.",
+        "Para bajar el cable de baja tensión (24V, fino de 2x0,75 mm²) desde la parte superior hasta la base del mueble sin que se vea por dentro, realiza un taladro pasante de 6 mm en la esquina trasera superior y otro en la inferior, pegando el cable contra el rincón vertical con una microcanaleta blanca de 8×8 mm o pasándolo por detrás de la trasera de tablex si hay cámara de aire. Cuando la campana extractora divide dos bloques de muebles, cruza por encima de los muebles pasando por el interior del armario de la campana para no dejar cables atravesando el azulejo."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Antes de cerrar conexiones, mide el consumo real total (ej. 3,2 m × 10W/m = 32W) y elige una fuente de alimentación con al menos un 20% de margen de seguridad (mínimo 40W o 50W) para que no se caliente ni emita zumbido eléctrico."
+      }
+    },
+    {
+      "heading": "Paso a paso de montaje limpio y duradero",
+      "level": 2,
+      "paragraphs": [
+        "1. Limpia a fondo la base inferior de melamina con alcohol isopropílico para eliminar restos de grasa de cocina antes de atornillar o pegar los clips metálicos del perfil de aluminio. No confíes en cinta de doble cara para sujetar el perfil metálico: el vapor de agua y el peso acabarán despegándolo; fija siempre los clips con tornillos cortos de 12–14 mm para madera.",
+        "2. Mide y corta los perfiles de aluminio con sierra de mano para metal y caja de ingletes; corta la tira LED únicamente por las marcas de tijera impresas sobre los contactos de cobre. Pega la tira dentro del perfil de aluminio (que actuará como disipador térmico prolongando la vida del LED) y coloca el difusor opal haciendo presión hasta oír el clic.",
+        "3. Si necesitas girar esquinas en cocinas en L o conectar tramos separados, suelda cable paralelo rojo/negro de 20 AWG directamente sobre los pads de cobre y protégelo con funda termorretráctil. Los conectores rápidos de clip plástico suelen aflojarse con el tiempo y generar falsos contactos o parpadeos."
+      ]
+    },
+    {
+      "heading": "Control de encendido: interruptor táctil, sensor de mano o domótica",
+      "level": 2,
+      "paragraphs": [
+        "Para encender y apagar la tira cómodamente con las manos mojadas o manchadas de harina, evita los interruptores mecánicos pequeños escondidos detrás del mueble. La solución más higiénica es un sensor de barrido de mano infrarrojo (IR) empotrado en el perfil: basta con pasar la mano a 5 centímetros por debajo para encender, apagar o regular la intensidad si mantienes la mano fija.",
+        "Si ya tienes un interruptor de pared libre en la cocina destinado a bajo muebles, conecta la fuente de 24V directamente a esa fase conmutada. Otra alternativa muy limpia sin obras es intercalar un controlador Zigbee o Wi-Fi (como un módulo Tuya o Shelly RGBW2 oculto junto a la fuente arriba del mueble) para encender las tiras por voz o mediante un pulsador inalámbrico pegado al azulejo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist de materiales antes de empezar",
+    "paragraphs": [
+      "Asegúrate de comprar: tira LED COB de 24V (3000K si la cocina es cálida en madera, 4000K si es blanca o moderna), perfiles de aluminio con difusor opal y tapones finales, fuente de alimentación de 24V DC sobredimensionada un 20%, cable paralelo de 2×0,75 mm² para puentes y tornillos tirafondos cortos de 3×12 mm.",
+      "Dedica diez minutos a presentar los perfiles y encender la tira de forma provisional antes de atornillar nada: así comprobarás la ausencia de sombras y reflejos sobre tu encimera específica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo pegar la tira LED directamente a la madera del mueble sin perfil de aluminio?",
+      "answer": "Técnicamente funcionará durante unos meses, pero no es recomendable. La madera actúa como aislante térmico: atrapa el calor generado por los LEDs, acelera la pérdida de brillo, despega el adhesivo 3M por el vapor de la cocina y deja los diodos expuestos a salpicaduras de aceite."
+    },
+    {
+      "question": "¿Qué temperatura de color es mejor en la cocina: 3000K o 4000K?",
+      "answer": "Para encimeras de trabajo suele preferirse 4000K (blanco neutro) porque ofrece mayor sensación de limpieza y nitidez al cortar alimentos. Si la cocina está abierta al salón con muebles de madera cálida y luces de techo de 2700K–3000K, elegir 3000K en la tira mantiene la armonía visual sin mezclar tonos."
+    },
+    {
+      "question": "¿Hace falta que la tira sea IP65 si va dentro de un perfil con difusor?",
+      "answer": "Si el perfil queda sobre el fregadero o cerca de la placa de cocción, es muy aconsejable usar tira IP65 (con recubrimiento de silicona) o sellar las tapas laterales del perfil, ya que el vapor ascendente acaba condensando dentro del aluminio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiras-led-inteligentes-rgbic",
+    "mejores-tiras-led-cob-24v-sin-puntos",
+    "govee-envisual-t2-h605c-analisis-opiniones",
+    "mejores-sistemas-ambilight-tv-cualquier-televisor"
+  ]
+}

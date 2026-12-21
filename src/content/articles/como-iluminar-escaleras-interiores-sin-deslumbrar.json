@@ -1,0 +1,180 @@
+{
+  "id": 222,
+  "slug": "como-iluminar-escaleras-interiores-sin-deslumbrar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Cómo Iluminar Escaleras Interiores de Forma Segura y Elegante",
+  "metaDescription": "Altura exacta de balizas empotradas a ras de peldaño (20–30 cm), luz indirecta en pasamanos y temporización automática al subir o bajar.",
+  "primaryKeyword": "como iluminar escaleras interiores casa",
+  "secondaryKeywords": [
+    "como iluminar escaleras interiores casa guia",
+    "como iluminar escaleras interiores casa calculo",
+    "como iluminar escaleras interiores casa consejos"
+  ],
+  "amazonBrandsModels": [
+    "Balizas Empotrables Escalera LED"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Balizas empotradas / Tira LED en pasamanos",
+    "lumensRange": "50 – 120 lm por baliza · 200–300 lm/m",
+    "kelvinRange": "2700K – 3000K (luz cálida anti-desvelo)",
+    "criOrIp": "CRI ≥ 80 · Óptica asimétrica hacia abajo",
+    "keyAlert": "No dirijas el haz de luz hacia los ojos de quien sube o baja; usa siempre balizas con visera o lamas orientadas a 45° hacia la huella del escalón."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Para iluminar escaleras interiores sin deslumbrar, instala balizas LED empotradas de baja potencia (1,5W–3W, 60–100 lm) con óptica asimétrica hacia abajo a una altura de 20 a 30 cm sobre la huella, separadas cada 2 o 3 peldaños. Compleméntalas con una tira LED oculta bajo el pasamanos o el mamperlán en tono cálido (2700K–3000K) y sensores de paso en ambos extremos.",
+  "comparisonTable": {
+    "caption": "Comparativa de soluciones de iluminación para escaleras interiores",
+    "headers": [
+      "Sistema",
+      "Altura / Ubicación",
+      "Flujo recomendado",
+      "Deslumbramiento",
+      "Dificultad de obra"
+    ],
+    "rows": [
+      [
+        "Balizas empotradas con visera",
+        "20 – 30 cm sobre huella (cada 2–3 escalones)",
+        "60 – 100 lm / unidad",
+        "Muy bajo (haz hacia abajo)",
+        "Media (requiere cajas empotrar)"
+      ],
+      [
+        "Tira LED bajo mamperlán",
+        "Bajo el vuelo frontal de cada peldaño",
+        "150 – 250 lm / metro",
+        "Nulo (fuente oculta)",
+        "Alta (fresado en madera/obra)"
+      ],
+      [
+        "Tira LED en pasamanos",
+        "Ranura inferior de la barandilla",
+        "250 – 350 lm / metro",
+        "Nulo (baña pared y escalón)",
+        "Baja-Media (perfil embutido)"
+      ],
+      [
+        "Apliques de pared bajos",
+        "40 – 60 cm sobre peldaño",
+        "120 – 200 lm / unidad",
+        "Bajo (solo si son indirectos)",
+        "Baja (caja estándar existente)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "B.K.Licht Juego de Balizas LED Empotrables Escalera",
+      "badge": "Baliza Empotrable Recomendada",
+      "bestFor": "Tramos de escalera interiores de obra nueva o reforma en paredes de ladrillo y pladur",
+      "powerAndLumens": "1,2W – 2W por unidad · 80 lm reales",
+      "kelvinAndCri": "3000K blanco cálido · CRI ≥ 80",
+      "protocolOrSocket": "Conexión directa 230V AC (sin transformador externo) · Caja estándar 60 mm",
+      "priceRange": "35–55 € (pack 4–6 uds)",
+      "keySpecs": [
+        "Cuerpo metálico con cubierta inclinada que oculta el chip LED de la vista directa",
+        "Driver integrado a 230V que simplifica el cableado en paralelo entre peldaños",
+        "Encaje compatible con cajas universales redondas de 60 mm o 68 mm",
+        "Consumo total de apenas 8W para una escalera completa de 4 balizas"
+      ],
+      "pros": [
+        "No deslumbra al mirar desde el rellano superior gracias a su lama superior opaca",
+        "Evita tener que ocultar fuentes de alimentación de 12V o 24V en cajas de registro",
+        "Iluminación suave perfecta para recorridos nocturnos sin despertar al resto de la casa"
+      ],
+      "cons": [
+        "No son regulables mediante dimmer tradicional de pared",
+        "Requieren rozas o paso de cableado corrugado si la escalera no tiene puntos previos"
+      ],
+      "analysis": "El error más habitual al elegir balizas de escalera es comprar modelos con difusor plano opal que proyectan luz en 120° hacia el frente, cegando a quien baja desde la planta superior. Las balizas empotrables con visera como las de B.K.Licht (o equivalentes de Paulmann y Lucide) dirigen el flujo de 80 lúmenes en ángulo descendente directamente sobre el borde del peldaño. Al operar directamente a 230V en paralelo y encajar en cajas universales estándar, cualquier electricista puede enlazarlas de forma rápida y sustituir una unidad individual en el futuro sin abrir la pared.",
+      "queryES": "balizas LED empotrables escalera pared 230V",
+      "queryUS": "recessed LED stair step light 3000K indoor"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Altura exacta y separación de las balizas empotradas",
+      "level": 2,
+      "paragraphs": [
+        "Colocar las balizas demasiado altas (a 50 o 60 cm) convierte cada punto en un foco visible en la línea de visión y deja sombras largas en los peldaños intermedios. Si se colocan demasiado bajas (a ras de suelo, por debajo de 10 cm), el zócalo o rodapié bloquea la instalación y el haz de luz queda cortado.",
+        "La cota óptima en arquitectura residencial es situar el centro de la baliza entre 20 y 30 cm por encima de la huella del peldaño. En tramos rectos no es necesario instalar una por cada escalón: colocar una baliza cada 2 o 3 peldaños (empezando por el primero y terminando en el último) garantiza una pisada continua de entre 50 y 100 lux sin sobrecargar la pared de cajas eléctricas."
+      ],
+      "bullets": [
+        "Altura del centro de la caja respecto a la huella: 20 a 30 cm.",
+        "Cadencia recomendada en tramo recto: cada 2 o 3 escalones (aprox. cada 50–75 cm horizontales).",
+        "En tramos de caracol o peldaños compensados: una baliza en cada cambio de ángulo."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si tu escalera tiene rodapié inclinado o zanquín de madera, mide los 20–30 cm desde el borde superior de la huella, asegurándote de dejar al menos 5 cm libres sobre el rodapié para que el marco de la baliza asiente plano."
+      }
+    },
+    {
+      "heading": "Luz indirecta en pasamanos o bajo el mamperlán (sin obra pesada)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no es viable picar la pared de carga para empotrar balizas, la solución más elegante es integrar un perfil de aluminio con tira LED de 24V (tipo COB de 3000K y 240–300 lm/m) en la parte inferior del pasamanos de madera o hierro. La luz baña la pared y el lateral de los escalones de forma continua sin que el diodo sea visible desde ningún ángulo.",
+        "Otra alternativa arquitectónica muy limpia es fresar un canal de 15 mm bajo el vuelo frontal de cada peldaño (mamperlán) en escaleras de madera o microcemento. Esta técnica resalta el borde de cada escalón con precisión milimétrica, eliminando por completo el riesgo de tropezar al marcar exactamente dónde termina cada huella."
+      ],
+      "bullets": [
+        "Usa tiras LED COB de 24V para evitar el reflejo de puntos individuales en escalones pulidos o de mármol.",
+        "Oculta el driver de 24V en una caja de registro ventilada en el rellano inferior o bajo el primer tramo."
+      ]
+    },
+    {
+      "heading": "Temperatura de color y contraste para no tropezar de noche",
+      "level": 2,
+      "paragraphs": [
+        "Las escaleras conectan habitualmente las zonas de día con los dormitorios. Si utilizas luz fría de 5000K o 6000K, ir al baño o bajar a la cocina de madrugada provoca un choque visual inmediato que inhibe la melatonina y deslumbra al salir de una habitación oscura.",
+        "El rango óptimo para escaleras interiores es 2700K a 3000K. Si buscas un contraste nítido entre huella y tabica sin subir de potencia, prioriza luminarias con un CRI ≥ 85 y evita los tonos excesivamente ámbar por debajo de 2200K que dificultan distinguir el borde real de escalones oscuros como el wengué o la pizarra."
+      ]
+    },
+    {
+      "heading": "Automatización con sensores de paso en ambos extremos",
+      "level": 2,
+      "paragraphs": [
+        "Un sistema de escalera gana comodidad cuando funciona en modo manos libres. Basta con instalar dos detectores de movimiento PIR empotrados (uno en el arranque inferior y otro en el desembarco superior) conectados en paralelo al circuito de las balizas, configurados con un temporizador de 45 a 60 segundos.",
+        "Para instalaciones domóticas avanzadas, es posible añadir un controlador de escalera con sensores fotoeléctricos (como los módulos de 24V para tiras por peldaño) que encienden los escalones de forma secuencial en el sentido de la marcha y regulan la potencia al 20 % durante la franja nocturna (de 00:00 a 07:00)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar la iluminación de tu escalera",
+    "paragraphs": [
+      "Verifica primero el voltaje de tu vivienda y la profundidad de las cajas: en España y Cono Sur las balizas suelen conectarse directo a 220–240V en cajas estándar de 60 mm, mientras que en México y Colombia (110–127V) es habitual emplear modelos de bajo voltaje (12V/24V) con fuente de alimentación centralizada o cajas NEMA rectangulares.",
+      "Comprueba siempre la dirección del haz en la ficha técnica. Descarta cualquier baliza que muestre el difusor blanco mirando hacia el frente y prioriza modelos con cuerpo apantallado, visera superior o lamas orientadas a 45° hacia el suelo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos lúmenes debe tener cada baliza de escalera para no deslumbrar?",
+      "answer": "Entre 50 y 100 lúmenes por baliza (equivalente a 1W–2,5W en LED) es suficiente para marcar perfectamente los peldaños en penumbra. Superar los 200 lúmenes por punto a baja altura genera demasiado contraste y resulta molesto de noche."
+    },
+    {
+      "question": "¿Se pueden poner luces de escalera sin hacer rozas en la pared?",
+      "answer": "Sí. La opción más limpia sin picar pared es instalar un perfil LED bajo el pasamanos existente o utilizar balizas LED recargables por USB-C con base magnética y sensor PIR integrado en la pared lateral."
+    },
+    {
+      "question": "¿Cuánto consume tener las luces de la escalera encendidas toda la noche?",
+      "answer": "Un tramo de 5 balizas LED de 1,5W suma 7,5W en total. Encendidas de forma continua durante 10 horas cada noche consumen 0,075 kWh al día (unos 2,25 kWh al mes), lo que equivale a menos de 0,50 € mensuales; con sensores de movimiento el consumo es prácticamente nulo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": 204,
+  "slug": "como-iluminar-salon-comedor-20-30-m2-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Cómo Iluminar un Salón-Comedor de 20 a 30 m² Separando Ambientes",
+  "metaDescription": "Distribución práctica de circuitos independientes para zona de sofá, mesa de comedor y mueble TV con cálculo real de lúmenes totales.",
+  "primaryKeyword": "como iluminar salon comedor 20 30 metros",
+  "secondaryKeywords": [
+    "como iluminar salon comedor 20 30 metros guia",
+    "como iluminar salon comedor 20 30 metros calculo",
+    "como iluminar salon comedor 20 30 metros consejos"
+  ],
+  "amazonBrandsModels": [
+    "Govee Floor Lamp 2 + Philips WarmGlow"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / GU10 / Lámpara de pie LED",
+    "lumensRange": "3.000 – 6.000 lm totales (150–200 lx)",
+    "kelvinRange": "2700K – 3000K (WarmGlow 2200K–2700K)",
+    "criOrIp": "CRI ≥ 90 · IP20",
+    "keyAlert": "Evita un único plafón central potente: genera deslumbramiento en el televisor y sombras duras en la mesa."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1325,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminar un salón-comedor de 20 a 30 m² necesitas entre 3.000 y 6.000 lúmenes totales (150–200 lux de media) repartidos en al menos tres circuitos independientes: luz general regulable o empotrable (2700K–3000K), una lámpara colgante centrada sobre la mesa del comedor (1.200–1.800 lm con CRI ≥ 90) y luz de acento o ambiental detrás del televisor y junto al sofá (300–600 lm en 2200K–2700K).",
+  "comparisonTable": {
+    "caption": "Reparto fotométrico recomendado para un salón-comedor de 25 m² (aprox. 4.500 lm totales)",
+    "headers": [
+      "Zona del salón-comedor",
+      "Nivel objetivo (lux)",
+      "Flujo necesario (lm)",
+      "Temperatura (K)",
+      "Tipo de luminaria recomendada"
+    ],
+    "rows": [
+      [
+        "Iluminación general y paso",
+        "100 – 150 lx",
+        "1.800 – 2.200 lm",
+        "2700K – 3000K",
+        "Downlights GU10 UGR<19 o foseado perimetral"
+      ],
+      [
+        "Mesa de comedor (6 personas)",
+        "250 – 300 lx en tablero",
+        "1.200 – 1.600 lm",
+        "2700K (CRI ≥ 90)",
+        "Lámpara colgante a 70–80 cm sobre la mesa"
+      ],
+      [
+        "Zona sofá y lectura",
+        "300 lx en libro / 50 lx ambiente",
+        "600 – 900 lm",
+        "2200K – 2700K",
+        "Lámpara de pie orientable o WarmGlow regulable"
+      ],
+      [
+        "Trasera mueble TV (sesgo)",
+        "20 – 40 lx en pared",
+        "250 – 450 lm",
+        "2700K – 6500K (sesgo 6500K o RGBIC)",
+        "Tira LED 24V o barra vertical indirecta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee Floor Lamp 2 + Philips WarmGlow E27",
+      "badge": "Combinación Recomendada",
+      "bestFor": "Separar ambiente de cine/sofá (esquina) y luz cálida regulable sobre la mesa o lámpara de pie de lectura",
+      "powerAndLumens": "Govee 1725 lm (RGBICWW) · Philips 806 lm (5.9W)",
+      "kelvinAndCri": "2200K–6500K (Govee) · 2200K–2700K CRI 90 (Philips)",
+      "protocolOrSocket": "Wi-Fi + Matter (Govee) · Casquillo E27 230V / E26 120V",
+      "priceRange": "120–145 € (pack combinado)",
+      "keySpecs": [
+        "Govee Floor Lamp 2 con 1.725 lm reales y soporte Matter nativo",
+        "Philips WarmGlow E27 atenúa de 2700K a 2200K al bajar intensidad",
+        "Compatible con reguladores de corte de fase (Leading/Trailing Edge)",
+        "Índice de reproducción cromática CRI ≥ 90 en Philips WarmGlow"
+      ],
+      "pros": [
+        "Permite crear escenas de cine o lectura sin encender el techo",
+        "Philips WarmGlow imita la calidez del filamento halógeno al atenuar",
+        "Control por voz en Alexa, Google Home y Apple Home (Matter)"
+      ],
+      "cons": [
+        "Requiere toma de enchufe libre en la esquina del sofá para la Govee",
+        "Las bombillas WarmGlow necesitan dimmer compatible LED para bajar de 2700K"
+      ],
+      "analysis": "Combinar una lámpara de pie de luz indirecta como la Govee Floor Lamp 2 en la esquina del sofá con bombillas Philips WarmGlow E27 en la lámpara colgante del comedor resuelve el 80 % de los problemas de un salón-comedor de 20 a 30 m². La Govee proyecta 1.725 lúmenes hacia la pared, eliminando el contraste agresivo de la pantalla del televisor y bañando el techo sin deslumbrar. Por su parte, las Philips WarmGlow mantienen un CRI 90 fiel para los alimentos en la mesa a 2700K y, cuando termina la cena y bajas el regulador, descienden de forma progresiva hasta 2200K para acompañar la sobremesa sin fatiga visual.",
+      "queryES": "Govee Floor Lamp 2 Philips WarmGlow E27",
+      "queryUS": "Govee Floor Lamp 2 Philips WarmGlow E26"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cálculo real de lúmenes para un salón-comedor de 20 a 30 m²",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al proyectar un salón-comedor rectangular de 25 m² es instalar un plafón central de 3.000 lúmenes y esperar que cumpla todas las funciones. La normativa residencial y las guías fotométricas recomiendan entre 150 y 200 lux de media para zonas de estar, lo que equivale a multiplicar los metros cuadrados por 150–200. Así, una estancia de 20 m² demanda entre 3.000 y 4.000 lúmenes totales, mientras que una de 30 m² requiere entre 4.500 y 6.000 lúmenes.",
+        "Sin embargo, esa cifra es la suma de todas las capas de luz encendidas a la vez (limpieza o reuniones numerosas), nunca de un único punto central. En habitaciones con paredes oscuras o techos de más de 2,80 metros de altura, conviene aplicar un factor de corrección de +20 % sobre el flujo total, ya que las superficies oscuras absorben gran parte de la luz reflejada."
+      ],
+      "bullets": [
+        "20 m² (paredes claras, techo 2,5 m): 3.000 – 3.800 lm repartidos en 3–4 puntos.",
+        "25 m² (distribución estándar en L o rectangular): 3.800 – 4.800 lm.",
+        "30 m² (espacio abierto o techos altos > 2,8 m): 4.800 – 6.000 lm."
+      ]
+    },
+    {
+      "heading": "Separar ambientes en tres circuitos independientes",
+      "level": 2,
+      "paragraphs": [
+        "La clave arquitectónica para que un salón-comedor parezca más amplio y acogedor es dividir el encendido por tareas mediante interruptores independientes o módulos inteligentes (Zigbee/Wi-Fi detrás del mecanismo). Si toda la estancia responde a un solo interruptor, cada vez que entres a por un vaso de agua o veas una película tendrás demasiada luz en la zona equivocada.",
+        "En viviendas de España y Cono Sur (220-240V, casquillos E27/GU10) o en México y Colombia (110-127V, casquillos E26/GU10), el esquema eléctrico ideal contempla tres líneas: una línea de luz general tenue o perimetral (focos GU10 empotrados de ángulo de haz 36°–60° alejados 50 cm de las paredes), una línea dedicada sobre la mesa del comedor y una línea de enchufes conmutados o inteligentes para lámparas de pie y sobremesa."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si tu techo solo tiene dos puntos de luz (uno sobre el sofá y otro sobre la mesa), sustituye el foco sobre el sofá por focos de carril orientables dirigidos a los cuadros y estanterías; nunca apuntes un foco directo vertical sobre quien está sentado viendo la tele."
+      }
+    },
+    {
+      "heading": "Altura de la lámpara de comedor y luz de sesgo en el televisor",
+      "level": 2,
+      "paragraphs": [
+        "Sobre la mesa del comedor, la luminaria colgante debe quedar suspendida entre 70 y 80 centímetros por encima del tablero (aproximadamente 145–155 cm desde el suelo). Esta altura concentra el haz luminoso sobre los platos sin invadir la línea de visión de los comensales sentados enfrente ni deslumbrar con la bombilla vista. Utiliza bombillas con CRI ≥ 90 y 2700K para que los colores de la comida se perciban naturales.",
+        "En la zona del mueble de televisión, la iluminación de sesgo (bias lighting) detrás del panel reduce drásticamente la fatiga ocular nocturna. Colocar una tira LED de 24V o una barra vertical en la pared trasera con un flujo suave de 250 a 450 lúmenes evita que la pupila tenga que adaptarse continuamente entre el brillo de la pantalla y una habitación totalmente a oscuras."
+      ]
+    },
+    {
+      "heading": "Consumo eléctrico real y costes mensuales en kWh",
+      "level": 2,
+      "paragraphs": [
+        "Repartir la iluminación por capas también reduce la factura eléctrica respecto a un foco central de alta potencia encendido toda la tarde. Supongamos un uso diario de 4 horas en la zona de sofá y TV (lámpara de pie de 15W al 50 % + tira trasera de 6W) y 1,5 horas diarias en la mesa del comedor (2 bombillas E27 de 6W = 12W). El consumo combinado diario es de apenas 0,072 kWh.",
+        "Al cabo de 30 días, este esquema consume 2,16 kWh al mes. Con una tarifa eléctrica media de 0,18 €/kWh en España o 0,15 USD/kWh en Latinoamérica, mantener el salón-comedor perfectamente ambientado cuesta menos de 0,40 € o 0,35 USD mensuales, frente a más de 3,50 € si mantuvieras un plafón halógeno o de alto consumo encendido sin segmentar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué temperatura de color es mejor para un salón-comedor: 2700K o 3000K?",
+      "answer": "Para un ambiente acogedor de tarde y noche, 2700K es la opción más equilibrada porque imita la calidez incandescente sin amarillear en exceso. Si tu salón tiene decoración muy minimalista con predominio de blanco puro, gris o cemento, 3000K en los focos generales de techo combina muy bien, manteniendo 2700K en lámparas de pie y comedor."
+    },
+    {
+      "question": "¿Cuántos downlights GU10 necesito para un salón de 25 m²?",
+      "answer": "Si optas por iluminación general con downlights GU10 de 450–500 lúmenes cada uno (aprox. 5W–6W), necesitarás entre 6 y 8 unidades repartidas de forma perimetral a 60–70 cm de las paredes, dejando libre el centro sobre el sofá para evitar reflejos directos en el televisor."
+    },
+    {
+      "question": "¿Puedo usar bombillas regulables si no tengo regulador en la pared?",
+      "answer": "Sí. Si tu interruptor es convencional (todo o nada), puedes usar bombillas inteligentes Wi-Fi/Zigbee/Matter o bombillas con regulación por pasos mediante pulsaciones rápidas del interruptor (como Philips SceneSwitch), que alternan entre 100 %, 40 % y 10 % de brillo sin cambiar el cableado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "mejores-lamparas-mesita-noche-tactiles-inteligentes"
+  ]
+}

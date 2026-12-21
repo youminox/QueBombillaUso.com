@@ -1,0 +1,209 @@
+{
+  "id": 298,
+  "slug": "philips-hue-vs-wiz-comparativa-signify",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Philips Hue vs WiZ: Diferencias entre las Dos Marcas de Signify",
+  "metaDescription": "Ambas pertenecen a Signify, pero una usa Zigbee + Bridge y la otra Wi-Fi + SpaceSense. Descubre cuál encaja mejor con tu presupuesto y domótica.",
+  "primaryKeyword": "philips hue vs wiz diferencias",
+  "secondaryKeywords": [
+    "philips hue vs wiz diferencias amazon",
+    "philips hue vs wiz diferencias opiniones",
+    "philips hue vs wiz diferencias especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Philips Hue White & Color",
+    "WiZ A60 E27 Color"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / GU10 / E14 / Tiras LED (ambas marcas)",
+    "lumensRange": "806 – 1600 lm (Hue) vs 806 – 1521 lm (WiZ)",
+    "kelvinRange": "2000K–6500K (Hue) vs 2200K–6500K (WiZ)",
+    "criOrIp": "CRI > 80–90 · IP20 interior (IP44/IP65 en gama exterior)",
+    "keyAlert": "Aunque ambas pertenecen al grupo Signify, Philips Hue (Zigbee) y WiZ (Wi-Fi/Matter) usan apps distintas y no se pueden emparejar entre sí."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "9 min de lectura",
+  "wordCount": 1727,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Philips Hue y WiZ pertenecen a Signify, pero cubren necesidades distintas: Philips Hue usa Zigbee + Hue Bridge para ofrecer latencia mínima, atenuación profunda (< 1 %), sincronización TV y estabilidad en casas con más de 20 luces, a un precio 3 veces mayor. WiZ funciona directo por Wi-Fi + Matter sin puente, aporta CRI ≥ 90 y detección de movimiento SpaceSense por una fracción del coste.",
+  "comparisonTable": {
+    "caption": "Philips Hue frente a WiZ (Signify): comparativa de arquitectura, luz y costes",
+    "headers": [
+      "Criterio técnico",
+      "Philips Hue (Gama Premium)",
+      "WiZ (Gama Calidad-Precio)"
+    ],
+    "rows": [
+      [
+        "Protocolo principal",
+        "Zigbee 3.0 + Bluetooth (requiere Bridge para todo)",
+        "Wi-Fi 2,4 GHz + Bluetooth + Matter (sin puente)"
+      ],
+      [
+        "Precio medio bombilla Color E27",
+        "45 – 55 € / $",
+        "13 – 17 € / $"
+      ],
+      [
+        "Regulación mínima (Dimming)",
+        "Ultrabaja hasta 0,2 % sin saltos",
+        "Estándar hasta ~5 %–10 % perceptible"
+      ],
+      [
+        "Reproducción cromática (CRI)",
+        "CRI > 80–90 según modelo",
+        "CRI ≥ 90 en gama actual A60/GU10"
+      ],
+      [
+        "Rango blanco CCT",
+        "2000K – 6500K (y 1600K en filas Filament)",
+        "2200K – 6500K"
+      ],
+      [
+        "Detección de movimiento",
+        "Sensores físicos Zigbee dedicados (muy rápidos)",
+        "SpaceSense integrado por ondas Wi-Fi (sin hardware)"
+      ],
+      [
+        "Sincronización TV / Gaming",
+        "Hue Sync Box (HDMI) + Apps nativas Samsung/LG",
+        "WiZ HDMI Sync Box (más económica, sin app TV)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue White & Color Ambiance E27 (1100 lm + Hue Bridge)",
+      "badge": "Estabilidad y Regulación Pro",
+      "bestFor": "Viviendas completas (+15 luces), cine en casa y quienes exigen atenuación ultrabaja e interruptores inalámbricos",
+      "powerAndLumens": "9,5 W · 1100 lm (115 lm/W)",
+      "kelvinAndCri": "2000K–6500K + RGB · CRI > 80–90",
+      "protocolOrSocket": "E27 · Zigbee + Bluetooth + Matter (vía Hue Bridge)",
+      "priceRange": "45–55 € / $ por bombilla (Bridge ~50 €)",
+      "keySpecs": [
+        "Red en malla Zigbee independiente del router Wi-Fi doméstico",
+        "Atenuación profunda hasta el 0,2 % sin parpadeos ni saltos",
+        "Catálogo enorme de interruptores sin cables (Hue Dimmer, Tap Dial) y módulo de pared",
+        "Integración nativa con Apple HomeKit, Alexa, Google, Razer Chroma y televisores Samsung/LG"
+      ],
+      "pros": [
+        "Fiabilidad absoluta: sigue funcionando localmente aunque caiga el router o Internet",
+        "Transiciones de color, encendido suave y luz nocturna muy superiores",
+        "Consistencia cromática idéntica entre todas las bombillas y luminarias del mismo grupo"
+      ],
+      "cons": [
+        "Inversión inicial muy elevada (entre 3 y 4 veces más cara que WiZ)",
+        "Para usar rutinas avanzadas, acceso remoto y Matter exige comprar el Hue Bridge"
+      ],
+      "analysis": "Philips Hue representa el techo técnico en iluminación inteligente residencial dentro de Signify. Al operar sobre Zigbee 3.0 con su propio Hue Bridge conectado por cable Ethernet al router, evita saturar la red Wi-Fi incluso en pisos con 35 o 40 bombillas y tiras LED. Su ingeniería óptica y de drivers destaca en dos detalles que no se aprecian en la ficha técnica básica: primero, la capacidad de atenuar hasta un 0,2 % real (perfecto como luz quitamiedos o de cine sin deslumbrar); y segundo, una reproducción de verdes, turquesas y blancos ultracálidos a 2000K sumamente uniforme entre distintos formatos (E27, GU10, tiras y lámparas Hue Go). A esto se suma un ecosistema de accesorios físicos inigualable, como el Hue Wall Switch Module que permite conservar tus interruptores de pared tradicionales sin cortar la corriente a las bombillas.",
+      "queryES": "Philips Hue White and Color E27 1100 kit inicio",
+      "queryUS": "Philips Hue White and Color A19 1100 Starter Kit"
+    },
+    {
+      "name": "WiZ A60 E27 Color (Matter + SpaceSense)",
+      "badge": "Mejor Relación Calidad-Precio",
+      "bestFor": "Pisos pequeños/medianos (2 a 12 luces) que buscan CRI 90, Matter y automatización sin gastar de más",
+      "powerAndLumens": "8 W · 806 lm (100,7 lm/W)",
+      "kelvinAndCri": "2200K–6500K + RGB · CRI ≥ 90",
+      "protocolOrSocket": "E27 · Wi-Fi 2,4 GHz + Bluetooth + Matter",
+      "priceRange": "13–17 € / $ por bombilla (sin puente)",
+      "keySpecs": [
+        "Conexión directa al router Wi-Fi sin necesidad de comprar ningún puente",
+        "Certificación Matter nativa para Apple Home, Google Home y Alexa",
+        "Tecnología SpaceSense para detectar movimiento sin sensores físicos",
+        "CRI ≥ 90 y función WiZclick (dos escenas desde el interruptor de pared normal)"
+      ],
+      "pros": [
+        "Cuesta menos de un tercio que Philips Hue manteniendo calidad óptica Signify",
+        "CRI ≥ 90 real y ritmos circadianos muy fáciles de configurar",
+        "SpaceSense ahorra comprar sensores de movimiento en pasillos y salones"
+      ],
+      "cons": [
+        "El brillo mínimo al 1 % es notablemente más alto que el de Philips Hue",
+        "Si superas las 20-25 unidades en un router básico de operadora, puede haber latencia Wi-Fi"
+      ],
+      "analysis": "WiZ fue adquirida por Signify precisamente para ofrecer una alternativa accesible, sin puente y basada en Wi-Fi frente a Philips Hue. Lejos de ser un producto de baja calidad, las bombillas WiZ actuales heredan la experiencia fotométrica del grupo y presumen de un excelente CRI ≥ 90 con un rango de blanco limpio de 2200K a 6500K. Su mayor acierto práctico es eliminar barreras de entrada: enroscas la bombilla, la vinculas en 30 segundos por Bluetooth/Wi-Fi y ya tienes control Matter y ritmos circadianos automáticos. Además, la función WiZclick permite que el interruptor físico de toda la vida alterne entre luz de día (un clic) y luz cálida de descanso (doble clic), evitando tener que comprar mandos adicionales.",
+      "queryES": "WiZ bombilla inteligente A60 E27 Color Matter",
+      "queryUS": "WiZ A19 E26 Color Matter Smart Bulb"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia de arquitectura: Zigbee con Bridge vs Wi-Fi con Matter",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten fabricante matriz (Signify), Philips Hue y WiZ hablan idiomas inalámbricos distintos y no son intercambiables dentro de una misma aplicación. Philips Hue apuesta por Zigbee 3.0 en malla: cada bombilla conectada a la corriente repite la señal hacia la siguiente, comunicándose todas con el Hue Bridge (conectado por cable al router). Esto libera por completo la red Wi-Fi de casa y garantiza respuestas de unos pocos milisegundos incluso si tienes 40 puntos de luz.",
+        "WiZ se conecta directamente al router Wi-Fi en la banda de 2,4 GHz y añade compatibilidad Matter en sus modelos recientes. Para un piso o habitación con 2 a 12 bombillas, WiZ funciona con total fluidez y te ahorra los 50 € que cuesta el Hue Bridge. Sin embargo, si planeas domotizar toda una vivienda de varias plantas con focos GU10 en el techo y tiras exteriores, una red Wi-Fi doméstica convencional sufrirá más que una malla Zigbee dedicada."
+      ],
+      "bullets": [
+        "Philips Hue funciona con su app propia y requiere Hue Bridge para Apple HomeKit / Matter.",
+        "WiZ utiliza la app WiZ V2 y ofrece Matter directo sin puentes intermedios.",
+        "Si ya tienes bombillas de ambas marcas, puedes unificarlas bajo Apple Home, Alexa, Google Home o Home Assistant."
+      ]
+    },
+    {
+      "heading": "Calidad de luz, atenuación mínima y colores RGB",
+      "level": 2,
+      "paragraphs": [
+        "En luz blanca funcional al 100 % de brillo, la diferencia entre ambas marcas es mucho menor de lo que sugiere el precio. De hecho, las bombillas WiZ A60 actuales declaran CRI ≥ 90, ofreciendo tonos de piel y madera muy fieles. Donde Philips Hue justifica su etiqueta premium es en el control fino del driver: cuando regulas una bombilla Hue al 1 %, emite un resplandor mínimo de apenas unos lúmenes, ideal para habitaciones infantiles o cine. En cambio, WiZ al 1 % mantiene un nivel luminoso claramente superior.",
+        "También existe diferencia en la saturación de los colores verdes y cianes y en la suavidad de las transiciones. Hue realiza fundidos progresivos imperceptibles al ojo humano al encenderse, apagarse o cambiar de escena; WiZ ejecuta los cambios de forma algo más directa."
+      ]
+    },
+    {
+      "heading": "Accesorios físicos, sensores y coste real de equipar una habitación",
+      "level": 2,
+      "paragraphs": [
+        "Para entender la brecha económica, basta calcular el coste de equipar un salón con 4 focos GU10 y una lámpara de pie E27 (5 puntos de luz). Con Philips Hue White & Color más el Hue Bridge y un mando Hue Dimmer Switch, la factura supera fácilmente los 280–320 euros. Con WiZ, 5 bombillas Color y un mando WiZmote opcional rondan los 80–95 euros en total, ahorrando más de 200 euros.",
+        "Además, WiZ compensa la ausencia de sensores incluidos con SpaceSense (detección de movimiento mediante ondas Wi-Fi con al menos 2 bombillas en la sala). Por su lado, Philips Hue ofrece sensores de movimiento Zigbee físicos que reaccionan en décimas de segundo y módulos empotrables detrás del interruptor de pared para no perder nunca el control inteligente."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si quieres combinar lo mejor de ambos mundos en una casa grande, reserva Philips Hue para el salón y el dormitorio principal (donde más se agradece la atenuación ultrabaja y la sincronización de TV) y utiliza WiZ en pasillos, despacho o habitaciones secundarias controlándolo todo desde Alexa o Apple Home."
+      }
+    },
+    {
+      "heading": "Veredicto: cuándo elegir Philips Hue y cuándo WiZ",
+      "level": 2,
+      "paragraphs": [
+        "Elige Philips Hue si estás montando una instalación domótica ambiciosa de más de 15 bombillas, quieres sincronización nativa con televisores Samsung/LG o Hue Sync Box, necesitas luz nocturna regulable por debajo del 1 % y valoras la fiabilidad a prueba de fallos de Zigbee aunque suponga pagar el triple.",
+        "Elige WiZ si quieres empezar con 1 a 10 bombillas sin comprar puentes, buscas buena luz blanca (CRI ≥ 90) con soporte Matter nativo para Apple Home o Alexa, y prefieres invertir ese ahorro en mejorar otras partes de tu hogar inteligente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con el casquillo y la versión dentro de Signify",
+    "paragraphs": [
+      "Tanto en Philips Hue como en WiZ existen tres gamas de luz dentro de cada formato (E27, E14 y GU10): solo blanco cálido fijo (White / Warm White), blanco regulable de cálido a frío (White Ambiance / Tunable White) y espectro completo con color (White & Color / Full Color). Si solo necesitas luz funcional en pasillos o cocina, comprar la versión Tunable White ahorra dinero frente a las versiones RGB.",
+      "Verifica siempre el voltaje antes de comprar: las unidades europeas (E27/GU10) operan a 220-240V, mientras que en mercados de 110-127V como México o Colombia debes asegurarte de adquirir la referencia E26 para 120V."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo controlar bombillas WiZ desde la aplicación de Philips Hue o con el Hue Bridge?",
+      "answer": "No. Aunque ambas marcas pertenecen a Signify, Philips Hue utiliza Zigbee y WiZ usa Wi-Fi/Matter. El Hue Bridge no detecta bombillas WiZ ni la app de Hue las gestiona. Si quieres controlarlas juntas, debes agruparlas en Apple Home, Google Home, Amazon Alexa o Home Assistant."
+    },
+    {
+      "question": "¿Qué marca ilumina más, Philips Hue o WiZ?",
+      "answer": "En formato estándar A60/A19, las versiones recientes de Philips Hue alcanzan los 1100 lúmenes (y hasta 1600 lm en formato A67), mientras que la WiZ A60 estándar ofrece 806 lúmenes y sube a 1521 lúmenes en su versión A67 de alta potencia. En la práctica, ambas cubren sin problemas cualquier habitación doméstica."
+    },
+    {
+      "question": "¿Cuál dura más años en uso diario?",
+      "answer": "Ambas marcas declaran una vida útil nominal de 25.000 horas (más de 15 años con un uso medio de 4 horas al día) y comparten estándares de calidad térmica de Signify, aunque Philips Hue suele tener un control de calidad electrónico ligeramente superior para soportar ciclos continuos de regulación profunda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

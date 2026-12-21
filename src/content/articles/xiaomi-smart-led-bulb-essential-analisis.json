@@ -1,0 +1,227 @@
+{
+  "id": 293,
+  "slug": "xiaomi-smart-led-bulb-essential-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Xiaomi Smart LED Bulb Essential (950 lm): Análisis y Opiniones",
+  "metaDescription": "Analizamos la bombilla inteligente más popular de Xiaomi (White & Color, 9W, 950 lm): integración con Mi Home, Alexa, puntos fuertes y carencias.",
+  "primaryKeyword": "xiaomi smart led bulb essential opiniones",
+  "secondaryKeywords": [
+    "xiaomi smart led bulb essential opiniones amazon",
+    "xiaomi smart led bulb essential opiniones opiniones",
+    "xiaomi smart led bulb essential opiniones especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Smart LED Bulb Essential",
+    "TP-Link Tapo L530E",
+    "WiZ A60 E27"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 (220-240V) / E26 (versión US)",
+    "lumensRange": "950 lm (máximo en blanco frío)",
+    "kelvinRange": "1700K – 6500K + RGB",
+    "criOrIp": "CRI ≥ 80 · IP20 (interior)",
+    "keyAlert": "Requiere red Wi-Fi de 2,4 GHz; no es compatible con 5 GHz ni incluye puente Zigbee ni soporte nativo de Apple HomeKit."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "11 min de lectura",
+  "wordCount": 2115,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Xiaomi Smart LED Bulb Essential (White & Color, modelo MJDPL01YL) ofrece 950 lúmenes con 9 W de consumo (105 lm/W), rango blanco de 1700K a 6500K y conexión Wi-Fi 2,4 GHz directa sin hub. Destaca por su precio económico y su integración en Xiaomi Home, Alexa y Google Home, aunque carece de Apple HomeKit, Matter y memoria física tras cortes eléctricos si se usa con interruptor tradicional.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Xiaomi Smart LED Bulb Essential frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Flujo luminoso",
+      "Consumo y eficacia",
+      "Temperatura y CRI",
+      "Conectividad y ecosistema"
+    ],
+    "rows": [
+      [
+        "Xiaomi Smart LED Bulb Essential (MJDPL01YL)",
+        "950 lm",
+        "9 W (105,5 lm/W)",
+        "1700K–6500K + RGB · CRI ≥ 80",
+        "Wi-Fi 2,4 GHz · Mi Home, Alexa, Google"
+      ],
+      [
+        "TP-Link Tapo L530E",
+        "806 lm",
+        "8,7 W (92,6 lm/W)",
+        "2500K–6500K + RGB · CRI ≥ 80",
+        "Wi-Fi 2,4 GHz · Tapo, Alexa, Google"
+      ],
+      [
+        "WiZ A60 E27 Color",
+        "806 lm",
+        "8 W (100,7 lm/W)",
+        "2200K–6500K + RGB · CRI ≥ 90",
+        "Wi-Fi 2,4 GHz + Matter · SpaceSense, Alexa, Google, Siri"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Mi Smart LED Bulb Essential (White & Color, MJDPL01YL)",
+      "badge": "Modelo Analizado",
+      "bestFor": "Usuarios del ecosistema Xiaomi Home que buscan 950 lm reales a precio de entrada",
+      "powerAndLumens": "9 W · 950 lm (105,5 lm/W)",
+      "kelvinAndCri": "1700K–6500K + 16M RGB · CRI ≥ 80",
+      "protocolOrSocket": "E27 (220-240V) · Wi-Fi 2,4 GHz (802.11 b/g/n)",
+      "priceRange": "11–15 € / $",
+      "keySpecs": [
+        "Flujo luminoso máximo de 950 lúmenes (equivalente a incandescente de 69 W)",
+        "Rango térmico ampliado hasta 1700K (luz tipo vela ultracálida)",
+        "Vida útil declarada de 25.000 horas y 12.500 ciclos de encendido",
+        "Control sin hub mediante Xiaomi Home, Amazon Alexa y Google Assistant"
+      ],
+      "pros": [
+        "144 lúmenes extra respecto al estándar habitual de 806 lm",
+        "Blanco ultracálido a 1700K ideal para mesitas de noche y relajación nocturna",
+        "Excelente relación potencia-precio por debajo de los 15 euros"
+      ],
+      "cons": [
+        "Sin compatibilidad nativa con Apple HomeKit ni protocolo Matter",
+        "Índice de reproducción cromática CRI 80 justo para zonas de lectura exigente o cocina",
+        "Los colores RGB pierden saturación en estancias muy iluminadas"
+      ],
+      "analysis": "La Xiaomi Smart LED Bulb Essential se ha mantenido como una de las bombillas inteligentes más vendidas en Amazon España y Latinoamérica gracias a un equilibrio muy claro: ofrece 950 lúmenes nominales consumiendo apenas 9 W, superando el techo clásico de 806 lm que mantienen la mayoría de bombillas A60 de su rango de precio. En la práctica, esa diferencia de casi 150 lm se nota en lámparas de techo de salón o habitaciones medianas de 12 a 15 m², donde un solo punto de luz suele quedarse corto. Su difusor de policarbonato de alta transmisión reparte el haz de forma uniforme en unos 220 grados sin generar sombras duras en el techo. A nivel de espectro, bajar hasta los 1700K resulta muy agradable para rutinas nocturnas antes de dormir, aunque su CRI ≥ 80 queda por detrás del CRI 90 de alternativas como WiZ. Conviene tener presente que funciona exclusivamente en redes Wi-Fi de 2,4 GHz (en 220-240V E27 para España, Argentina, Chile o Perú; y en versión E26 110-127V si se importa para México o Colombia) y no integra Matter ni HomeKit.",
+      "queryES": "Xiaomi Mi Smart LED Bulb Essential E27",
+      "queryUS": "Xiaomi Mi Smart LED Bulb Essential E26"
+    },
+    {
+      "name": "TP-Link Tapo L530E",
+      "badge": "Alternativa Más Sencilla",
+      "bestFor": "Quienes prefieren una app muy estable y rápida sin depender del ecosistema Xiaomi",
+      "powerAndLumens": "8,7 W · 806 lm (92,6 lm/W)",
+      "kelvinAndCri": "2500K–6500K + RGB · CRI ≥ 80",
+      "protocolOrSocket": "E27 · Wi-Fi 2,4 GHz",
+      "priceRange": "9–13 € / $",
+      "keySpecs": [
+        "Flujo de 806 lúmenes con ángulo de apertura de 220°",
+        "Monitorización estimada de consumo energético desde la app Tapo",
+        "Modo Ausente que enciende y apaga de forma aleatoria para simular presencia",
+        "Compatible con Alexa y Google Assistant sin puente"
+      ],
+      "pros": [
+        "Aplicación Tapo muy intuitiva con emparejamiento Bluetooth rápido",
+        "Precio habitualmente inferior en packs de 2 o 4 unidades",
+        "Permite fijar el estado tras corte de corriente"
+      ],
+      "cons": [
+        "Menor brillo máximo (806 lm frente a 950 lm de Xiaomi)",
+        "Tampoco incluye Apple HomeKit ni Matter (para eso hay que ir a la L535E)"
+      ],
+      "analysis": "La TP-Link Tapo L530E compite directamente en precio con la propuesta de Xiaomi, sacrificando algo de flujo luminoso (806 lm frente a 950 lm) a cambio de una aplicación móvil más ligera y limpia. Mientras Xiaomi Home centraliza desde aspiradoras hasta purificadores con menús algo más densos, Tapo está enfocada exclusivamente en domótica básica del hogar y ofrece respuesta inmediata en el emparejamiento inicial. Además, Tapo incluye seguimiento de consumo energético estimado en kWh dentro de la propia aplicación y una gestión más clara del comportamiento tras cortes eléctricos. Si ya tienes enchufes o cámaras Tapo en casa, es la opción más coherente; si necesitas iluminar una habitación más amplia con una sola bombilla, los 950 lm de la Xiaomi marcan una ventaja real.",
+      "queryES": "TP-Link Tapo L530E E27",
+      "queryUS": "TP-Link Tapo L530E"
+    },
+    {
+      "name": "WiZ A60 E27 Color (SpaceSense)",
+      "badge": "Mejor Calidad de Luz",
+      "bestFor": "Usuarios que priorizan CRI ≥ 90, Matter y detección de movimiento sin sensores extra",
+      "powerAndLumens": "8 W · 806 lm (100,7 lm/W)",
+      "kelvinAndCri": "2200K–6500K + RGB · CRI ≥ 90",
+      "protocolOrSocket": "E27 · Wi-Fi 2,4 GHz + Matter",
+      "priceRange": "13–17 € / $",
+      "keySpecs": [
+        "Índice de reproducción cromática CRI ≥ 90 para colores naturales",
+        "Tecnología SpaceSense: detecta movimiento mediante perturbaciones Wi-Fi con 2 bombillas",
+        "Certificación Matter compatible con Apple Home, Alexa, Google y SmartThings",
+        "Modos circadianos automáticos de Signify"
+      ],
+      "pros": [
+        "Fidelidad de color muy superior (CRI 90 frente a 80)",
+        "Compatible con Apple HomeKit vía Matter",
+        "Detección de presencia SpaceSense sin hardware adicional"
+      ],
+      "cons": [
+        "Precio ligeramente superior por unidad",
+        "Flujo de 806 lm frente a los 950 lm de la Xiaomi Essential"
+      ],
+      "analysis": "Respaldada por Signify (matriz de Philips Hue), la WiZ A60 E27 Color representa el salto de calidad frente a la Xiaomi Smart LED Bulb Essential cuando el presupuesto permite invertir 3 o 4 euros más por unidad. Su gran argumento técnico es el CRI ≥ 90, que evita el aspecto apagado o verdoso en tonos de piel, madera y alimentos bajo luz blanca. También suma certificación Matter, abriendo la puerta a Apple Home sin puentes propietarios, y la función SpaceSense, capaz de encender la luz automáticamente al detectar movimiento mediante variaciones en la señal Wi-Fi entre al menos dos dispositivos WiZ en la misma habitación. Aunque entrega 806 lm frente a los 950 lm de Xiaomi, su óptica y consistencia de color la sitúan un peldaño por encima en salones y estudios.",
+      "queryES": "WiZ bombilla inteligente E27 Color Matter",
+      "queryUS": "WiZ A60 E26 Color Matter smart bulb"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diseño, construcción térmica y compatibilidad eléctrica (E27 vs E26)",
+      "level": 2,
+      "paragraphs": [
+        "A nivel físico, la Xiaomi Smart LED Bulb Essential mantiene el factor de forma clásico A60 con unas dimensiones de 55 mm de diámetro por 120 mm de alto y un peso cercano a los 145 gramos. La mitad inferior del cuerpo está fabricada en aluminio recubierto de plástico térmico (PBT) para disipar el calor de los drivers internos y proteger la electrónica de picos térmicos. Esta disipación pasiva es clave para alcanzar las 25.000 horas de vida útil estimada, aunque conviene evitar instalarla dentro de plafones herméticos completamente cerrados donde el aire no circula.",
+        "Un detalle fundamental antes de comprar en tiendas internacionales es verificar la tensión nominal y el casquillo. La versión europea comercializada en Amazon.es trabaja a 220-240V ~ 50/60Hz con rosca E27 de 27 mm, compatible directamente con España, Argentina, Chile, Uruguay y Perú. En cambio, para México, Colombia, Centroamérica o Estados Unidos (110-127V), es imprescindible adquirir la variante E26 de rango amplio o específica de 120V para evitar parpadeos en el driver o fallos prematuros."
+      ],
+      "bullets": [
+        "Diámetro estándar de 55 mm compatible con la mayoría de pantallas y apliques abiertos.",
+        "Consumo en espera (standby Wi-Fi) aproximado de 0,4 W a 0,5 W cuando está apagada desde la app.",
+        "Con un uso medio de 4 horas diarias a máxima potencia (9 W), consume unos 1,08 kWh al mes."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Nunca conectes esta bombilla a un regulador de pared (dimmer TRIAC) antiguo ni a interruptores con piloto luminoso de neón sin comprobar fuga de corriente: los microcortes provocan parpadeos y reinician el módulo Wi-Fi de Xiaomi."
+      }
+    },
+    {
+      "heading": "Fotometría real: qué aportan sus 950 lúmenes y el blanco a 1700K",
+      "level": 2,
+      "paragraphs": [
+        "En iluminación doméstica, la diferencia entre 806 lm y 950 lm equivale aproximadamente a pasar de una antigua bombilla incandescente de 60 W a una de casi 70 W. Esos 950 lúmenes se alcanzan en temperaturas de blanco neutro y frío (entre 4000K y 6500K), donde trabajan simultáneamente los diodos blancos fríos y cálidos. Cuando regulamos la bombilla hacia el extremo cálido de 1700K o activamos colores RGB puros (rojo, verde, azul), el flujo luminoso cae de forma notable, algo común en todas las bombillas RGBW de bajo coste.",
+        "El rango térmico de 1700K a 6500K es uno de los puntos más acertados del modelo MJDPL01YL. Poder bajar por debajo de los típicos 2700K hasta los 1700K genera una luz ámbar suave ideal para iluminar dormitorios antes de dormir sin estimular en exceso la supresión de melatonina. Sin embargo, su CRI ≥ 80 la deja en un nivel correcto para pasillos, recibidores o iluminación ambiental, pero menos recomendable si buscas fidelidad cromática estricta para un tocador, cocina o mesa de diseño."
+      ],
+      "bullets": [
+        "Brillo mínimo regulable al 1 % mediante aplicación sin zumbido audible (flicker-free a simple vista).",
+        "Modos dinámicos preconfigurados en Xiaomi Home: Amanecer, Atardecer, Lectura, Noche y Flujo de Color.",
+        "Ángulo de haz amplio (~220°) apto para iluminación general difusa, no para acento puntual."
+      ]
+    },
+    {
+      "heading": "Conectividad Wi-Fi, Xiaomi Home y ausencias clave en domótica",
+      "level": 2,
+      "paragraphs": [
+        "La Xiaomi Smart LED Bulb Essential prescinde de puentes Zigbee externos y se conecta directamente al router mediante Wi-Fi de 2,4 GHz. El emparejamiento desde Xiaomi Home tarda menos de un minuto si tienes el router configurado con redes 2,4 GHz y 5 GHz separadas (o si desactivas temporalmente el band steering durante el alta). Una vez vinculada, responde con latencias de entre 0,5 y 1,2 segundos desde la app o mediante comandos de voz con Amazon Alexa y Google Assistant.",
+        "Su principal limitación frente a modelos más recientes es la ausencia total de Apple HomeKit y del estándar Matter. Si utilizas Siri de forma nativa o tienes un HomePod Mini como centro de domótica, necesitarás recurrir a puentes intermedios como Homebridge o Home Assistant para integrarla. Tampoco permite configurar fácilmente desde el menú estándar un modo avanzado de recuperación ante apagones como ofrecen las bombillas Zigbee de Hue o Aqara: tras un corte eléctrico general en el cuadro, volverá encendida al 100 % si el interruptor físico estaba cerrado."
+      ],
+      "callout": {
+        "label": "Advertencia de red Wi-Fi",
+        "text": "Si planeas instalar más de 15 o 20 bombillas Wi-Fi de este tipo en casa, un router básico de operadora puede saturar su tabla de dispositivos simultáneos. Para instalaciones grandes es preferible optar por Zigbee o Thread."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la Xiaomi Smart LED Bulb Essential sin equivocarte",
+    "paragraphs": [
+      "Antes de añadir esta bombilla al carrito, verifica si el uso principal será iluminación general de apoyo o integración domótica avanzada. La Xiaomi Smart LED Bulb Essential brilla cuando buscas sustituir 1 a 4 puntos de luz en dormitorios, lámparas de pie o escritorios con una inversión mínima, aprovechando sus 950 lúmenes y su blanco cálido a 1700K dentro de Xiaomi Home, Alexa o Google Home. Ten en cuenta que la versión White & Color (código MJDPL01YL) es distinta a la versión Xiaomi Smart LED Bulb (Warm White, solo luz cálida a 2700K y 810 lm), por lo que conviene revisar la caja y el código de modelo en Amazon.",
+      "Por el contrario, descarta este modelo si tu ecosistema gira en torno a Apple HomeKit, si necesitas colores RGB muy intensos para iluminación decorativa de fondo (en cuyo caso Govee o WiZ rinden mejor) o si la bombilla va a estar instalada en una segunda vivienda donde haya microcortes eléctricos frecuentes de madrugada. En esos escenarios, invertir unos euros adicionales en una WiZ A60 con Matter o una TP-Link Tapo L535E evitará frustraciones a medio plazo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Xiaomi Smart LED Bulb Essential funciona sin interruptor inteligente o necesita puente?",
+      "answer": "No necesita ningún puente ni hub adicional. Se conecta directamente a tu router Wi-Fi en la banda de 2,4 GHz. Eso sí, el interruptor de pared tradicional debe permanecer siempre en posición de encendido para que la bombilla tenga corriente y pueda recibir órdenes desde la app o por voz."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre la Xiaomi Essential y la Xiaomi Mi Smart LED Bulb 1S?",
+      "answer": "La Xiaomi 1S (modelo YLDP13YL fabricado por Yeelight) ofrece 800 lúmenes, incluye soporte nativo para Apple HomeKit y suele costar bastante más. La Essential (MJDPL01YL) sube el flujo máximo a 950 lúmenes y reduce el precio, pero elimina la compatibilidad nativa con Apple HomeKit."
+    },
+    {
+      "question": "¿Cuánto consume al mes si la dejo conectada todo el día?",
+      "answer": "En modo apagado desde la aplicación (en espera esperando señal Wi-Fi), consume alrededor de 0,45 W, lo que supone apenas 0,32 kWh al mes (unos 5 céntimos de euro). Encendida 4 horas diarias al máximo brillo (9 W), su consumo mensual total ronda los 1,35 kWh."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

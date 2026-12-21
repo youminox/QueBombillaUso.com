@@ -1,0 +1,232 @@
+{
+  "id": 70,
+  "slug": "tabla-equivalencia-vatios-lumenes-halogena-led",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Tabla de Equivalencia Vatios a Lúmenes: Halógena, CFL y LED",
+  "metaDescription": "Convierte bombillas antiguas de 40W, 60W, 75W y 100W o halógenos de 50W a su equivalente exacto en lúmenes y vatios LED reales.",
+  "primaryKeyword": "tabla equivalencia vatios lumenes led",
+  "secondaryKeywords": [
+    "tabla equivalencia vatios lumenes led guia",
+    "tabla equivalencia vatios lumenes led calculo",
+    "tabla equivalencia vatios lumenes led consejos"
+  ],
+  "amazonBrandsModels": [
+    "OSRAM Star A60 LED E27"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / E26 / GU10 / GU5.3",
+    "lumensRange": "250 – 2452 lm",
+    "kelvinRange": "2700K – 4000K (recomendado hogar)",
+    "criOrIp": "CRI ≥ 80 (≥ 90 en halógeno equivalente)",
+    "keyAlert": "No compres LED guiándote por los vatios: dos bombillas de 9W pueden dar entre 750 lm y 1150 lm según su eficacia."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1647,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sustituir una bombilla incandescente o halógena por LED debes fijarte en los lúmenes (flujo luminoso) y no en los vatios (consumo). Una bombilla clásica de 60W equivale a 806 lúmenes, que hoy se consiguen con entre 7W y 8,5W LED (eficacia de 95 a 115 lm/W). Una de 100W corresponde a 1521 lm (12–14W LED), y un foco halógeno GU10 de 50W equivale a 350–450 lm útiles en 4,5–5,5W LED.",
+  "comparisonTable": {
+    "caption": "Equivalencia oficial de lúmenes entre incandescente, halógena ECO, bajo consumo (CFL) y LED estándar",
+    "headers": [
+      "Flujo requerido (Lúmenes)",
+      "Incandescente antigua",
+      "Halógena ECO",
+      "Bajo consumo (CFL)",
+      "LED estándar (95–120 lm/W)"
+    ],
+    "rows": [
+      [
+        "249 – 250 lm",
+        "25 W",
+        "18 – 20 W",
+        "5 – 7 W",
+        "2,5 – 3 W"
+      ],
+      [
+        "470 lm",
+        "40 W",
+        "28 – 30 W",
+        "8 – 11 W",
+        "4 – 5 W"
+      ],
+      [
+        "806 lm",
+        "60 W",
+        "42 – 46 W",
+        "12 – 15 W",
+        "7 – 8,5 W"
+      ],
+      [
+        "1055 lm",
+        "75 W",
+        "52 – 55 W",
+        "16 – 18 W",
+        "9 – 11 W"
+      ],
+      [
+        "1521 lm",
+        "100 W",
+        "70 – 75 W",
+        "20 – 24 W",
+        "12 – 14 W"
+      ],
+      [
+        "2452 lm",
+        "150 W",
+        "105 – 120 W",
+        "30 – 35 W",
+        "18 – 22 W"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OSRAM Star A60 LED E27 (806 lm / 1055 lm)",
+      "badge": "Referencia de reemplazo 60W/75W",
+      "bestFor": "Sustitución directa de bombillas incandescentes y CFL en lámparas de techo, apliques y mesillas",
+      "powerAndLumens": "8,5 W · 806 lm (95 lm/W) / 10,5 W · 1055 lm (100 lm/W)",
+      "kelvinAndCri": "2700K cálida o 4000K neutra · CRI ≥ 80",
+      "protocolOrSocket": "E27 (220–240V en España/Cono Sur) · Versión E26 120V en Norteamérica",
+      "priceRange": "8 – 14 € / $ (pack de 2 a 3 unidades)",
+      "keySpecs": [
+        "Casquillo E27 estándar formato bulbo A60 (60 mm de diámetro)",
+        "Ángulo de apertura omnidireccional de 200° sin zonas oscuras",
+        "Encendido instantáneo al 100 % sin tiempo de calentamiento CFL",
+        "Vida útil nominal de 15.000 horas y 100.000 ciclos de encendido"
+      ],
+      "pros": [
+        "Flujo luminoso verificado bajo normativa europea ErP (806 lm exactos)",
+        "Disipación térmica estable en luminarias abiertas y semiabiertas",
+        "Libre de mercurio y sin parpadeo perceptible en la gama reciente"
+      ],
+      "cons": [
+        "No regulable (no compatible con dimmers de pared)",
+        "El CRI 80 cumple para uso general, aunque para tocador o cocina exigente conviene CRI 90"
+      ],
+      "analysis": "La serie OSRAM Star Classic A60 representa el punto de partida más fiable para comprobar en la práctica la tabla de equivalencias. Su modelo de 8,5W entrega los 806 lúmenes exactos que exigía una bombilla incandescente de 60W, pero con una reducción de consumo del 85 % y sin el retardo de 30 a 60 segundos que sufrían los tubos fluorescentes compactos (CFL). Al instalarla en un salón o dormitorio con casquillo E27 (o E26 en redes de 110–127V en México y Colombia), su difusor esmerilado reparte la luz en 200 grados de forma homogénea. Si la luminaria tiene pantalla de tela o cristal opaco que absorbe parte del flujo, conviene saltar directamente a la versión de 10,5W y 1055 lúmenes para no perder nivel de iluminancia sobre la mesa.",
+      "queryES": "OSRAM Star A60 LED E27 806lm 2700K",
+      "queryUS": "OSRAM LED Star A19 E26 800lm 2700K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los vatios dejaron de medir cuánta luz da una bombilla",
+      "level": 2,
+      "paragraphs": [
+        "Durante más de un siglo, el filamento de tungsteno tuvo una relación casi fija entre energía consumida y luz emitida: unos 12 a 15 lúmenes por cada vatio. Por eso bastaba pedir una bombilla de 60W o un foco de 100W para saber qué claridad tendría una habitación. Sin embargo, el vatio (W) nunca midió luz, sino potencia eléctrica absorbida, de la cual cerca del 90 % se desperdiciaba en forma de calor infrarrojo.",
+        "Con la llegada de la tecnología LED, la eficacia luminosa pasó a depender de la generación del chip, la calidad del fósforo y el diseño del driver. Un LED económico de gama básica suele rendir entre 85 y 95 lm/W, mientras que un modelo moderno de clase A o B supera los 160–210 lm/W. Esto significa que dos bombillas de 8W pueden ofrecer 680 lúmenes en un caso y más de 1.500 lúmenes en otro, haciendo inútil comparar solo vatios."
+      ],
+      "bullets": [
+        "Lumen (lm): cantidad total de luz visible emitida por la fuente en todas direcciones.",
+        "Vatio (W): potencia eléctrica que factura tu compañía eléctrica cada hora de uso.",
+        "Eficacia luminosa (lm/W): división entre lúmenes y vatios; indica cuánta luz obtienes por cada vatio pagado.",
+        "Candela (cd): intensidad concentrada en un ángulo concreto, clave en focos direccionales GU10 o MR16."
+      ],
+      "callout": {
+        "label": "Regla rápida de instalador",
+        "text": "Para convertir una bombilla incandescente antigua a LED estándar (100 lm/W), divide sus vatios entre 7 u 8. Si es un modelo LED de alta eficiencia (clase A), puedes dividir entre 12 o 15."
+      }
+    },
+    {
+      "heading": "Equivalencia en focos direccionales: halógenos GU10, MR16 y AR111",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al consultar una tabla de equivalencia es aplicar los 806 lúmenes de una bombilla E27 a un foco dicroico de techo. Los antiguos halógenos GU10 (230V o 120V) y MR16/GU5.3 (12V con transformador) de 50W declaraban en caja unos 650 a 750 lúmenes totales, pero gran parte de esa luz se perdía hacia atrás dentro del falso techo o en el reflector dicroico.",
+        "Por normativa europea de ecodiseño, los focos direccionales se miden en lúmenes útiles dentro de un cono de 90 grados (lm 90°). Un halógeno clásico de 50W entregaba alrededor de 350 a 400 lúmenes útiles en ese cono. Por tanto, un foco LED GU10 de 4,5W a 5,5W con 380–460 lúmenes útiles iguala o supera al halógeno de 50W sin recalentar el techo ni exigir cambio de cableado, salvo que uses transformadores ferromagnéticos o electrónicos antiguos de 12V."
+      ],
+      "table": {
+        "caption": "Conversión exacta para focos empotrables direccionales (cono 90°)",
+        "headers": [
+          "Foco halógeno antiguo",
+          "Lúmenes útiles (90°)",
+          "Potencia LED equivalente",
+          "Ángulo recomendado"
+        ],
+        "rows": [
+          [
+            "Halógeno 20W (G4 / MR11)",
+            "180 – 220 lm",
+            "2 – 2,5 W LED",
+            "36° – 60°"
+          ],
+          [
+            "Halógeno 35W (GU10 / MR16)",
+            "230 – 280 lm",
+            "3 – 4 W LED",
+            "36° (acento) / 60° (general)"
+          ],
+          [
+            "Halógeno 50W (GU10 / MR16)",
+            "350 – 450 lm",
+            "4,5 – 5,5 W LED",
+            "36° – 60°"
+          ],
+          [
+            "Halógeno 75W (PAR30 / AR111)",
+            "650 – 800 lm",
+            "8 – 10 W LED",
+            "24° – 40° (escaparates/techos altos)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cálculo real de ahorro en kWh: España (230V) y Latinoamérica (120V/220V)",
+      "level": 2,
+      "paragraphs": [
+        "Sustituir diez bombillas incandescentes de 60W (600W totales) por diez LED de 8W (80W totales) supone recortar 520W instantáneos de carga. Con un uso medio de 4 horas diarias durante 365 días, el conjunto antiguo consumía 876 kWh al año, frente a solo 116,8 kWh con LED: un ahorro neto de 759,2 kWh anuales. A una tarifa promedio de 0,18 €/kWh en España, eso equivale a 136,6 € menos al año en la factura.",
+        "En Latinoamérica, donde los voltajes domésticos varían entre 110–127V con casquillo E26 (México, Colombia, Centroamérica, Caribe) y 220V con casquillo E27 (Argentina, Chile, Perú, Uruguay), la física del ahorro en kWh es idéntica. La única precaución técnica es verificar el rango de voltaje en la caja: muchas bombillas LED modernas admiten multivoltaje (100–240V, 50/60 Hz), pero los modelos económicos europeos vienen estrictamente a 220–240V y no encenderán a pleno flujo en una red de 120V."
+      ],
+      "bullets": [
+        "Fórmula de consumo anual: (Vatios × Horas al día × 365) / 1.000 = kWh/año.",
+        "Reemplazar un tubo fluorescente T8 de 36W (más ~6W de balasto) por un tubo LED de 16–18W ahorra cerca del 58 % real.",
+        "Si pasas de halógenos de 50W a LED de 5W en 8 focos de cocina usados 3 horas/día, ahorras 394 kWh al año."
+      ]
+    },
+    {
+      "heading": "Errores comunes al usar una tabla de equivalencias",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual es ignorar el color de la luz (grados Kelvin) al elegir los lúmenes. Dos bombillas de 806 lúmenes ofrecen el mismo flujo físico medido en esfera integradora, pero el ojo humano percibe la luz fría (4000K–6500K) como más brillante que la luz muy cálida (2200K–2700K). Si compras una bombilla de filamento ámbar decorativo de 2200K pensando que dará la claridad de una 60W blanca, notarás el ambiente mucho más tenue.",
+        "El segundo error afecta a las pantallas y difusores cerrados. Una tulipas de cristal opal grueso o una pantalla de tela oscura puede absorber entre el 25 % y el 40 % de los lúmenes emitidos. En esos casos, sustituir una bombilla de 60W por una de 806 lm es correcto sobre el papel, pero si quieres mejorar la visibilidad sobre una mesa de comedor o escritorio, conviene subir un peldaño en la tabla hasta los 1055 lm o 1521 lm."
+      ],
+      "callout": {
+        "label": "Precaución con luminarias cerradas",
+        "text": "Si instalas bombillas LED de más de 12W (1521 lm) dentro de plafones herméticos sin ventilación, el driver se sobrecalentará y la vida útil caerá de 15.000 horas a menos de 3.000."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos vatios LED equivalen a una bombilla de 100W?",
+      "answer": "Una bombilla incandescente de 100W emitía unos 1521 lúmenes. En tecnología LED estándar (100–120 lm/W) necesitas entre 12W y 14W. Si eliges un modelo de alta eficiencia energética clase A (hasta 210 lm/W), esos mismos 1521 lúmenes se consiguen con solo 7,2W a 8W."
+    },
+    {
+      "question": "¿Cuántos lúmenes necesito por metro cuadrado en casa?",
+      "answer": "Para dormitorios y salones de descanso bastan 100 a 150 lúmenes por m² (150 lux). En cocinas, baños y zonas de trabajo o lectura conviene subir a 300–400 lm/m² (300–400 lux). Por ejemplo, una cocina de 10 m² requiere unos 3.000 a 3.500 lúmenes repartidos en varios puntos."
+    },
+    {
+      "question": "¿Puedo poner una bombilla LED de más vatios equivalentes en un portalámparas antiguo?",
+      "answer": "Sí, con total seguridad. Si tu lámpara indicaba 'Máx. 40W' por riesgo térmico, puedes instalar una LED de 10W o 13W (equivalente a 75W o 100W en luz) porque solo consume y disipa una fracción mínima de calor respecto al límite eléctrico y térmico del casquillo."
+    },
+    {
+      "question": "¿Una bombilla de bajo consumo (CFL) da los mismos lúmenes que una LED?",
+      "answer": "Las CFL antiguas rendían unos 55–65 lm/W, por lo que una CFL de 15W daba unos 800–900 lm. Además perdían flujo con el frío y tardaban en calentar. Una LED actual de 8W entrega esos mismos 806 lm al instante y dura hasta el doble de ciclos de encendido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

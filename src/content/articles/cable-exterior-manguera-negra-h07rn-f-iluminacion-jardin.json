@@ -1,0 +1,171 @@
+{
+  "id": 242,
+  "slug": "cable-exterior-manguera-negra-h07rn-f-iluminacion-jardin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-solares-y-exterior-jardin",
+  "title": "Qué Cable Usar para Iluminación Exterior en Jardín (RZ1-K vs H07RN-F)",
+  "metaDescription": "Por qué el cable doméstico blanco se cuartea con los rayos UV en un verano y qué tubo corrugado reforzado exige la instalación enterrada.",
+  "primaryKeyword": "que cable usar para iluminacion exterior jardin",
+  "secondaryKeywords": [
+    "que cable usar para iluminacion exterior jardin guia",
+    "que cable usar para iluminacion exterior jardin calculo",
+    "que cable usar para iluminacion exterior jardin consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Manguera H07RN-F (flexible) / RZ1-K (enterrado)",
+    "lumensRange": "Sección mínima: 3G1,5 mm² (iluminación) · 2,5 mm² (larga tirada)",
+    "kelvinRange": "Tensión 450/750V (H07RN-F) · 0,6/1kV (RZ1-K)",
+    "criOrIp": "Cubierta resistente UV · Cajas IP65/IP68",
+    "keyAlert": "Nunca uses cable paralelo blanco H05VV-F en exteriores ni entierres cable directamente sin tubo corrugado de doble capa reforzado."
+  },
+  "amazonBrandsModels": [
+    "Ledvance Endura Flood IP65"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1279,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminación exterior en jardín debes usar manguera negra de neopreno H07RN-F (para tramos vistos, guirnaldas y conexión de proyectores) o cable armado/libre de halógenos RZ1-K (0,6/1kV) dentro de tubo corrugado reforzado para canalizaciones enterradas. El cable blanco doméstico H05VV-F se cristaliza y agrieta por la radiación UV en pocos meses.",
+  "comparisonTable": {
+    "caption": "Comparativa de cables eléctricos para iluminación de jardín y terraza",
+    "headers": [
+      "Tipo de cable",
+      "Aislamiento y cubierta",
+      "Resistencia UV y humedad",
+      "Uso recomendado en jardín",
+      "¿Apto para enterrar?"
+    ],
+    "rows": [
+      [
+        "H07RN-F (Manguera negra)",
+        "Caucho / Neopreno flexible (450/750V)",
+        "Muy alta (sol, lluvia, frío, rozamiento)",
+        "Focos, balizas, guirnaldas y tomas exteriores",
+        "Solo temporal o dentro de tubo estanco"
+      ],
+      [
+        "RZ1-K (AS) (0,6/1kV)",
+        "Polietileno reticulado XLPE + poliolefina",
+        "Alta · Libre de halógenos y baja acidez",
+        "Líneas principales enterradas desde el cuadro",
+        "Sí, siempre bajo tubo corrugado reforzado"
+      ],
+      [
+        "RV-K (0,6/1kV)",
+        "XLPE + cubierta PVC negra flexible",
+        "Alta frente a humedad y sol",
+        "Acometidas exteriores y jardines privados",
+        "Sí, bajo tubo protector (o zanja normalizada)"
+      ],
+      [
+        "H05VV-F (Manguera blanca)",
+        "PVC doméstico estándar (300/500V)",
+        "Muy baja (se cuartea con UV y heladas)",
+        "Exclusivamente interior seco",
+        "Prohibido en exterior y bajo tierra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ledvance Endura Flood Proyector LED Exterior IP65",
+      "badge": "Foco Exterior con Precableado Seguro",
+      "bestFor": "Iluminar fachadas, entradas de garaje y zonas de paso con conexión estanca mediante manguera exterior",
+      "powerAndLumens": "30W · 2700 lm (disponible en 10W, 20W, 30W y 50W)",
+      "kelvinAndCri": "3000K Blanco Cálido · CRI ≥ 80",
+      "protocolOrSocket": "Precableado con manguera H05RN-F/H07RN-F · IP65 · 220-240V",
+      "priceRange": "18–29 € / $",
+      "keySpecs": [
+        "Protección IP65 total frente a polvo y chorros de agua de lluvia",
+        "Cuerpo de aluminio fundido resistente a impactos (IK07) y corrosión",
+        "Soporte orientable de 180° y difusor de vidrio templado esmerilado",
+        "Incluye rabillo de manguera de goma negra listo para caja estanca"
+      ],
+      "pros": [
+        "No requiere abrir el foco para cablear, manteniendo el sellado de fábrica",
+        "Vidrio esmerilado que reduce el deslumbramiento frente a LEDs vistos",
+        "Excelente disipación térmica en noches calurosas de verano"
+      ],
+      "cons": [
+        "El cable de fábrica mide unos 50–100 cm y exige caja estanca o conector IP68",
+        "Asegúrate de elegir 3000K si no quieres luz blanca fría de taller (4000K/6500K)"
+      ],
+      "analysis": "Al instalar proyectores de jardín o fachada, uno de los puntos más vulnerables a la humedad es la entrada del cable al cuerpo del foco. El Ledvance Endura Flood soluciona este problema viniendo sellado de fábrica con protección IP65 y un tramo de manguera negra de caucho lista para empalmar dentro de una caja estanca o mediante un conector torpedo IP68. En su versión de 30W y 3000K ofrece 2.700 lúmenes agradables para cubrir un patio de 25 a 35 m² sin crear ese efecto frío de polígono industrial.",
+      "queryES": "Ledvance Endura Flood 30W 3000K IP65",
+      "queryUS": "Ledvance outdoor LED floodlight IP65"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el cable blanco doméstico fracasa en un solo verano",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico de bricolaje es aprovechar rollos de cable blanco H05VV-F (de PVC estándar para interiores) para sacar un foco al porche o alimentar unas balizas en el césped. La radiación ultravioleta del sol destruye los plastificantes del PVC blanco en cuestión de meses: la cubierta se vuelve rígida, amarillea y se agrieta dejando los conductores internos expuestos a la lluvia.",
+        "En invierno ocurre el efecto contrario: por debajo de 0 °C el PVC doméstico se vuelve quebradizo ante cualquier movimiento por viento. El resultado son derivaciones a tierra continuas que hacen saltar el interruptor diferencial de toda la vivienda cada vez que llueve o se enciende el riego automático."
+      ],
+      "callout": {
+        "label": "Dato eléctrico clave",
+        "text": "Para cualquier circuito exterior de iluminación exige siempre cable de 3 conductores (Fase + Neutro + Tierra, denominado 3G1,5 mm²) y protégelo en el cuadro con un diferencial de 30 mA y magnetotérmico independiente de 10A."
+      }
+    },
+    {
+      "heading": "H07RN-F frente a RZ1-K / RV-K: cuándo usar cada manguera negra",
+      "level": 2,
+      "paragraphs": [
+        "La manguera negra H07RN-F está fabricada con elastómero de caucho o neopreno (policloropreno). Es extraordinariamente flexible, soporta pisadas ocasionales, exposición directa al sol, lluvia intensa e inmersión temporal (AD8 en ciertos fabricantes). Es el cable perfecto para conectar proyectores orientables, guirnaldas colgantes, bombas de estanques y tomas móviles en terraza.",
+        "En cambio, si vas a realizar una instalación fija desde el cuadro eléctrico de la casa recorriendo el perímetro del jardín bajo tierra o por pared dentro de tubo, la normativa técnica (como el REBT en España, ITC-BT-07) exige cables de tensión asignada 0,6/1 kV como el RZ1-K (libre de halógenos, cubierta verde o negra según normativa) o el RV-K (cubierta negra de PVC reforzado sobre aislamiento XLPE)."
+      ]
+    },
+    {
+      "heading": "Instalación enterrada segura: tubo corrugado, profundidad y empalmes",
+      "level": 2,
+      "paragraphs": [
+        "Nunca entierres una manguera directamente en la tierra del jardín: una pala de jardinería, las raíces o los roedores acabarán perforando el aislamiento. Toda línea enterrada debe discurrir por el interior de un tubo corrugado de doble capa reforzado (resistencia al aplastamiento de al menos 450N, normalmente de color rojo o negro en exterior) a una profundidad recomendada de 40 a 60 cm, colocando encima una cinta plástica de señalización amarilla antes de tapar la zanja.",
+        "En cuanto a las uniones entre luminarias, evita la cinta aislante tradicional: con la humedad del suelo se despega. Utiliza conectores estancos IP68 con prensaestopas y junta tórica, o cajas de derivación IP65/IP68 rellenas de gel aislante bicomponente."
+      ]
+    },
+    {
+      "heading": "Cálculo rápido de sección y caída de tensión en jardines grandes",
+      "level": 2,
+      "paragraphs": [
+        "En iluminación LED de jardín a 230V (o 120V), el consumo en vatios suele ser bajo (por ejemplo, 10 balizas de 6W = 60W totales). Para distancias de hasta 30–40 metros, una sección de 3G1,5 mm² ofrece un margen de seguridad holgado con una caída de tensión inferior al 1%.",
+        "Sin embargo, si trabajas con focos de baja tensión a 12V o 24V DC alimentados desde un transformador en el garaje hasta el fondo de una parcela de 30 metros, la corriente en amperios se multiplica por diez y la caída de tensión será crítica. En líneas largas de 12V/24V deberás subir la sección a 2,5 mm² o 4 mm², o bien llevar 230V en RZ1-K hasta un punto cercano y ubicar allí el transformador estanco."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico para comprar el material sin fallos",
+    "paragraphs": [
+      "Antes de ir a la tienda de electricidad o pedir en Amazon, mide el recorrido exacto sumando un 15% extra para curvas y subidas a cajas de registro. Si el circuito queda visto o sujeto a pérgolas y muros, compra manguera H07RN-F 3G1,5 mm². Si va enterrado desde la vivienda, elige cable RZ1-K o RV-K 3G1,5 mm² (o 3G2,5 mm² si además vas a poner un enchufe exterior para cortacésped o barbacoa).",
+      "No escatimes en los prensaestopas de entrada a las cajas estancas: cada cable debe entrar por la parte inferior de la caja para que el agua escurra por gravedad y nunca penetre por la tapa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el cable paralelo negro de altavoz o de guirnalda fina para 230V en jardín?",
+      "answer": "No. El cable paralelo fino sin doble aislamiento ni toma de tierra no cumple las normas de seguridad para 230V/120V en exteriores húmedos. Solo es válido si alimentas tiras o balizas de 12V/24V tras un transformador de seguridad (SELV)."
+    },
+    {
+      "question": "¿Puedo enterrar manguera H07RN-F dentro de tubo corrugado en mi jardín privado?",
+      "answer": "Técnicamente funciona bien si va dentro de tubo rígido o corrugado reforzado estanco, aunque la normativa para instalaciones fijas enterradas prescribe cables de aislamiento 0,6/1 kV como el RV-K o el RZ1-K por su mayor resistencia mecánica y vida útil bajo tierra."
+    },
+    {
+      "question": "¿Qué hago si el diferencial salta solo cuando llueve y tengo focos en el jardín?",
+      "answer": "Es señal inequívoca de humedad en una caja de empalmes, un foco mal sellado o un cable agrietado. Desconecta el magnetotérmico del jardín para aislar el fallo y revisa primero las cajas enterradas o a ras de suelo sustituyendo las regletas por conectores IP68 con gel."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-focos-solares-exterior-sensor-movimiento",
+    "mejores-guirnaldas-luces-exterior-ip65-terraza",
+    "mejores-proyectores-led-exterior-cableados-ip66",
+    "mejores-luces-solares-jardin-caminos-vallas"
+  ]
+}

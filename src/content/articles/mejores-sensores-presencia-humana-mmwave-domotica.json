@@ -1,0 +1,252 @@
+{
+  "id": 46,
+  "slug": "mejores-sensores-presencia-humana-mmwave-domotica",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Mejores Sensores de Presencia Humana mmWave (No Apagan al Quedarte Quieto)",
+  "metaDescription": "Olvida mover los brazos en el baño o despacho: comparamos Aqara FP2, Aqara FP1E, Sonoff SNZB-06P y Everything Presence para automatización real.",
+  "primaryKeyword": "mejores sensores presencia humana mmwave",
+  "secondaryKeywords": [
+    "mejores sensores presencia humana mmwave amazon",
+    "mejores sensores presencia humana mmwave opiniones",
+    "mejores sensores presencia humana mmwave especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Aqara Presence Sensor FP2",
+    "Aqara Presence Sensor FP1E",
+    "Sonoff SNZB-06P Zigbee",
+    "Tuya ZY-M100 mmWave Zigbee"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Radar mmWave 24 GHz / 60 GHz (y 5.8 GHz) · Alimentación continua",
+    "lumensRange": "Dispara circuitos LED y escenas domóticas",
+    "kelvinRange": "Compatible con iluminación circadiana 2200K–6500K",
+    "criOrIp": "Wi-Fi / Zigbee 3.0 · USB-C 5V o 230V empotrado",
+    "keyAlert": "Todos los sensores de presencia mmWave reales requieren alimentación continua por cable; no funcionan con pilas."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "10 min de lectura",
+  "wordCount": 2013,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores sensores de presencia humana mmWave detectan incluso la respiración en reposo para evitar que las luces se apaguen mientras trabajas, lees o te duchas. El Aqara FP2 (60 GHz Wi-Fi) lidera el mercado gracias a sus 30 zonas independientes y sensor de lux; el Aqara FP1E simplifica el uso en habitaciones únicas vía Zigbee; el Sonoff SNZB-06P ofrece la opción Zigbee más económica; y el Tuya ZY-M100 permite montaje empotrado limpio en falso techo.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores sensores de presencia humana mmWave para iluminación inteligente",
+    "headers": [
+      "Modelo",
+      "Frecuencia Radar",
+      "Protocolo / Hub",
+      "Zonas / Lux",
+      "Alimentación y montaje"
+    ],
+    "rows": [
+      [
+        "Aqara Presence Sensor FP2",
+        "mmWave 60 GHz FMCW",
+        "Wi-Fi 2.4 GHz (sin hub)",
+        "Hasta 30 zonas + Lux 0–2000 lx",
+        "USB-C 5V · Pared, esquina o techo"
+      ],
+      [
+        "Aqara Presence Sensor FP1E",
+        "mmWave 60 GHz + IA",
+        "Zigbee 3.0 (Hub Aqara)",
+        "1 zona única · Sin lux",
+        "USB-A 5V · Base magnética"
+      ],
+      [
+        "Sonoff SNZB-06P",
+        "Radar 5.8 GHz",
+        "Zigbee 3.0 (abierto)",
+        "1 zona · Lux umbral interno",
+        "USB-C 5V · Base magnética"
+      ],
+      [
+        "Tuya ZY-M100 (Techo/Pared)",
+        "mmWave 24 GHz",
+        "Zigbee 3.0 / Wi-Fi (Tuya/Z2M)",
+        "1 zona · Lux numérico real",
+        "220–240V techo o USB 5V pared"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aqara Presence Sensor FP2",
+      "badge": "Mejor Sensor Multizona",
+      "bestFor": "Salones con comedor, cocinas abiertas, estudios grandes y HomeKit/Home Assistant",
+      "powerAndLumens": "USB-C 5V 1A (~1.8W) · Sensor de lux integrado (0–2000 lx)",
+      "kelvinAndCri": "Automatiza cualquier luminaria HomeKit, HA, Alexa o Google",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth · IPX5 apto para baños",
+      "priceRange": "75–85 € / $",
+      "keySpecs": [
+        "Radar mmWave de 60 GHz con mapeo espacial 2D de hasta 30 zonas en 40 m²",
+        "Seguimiento simultáneo de hasta 5 personas con latencia < 300 ms",
+        "Resistencia IPX5 frente a humedad de ducha y condensación",
+        "Detección de caídas opcional en montaje horizontal en techo"
+      ],
+      "pros": [
+        "Un solo sensor controla por separado la luz del sofá, la mesa y el pasillo",
+        "No requiere comprar hub Zigbee adicional para funcionar con HomeKit o HA",
+        "El radar de 60 GHz no atraviesa paredes de ladrillo hacia habitaciones contiguas"
+      ],
+      "cons": [
+        "Precio elevado si solo quieres automatizar una habitación pequeña",
+        "Requiere 20–30 minutos de calibración de zonas e interferencias al principio"
+      ],
+      "analysis": "El Aqara FP2 es el estándar de oro actual en sensores de presencia domésticos. Al trabajar en la banda de 60 GHz con modulación FMCW, no solo detecta que estás quieto leyendo en el sofá o trabajando frente al teclado, sino que conoce tu coordenada exacta dentro de la habitación. En la app Aqara Home dibujas hasta 30 zonas sobre una cuadrícula de 40 m², y cada una se comporta como un sensor de ocupación independiente en Apple Home o Home Assistant. Su fotómetro de lux integrado evita encender luces durante el día, y su certificación IPX5 permite instalarlo sin miedo dentro del cuarto de baño.",
+      "queryES": "Aqara Presence Sensor FP2",
+      "queryUS": "Aqara Presence Sensor FP2"
+    },
+    {
+      "name": "Aqara Presence Sensor FP1E",
+      "badge": "Más Sencillo en 60 GHz",
+      "bestFor": "Despachos individuales, baños y dormitorios con ecosistema Aqara Zigbee",
+      "powerAndLumens": "USB-A 5V 1A · Sin sensor de lux",
+      "kelvinAndCri": "Dispara escenas Zigbee 3.0 en milisegundos",
+      "protocolOrSocket": "Zigbee 3.0 (requiere Hub Aqara M2, M3, E1 o G3)",
+      "priceRange": "45–55 € / $",
+      "keySpecs": [
+        "Misma precisión radar de 60 GHz que el FP2 pero simplificada a una zona",
+        "Calibración espacial automática con IA en 30 segundos",
+        "Diferencia estado estático vs movimiento hasta 6 metros",
+        "Cable USB fijo de 2 m con rótula magnética articulada"
+      ],
+      "pros": [
+        "Ahorra unos 30 € frente al FP2 manteniendo el radar de 60 GHz libre de traspasos de pared",
+        "Instalación inmediata sin dibujar polígonos ni cuadrículas",
+        "Usa Zigbee 3.0, liberando la red Wi-Fi del router"
+      ],
+      "cons": [
+        "No mide los lux ambientales: necesitas apoyarte en la hora solar o en otro sensor",
+        "Dependes de un hub compatible de la marca Aqara"
+      ],
+      "analysis": "Si quieres la precisión milimétrica de 60 GHz del FP2 pero te da pereza mapear cuadrículas porque solo necesitas encender la luz de un despacho o un baño completo, el Aqara FP1E es la compra más lógica. Reduce la complejidad al mínimo: lo enchufas, pulsas el botón de calibración por IA para que ignore cortinas o sillas giratorias y en dos minutos tienes un detector Zigbee 3.0 ultrarrápido que jamás apaga el foco mientras estés sentado. Su única ausencia notable es el sensor de lux, fácilmente compensable en Home Assistant usando la elevación solar o un sensor de puerta/lux cercano.",
+      "queryES": "Aqara Presence Sensor FP1E",
+      "queryUS": "Aqara Presence Sensor FP1E"
+    },
+    {
+      "name": "Sonoff SNZB-06P Zigbee",
+      "badge": "Mejor Calidad-Precio Zigbee",
+      "bestFor": "Usuarios de Home Assistant / Zigbee2MQTT que buscan economía en pasillos y cocinas",
+      "powerAndLumens": "USB-C 5V 1A · Detector de luz ambiental interno (umbral)",
+      "kelvinAndCri": "Compatible con eWeLink, ZHA y Zigbee2MQTT",
+      "protocolOrSocket": "Zigbee 3.0 (funciona como router repetidor de malla)",
+      "priceRange": "18–25 € / $",
+      "keySpecs": [
+        "Radar microondas de 5.8 GHz con alcance de 4 metros y ángulo de 90°",
+        "3 niveles de sensibilidad ajustables y tiempo de retención configurable",
+        "Base magnética orientable con adhesivo incluido",
+        "Actúa como repetidor Zigbee al estar alimentado permanentemente por USB-C"
+      ],
+      "pros": [
+        "Cuesta menos de 25 €, permitiendo equipar varias estancias con poco presupuesto",
+        "Integración abierta y sin nubes propietarias en Home Assistant / Zigbee2MQTT",
+        "Puerto USB-C estándar que admite cables largos comerciales"
+      ],
+      "cons": [
+        "Al operar a 5.8 GHz, su señal atraviesa puertas de madera y tabiques ligeros",
+        "No expone el valor numérico en lux, solo un ajuste interno oscuro/claro"
+      ],
+      "analysis": "El Sonoff SNZB-06P democratizó los sensores de presencia para usuarios de Home Assistant y eWeLink. Por unos 20 euros ofrece un sensor alimentado por USB-C que además fortalece tu red Zigbee actuando como repetidor. Hay que ser honesto con su física: utiliza un radar de 5.8 GHz en lugar de 24/60 GHz, lo que significa que es excelente manteniendo la luz de la cocina o el lavadero encendida mientras estás quieto, pero requiere bajar su sensibilidad al mínimo si linda con un tabique de pladur o una puerta hueca para evitar que detecte pasos al otro lado.",
+      "queryES": "Sonoff SNZB-06P sensor presencia Zigbee",
+      "queryUS": "Sonoff SNZB-06P Zigbee human presence sensor"
+    },
+    {
+      "name": "Tuya ZY-M100 mmWave Zigbee",
+      "badge": "Mejor Empotrado en Falso Techo",
+      "bestFor": "Reformas con falso techo que buscan ocultación total sin cables USB vistos",
+      "powerAndLumens": "220–240V AC (versión techo) o USB 5V (pared) · Lux numérico",
+      "kelvinAndCri": "Compatible con Tuya Smart y Zigbee2MQTT",
+      "protocolOrSocket": "Zigbee 3.0 · Radar 24 GHz (o 5.8 GHz según lote)",
+      "priceRange": "20–32 € / $",
+      "keySpecs": [
+        "Versión circular de techo empotrable (corte ~65 mm) con borna directa a 230V",
+        "Radar de 24 GHz con ajuste fino de distancia máxima (0,5 a 9 metros)",
+        "Sensor de iluminancia real reportado en lux para reglas precisas",
+        "Estética idéntica a un pequeño foco downlight blanco mate"
+      ],
+      "pros": [
+        "Cero cables USB colgando por la pared: queda al ras del falso techo de escayola o pladur",
+        "Expone el nivel numérico de lux en Zigbee2MQTT",
+        "Ajuste muy granular de distancia de detección y retardo de desconexión"
+      ],
+      "cons": [
+        "En Zigbee2MQTT requiere configurar bien el retardo para no saturar la red con reportes",
+        "Verifica siempre en la ficha que sea la versión de 24 GHz (existen clones de 5.8 GHz)"
+      ],
+      "analysis": "La gran crítica estética a los sensores de presencia mmWave es tener que dejar un cable USB-C bajando por la pared hasta un enchufe. El Tuya ZY-M100 en su variante empotrable de techo resuelve esto de raíz: se conecta directamente a la fase y neutro del falso techo (igual que un downlight) y queda enrasado en un agujero de 65 mm. Su versión de 24 GHz permite recortar el alcance máximo por software (por ejemplo, exactamente a 3,2 metros) para que nunca vea más allá de la pared del baño o el despacho, reportando además la iluminancia en lux reales.",
+      "queryES": "Tuya ZY-M100 sensor presencia humana 24GHz Zigbee",
+      "queryUS": "Tuya ZY-M100 24GHz mmWave human presence sensor Zigbee"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los sensores de presencia reales no funcionan con pilas",
+      "level": 2,
+      "paragraphs": [
+        "Una pregunta habitual al buscar sensores mmWave en Amazon es si existe algún modelo que funcione con pilas CR2450 o AA como los sensores PIR tradicionales. La respuesta física es no (salvo modelos híbridos PIR+mmWave muy específicos donde el radar solo despierta unos segundos tras un PIR). Un transceptor de ondas milimétricas a 24 GHz o 60 GHz debe emitir y muestrear ecos Doppler de forma continua decenas de veces por segundo, consumiendo entre 80 mA y 350 mA a 5V.",
+        "Una pila de botón estándar se agotaría en menos de 48 horas con ese consumo. Por eso, planificar la ubicación de un sensor de presencia exige pensar antes de dónde tomarás los 5V USB (detrás de un televisor, sobre un mueble alto, en una regleta de escritorio) o si aprovecharás un punto de luz de 230V en el falso techo con un modelo empotrable."
+      ],
+      "bullets": [
+        "PIR clásico: ~0,01 mW en reposo (dura 1–2 años con pila).",
+        "Radar mmWave 24/60 GHz: 500–1800 mW continuos (requiere cable USB o red AC).",
+        "Ventaja oculta: los modelos Zigbee alimentados por cable refuerzan tu red domótica como repetidores."
+      ]
+    },
+    {
+      "heading": "Cómo calibrar distancia y evitar falsos positivos con ventiladores o cortinas",
+      "level": 2,
+      "paragraphs": [
+        "La extrema sensibilidad que permite detectar el movimiento de tu pecho al respirar tiene una contrapartida: el radar también percibe las aspas de un ventilador de techo, una cortina ondulando sobre un radiador caliente, un robot aspirador o incluso el agua cayendo de la ducha. Si montas el sensor y lo dejas con los valores de fábrica, es muy probable que la luz del salón no se apague nunca.",
+        "La clave está en tres ajustes obligatorios tras la instalación: primero, orienta el sensor ligeramente hacia abajo y lejos de ventanas abiertas o ventiladores; segundo, recorta el alcance máximo en metros para que termine justo antes de la puerta o pared del pasillo; y tercero, en modelos de 24 GHz o 60 GHz, ajusta el umbral de sensibilidad estática y el tiempo de enfriamiento (fading time) entre 15 y 30 segundos."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si instalas un sensor mmWave en un cuarto de baño con mampara, ajusta el tiempo de ausencia (absence delay) a 30–45 segundos. Así evitas que un movimiento brusco de toalla o vapor genere micro-cortes de luz."
+      }
+    },
+    {
+      "heading": "24 GHz vs 60 GHz vs 5.8 GHz: qué frecuencia elegir según tu presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comercialmente muchos vendedores etiquetan cualquier radar como 'mmWave', conviene distinguir las tres bandas reales. La banda de 5.8 GHz (Sonoff SNZB-06P) es microondas de baja frecuencia: muy barata y capaz de detectar presencia leve, pero atraviesa puertas de madera y pladur con facilidad. Es ideal en estancias aisladas o muros de ladrillo grueso.",
+        "La banda de 24 GHz (Tuya ZY-M100) ofrece un salto notable en precisión de distancia y menor penetración en tabiques. Finalmente, la banda de 60 GHz (Aqara FP2 y FP1E) es la más avanzada para uso doméstico: rebota en paredes convencionales evitando falsos disparos desde el pasillo y permite mapear múltiples zonas o personas en la misma sala."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué sensor de presencia humana comprar según tu ecosistema",
+    "paragraphs": [
+      "Si utilizas Apple HomeKit, Alexa o Google Home sin un servidor complejo ni hub Zigbee, la compra directa y más potente es el Aqara Presence Sensor FP2: funciona por Wi-Fi local, incluye sensor de lux y cubre hasta 40 m² divididos en zonas. Si ya tienes un Hub Aqara y solo quieres cubrir un baño o despacho individual, el FP1E te ahorra dinero y configuración.",
+      "Si eres usuario de Home Assistant con coordinador Zigbee2MQTT o ZHA, el Sonoff SNZB-06P es el más económico para habitaciones con muros sólidos, mientras que el Tuya ZY-M100 de 24 GHz en versión de techo es la opción más limpia estéticamente si puedes conectarlo en el falso techo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la latencia real de encendido al entrar en una habitación con mmWave?",
+      "answer": "En sensores locales (Aqara FP2 en HomeKit/Home Assistant o sensores Zigbee 3.0 como FP1E y SNZB-06P), la detección tarda entre 0,15 y 0,4 segundos. Si notas un retardo de 1 a 2 segundos al encender la bombilla, suele deberse a que la automatización viaja por la nube de Alexa o Google Home o a que la propia bombilla tiene un encendido suave programado."
+    },
+    {
+      "question": "¿Pueden detectar los sensores mmWave si hay una persona tumbada bajo un edredón?",
+      "answer": "Sí, tanto las ondas de 24 GHz como las de 60 GHz atraviesan sin dificultad tejidos de algodón, sábanas y edredones ligeros, captando la expansión torácica de la respiración. Por eso se utilizan también en dormitorios para automatizar escenas nocturnas cuando detectan ocupación en la zona de la cama."
+    },
+    {
+      "question": "¿Necesito apagar el Wi-Fi o desconectar el sensor si me voy de vacaciones?",
+      "answer": "No es necesario. Un sensor mmWave consume apenas 1–1,8W (alrededor de 1 kWh al mes), y si las automatizaciones están configuradas correctamente en estado ausente, todas las luces permanecerán apagadas mientras la casa esté vacía."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "sensor-pir-vs-radar-microondas-hf-vs-presencia-mmwave",
+    "como-regular-sensor-movimiento-time-lux-sens"
+  ]
+}

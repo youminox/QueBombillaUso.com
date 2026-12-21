@@ -1,0 +1,169 @@
+{
+  "id": 49,
+  "slug": "como-conectar-detector-movimiento-3-hilos-esquema",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Cómo Conectar un Sensor de Movimiento Cableado de 3 Hilos (Fase, Neutro y Retorno)",
+  "metaDescription": "Esquema claro de bornes L, N y L' (A) para sustituir un interruptor o controlar varios focos LED en paralelo respetando la carga capacitiva máxima.",
+  "primaryKeyword": "como conectar sensor movimiento 3 hilos esquema",
+  "secondaryKeywords": [
+    "como conectar sensor movimiento 3 hilos esquema guia",
+    "como conectar sensor movimiento 3 hilos esquema calculo",
+    "como conectar sensor movimiento 3 hilos esquema consejos"
+  ],
+  "amazonBrandsModels": [
+    "Garza Detector Movimiento 360°"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Bornes L (Fase) · N (Neutro) · L'/A (Retorno)",
+    "lumensRange": "Carga LED máx. habitual 100–300W",
+    "kelvinRange": "220-240V AC (UE/Cono Sur) · 110-127V (NA/MX)",
+    "criOrIp": "Relé mecánico 3 hilos · Cero parpadeo LED",
+    "keyAlert": "Corta siempre el interruptor magnetotérmico general en el cuadro eléctrico y comprueba ausencia de tensión antes de tocar cables."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1321,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un sensor de movimiento de 3 hilos, el borne L (marrón o negro) recibe la fase directa de entrada, el borne N (azul) se conecta al neutro de la red y a un extremo de las lámparas, y el borne L' o A (generalmente rojo o flecha de salida) envía la fase conmutada hacia el otro borne de la bombilla o foco LED.",
+  "comparisonTable": {
+    "caption": "Identificación de bornes y colores de cableado estándar (IEC / América)",
+    "headers": [
+      "Borne del sensor",
+      "Función eléctrica",
+      "Color habitual (Europa / Latam IEC)",
+      "Color habitual (México / EE. UU. NEC)",
+      "Conexión exacta"
+    ],
+    "rows": [
+      [
+        "L (o IN / Line)",
+        "Entrada de Fase permanente",
+        "Marrón, negro o gris",
+        "Negro (Hot)",
+        "Viene del magnetotérmico o caja de registro"
+      ],
+      [
+        "N (Neutral)",
+        "Neutro común",
+        "Azul",
+        "Blanco (Neutral)",
+        "Se une al neutro de red y al neutro de la lámpara"
+      ],
+      [
+        "L' / A / LS / OUT",
+        "Retorno o salida conmutada",
+        "Rojo, blanco o flecha salida",
+        "Rojo (Load)",
+        "Va directo a la entrada de fase de los focos LED"
+      ],
+      [
+        "PE (si existe)",
+        "Toma de tierra",
+        "Verde-amarillo",
+        "Verde o cobre desnudo",
+        "Solo en carcasas metálicas; sensores plásticos son Clase II"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garza Detector de Movimiento Empotrable 360°",
+      "badge": "Fácil Instalación 3 Hilos",
+      "bestFor": "Techos de pasillos, recibidores, portales y cuartos de baño donde se requiere cobertura completa.",
+      "powerAndLumens": "Soporta hasta 1,200W incandescencia / 300W LED",
+      "kelvinAndCri": "Umbral crepuscular ajustable 3 – 2,000 lux",
+      "protocolOrSocket": "220-240V AC · 3 hilos (L, N, L') · IP20",
+      "priceRange": "12 – 18 €",
+      "keySpecs": [
+        "Ángulo de detección de 360 grados con alcance de hasta 6 metros (montaje a 2.2–4 m)",
+        "Regleta trasera claramente rotulada con bornes L, N y A (salida)",
+        "Temporización configurable de 10 segundos a 15 minutos",
+        "Relé interno válido para cargas LED sin condensadores antiparpadeo"
+      ],
+      "pros": [
+        "Bornes amplios con tornillo firme y esquema impreso en la propia carcasa",
+        "Al usar neutro (3 hilos), evita por completo los destellos residuales en bombillas LED",
+        "Precio muy económico para automatizar pasillos o rellanos"
+      ],
+      "cons": [
+        "Grado IP20: solo apto para interiores o techos completamente protegidos",
+        "Requiere que llegue cable neutro hasta el punto de montaje en el techo"
+      ],
+      "analysis": "El detector de movimiento empotrable de 360° de Garza es un buen ejemplo de por qué la arquitectura de 3 hilos con neutro sigue siendo la opción más fiable frente a los sensores de 2 hilos. Al alimentar la electrónica interna entre L y N sin hacer pasar corriente residual por la bombilla cuando está apagada, elimina de raíz el molesto parpadeo tenue de los LED de bajo consumo. Además, admite hasta 300W de carga LED real, permitiendo controlar cuatro o seis downlights en paralelo sin forzar el relé.",
+      "queryES": "Garza detector de movimiento techo 360 grados",
+      "queryUS": "360 ceiling PIR motion sensor 3 wire"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué un sensor de 3 hilos es superior a uno de 2 hilos para luces LED",
+      "level": 2,
+      "paragraphs": [
+        "Cuando vas a sustituir un interruptor de pared antiguo donde solo bajan dos cables (fase y vuelta de lámpara, sin neutro), muchas personas compran un sensor de 2 hilos. El problema es que ese sensor necesita robar una pequeña corriente a través de la propia bombilla para mantenerse despierto, lo que en luminarias LED provoca destellos fantasma continuos, luces que nunca se apagan del todo o fallos si la carga total es inferior a 15W.",
+        "Un detector de 3 hilos (L, N y L') resuelve el problema eléctricamente de raíz: su circuito electrónico se alimenta directamente entre la Fase (L) y el Neutro (N), mientras que un relé mecánico físico abre y cierra el paso hacia el cable de salida (L') exactamente igual que un interruptor perfecto. Eso permite controlar desde una sola bombilla LED de 4W hasta varios focos en paralelo con cero parpadeo."
+      ]
+    },
+    {
+      "heading": "Esquema paso a paso para conectar L, N y L' sin errores",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir la caja de registro o el falso techo, baja el interruptor automático de alumbrado en el cuadro eléctrico y verifica con un buscapolos o multímetro que no hay tensión en los conductores. Localiza los dos cables principales que llegan de la red (Fase y Neutro) y el par de cables que van hacia la lámpara o downlights.",
+        "La conexión sigue siempre esta topología en estrella: 1) Conecta el cable de Fase de red al borne L del sensor. 2) Conecta el cable Neutro de red mediante una regleta o conector rápido Wago tanto al borne N del sensor como al cable Neutro que sube hacia la lámpara (el neutro es común y nunca se corta). 3) Conecta el borne de salida del sensor (marcado como L', A o con una flecha saliente) al cable de vuelta que va hacia la lámpara."
+      ],
+      "bullets": [
+        "Si vas a conectar 2, 3 o 4 focos LED al mismo sensor, conéctalos siempre en PARALELO (todos los neutros juntos a N y todas las fases juntas a L'), nunca en serie.",
+        "Si deseas conservar además un interruptor manual para anular el sensor o forzar el encendido, colócalo en serie antes del borne L (corte total) o en paralelo entre L y L' (encendido forzado).",
+        "Aprieta firmemente los tornillos de las bornas comprobando que no quede cobre pelado expuesto ni el aislante pillado."
+      ],
+      "callout": {
+        "label": "Precaución con la carga LED",
+        "text": "Aunque un sensor indique '1200W máx.', esa cifra se refiere a bombillas incandescentes resistivas. Para luminarias LED (cargas capacitivas con pico de arranque), respeta siempre el límite específico de vatios LED indicado en la ficha (normalmente 150W–300W)."
+      }
+    },
+    {
+      "heading": "Qué hacer si en la caja de tu interruptor no hay cable neutro",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas construidas hace más de diez o quince años, a la caja del interruptor de pared solo suelen llegar la fase y el retorno hacia el punto de luz del techo, mientras que el cable neutro pasa directamente por la caja de empalmes superior o por el propio hueco de la luminaria.",
+        "En lugar de renunciar a un sensor de 3 hilos, tienes dos soluciones limpias: pasar un cable azul de 1.5 mm² desde la caja de registro cercana hasta el interruptor usando una guía pasacables, o instalar el sensor de 3 hilos directamente en el techo junto a la lámpara (donde sí conviven Fase, Neutro y Retorno), dejando el interruptor de pared antiguo puenteado o siempre encendido."
+      ]
+    },
+    {
+      "heading": "Comprobaciones finales antes de subir el magnetotérmico",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cerrar la tapa del detector o encajarlo en el falso techo, repasa visualmente que el cable de fase de entrada no esté invertido con el retorno L'. Si inviertes L y L' por error, el relé interno del sensor no recibirá alimentación estable y o bien no encenderá nada, o bien hará un zumbido constante al intentar conmutar.",
+        "Una vez verificado, coloca los potenciómetros TIME al mínimo y LUX en el símbolo del sol, sube el magnetotérmico y espera 45 segundos a que el circuito PIR estabilice su temperatura interna. A partir de ese instante podrás probar el encendido caminando frente a él y ajustar el umbral crepuscular definitivo al anochecer."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar varios focos LED a un solo sensor de movimiento de 3 hilos?",
+      "answer": "Sí, siempre que los conectes en paralelo (uniendo los neutros al neutro común y los cables de fase de todos los focos al borne de salida L' del sensor) y no superes la potencia máxima específica para cargas LED que indica el fabricante (habitualmente entre 150W y 300W)."
+    },
+    {
+      "question": "¿Qué pasa si conecto al revés los cables L y L' en un sensor de movimiento?",
+      "answer": "El sensor dejará de funcionar correctamente: en la mayoría de modelos el circuito electrónico de control queda desconectado cuando el relé está abierto, por lo que no detectará movimiento ni conmutará la luz. Basta con cortar la corriente e intercambiar ambos cables."
+    },
+    {
+      "question": "¿Necesito cable de tierra (verde-amarillo) para conectar un detector PIR?",
+      "answer": "La mayoría de sensores de movimiento domésticos tienen carcasa plástica con doble aislamiento (Clase II) y no disponen de borne de tierra. Si las luminarias que conectas al sensor sí tienen chasis metálico con toma de tierra, simplemente pasa el cable verde-amarillo directo a las luminarias sin cortarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "mejores-luces-nocturnas-sensor-movimiento-pasillos-armarios",
+    "mejores-sensores-presencia-humana-mmwave-domotica"
+  ]
+}

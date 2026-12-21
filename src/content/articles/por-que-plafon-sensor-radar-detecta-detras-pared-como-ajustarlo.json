@@ -1,0 +1,184 @@
+{
+  "id": 176,
+  "slug": "por-que-plafon-sensor-radar-detecta-detras-pared-como-ajustarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Por Qué un Plafón con Radar Microondas Detecta a Través del Tabique",
+  "metaDescription": "Comportamiento físico de la onda 5.8 GHz frente a pladur, madera y cristal, y cómo reducir el dial de alcance al 25–50% para confinarlo al pasillo.",
+  "primaryKeyword": "sensor radar microondas detecta a traves de pared",
+  "secondaryKeywords": [
+    "sensor radar microondas detecta a traves de pared guia",
+    "sensor radar microondas detecta a traves de pared calculo",
+    "sensor radar microondas detecta a traves de pared consejos"
+  ],
+  "amazonBrandsModels": [
+    "Steinel RS 16 LED Sensor HF"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Sensor Radar HF 5.8 GHz integrado",
+    "lumensRange": "800 – 1500 lm (según plafón)",
+    "kelvinRange": "3000K – 4000K",
+    "criOrIp": "CRI ≥ 80 · IP20 / IP44",
+    "keyAlert": "La radiación de 5.8 GHz atraviesa pladur, madera y vidrio; ajusta el potenciómetro SENS al 25–50% o la luz se encenderá desde el dormitorio contiguo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1597,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un plafón con sensor radar de microondas (HF 5.8 GHz) emite ondas electromagnéticas que atraviesan materiales no metálicos como pladur, madera, cristal o tabiques delgados de ladrillo hueco. Para evitar que la luz del pasillo se encienda cuando te mueves en el dormitorio o baño contiguo, abre el difusor del plafón y reduce el dial de sensibilidad (SENS / alcance) al 25% o 50%.",
+  "comparisonTable": {
+    "caption": "Comportamiento físico del radar 5.8 GHz frente a materiales constructivos habituales",
+    "headers": [
+      "Material de la pared / puerta",
+      "Atenuación de onda 5.8 GHz",
+      "¿Atraviesa con SENS al 100%?",
+      "Ajuste recomendado de SENS",
+      "Alternativa recomendada"
+    ],
+    "rows": [
+      [
+        "Puerta de madera / cristal",
+        "Muy baja (10% – 20%)",
+        "Sí, detecta a varios metros tras ella",
+        "10% – 25% (o mínimo)",
+        "Sensor PIR infrarrojo si da a calle"
+      ],
+      [
+        "Tabique de pladur (cartón-yeso)",
+        "Baja (15% – 30%)",
+        "Sí, atraviesa sin dificultad",
+        "25% – 50% según largo del pasillo",
+        "Ajustar ángulo o blindaje parcial"
+      ],
+      [
+        "Ladrillo hueco sencillo (7–9 cm)",
+        "Media (40% – 60%)",
+        "Frecuente si hay movimiento cerca",
+        "50% – 75%",
+        "Separar plafón > 1,5 m del tabique"
+      ],
+      [
+        "Hormigón armado o chapa metálica",
+        "Muy alta (95% – 100%)",
+        "No atraviesa (rebota la señal)",
+        "75% – 100% sin problema",
+        "Cuidado con rebotes en pasillo estrecho"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinel RS 16 LED Sensor HF",
+      "badge": "Precisión Profesional en Radar HF",
+      "bestFor": "Pasillos, rellanos de escalera y portales donde se necesita ajuste fino de alcance",
+      "powerAndLumens": "9.5W · 940 lm reales",
+      "kelvinAndCri": "3000K o 4000K (según variante) · CRI ≥ 80",
+      "protocolOrSocket": "220–240V AC · Sensor Alta Frecuencia 5.8 GHz (360°)",
+      "priceRange": "45–60 €",
+      "keySpecs": [
+        "Sensor de alta frecuencia 5.8 GHz oculto bajo tulipa de vidrio opal",
+        "Regulación continua de alcance de 1 a 8 metros con potenciómetro preciso",
+        "Ajuste de tiempo de encendido de 5 segundos a 15 minutos",
+        "Sensor crepuscular configurable entre 2 y 2000 lux"
+      ],
+      "pros": [
+        "Dial de sensibilidad lineal que permite acotar el radio a 1–2 metros reales",
+        "Detección instantánea independiente de la temperatura ambiente",
+        "Calidad de construcción alemana IP44 apta para baños o zaguanes cubiertos"
+      ],
+      "cons": [
+        "Precio superior al de plafones genéricos de bazar",
+        "En pasillos con puertas de cristal hacia la calle sigue requiriendo bajar el alcance al mínimo"
+      ],
+      "analysis": "A diferencia de los plafones radar económicos con interruptores DIP imprecisos (que solo saltan de 100% a 50%), el Steinel RS 16 LED integra una antena de alta frecuencia 5.8 GHz calibrada y un potenciómetro continuo de 1 a 8 metros. Eso permite confinar la burbuja de detección a un rellano pequeño sin que las personas que suben por el tramo inferior de la escalera o caminan dentro de una vivienda tras una puerta de madera disparen el encendido innecesariamente. Su tulipa de cristal ofrece un aspecto de plafón clásico limpio sin lentes plásticas visibles.",
+      "queryES": "Steinel RS 16 LED Sensor HF 5.8 GHz",
+      "queryUS": "Steinel RS 16 LED HF microwave motion sensor ceiling light"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La física del radar 5.8 GHz: por qué no ve paredes como tus ojos",
+      "level": 2,
+      "paragraphs": [
+        "Un sensor de movimiento convencional PIR (infrarrojo pasivo) funciona detectando cambios rápidos de calor corporal a través de una lente Fresnel segmentada. Como la radiación infrarroja queda bloqueada por cualquier objeto sólido —incluido un simple cristal de ventana—, un sensor PIR jamás encenderá una luz a través de una pared. Sin embargo, los plafones modernos «invisibles» integran módulos radar de microondas operando en la banda ISM de 5.8 GHz (o 24 GHz en sensores de presencia mmWave).",
+        "Estas antenas emiten una señal de radiofrecuencia de baja potencia (< 1 mW, muy inferior a un router Wi-Fi) y analizan el desplazamiento Doppler de la onda reflejada. Las ondas de 5.8 GHz penetran materiales dieléctricos no conductores como el cartón-yeso (pladur), la madera de las puertas, el vidrio, el plástico e incluso el ladrillo hueco delgado. Si el plafón viene configurado de fábrica al 100% de sensibilidad (8 a 10 metros de radio esférico), su lóbulo de detección atraviesa el tabique del pasillo e invade el dormitorio o el cuarto de baño contiguo."
+      ],
+      "bullets": [
+        "Falsos positivos por tuberías y ventiladores: el movimiento de agua en bajantes de PVC detrás del pladur o las aspas de un extractor girando también generan efecto Doppler y pueden mantener el plafón encendido.",
+        "Rebotes metálicos: aunque el metal bloquea la onda, también la refleja como un espejo. Un ascensor metálico o una puerta blindada puede redirigir el haz hacia una esquina inesperada."
+      ],
+      "callout": {
+        "label": "Dato técnico de seguridad",
+        "text": "La emisión de un plafón radar de 5.8 GHz ronda los 0,2 a 0,5 mW, unas 200 veces menos potencia que un teléfono móvil o un punto de acceso Wi-Fi doméstico."
+      }
+    },
+    {
+      "heading": "Cómo calibrar paso a paso los 3 diales del plafón (SENS, TIME, LUX)",
+      "level": 2,
+      "paragraphs": [
+        "Para domesticar un plafón con radar que se enciende solo, desconecta primero el magnetotérmico en el cuadro eléctrico si la tapa roscada expone bornes de corriente, o retira únicamente el difusor plástico con cuidado. En el módulo electrónico central encontrarás tres pequeños potenciómetros o un bloque de microinterruptores DIP marcados como SENS (alcance), TIME (tiempo) y LUX (sensor crepuscular).",
+        "Empieza girando SENS al mínimo (normalmente 10% o 25%) y pon TIME al mínimo (5–10 segundos) junto con LUX en modo sol (para probar a plena luz del día). Restablece la corriente, entra en la habitación contigua detrás del tabique y camina con normalidad durante un minuto. Si la luz del pasillo no se enciende, habrás encontrado el límite seguro. Sube SENS gradualmente hasta que te detecte justo al abrir la puerta del pasillo sin traspasar la pared."
+      ],
+      "bullets": [
+        "SENS (Distancia / Sensibilidad): en pisos con tabiques de pladur, el ajuste óptimo casi siempre está entre el 25% y el 50%. Nunca lo dejes al 100% en interiores pequeños.",
+        "LUX (Umbral crepuscular): ajústalo entre 10 y 30 lux (posición luna) si el pasillo tiene luz natural de día, o en 2000 lux (posición sol) si es un pasillo ciego sin ventanas.",
+        "TIME (Retardo): configura 30 a 60 segundos para zonas de paso rápido y 3 a 5 minutos para baños o vestidores."
+      ]
+    },
+    {
+      "heading": "Qué hacer si el mínimo del sensor sigue atravesando la pared",
+      "level": 2,
+      "paragraphs": [
+        "En algunos plafones económicos de importación, el ajuste mínimo (25%) sigue teniendo demasiada ganancia y traspasa una puerta fina de madera o un tabique de pladur de 7 cm justo detrás del punto de luz. Si no puedes cambiar la ubicación del punto en el techo, existe un truco de campo muy eficaz utilizado por instaladores: el apantallamiento direccional.",
+        "Al ser una onda electromagnética de 5.8 GHz, cualquier lámina metálica conectada o no a tierra bloquea y refleja la señal en esa dirección. Puedes adherir una pequeña pieza de cinta de aluminio autoadhesiva en el interior de la carcasa o sobre la pared trasera de la caja de conexiones, orientada hacia el lado del tabique problemático (siempre manteniendo una separación dieléctrica segura respecto a los bornes de 230V y sin cubrir los chips de potencia LED para no comprometer la disipación térmica)."
+      ],
+      "callout": {
+        "label": "Advertencia eléctrica obligatoria",
+        "text": "Nunca pegues cinta metálica ni papel de aluminio directamente sobre la placa PCB del sensor o cerca de conexiones de 230V sin aislar. Aplícala únicamente por la cara externa del chasis plástico tras verificar aislamiento total."
+      }
+    },
+    {
+      "heading": "Cuándo conviene cambiar el radar por un plafón PIR clásico",
+      "level": 2,
+      "paragraphs": [
+        "El radar de microondas es imbatible en trasteros fríos, garajes subterráneos donde el calor estival anula el infrarrojo o luminarias cerradas donde no quieres que asome una lente de plástico. Sin embargo, presenta una limitación estructural insalvable en fachadas acristaladas, portales con puertas de vidrio hacia la calle o pasillos estrechos separados de dormitorios por mamparas ligeras.",
+        "Si tu plafón da a una acera transitada separada por un cristal, el radar detectará a cada peatón que pase por fuera aunque ajustes la sensibilidad al mínimo. En esos escenarios concretos, la única solución definitiva es sustituir la luminaria por un plafón con sensor infrarrojo pasivo (PIR), cuya óptica queda estrictamente confinada dentro de los límites físicos de las paredes y cristales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios de compra para tu próximo plafón con sensor",
+    "paragraphs": [
+      "Si vas a comprar un plafón con radar para un piso o comunidad de vecinos, evita modelos con solo dos niveles fijos de alcance y busca unidades con dial continuo o al menos 4 pasos DIP (10%, 25%, 50%, 100%).",
+      "Comprueba también que permita el encendido permanente o anulación temporal desde el interruptor de pared (algunos modelos permiten mantener la luz fija mediante un doble clic rápido en el interruptor) y que cuente con grado IP44 si va en rellanos semiabiertos o baños."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El sensor radar de 5.8 GHz interfiere con el Wi-Fi de 5 GHz de mi casa?",
+      "answer": "En condiciones normales no. Aunque operan en bandas cercanas (el Wi-Fi de 5 GHz usa canales entre 5.15 y 5.85 GHz), la potencia del sensor es tan baja (sub-milivatio) y su ancho de banda tan estrecho que rara vez causa degradación perceptible en el router, salvo que el router esté pegado a menos de 20 cm del plafón."
+    },
+    {
+      "question": "¿Por qué mi plafón radar no se apaga nunca aunque no haya nadie en el pasillo?",
+      "answer": "Las tres causas principales son: tener el dial SENS al 100% captando movimiento detrás de una pared, la presencia de un ventilador o extractor girando en una estancia contigua, o cortinas moviéndose frente a una ventana abierta dentro del radio de microondas."
+    },
+    {
+      "question": "¿Detecta un sensor radar a una persona que está totalmente inmóvil leyendo o en el baño?",
+      "answer": "Un radar Doppler básico de 5.8 GHz necesita movimiento corporal claro (caminar o mover un brazo) para disparar y reiniciar el temporizador. Si permaneces inmóvil en el sofá o en el inodoro, se apagará al vencer el tiempo; para presencia estática real (respiración) se requieren sensores mmWave de 24 GHz o 60 GHz como el Aqara FP2."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "mejores-luces-nocturnas-sensor-movimiento-pasillos-armarios",
+    "mejores-sensores-presencia-humana-mmwave-domotica"
+  ]
+}

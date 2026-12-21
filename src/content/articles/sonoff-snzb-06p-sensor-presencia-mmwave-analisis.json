@@ -1,0 +1,221 @@
+{
+  "id": 199,
+  "slug": "sonoff-snzb-06p-sensor-presencia-mmwave-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Sonoff SNZB-06P: Análisis del Sensor de Presencia Humana Zigbee Económico",
+  "metaDescription": "¿Funciona bien un sensor radar mmWave por menos de 20 €/$? Analizamos su detección a 5.8 GHz, alimentación USB-C, sensor de luminosidad y soporte Home Assistant.",
+  "primaryKeyword": "sonoff snzb-06p opiniones analisis",
+  "secondaryKeywords": [
+    "sonoff snzb-06p opiniones analisis amazon",
+    "sonoff snzb-06p opiniones analisis opiniones",
+    "sonoff snzb-06p opiniones analisis especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Sonoff SNZB-06P Zigbee",
+    "Aqara Presence Sensor FP1E",
+    "Aqara Presence Sensor FP2"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Sensor Radar Presencia 5.8 GHz Zigbee 3.0",
+    "lumensRange": "Sensor de luminosidad integrado (Oscuro / Claro)",
+    "kelvinRange": "No aplica (Disparador de automatización)",
+    "criOrIp": "Alcance hasta 4 m · Uso interior IP20",
+    "keyAlert": "Requiere alimentación continua por USB-C (5V 1A, cable incluido sin adaptador de enchufe) y actúa como router Zigbee."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "9 min de lectura",
+  "wordCount": 1688,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Sonoff SNZB-06P es el sensor de presencia estática (radar mmWave a 5.8 GHz) más económico y fiable para automatizar luces en Zigbee 3.0. Detecta micromovimientos como respirar sentado en el sofá o frente al ordenador para que la luz nunca se apague, incluye sensor binario de claridad y funciona como repetidor Zigbee alimentado por USB-C.",
+  "comparisonTable": {
+    "caption": "Comparativa del Sonoff SNZB-06P frente a sensores de presencia Aqara",
+    "headers": [
+      "Modelo",
+      "Frecuencia Radar",
+      "Protocolo",
+      "Zonas múltiples y lux",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Sonoff SNZB-06P (Protagonista)",
+        "5.8 GHz mmWave",
+        "Zigbee 3.0 (Router)",
+        "1 zona · Sensor luz binario (Claro/Oscuro)",
+        "16–22 € / $"
+      ],
+      [
+        "Aqara Presence Sensor FP1E",
+        "60 GHz mmWave + IA",
+        "Zigbee 3.0 (Requiere Hub)",
+        "1 zona · Sin sensor de lux · Aprendizaje IA",
+        "45–55 € / $"
+      ],
+      [
+        "Aqara Presence Sensor FP2",
+        "60 GHz mmWave",
+        "Wi-Fi 2.4 GHz (HomeKit/HA)",
+        "Hasta 30 zonas + Sensor lux numérico (0-10000)",
+        "75–85 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sonoff SNZB-06P (Sensor de Presencia Humana Zigbee)",
+      "badge": "Mejor Calidad-Precio mmWave",
+      "bestFor": "Despachos, baños, cocinas y salones donde quieres evitar que la luz se apague estando quieto",
+      "powerAndLumens": "5V DC USB-C (1A) · Consumo ~0.5W · Sensor de luminosidad integrado",
+      "kelvinAndCri": "Radar Doppler 5.8 GHz · Alcance frontal hasta 4 metros",
+      "protocolOrSocket": "Zigbee 3.0 (eWeLink, Sonoff ZBBridge-P, Zigbee2MQTT, ZHA)",
+      "priceRange": "16–22 € / $",
+      "keySpecs": [
+        "Soporte magnético orientable 360° incluido (pared, techo o mesa)",
+        "Funciona como router/repetidor permanente de la red Zigbee",
+        "3 niveles de sensibilidad configurables y tiempo de retardo ajustable",
+        "Compatible de serie con Home Assistant (ZHA y Zigbee2MQTT)"
+      ],
+      "pros": [
+        "Precio imbatible por debajo de 20 €/$ para detección real sin movimiento",
+        "Integración local rapidísima en Home Assistant sin depender de la nube",
+        "Tamaño muy compacto (44,2 x 44,2 x 59 mm) con base magnética giratoria"
+      ],
+      "cons": [
+        "Sensor de luz únicamente binario (Oscuro/Claro), no reporta valores numéricos en lux",
+        "Al usar 5.8 GHz atraviesa tabiques finos o puertas de madera si la sensibilidad es alta"
+      ],
+      "analysis": "El Sonoff SNZB-06P democratiza una tecnología que hasta hace poco costaba cuatro veces más: el radar de ondas milimétricas para mantener las luces encendidas cuando estás inmóvil. A diferencia de un sensor infrarrojo PIR tradicional, que apaga la luz del baño o del escritorio si pasas dos minutos leyendo sin mover los brazos, el SNZB-06P capta la respiración y los micromovimientos a una distancia de hasta 4 metros. Su integración mediante Zigbee 3.0 en Home Assistant (tanto en ZHA como en Zigbee2MQTT) es directa y estable, actuando además como repetidor Zigbee gracias a su alimentación continua por USB-C. Conviene tener claras dos limitaciones propias de su precio: primero, su sensor de luminosidad interno solo distingue entre estado 'claro' y 'oscuro' (no entrega un número exacto en lux); segundo, la banda de 5.8 GHz tiene mayor penetración en materiales que los radares de 60 GHz, por lo que en estancias pequeñas conviene bajar la sensibilidad a nivel 'Low' o 'Medium' para no detectar a alguien caminando al otro lado de una puerta de madera.",
+      "queryES": "Sonoff SNZB-06P sensor presencia Zigbee",
+      "queryUS": "Sonoff SNZB-06P Zigbee human presence sensor"
+    },
+    {
+      "name": "Aqara Presence Sensor FP1E",
+      "badge": "Mayor Precisión sin Falsos Positivos",
+      "bestFor": "Habitaciones con ventiladores de techo, cortinas o mascotas pequeñas",
+      "powerAndLumens": "5V DC USB-A (cable fijo) · Consumo ~1W",
+      "kelvinAndCri": "Radar 60 GHz mmWave · Alcance hasta 6 metros",
+      "protocolOrSocket": "Zigbee 3.0 (Requiere Aqara Hub M2/M3 o Zigbee2MQTT)",
+      "priceRange": "45–55 € / $",
+      "keySpecs": [
+        "Algoritmo de IA espacial que aprende fuentes de interferencia",
+        "Frecuencia de 60 GHz que no atraviesa paredes ni tabiques",
+        "Soporte magnético articulado en pared o techo"
+      ],
+      "pros": [
+        "Ignora mucho mejor ventiladores, robots aspiradores y mascotas",
+        "Mayor alcance (hasta 6 m) y no detecta movimiento detrás de paredes"
+      ],
+      "cons": [
+        "No incluye sensor de luz ambiental",
+        "Cuesta más del doble que el Sonoff SNZB-06P"
+      ],
+      "analysis": "El Aqara FP1E es el salto lógico si el radar de 5.8 GHz del Sonoff te genera falsos positivos por un ventilador de techo o por pasillos contiguos separados por pladur. Al operar a 60 GHz, la señal rebota en las paredes sin atravesarlas e incorpora un botón de aprendizaje espacial mediante inteligencia artificial para filtrar interferencias estacionarias. A cambio, cuesta más del doble y prescinde por completo de sensor de luminosidad.",
+      "queryES": "Aqara Presence Sensor FP1E",
+      "queryUS": "Aqara Presence Sensor FP1E"
+    },
+    {
+      "name": "Aqara Presence Sensor FP2",
+      "badge": "Referencia Profesional Multizona",
+      "bestFor": "Salones amplios abiertos con cocina o zonas de escritorio independientes",
+      "powerAndLumens": "5V DC USB-C · Sensor de luz numérico 0–10.000 lux",
+      "kelvinAndCri": "Radar 60 GHz mmWave · Hasta 40 m² y 5 personas simultáneas",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz (Integración nativa Apple HomeKit y Home Assistant)",
+      "priceRange": "75–85 € / $",
+      "keySpecs": [
+        "Permite dibujar hasta 30 subzonas (sofá, mesa, pasillo) en el plano",
+        "Detección de caídas y conteo de múltiples personas",
+        "Protección IPX5 apta para cuartos de baño con vapor"
+      ],
+      "pros": [
+        "Un solo sensor controla varias lámparas independientes según dónde te sientes",
+        "Sensor de lux numérico muy preciso para automatizaciones crepusculares"
+      ],
+      "cons": [
+        "Precio elevado (~80 €/$) y conectividad Wi-Fi en lugar de Zigbee",
+        "Requiere más tiempo de calibración inicial en la app Aqara"
+      ],
+      "analysis": "El Aqara FP2 juega en una liga superior orientada a estancias diáfanas donde un único sensor debe encender la luz del comedor al sentarte en la mesa y la lámpara de pie solo cuando te tumbas en el sofá. Incluye además medición numérica real de lux y resistencia IPX5. Si solo necesitas encender la luz de un baño o despacho completo, el Sonoff SNZB-06P resuelve el problema por una cuarta parte del presupuesto.",
+      "queryES": "Aqara Presence Sensor FP2",
+      "queryUS": "Aqara Presence Sensor FP2"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Radar mmWave de 5.8 GHz: cómo detecta sin que te muevas",
+      "level": 2,
+      "paragraphs": [
+        "Los sensores de movimiento infrarrojos pasivos (PIR) funcionan detectando cambios bruscos de calor infrarrojo cruzando sus lentes Fresnel. Por eso, cuando entras en un estudio o cuarto de baño y permaneces sentado leyendo o tecleando, el sensor PIR interpreta que la habitación está vacía y apaga la iluminación tras agotar su temporizador, obligándote a agitar los brazos.",
+        "El Sonoff SNZB-06P sustituye el PIR por un transmisor-receptor radar Doppler a 5.8 GHz. Emite ondas electromagnéticas de baja potencia que rebotan en los objetos de la estancia y mide el desplazamiento microscópico de la caja torácica al respirar o el leve movimiento de las manos. Mientras haya una persona dentro del cono de cobertura (100° aproximadamente hasta 4 metros), el estado permanece en 'Ocupado' de forma indefinida."
+      ],
+      "bullets": [
+        "Latencia de encendido: entre 0,4 y 0,8 segundos al entrar en la zona (muy rápido para radar económico).",
+        "Tiempo de vaciado (cooldown) ajustable desde 15 segundos hasta varios minutos para evitar apagados en micro-salidas.",
+        "No requiere línea de visión óptica perfecta: puede ocultarse tras un fino panel plástico o en una estantería."
+      ]
+    },
+    {
+      "heading": "Instalación física, alimentación USB-C y ajuste de sensibilidad",
+      "level": 2,
+      "paragraphs": [
+        "Debido al consumo continuo del emisor radar (~0,5W constantes), ningún sensor mmWave puro funciona con pilas de botón: necesita alimentación permanente por cable USB-C a 5V 1A. Sonoff incluye un cable USB-A a USB-C y un soporte magnético con rótula y adhesivo 3M (más tornillos opcionales), pero no incluye el cargador de pared.",
+        "La colocación física es determinante para evitar falsos positivos. A 5.8 GHz, las ondas atraviesan con facilidad tabiques de pladur fino, puertas de madera o cristales, y rebotan en aspas de ventiladores de techo, cortinas movidas por corrientes de aire o ropa tendida. Orientar el sensor ligeramente hacia abajo desde una esquina apuntando exclusivamente a la zona de sofá o escritorio, y reducir la sensibilidad al nivel mínimo o medio desde Zigbee2MQTT, elimina el 95% de detecciones fantasma."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si notas un ligero retardo al abrir la puerta del baño o pasillo, combina en Home Assistant un sensor PIR barato de pilas (encendido instantáneo en 0,1s) con el Sonoff SNZB-06P para mantener la luz encendida mientras sigas dentro."
+      }
+    },
+    {
+      "heading": "Sensor de luminosidad e integración en Home Assistant y eWeLink",
+      "level": 2,
+      "paragraphs": [
+        "El SNZB-06P incorpora un fotorresistor frontal para evitar que las luces se enciendan a mediodía cuando sobra luz natural. Sin embargo, es importante saber que este sensor no reporta una cifra en lux (como 150 lx o 400 lx), sino un estado binario ('dark' / 'light') según un umbral interno predefinido.",
+        "En Home Assistant mediante Zigbee2MQTT o ZHA aparece inmediatamente con tres entidades clave: presencia (occupancy), estado de iluminación (illumination) y controles de sensibilidad y tiempo de retardo (presence_timeout). Si utilizas la plataforma oficial eWeLink, necesitarás un puente Zigbee compatible como el Sonoff ZBBridge-P, Sonoff NSPanel Pro o iHost."
+      ]
+    },
+    {
+      "heading": "Veredicto: cuándo comprar el Sonoff SNZB-06P y cuándo subir a Aqara",
+      "level": 2,
+      "paragraphs": [
+        "Por debajo de 20 € o $, el Sonoff SNZB-06P ofrece un valor difícil de igualar para automatizar cuartos de baño, cocinas, despachos y pasillos en cualquier red Zigbee 3.0. Cumple con solvencia su función principal —no apagar nunca la luz mientras sigues presente— y refuerza la malla Zigbee de tu vivienda como router adicional.",
+        "Solo conviene invertir más dinero en el Aqara FP1E (60 GHz) si tienes ventiladores de techo en marcha constante dentro de la misma habitación o paredes muy delgadas que el radar de 5.8 GHz atraviesa, y en el Aqara FP2 si necesitas dividir un salón grande en múltiples zonas independientes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de instalar el Sonoff SNZB-06P",
+    "paragraphs": [
+      "Asegúrate de contar con una toma de corriente o puerto USB cercano (como el del televisor, monitor o regleta) o utiliza un cable USB-C largo de 2 a 3 metros con canaleta adhesiva discreta. Recuerda que cualquier fuente USB estándar de 5V 1A sirve tanto en redes de 220–240V (España y Cono Sur) como en 110–127V (México, Colombia y Estados Unidos).",
+      "Comprueba también que tu coordinador Zigbee esté actualizado (firmware reciente en adaptadores TI CC2652P o EFR32MG21) para disfrutar de todas las entidades de sensibilidad y timeout en Home Assistant sin recurrir a quirks manuales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Sonoff SNZB-06P funciona sin Hub Zigbee?",
+      "answer": "No. Al utilizar exclusivamente protocolo Zigbee 3.0 (sin Wi-Fi ni Bluetooth), necesita conectarse a un coordinador o puente Zigbee compatible, como Sonoff ZBBridge-P, Alexa Echo con hub integrado o Home Assistant con dongle Zigbee USB."
+    },
+    {
+      "question": "¿Detecta a mascotas como perros o gatos?",
+      "answer": "Sí, cualquier ser vivo o movimiento mecánico dentro de su campo de acción genera eco Doppler. Para evitar que un gato encienda la luz de noche, inclina el sensor ligeramente por encima del metro de altura y reduce la sensibilidad al nivel bajo."
+    },
+    {
+      "question": "¿Puedo instalarlo en el cuarto de baño con humedad?",
+      "answer": "Su carcasa es IP20 (no estanca), por lo que no debe colocarse encima de la ducha ni expuesto a chorros de agua. Instalado en una pared seca alejada del vapor directo de la mampara funciona sin inconvenientes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "sensor-pir-vs-radar-microondas-hf-vs-presencia-mmwave",
+    "como-regular-sensor-movimiento-time-lux-sens"
+  ]
+}

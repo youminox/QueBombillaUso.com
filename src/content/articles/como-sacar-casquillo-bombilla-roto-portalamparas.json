@@ -1,0 +1,160 @@
+{
+  "id": 288,
+  "slug": "como-sacar-casquillo-bombilla-roto-portalamparas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Cómo Sacar un Casquillo de Bombilla Roto del Portalámparas sin Riesgo",
+  "metaDescription": "Protocolo de seguridad eléctrica paso a paso tras cortar la luz en el cuadro general y las 3 herramientas seguras para desenroscar la base metálica.",
+  "primaryKeyword": "como sacar casquillo bombilla roto",
+  "secondaryKeywords": [
+    "como sacar casquillo bombilla roto guia",
+    "como sacar casquillo bombilla roto calculo",
+    "como sacar casquillo bombilla roto consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips LED Policarbonato Irrompible"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Casquillos roscados E27 / E14 / E26",
+    "lumensRange": "No aplica (intervención eléctrica)",
+    "kelvinRange": "Tensión 110–240V AC",
+    "criOrIp": "Desconexión obligatoria en cuadro general (PIA)",
+    "keyAlert": "NUNCA apagues solo el interruptor de la pared: muchos circuitos antiguos cortan el neutro y dejan el portalámparas con 230V o 120V vivos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1162,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para extraer un casquillo metálico roto sin sufrir una descarga eléctrica, baja primero el interruptor automático general (ICP/IGA o magnetotérmico de alumbrado) en el cuadro eléctrico y comprueba la ausencia de tensión. Después, utiliza unos alicates de punta fina con mango aislado abriendo las mordazas hacia fuera contra las paredes internas del casquillo y gira en sentido antihorario.",
+  "comparisonTable": {
+    "caption": "Métodos de extracción según el estado del casquillo y el tipo de portalámparas",
+    "headers": [
+      "Método / Herramienta",
+      "Nivel de seguridad",
+      "Cuándo funciona mejor",
+      "Riesgo principal",
+      "Casquillos compatibles"
+    ],
+    "rows": [
+      [
+        "Alicates de punta fina aislados (1000V)",
+        "Muy alto",
+        "Casquillo visible con borde metálico accesible",
+        "Deformar la rosca del portalámparas si se aprieta demasiado",
+        "E27, E26, E14, E12"
+      ],
+      [
+        "Corcho de botella o goma cónica",
+        "Alto",
+        "Portalámparas estrechos donde no entra la patata",
+        "Menor agarre si el casquillo está muy sulfatado",
+        "E14, E27, E26"
+      ],
+      [
+        "Media patata / papa cruda firme",
+        "Medio (requiere limpieza)",
+        "Casquillo de vidrio roto con bordes irregulares",
+        "Deja humedad conductora si no se seca luego el casquillo",
+        "E27, E26 (no cabe en E14)"
+      ],
+      [
+        "Sustitución del portalámparas",
+        "Definitivo",
+        "Casquillo soldado por óxido o baquelita quebrada",
+        "Requiere desconexión de cables fase/neutro",
+        "Todos (E14, E27, GU10)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips LED Estándar E27 Mate (Policarbonato Irrompible)",
+      "badge": "Reemplazo Seguro Sin Cristal",
+      "bestFor": "Sustituir bombillas de vidrio rotas en lámparas de paso, habitaciones infantiles o apliques bajos",
+      "powerAndLumens": "8W · 806 lm (100 lm/W, equivalente a 60W)",
+      "kelvinAndCri": "2700K Blanco Cálido · CRI ≥ 80",
+      "protocolOrSocket": "Casquillo E27 · 220–240V AC (versiones E26 120V en América)",
+      "priceRange": "10–15 € / $ (pack de 3 uds.)",
+      "keySpecs": [
+        "Bulbo difusor en policarbonato técnico resistente a golpes y caídas",
+        "Tecnología EyeComfort sin parpadeo perceptible ni radiación UV/IR",
+        "Base térmica aislada que evita que la rosca se quede soldada al latón",
+        "Vida útil estimada de 15.000 horas (más de 10 años con uso doméstico)"
+      ],
+      "pros": [
+        "No se fragmenta en cristales cortantes si recibe un golpe accidental",
+        "Peso ligero que no fuerza portalámparas colgantes ni apliques antiguos",
+        "Encendido instantáneo al 100 % del flujo luminoso"
+      ],
+      "cons": [
+        "Estética opaca no apta para lámparas decorativas que exigen filamento transparente",
+        "No es regulable mediante dimmer de pared"
+      ],
+      "analysis": "La inmensa mayoría de incidentes con casquillos partidos ocurren al desenroscar bombillas incandescentes antiguas o modelos LED de filamento con ampolla de vidrio fino que se han quedado pegados por dilatación térmica. Sustituir esa bombilla rota por un modelo con bulbo de policarbonato técnico como la serie mate de Philips elimina de raíz el riesgo de cortes y roturas futuras. Su cuerpo ligero disipa el calor hacia la base sin resecar el casquillo metálico, y al estar fabricada en polímero de alta resistencia soporta golpes accidentales con escobas, puertas o cambios de lámpara sin deshacerse en esquirlas. Si necesitas mantener la estética transparente en lámparas vistas, asegúrate de no apretar la rosca nueva hasta el tope mecánico: basta con girar hasta notar contacto firme.",
+      "queryES": "Philips LED E27 806 lm 2700K pack",
+      "queryUS": "Philips LED A19 60W Equivalent Soft White"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Paso 0 obligatorio: por qué apagar el interruptor de pared NO es suficiente",
+      "level": 2,
+      "paragraphs": [
+        "Antes de acercar cualquier herramienta o la mano a un portalámparas con el casquillo expuesto, debes acudir al cuadro eléctrico general de la vivienda y bajar el interruptor magnetotérmico correspondiente al circuito de alumbrado (habitualmente de 10A) o directamente el interruptor general (IGA). Nunca te fíes de dejar simplemente apagado el interruptor de la habitación.",
+        "En instalaciones con más de 15 o 20 años, o tras reformas mal ejecutadas, es muy frecuente encontrar circuitos donde el interruptor de la pared corta el cable neutro en lugar de la fase. En ese caso, aunque la bombilla estuviera apagada, la lengüeta metálica central del portalámparas sigue energizada a 230V (en España, Argentina, Chile o Perú) o 120V (en México, Colombia o EE. UU.), lo que supone un riesgo grave de electrocución al tocar la rosca."
+      ],
+      "callout": {
+        "label": "Protocolo de verificación",
+        "text": "Tras bajar el automático en el cuadro, comprueba encendiendo otra lámpara del mismo circuito que no hay corriente y utiliza, si dispones de él, un buscapolos sin contacto antes de manipular la base."
+      }
+    },
+    {
+      "heading": "Los 3 métodos seguros para extraer el casquillo metálico",
+      "level": 2,
+      "paragraphs": [
+        "El método más limpio y profesional consiste en usar unos alicates de punta fina (o alicates de electricista con aislamiento homologado 1000V). Introduce las puntas cerradas dentro del casquillo hueco, abre las mordazas haciendo fuerza hacia los laterales internos del metal y gira con firmeza en sentido contrario a las agujas del reloj. Si el borde del casquillo está doblado hacia dentro, puedes pellizcar una pestaña metálica y tirar mientras desenroscas.",
+        "Si no tienes alicates a mano y el portalámparas es de tamaño estándar E27 o E26, el truco clásico de la patata cruda o un tapón de corcho cónico funciona bien cuando quedan restos de vidrio cortante. Clava firmemente la cara plana de media patata (o un corcho grueso) dentro del anillo metálico y gira suavemente en sentido antihorario. Tras extraerlo, pasa un paño seco por el interior del portalámparas y espera 15 minutos antes de dar la luz para eliminar cualquier resto de humedad."
+      ],
+      "bullets": [
+        "Usa siempre gafas de protección si el portalámparas está en el techo para evitar que caiga polvo de vidrio o yeso en los ojos.",
+        "En casquillos estrechos E14 (vela) donde no cabe una patata, utiliza un trozo de manguera de goma o un corcho de vino tallado en punta."
+      ]
+    },
+    {
+      "heading": "Qué hacer si el casquillo está soldado y cómo evitar que vuelva a pasar",
+      "level": 2,
+      "paragraphs": [
+        "En lámparas de exterior, baños húmedos o focos muy antiguos, la rosca de aluminio del casquillo puede sufrir corrosión galvánica contra el latón del portalámparas, quedando literalmente soldada. Si aplicas demasiada torsión y notas que gira todo el portalámparas interno rompiendo los cables, detente inmediatamente: en ese escenario es mucho más seguro y rápido sustituir el portalámparas completo (cuesta entre 2 y 5 €).",
+        "Para que no vuelva a ocurrir al instalar la bombilla nueva, limpia la rosca interna con un cepillo de cerdas secas (con la luz cortada) y nunca aprietes la bombilla nueva haciendo fuerza excesiva. Un giro suave hasta que haga tope eléctrico basta para garantizar el contacto sin deformar las espiras metálicas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo echar aceite lubricante tipo WD-40 dentro del portalámparas para aflojarlo?",
+      "answer": "No es recomendable rociar lubricantes genéricos dentro de un portalámparas con cableado conectado porque pueden dejar residuos aceitosos que atrapan polvo o degradan plásticos antiguos. Si el casquillo está completamente gripado por óxido, la solución segura es cambiar el portalámparas."
+    },
+    {
+      "question": "¿Qué hago si se ha partido una bombilla de bajo consumo (CFL) con tubo en espiral?",
+      "answer": "Las bombillas CFL contienen pequeñas trazas de mercurio. Ventila la habitación durante 15 minutos antes de extraer el casquillo, usa guantes gruesos, recoge los fragmentos con un cartón rígido (nunca con aspiradora) y deposita todo en una bolsa sellada para llevarlo a un punto limpio."
+    },
+    {
+      "question": "¿Cómo sé si el portalámparas quedó dañado tras sacar el casquillo?",
+      "answer": "Antes de devolver la corriente, inspecciona con una linterna que la lengüeta metálica del fondo no esté hundida ni tocando la rosca lateral, y verifica que el cuerpo de baquelita o cerámica no tenga grietas ni marcas negras de chispazo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

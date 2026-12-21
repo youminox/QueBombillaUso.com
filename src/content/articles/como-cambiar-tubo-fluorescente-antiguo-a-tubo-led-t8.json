@@ -1,0 +1,175 @@
+{
+  "id": 198,
+  "slug": "como-cambiar-tubo-fluorescente-antiguo-a-tubo-led-t8",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Cómo Cambiar un Tubo Fluorescente Antiguo a Tubo LED T8 Paso a Paso",
+  "metaDescription": "Diferencia entre reactancia magnética con cebador (cambio en 1 minuto) y balasto electrónico (cableado directo a un extremo) sin provocar cortocircuitos.",
+  "primaryKeyword": "como cambiar tubo fluorescente por tubo led",
+  "secondaryKeywords": [
+    "como cambiar tubo fluorescente por tubo led guia",
+    "como cambiar tubo fluorescente por tubo led calculo",
+    "como cambiar tubo fluorescente por tubo led consejos"
+  ],
+  "amazonBrandsModels": [
+    "Ledvance SubstiTUBE T8 EM 1200mm"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tubo LED T8 Casquillo G13 (600 / 1200 / 1500 mm)",
+    "lumensRange": "900 – 2700 lm según longitud",
+    "kelvinRange": "4000K Neutro / 6500K Frío",
+    "criOrIp": "CRI ≥ 80 · Alimentación por un extremo (1-side)",
+    "keyAlert": "Nunca pongas un tubo LED tipo EM (alimentación directa/reactancia) en una regleta con balasto electrónico sin recablear, o quemarás el tubo al instante."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1436,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar un tubo fluorescente por un tubo LED T8 debes identificar primero el equipo de la regleta: si tiene cebador cilíndrico (reactancia magnética), basta con sustituir el cebador por el puente LED incluido y colocar el tubo LED; si no tiene cebador (balasto electrónico), es necesario anular el balasto y llevar fase y neutro directamente a un solo extremo del portalámparas.",
+  "comparisonTable": {
+    "caption": "Equivalencias estándar entre tubos fluorescentes T8 clásicos y tubos LED T8 eficientes",
+    "headers": [
+      "Longitud nominal",
+      "Fluorescente antiguo",
+      "Consumo real antiguo (con reactancia)",
+      "Tubo LED T8 equivalente",
+      "Ahorro energético real"
+    ],
+    "rows": [
+      [
+        "600 mm (60 cm)",
+        "18W G13",
+        "~24–26W",
+        "7.5W – 9W (900–1100 lm)",
+        "~65% menos consumo"
+      ],
+      [
+        "1200 mm (120 cm)",
+        "36W G13",
+        "~44–48W",
+        "15W – 18W (1800–2400 lm)",
+        "~62% menos consumo"
+      ],
+      [
+        "1500 mm (150 cm)",
+        "58W G13",
+        "~68–72W",
+        "20W – 24W (2500–3100 lm)",
+        "~67% menos consumo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ledvance SubstiTUBE Value / Star T8 EM 1200mm 15W (G13)",
+      "badge": "Más Fiable en Calidad-Precio",
+      "bestFor": "Garajes, cocinas, trasteros, oficinas y pantallas estancas con reactancia o conexión directa",
+      "powerAndLumens": "15W · 1800 lm (120 lm/W)",
+      "kelvinAndCri": "4000K Blanco neutro o 6500K Frío · CRI ≥ 80",
+      "protocolOrSocket": "Casquillo G13 · Alimentación por un extremo (1-side) · Incluye cebador LED",
+      "priceRange": "7–11 € / $ por unidad",
+      "keySpecs": [
+        "Cuerpo de vidrio con recubrimiento antiastillado (no amarillea ni comba)",
+        "Compatible con reactancia magnética (EM) y conexión directa a 230V AC",
+        "Encendido instantáneo al 100% sin parpadeos ni zumbidos",
+        "Ángulo de apertura amplio de 190°"
+      ],
+      "pros": [
+        "Incluye el puente sustitutor de cebador en la caja",
+        "Tubo de vidrio que disipa mejor el calor y no se arquea con los años",
+        "Consumo de solo 15W frente a los 45W reales de un tubo de 36W + reactancia"
+      ],
+      "cons": [
+        "No compatible con balastos electrónicos (HF) sin recableado previo",
+        "No regulable mediante dimmer convencional"
+      ],
+      "analysis": "El Ledvance SubstiTUBE T8 EM de 1200 mm (fabricado bajo la herencia técnica de Osram) es el recambio más seguro y duradero para sustituir tubos fluorescentes de 36W. Frente a tubos genéricos de plástico que se comban por el calor o pierden flujo en dos años, su cuerpo de vidrio mantiene la rigidez estructural y ofrece 1800 lúmenes limpios con apenas 15W (120 lm/W). Viene preparado para alimentación por un solo extremo (L y N en el mismo casquillo, marcado claramente con una etiqueta) e incluye el falso cebador fusible necesario para regletas magnéticas.",
+      "queryES": "Ledvance SubstiTUBE T8 EM 1200mm 4000K",
+      "queryUS": "Ledvance T8 LED tube 4ft ballast bypass"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Paso 1: Identificar qué tipo de regleta tienes en el techo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar el tubo LED, corta la corriente en el cuadro eléctrico y observa el interior de la pantalla o regleta. Existen dos tecnologías de encendido en luminarias fluorescentes antiguas: las reactancias electromagnéticas (ferromagnéticas) con cebador, y los balastos electrónicos de alta frecuencia sin cebador.",
+        "Reconocerlos es inmediato: si ves una pequeña pieza cilíndrica de plástico blanco o gris accesible desde un lateral o bajo el tubo (el cebador), tu luminaria lleva reactancia magnética. Si al retirar el tubo no hay ningún cebador y al abrir la tapa metálica ves una placa electrónica alargada con varios cables finos hacia ambos extremos, se trata de un balasto electrónico. Este diagnóstico determina si el cambio tarda un minuto o requiere recableado."
+      ],
+      "bullets": [
+        "Con cebador visible = reactancia magnética (compatible con tubos LED tipo EM).",
+        "Sin cebador = balasto electrónico (requiere recableado directo a red o tubo específico HF).",
+        "En pantallas dobles con dos tubos, comprueba si hay dos cebadores independientes o uno solo en serie."
+      ]
+    },
+    {
+      "heading": "Método A: Cambio rápido en 1 minuto (regleta con reactancia y cebador)",
+      "level": 2,
+      "paragraphs": [
+        "Si tu luminaria utiliza reactancia magnética y cebador, el cambio es completamente limpio y no exige herramientas si solo buscas rapidez. Primero, desconecta el magnetotérmico de iluminación en el cuadro general y comprueba que no hay tensión. Gira el tubo fluorescente antiguo 90 grados hasta alinear sus dos patillas con la ranura del portalámparas y extráelo con cuidado para no romper el vidrio (recuerda que contiene mercurio y debe llevarse a un punto limpio).",
+        "A continuación, gira un cuarto de vuelta el cebador antiguo para sacarlo e inserta en su lugar el 'cebador LED' incluido con el tubo nuevo (en realidad no es un cebador, sino un puente con fusible de seguridad que cierra el circuito). Por último, coloca el tubo LED T8 asegurándote de que la parte opaca con la marca del fabricante quede mirando hacia el techo y la cara difusora hacia abajo. Ya puedes dar corriente."
+      ],
+      "callout": {
+        "label": "Ahorro extra anulando la reactancia",
+        "text": "Aunque dejar la reactancia magnética conectada funciona perfectamente, la bobina sigue consumiendo entre 2W y 4W residuales en forma de calor y puede emitir un leve zumbido. Si sabes manejar bornas, anularla y conectar fase y neutro directo a un extremo elimina ese consumo parásito para siempre."
+      }
+    },
+    {
+      "heading": "Método B: Recableado directo en pantallas con balasto electrónico o para eliminar la reactancia",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la pantalla carece de cebador (balasto electrónico) o cuando deseas realizar una instalación definitiva sin pérdidas eléctricas, debes hacer un 'bypass' o conexión directa a red. Casi todos los tubos LED T8 actuales vendidos en España y Latinoamérica se alimentan por un único extremo (Single-Ended): uno de los casquillos recibe Fase (L) en una patilla y Neutro (N) en la otra patilla del mismo lado, mientras el extremo opuesto queda completamente muerto y solo sirve de soporte mecánico.",
+        "Con la corriente cortada, abre la tapa de la regleta, desconecta todos los cables que entran y salen del balasto electrónico y retíralo. Toma los dos cables que llegan de la red eléctrica (Fase y Neutro; en Europa 220–240V, en México/Colombia/USA 110–127V verificando compatibilidad del tubo) y conéctalos directamente a las dos patillas del portalámparas de un solo extremo. Deja el portalámparas del otro lado sin cables conectados. Señaliza con una pegatina el extremo alimentado y coloca el tubo LED haciendo coincidir su etiqueta de 'AC Input' con el portalámparas cableado."
+      ],
+      "bullets": [
+        "Nunca conectes Fase y Neutro a un portalámparas puenteado internamente (shunted tombstones): provocarás un cortocircuito directo.",
+        "Si tu tubo LED es antiguo de alimentación por ambos extremos (Double-Ended), lleva Fase a un lado y Neutro al opuesto, aunque hoy es minoritario.",
+        "Asegura siempre la toma de tierra en el chasis metálico de la regleta."
+      ]
+    },
+    {
+      "heading": "Qué temperatura de color y lúmenes elegir según la estancia",
+      "level": 2,
+      "paragraphs": [
+        "Al pasar de fluorescente a LED conviene evitar el error clásico de comprar 6500K (blanco muy frío azulado) para toda la casa. En cocinas, garajes domésticos, trasteros y oficinas, 4000K (blanco neutro) ofrece la mejor relación entre nitidez visual, reproducción de colores agradable y confort sin aspecto clínico. Reserva los 6000K–6500K exclusivamente para talleres mecánicos, almacenes industriales o zonas de trabajo de alta exigencia visual.",
+        "Respecto al flujo luminoso, un tubo fluorescente antiguo de 36W (120 cm) entregaba unos 3350 lúmenes en 360°, pero casi la mitad se perdía rebotando dentro de la regleta hacia el techo. Un tubo LED T8 de 15W a 18W concentra entre 1800 y 2400 lúmenes en un ángulo útil de 190° hacia abajo, por lo que en la práctica ilumina lo mismo o más sobre la mesa de trabajo consumiendo un 60% menos."
+      ]
+    },
+    {
+      "heading": "Cálculo real de ahorro en la factura eléctrica",
+      "level": 2,
+      "paragraphs": [
+        "En un garaje comunitario o cocina con cuatro tubos de 1200 mm encendidos 6 horas diarias, los tubos fluorescentes antiguos con reactancia consumen unos 45W cada uno (180W en total), lo que supone 1,08 kWh al día y unos 394 kWh al año. Al sustituirlos por cuatro tubos LED de 15W anulando las reactancias, la potencia cae a 60W totales (131 kWh/año).",
+        "Con un precio medio de la electricidad de 0,18 €/kWh (o equivalente en tarifa comercial), el ahorro supera los 47 € anuales en apenas cuatro tubos, amortizando el coste completo de la compra en menos de 10 meses y evitando además el reemplazo periódico de cebadores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un tubo LED sin quitar el cebador antiguo?",
+      "answer": "No. Si dejas el cebador fluorescente antiguo puesto junto a un tubo LED, el cebador intentará realizar descargas de arranque o provocará un fallo de encendido. Debes sustituirlo siempre por el cebador puente incluido con el tubo LED o recablear directo a red."
+    },
+    {
+      "question": "¿Qué pasa si coloco el tubo LED al revés en una instalación directa a un extremo?",
+      "answer": "En un tubo LED de alimentación por un extremo (Single-Ended), el otro extremo está aislado internamente y no tiene continuidad eléctrica. Si lo colocas al revés simplemente no encenderá, sin riesgo de cortocircuito; basta con darle la vuelta."
+    },
+    {
+      "question": "¿Sirve el mismo tubo LED T8 para España (230V) y México/USA (120V)?",
+      "answer": "Depende del driver interno. Muchos tubos LED de marcas globales como Ledvance o Philips admiten rango universal 100–240V 50/60Hz, pero algunos modelos económicos europeos solo funcionan a 220–240V. Revisa siempre la serigrafía del tubo antes de instalarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

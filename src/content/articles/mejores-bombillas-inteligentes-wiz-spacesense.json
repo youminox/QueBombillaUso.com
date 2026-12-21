@@ -1,0 +1,250 @@
+{
+  "id": 111,
+  "slug": "mejores-bombillas-inteligentes-wiz-spacesense",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Mejores Bombillas Inteligentes WiZ (Signify): Análisis y SpaceSense",
+  "metaDescription": "Todo sobre las bombillas Wi-Fi de Signify sin puente: detección de movimiento SpaceSense, modos circadianos y mejores modelos E27, E14 y GU10.",
+  "primaryKeyword": "mejores bombillas wiz opiniones",
+  "secondaryKeywords": [
+    "mejores bombillas wiz opiniones amazon",
+    "mejores bombillas wiz opiniones opiniones",
+    "mejores bombillas wiz opiniones especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "WiZ A60 E27 RGBIC",
+    "WiZ C37 E14 Vela Color",
+    "WiZ GU10 Color",
+    "WiZ Filamento ST64 Ámbar"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / E14 / GU10 · Wi-Fi 2,4 GHz + Bluetooth + Matter",
+    "lumensRange": "470 lm (E14) · 345 lm (GU10) · 806 lm (E27)",
+    "kelvinRange": "2000K–6500K (modelos Color) · 2000K–5000K (Filamento Ámbar)",
+    "criOrIp": "CRI ≥ 90 en gama reciente WiZ Connected · IP20",
+    "keyAlert": "Para activar SpaceSense necesitas al menos 2 bombillas WiZ compatibles en la misma habitación separadas mínimo 2 metros."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "10 min de lectura",
+  "wordCount": 1973,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las bombillas WiZ (propiedad de Signify, matriz de Philips Hue) destacan por conectarse directamente por Wi-Fi sin puente adicional, ofrecer soporte Matter y convertir dos bombillas en un sensor de movimiento sin cables mediante la tecnología SpaceSense. El modelo más versátil para empezar es la WiZ A60 E27 Color (806 lm, CRI 90), seguida del foco GU10 Color para techos y la vela E14 para mesitas.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama principal de bombillas inteligentes WiZ Connected",
+    "headers": [
+      "Modelo WiZ",
+      "Casquillo y flujo",
+      "Rango Kelvin / Color",
+      "SpaceSense / Matter",
+      "Mejor ubicación"
+    ],
+    "rows": [
+      [
+        "WiZ A60 E27 Color (RGB / RGBIC)",
+        "E27 · 8,5W · 806 lm",
+        "2200K–6500K + 16M colores · CRI 90",
+        "Sí / Sí",
+        "Lámpara de techo, pie y salón"
+      ],
+      [
+        "WiZ C37 E14 Vela Color",
+        "E14 · 4,9W · 470 lm",
+        "2200K–6500K + 16M colores · CRI 90",
+        "Sí / Sí",
+        "Mesitas de noche y lámparas araña"
+      ],
+      [
+        "WiZ GU10 Color",
+        "GU10 · 4,7W · 345 lm",
+        "2200K–6500K + 16M colores · CRI 90",
+        "Sí / Sí",
+        "Empotrados de pasillo, cocina y baño"
+      ],
+      [
+        "WiZ Filamento ST64 Ámbar",
+        "E27 · 7W · 640 lm",
+        "2000K–5000K (sin RGB) · CRI 90",
+        "Sí / Sí",
+        "Lámparas vistas y comedor vintage"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WiZ A60 E27 Color (806 lm · Wi-Fi + Matter + SpaceSense)",
+      "badge": "Modelo Estrella Más Polivalente",
+      "bestFor": "Salones, dormitorios y despachos que buscan automatización circadiana y Matter sin comprar hub",
+      "powerAndLumens": "8,5W · 806 lm (95 lm/W) · Equiv. 60W",
+      "kelvinAndCri": "2200K–6500K + RGB · CRI ≥ 90",
+      "protocolOrSocket": "E27 (o E26 en versión US 120V) · Wi-Fi 2,4 GHz + Bluetooth · Matter",
+      "priceRange": "13–17 € / $",
+      "keySpecs": [
+        "Soporte oficial Matter para Apple Home, Google Home, Alexa y SmartThings",
+        "Compatible con detección de presencia por ondas Wi-Fi (SpaceSense)",
+        "Modo Ritmo Circadiano automático durante todo el día",
+        "Doble chip de arranque Bluetooth para emparejamiento rápido en 15 segundos"
+      ],
+      "pros": [
+        "No requiere puente Zigbee adicional: funciona directo contra el router",
+        "CRI 90 muy por encima de bombillas Wi-Fi económicas de marca blanca",
+        "Modos dinámicos (Chimenea, Océano, Bosque) fluidos sin cortes bruscos"
+      ],
+      "cons": [
+        "Si saturas un router antiguo con más de 25 bombillas Wi-Fi puede perder estabilidad",
+        "En modo color puro (azul o rojo) los lúmenes reales bajan frente al blanco"
+      ],
+      "analysis": "La WiZ A60 E27 es la puerta de entrada más equilibrada al ecosistema de Signify para quien no quiere invertir en el puente de Philips Hue. A diferencia de bombillas Wi-Fi genéricas con CRI 80 mediocre, la última generación WiZ alcanza un CRI 90 real, logrando blancos cálidos (2200K–2700K) y neutros (4000K) limpios sin tintes verdosos. Su gran baza diferencial es la combinación de Matter nativo y SpaceSense: al colocar dos unidades en la misma estancia, miden las micro-perturbaciones de la señal Wi-Fi entre ellas para encender la luz cuando entras en la habitación, sin sensores PIR pegados a la pared. Además, su función WiZclick permite alternar dos escenas favoritas usando el interruptor clásico de pared.",
+      "queryES": "WiZ bombilla inteligente A60 E27 Color Matter",
+      "queryUS": "WiZ A19 E26 smart bulb color Matter"
+    },
+    {
+      "name": "WiZ C37 E14 Vela Color (470 lm)",
+      "badge": "Mejor para Mesitas y Apliques",
+      "bestFor": "Dormitorios, lámparas de araña y apliques con casquillo fino E14",
+      "powerAndLumens": "4,9W · 470 lm (96 lm/W) · Equiv. 40W",
+      "kelvinAndCri": "2200K–6500K + RGB · CRI ≥ 90",
+      "protocolOrSocket": "E14 · Wi-Fi 2,4 GHz + Bluetooth · Matter",
+      "priceRange": "14–18 € / $",
+      "keySpecs": [
+        "Formato compacto C37 (37 mm de diámetro) apto para pantallas estrechas",
+        "Función 'Dormir' y 'Despertar' con transición gradual de 30 minutos",
+        "Regulación por software hasta el 1 % sin zumbido eléctrico",
+        "Compatible con el mando físico WiZmote sin depender del móvil"
+      ],
+      "pros": [
+        "Ideal para usar dos unidades en mesitas de noche y activar SpaceSense en el dormitorio",
+        "Tamaño contenido frente a otras velas Wi-Fi más voluminosas",
+        "Calidad de blancos cálidos muy agradable para lectura nocturna"
+      ],
+      "cons": [
+        "470 lm resultan justos si pretendes iluminar todo un salón con una sola unidad",
+        "No admite reguladores de pared físicos (dimmers)"
+      ],
+      "analysis": "Encontrar bombillas inteligentes E14 de casquillo fino que mantengan un tamaño discreto y buena calidad cromática no es fácil. La WiZ C37 Vela resuelve el problema en dormitorios y lámparas de varios brazos ofreciendo 470 lúmenes reales (equivalente a 40W) en un cuerpo de apenas 37 mm de ancho. Su mejor aplicación práctica consiste en instalar una en cada mesita de noche: además de programar un amanecer gradual de 2200K a 4000K antes de que suene el despertador, ambas bombillas forman una pareja perfecta para SpaceSense en modo nocturno (por ejemplo, encendiéndose al 10 % en tono ámbar cálido si te levantas de madrugada sin despertar a tu pareja).",
+      "queryES": "WiZ C37 E14 vela color",
+      "queryUS": "WiZ E12 candelabra smart bulb color"
+    },
+    {
+      "name": "WiZ GU10 Color (345 lm · Foco Empotrado)",
+      "badge": "Ideal para Pasillos y Techos",
+      "bestFor": "Falsos techos con focos GU10 en pasillos, cocinas, baños y zonas de paso",
+      "powerAndLumens": "4,7W · 345 lm (73 lm/W) · Equiv. 50W halógeno focal",
+      "kelvinAndCri": "2200K–6500K + RGB · CRI ≥ 90",
+      "protocolOrSocket": "GU10 · Wi-Fi 2,4 GHz + Bluetooth · Matter · Haz 36°",
+      "priceRange": "14–19 € (o packs de 2–3 uds)",
+      "keySpecs": [
+        "Ángulo de haz de 36° para iluminación focalizada y acento en paredes",
+        "Longitud estándar de 58 mm para encajar en aros empotrables convencionales",
+        "Perfecta para crear pasillos automáticos con SpaceSense sin cablear sensores",
+        "Compatible con grupos sincronizados en app WiZ V2"
+      ],
+      "pros": [
+        "Permite automatizar pasillos largos solo cambiando las bombillas del techo",
+        "Buena reproducción cromática (CRI 90) en encimeras y espejos",
+        "Controlable mediante mando WiZmote o pulsador físico con relé compatible"
+      ],
+      "cons": [
+        "345 lm pueden quedarse cortos en techos muy altos (> 3 metros)",
+        "Si el falso techo tiene estructura metálica densa puede atenuar ligeramente la señal Wi-Fi"
+      ],
+      "analysis": "En pasillos, recibidores y cocinas con falso techo, la WiZ GU10 Color brilla especialmente por la tecnología SpaceSense. Al haber casi siempre entre dos y cuatro focos empotrados en línea separados más de dos metros entre sí, puedes configurar el pasillo para que se encienda automáticamente al detectar tu paso y se apague tras cinco minutos de inactividad, evitando instalar detectores de movimiento externos en el techo o las paredes. Su haz de 36° concentra bien la luz sobre el suelo o las encimeras, y aunque sus 345 lúmenes son inferiores a los de un foco LED fijo de 600 lm, resultan suficientes en techos estándar de 2,50 metros agrupando varias unidades.",
+      "queryES": "WiZ GU10 color bombilla inteligente",
+      "queryUS": "WiZ GU10 smart bulb color"
+    },
+    {
+      "name": "WiZ Filamento ST64 Ámbar (640 lm · Vintage Inteligente)",
+      "badge": "Mejor Estética Decorativa",
+      "bestFor": "Lámparas colgantes sobre mesa de comedor, bombillas desnudas y bares en casa",
+      "powerAndLumens": "7W · 640 lm (91 lm/W) · Equiv. 50W",
+      "kelvinAndCri": "2000K–5000K (Blanco cálido a frío) · CRI ≥ 90",
+      "protocolOrSocket": "E27 · Wi-Fi 2,4 GHz + Bluetooth · Matter · Cristal Ámbar",
+      "priceRange": "15–20 € / $",
+      "keySpecs": [
+        "Bulbo grande tipo Edison ST64 con cristal tintado en ámbar",
+        "Filamentos LED espirales visibles con regulación hasta 2000K",
+        "640 lúmenes reales (superior a muchas Edison decorativas de 350 lm)",
+        "Compatible con Matter, Alexa, Google Home y SpaceSense"
+      ],
+      "pros": [
+        "Estética cálida de filamento visto incluso cuando está apagada",
+        "Alcanza 2000K muy acogedores para cenas y sobremesas",
+        "Flujo de 640 lm suficiente para iluminar realmente una mesa de comedor"
+      ],
+      "cons": [
+        "No reproduce colores RGB (solo espectro blanco de 2000K a 5000K)",
+        "Por su tamaño ST64 (142 mm de alto) no cabe en apliques pequeños cerrados"
+      ],
+      "analysis": "Muchas bombillas vintage de filamento inteligentes sacrifican flujo luminoso y se quedan en unos escasos 300 o 400 lúmenes meramente decorativos. La WiZ Filamento ST64 Ámbar sube hasta 640 lúmenes con 7W de consumo, permitiendo que una lámpara colgante sin pantalla ilumine de verdad la mesa del comedor durante el día en 4000K–5000K y baje por la noche a un tono vela de 2000K. Al prescindir de diodos RGB en favor de filamentos blancos regulables de doble temperatura (Tunable White), mantiene una estética retro limpia sin difusor plástico blanco y con CRI 90.",
+      "queryES": "WiZ Filamento ST64 Ambar E27",
+      "queryUS": "WiZ ST19 filament amber E26"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona exactamente WiZ SpaceSense y sus requisitos reales",
+      "level": 2,
+      "paragraphs": [
+        "SpaceSense es una tecnología patentada por Signify que utiliza las señales Wi-Fi existentes en tu casa como radar de movimiento pasivo (Wi-Fi Sensing). Cuando instalas al menos dos dispositivos WiZ compatibles en una misma habitación —por ejemplo, una lámpara de pie y una de techo, o dos focos GU10— las bombillas miden continuamente pequeñas variaciones (CSI, Channel State Information) en las ondas Wi-Fi que viajan entre ellas. Cuando una persona entra en la sala, su cuerpo altera ligeramente esa señal y las luces se encienden en 1–2 segundos.",
+        "Para que funcione sin falsos disparos ni zonas muertas, deben cumplirse cuatro reglas físicas: tener un mínimo de 2 dispositivos WiZ en la estancia (máximo recomendable 4 por sala para no saturar), separarlos al menos 2 metros entre sí, conectarlos a una red Wi-Fi de 2,4 GHz estable y ajustar la sensibilidad en la app WiZ V2 si tienes mascotas que caminan por la habitación."
+      ],
+      "bullets": [
+        "No requiere sensores PIR ni radares mmWave adicionales pegados a la pared.",
+        "No sirve como sensor de presencia estática milimétrica si te quedas completamente inmóvil leyendo durante 30 minutos (para eso conviene alargar el tiempo de apagado a 15–20 min)."
+      ],
+      "callout": {
+        "label": "Consejo de configuración",
+        "text": "En la app WiZ V2, configura SpaceSense con horarios distintos: por ejemplo, encendido al 80 % en 3000K de 18:00 a 23:00, y luz nocturna al 5 % en 2200K de 23:00 a 07:00."
+      }
+    },
+    {
+      "heading": "WiZ vs Philips Hue vs TP-Link Tapo: cuándo elegir cada ecosistema",
+      "level": 2,
+      "paragraphs": [
+        "Aunque WiZ y Philips Hue pertenecen al mismo grupo (Signify), apuntan a presupuestos y arquitecturas distintas. Philips Hue funciona sobre protocolo Zigbee con un puente dedicado (Hue Bridge), lo que le da una latencia mínima, soporte para decenas de bombillas sin cargar el router y sincronización avanzada con televisores o PC; a cambio, cada bombilla cuesta entre 2 y 3 veces más.",
+        "WiZ compite directamente contra TP-Link Tapo en la gama Wi-Fi sin hub. Frente a Tapo, WiZ suele ofrecer mejor calidad cromática (CRI 90 en sus modelos recientes frente a CRI 80 habitual en Tapo básicos), el valor añadido de SpaceSense, integración sólida con Matter y la opción del mando físico WiZmote que funciona por radiofrecuencia directa incluso si se cae el internet de casa."
+      ]
+    },
+    {
+      "heading": "El truco de WiZclick para no pelearte con el interruptor de la pared",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los mayores incordios de cualquier bombilla inteligente es que las visitas o familiares apaguen el interruptor físico de la pared y dejen la bombilla sin corriente. WiZ incluye una función muy práctica llamada WiZclick: si pulsas el interruptor de pared una vez rápido (encender-apagar-encender en menos de un segundo), la bombilla alterna entre dos modos preconfigurados (por ejemplo, Modo 1: blanco neutro 4000K al 100 % para trabajar; Modo 2: cálido 2200K al 30 % para ver películas), sin necesidad de abrir el móvil ni hablar al altavoz."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de llenar tu casa de bombillas WiZ",
+    "paragraphs": [
+      "Asegúrate de que tu router doméstico emite una red Wi-Fi en banda de 2,4 GHz (las bombillas WiZ no se conectan a redes exclusivas de 5 GHz). Si vas a instalar más de 15 o 20 bombillas WiZ en toda la vivienda, verifica que tu router soporte al menos 40–50 clientes concurrentes o considera un sistema Wi-Fi Mesh para evitar desconexiones puntuales.",
+      "Por último, comprueba siempre la versión de casquillo y voltaje según tu país: en Europa y Cono Sur necesitarás casquillos E27/E14 a 220–240V, mientras que en México, Colombia y EE. UU. debes buscar E26/E12 a 120V."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las bombillas WiZ funcionan si se corta internet en casa?",
+      "answer": "Si se cae la conexión a internet pero el router Wi-Fi sigue encendido, puedes seguir controlando las bombillas desde la app en la misma red local y usando el mando físico WiZmote (que comunica directo por RF sin pasar por la nube). Si apagas el interruptor de pared, siempre funcionan como bombillas normales."
+    },
+    {
+      "question": "¿Consumen electricidad las bombillas WiZ cuando están apagadas desde la app?",
+      "answer": "Sí, como toda bombilla inteligente, el chip Wi-Fi permanece escuchando en espera y consume entre 0,4W y 0,8W constantes. En un año entero de standby continuo equivale a unos 4–6 kWh por bombilla (alrededor de 1 euro anual)."
+    },
+    {
+      "question": "¿Puedo usar bombillas WiZ en la misma app que Philips Hue?",
+      "answer": "No dentro de la app oficial de Philips Hue (que solo gestiona dispositivos Zigbee del Hue Bridge), aunque ambos sistemas pueden convivir y controlarse juntos desde plataformas Matter como Apple Home, Google Home, Amazon Alexa o Home Assistant."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

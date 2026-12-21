@@ -1,0 +1,176 @@
+{
+  "id": 262,
+  "slug": "como-influye-color-paredes-y-techo-en-lumenes-necesarios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Cómo Influye el Color de Paredes y Techos en los Lúmenes que Necesitas",
+  "metaDescription": "Tabla de factores de reflexión (LRV) para paredes blancas, grises, madera o ladrillo oscuro y cuánto debes aumentar la potencia lumínica real.",
+  "primaryKeyword": "como influye color paredes en iluminacion",
+  "secondaryKeywords": [
+    "como influye color paredes en iluminacion guia",
+    "como influye color paredes en iluminacion calculo",
+    "como influye color paredes en iluminacion consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips LED E27 1521 lm"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Cálculo luminotécnico · Factor LRV",
+    "lumensRange": "+15 % a +60 % lúmenes según pared",
+    "kelvinRange": "2700K – 4000K (según tono de pintura)",
+    "criOrIp": "CRI ≥ 90 recomendado en paredes oscuras",
+    "keyAlert": "Una pared azul marino o gris antracita absorbe hasta el 85 % de la luz incidente; calcular por m² sin corregir el LRV deja la estancia en penumbra."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1374,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El color y acabado de paredes y techos determinan cuánta luz rebota en la estancia mediante su Valor de Reflectancia Lumínica (LRV). Mientras un techo y paredes blancos (LRV 80–85 %) multiplican la luz útil, tonos oscuros como gris antracita, madera nogal o ladrillo visto (LRV 10–25 %) absorben la mayoría del flujo, exigiendo aumentar entre un 35 % y un 60 % los lúmenes totales calculados por metro cuadrado.",
+  "comparisonTable": {
+    "caption": "Factor de Reflectancia Lumínica (LRV) por color de superficie y corrección de lúmenes necesaria",
+    "headers": [
+      "Acabado de Paredes / Techo",
+      "LRV Típico (%)",
+      "Luz Absorbida",
+      "Factor de Corrección de Lúmenes",
+      "Ejemplo en Salón de 20 m² (base 3000 lm)"
+    ],
+    "rows": [
+      [
+        "Blanco puro mate / roto claro",
+        "80 % – 88 %",
+        "12 % – 20 %",
+        "x 1,00 (valor base)",
+        "3.000 lm (150 lm/m²)"
+      ],
+      [
+        "Beige suave, arena o gris perla",
+        "60 % – 72 %",
+        "28 % – 40 %",
+        "x 1,15 (+15 %)",
+        "3.450 lm (172 lm/m²)"
+      ],
+      [
+        "Verde salvia, terracota medio o madera clara",
+        "35 % – 50 %",
+        "50 % – 65 %",
+        "x 1,30 (+30 %)",
+        "3.900 lm (195 lm/m²)"
+      ],
+      [
+        "Ladrillo visto, gris medio o nogal",
+        "20 % – 30 %",
+        "70 % – 80 %",
+        "x 1,45 (+45 %)",
+        "4.350 lm (217 lm/m²)"
+      ],
+      [
+        "Gris antracita, azul noche o negro mate",
+        "8 % – 18 %",
+        "82 % – 92 %",
+        "x 1,60 (+60 %)",
+        "4.800 lm (240 lm/m²)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips LED E27 1521 lm (Equivalente 100W)",
+      "badge": "Solución Alta Potencia para Paredes Oscuras",
+      "bestFor": "Compensar la absorción de luz en salones o dormitorios con paredes oscuras sin cambiar de lámpara",
+      "powerAndLumens": "13W (10,5W en versión EyeComfort reciente) · 1521 lm",
+      "kelvinAndCri": "2700K o 4000K · CRI ≥ 80 (90 en gama Ultra Definition)",
+      "protocolOrSocket": "E27 (220-240V) / E26 (120V en América)",
+      "priceRange": "7–11 € / $",
+      "keySpecs": [
+        "Flujo de 1521 lm equivalente a 100W incandescentes",
+        "Difusor opal mate sin deslumbramiento EyeComfort",
+        "Formato estándar A60 compatible con casi cualquier pantalla",
+        "Vida útil nominal de 15.000 horas"
+      ],
+      "pros": [
+        "Duplica prácticamente el flujo de una bombilla estándar de 806 lm",
+        "Permite corregir estancias oscuras manteniendo un único punto de luz",
+        "Encendido instantáneo sin zumbidos ni parpadeo apreciable"
+      ],
+      "cons": [
+        "No es regulable en su versión estándar (requiere modelo Dimmable)",
+        "Si la pantalla de la lámpara es muy abierta, 1521 lm a la vista pueden deslumbrar"
+      ],
+      "analysis": "Cuando una habitación pintada en gris oscuro o revestida de madera se queda pobre de luz con una bombilla estándar de 806 lúmenes (equivalente a 60W), el recurso más rápido y económico sin hacer obra es sustituirla por una Philips LED de 1521 lúmenes (equivalente a 100W). Con solo 13W o 10,5W de consumo según la generación, aporta un 88 % más de flujo luminoso manteniendo el tamaño compacto A60 que cabe dentro de plafones y pantallas textiles convencionales. Si la estancia tiene paredes con colores intensos como verde oliva, terracota o azul petróleo, conviene buscar su variante de 2700K para mantener la calidez o apostar por modelos CRI 90+ para que los pigmentos oscuros no parezcan apagados ni grisáceos.",
+      "queryES": "Philips bombilla LED E27 1521 lm 100W",
+      "queryUS": "Philips LED A19 100W Equivalent 1500 lumens E26"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es el Valor de Reflectancia Lumínica (LRV) y por qué importa",
+      "level": 2,
+      "paragraphs": [
+        "En luminotecnia residencial, la luz que llega a una mesa o al suelo no procede únicamente de la bombilla de forma directa; hasta un 40 % o 50 % de la iluminancia útil en una habitación proviene de múltiples rebotes sobre el techo y las paredes. La capacidad de cada superficie para devolver esa luz se mide mediante el LRV (Light Reflectance Value), una escala del 0 % (negro absoluto que absorbe toda la luz) al 100 % (blanco perfecto).",
+        "Las tablas genéricas de lúmenes por metro cuadrado (por ejemplo, 150 lm/m² para un salón o 100 lm/m² para un dormitorio) asumen por defecto un techo blanco y paredes claras con un LRV medio del 75 %. Si pintas una pared de acento en azul marino, colocas panelados de palillería de madera o dejas ladrillo visto, esa superficie deja de rebotar fotones y actúa como un sumidero de luz."
+      ],
+      "bullets": [
+        "El techo es la superficie más crítica: un techo oscuro penaliza mucho más la luz general que una sola pared oscura.",
+        "La pintura mate difunde la luz de forma uniforme pero refleja ligeramente menos que una pintura satinada del mismo color.",
+        "Los suelos oscuros (tarima wengué, pizarra) también restan entre un 10 % y un 15 % de luminosidad percibida en la parte baja de la estancia."
+      ]
+    },
+    {
+      "heading": "Cómo calcular los lúmenes corregidos paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Supongamos un dormitorio de 15 m² donde buscas una iluminación general confortable de 150 lux, lo que en condiciones estándar equivale a unos 2.250 lúmenes totales (tres bombillas de 806 lm o cuatro focos GU10 de 575 lm). Si las cuatro paredes son blancas, el cálculo base funciona sin cambios. Pero si decides pintar las paredes en gris pizarra (LRV ~20 %) manteniendo el techo blanco, deberás aplicar un factor de corrección de 1,40 a 1,45.",
+        "Multiplicando 2.250 lm por 1,45 obtenemos 3.262 lúmenes necesarios. En lugar de montar una sola bombilla de 1521 lm en el centro —que crearía un contraste violento entre un centro muy brillante y esquinas negras—, la solución técnica correcta es distribuir esos 3.260 lúmenes en varios puntos perimetrales: por ejemplo, dos lámparas de mesilla de 470 lm cada una más una luminaria central de techo con tres bombillas de 806 lm."
+      ],
+      "callout": {
+        "label": "Regla práctica de instalador",
+        "text": "Si solo tienes una pared oscura (pared de acento tras el sofá o el cabecero), no subas la luz central a lo bruto: añade un aplique o foco dirigible de 400–600 lm apuntando hacia esa pared para compensar su absorción sin deslumbrar el resto de la sala."
+      }
+    },
+    {
+      "heading": "Temperatura de color (Kelvin) y CRI según el tono de la pintura",
+      "level": 2,
+      "paragraphs": [
+        "Aumentar los lúmenes no basta si la temperatura de color choca con el pigmento de la pared. Las pinturas frías (grises azulados, blancos puros, verdes menta) se ven sucias o amarillentas bajo bombillas muy cálidas de 2200K–2400K; en estos casos funciona mucho mejor una luz neutra-cálida de 3000K o 3500K. Por el contrario, paredes en tonos terracota, crema, madera de roble o ladrillo rojizo cobran vida con 2700K.",
+        "Además, las superficies oscuras exigen un Índice de Reproducción Cromática (CRI o Ra) elevado, idealmente CRI ≥ 90. Una bombilla barata de CRI 80 tiene un déficit de espectro rojo (valor R9 bajo), lo que provoca que la madera de nogal o una pared burdeos parezcan apagadas y sin profundidad incluso aumentando los vatios."
+      ]
+    },
+    {
+      "heading": "Error típico al usar tiras LED indirectas sobre paredes oscuras",
+      "level": 2,
+      "paragraphs": [
+        "La iluminación indirecta en foseados de escayola o detrás de muebles depende al 100 % del rebote en la pared o el techo. Si proyectas una tira LED decorativa de 400 lm/m contra una pared de piedra negra o gris antracita, el 85 % del flujo desaparecerá al primer impacto y apenas verás un hilo de luz pegado al borde.",
+        "Para que la luz indirecta funcione sobre revestimientos oscuros, necesitas instalar tiras de mayor densidad (1000 a 1400 lm/m), elegir un ángulo de colocación rasante que bañe la textura sin perderse, o bien conservar siempre el techo en blanco mate para que actúe como reflector principal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos lúmenes extra necesito si pinto el techo de gris o negro?",
+      "answer": "Un techo oscuro reduce drásticamente el rebote general porque recibe la mayor parte de la luz difusa. Deberás aumentar los lúmenes totales entre un 50 % y un 65 % respecto al cálculo base y priorizar focos empotrables o lámparas orientadas hacia abajo (iluminación directa) en lugar de lámparas que apunten al techo."
+    },
+    {
+      "question": "¿La pintura satinada ilumina más que la pintura mate?",
+      "answer": "Sí, ligeramente. A igualdad de color, un acabado satinado o cáscara de huevo refleja entre un 5 % y un 10 % más de luz que una pintura ultramate. Sin embargo, si recibe luz rasante muy cerca, la pintura satinada puede generar brillos especulares molestos e imperfecciones visuales en el yeso."
+    },
+    {
+      "question": "¿Afecta el color de las paredes al consumo eléctrico de las bombillas?",
+      "answer": "Indirectamente sí. Para lograr la misma sensación de claridad (mismos lux sobre la mesa o el sofá) en un salón gris oscuro que en uno blanco, necesitarás aproximadamente un 45 % más de lúmenes, lo que supone pasar, por ejemplo, de 25W totales en LED a unos 36W instalados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

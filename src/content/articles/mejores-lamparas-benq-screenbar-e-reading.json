@@ -1,0 +1,252 @@
+{
+  "id": 67,
+  "slug": "mejores-lamparas-benq-screenbar-e-reading",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Mejores Lámparas BenQ: ScreenBar Halo, Pro, Original y e-Reading",
+  "metaDescription": "Desglosamos toda la gama de iluminación ergonómica BenQ en Amazon: diferencias en mando inalámbrico, retroiluminación trasera, sensor radar y precio.",
+  "primaryKeyword": "mejores lamparas benq screenbar",
+  "secondaryKeywords": [
+    "mejores lamparas benq screenbar amazon",
+    "mejores lamparas benq screenbar opiniones",
+    "mejores lamparas benq screenbar especificaciones"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Barra de monitor USB / Lámpara escritorio",
+    "lumensRange": "500 – 1000 lux en escritorio",
+    "kelvinRange": "2700K – 6500K (8 a 15 pasos)",
+    "criOrIp": "CRI > 95 · Óptica asimétrica",
+    "keyAlert": "La ScreenBar Halo necesita puerto USB de 5V/1.5A (o cargador de pared); conectarla a un USB 2.0 antiguo del monitor puede causar apagados."
+  },
+  "amazonBrandsModels": [
+    "BenQ ScreenBar Halo",
+    "BenQ ScreenBar Pro",
+    "BenQ ScreenBar Original",
+    "BenQ e-Reading Desk Lamp"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "10 min de lectura",
+  "wordCount": 2089,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo BenQ, la ScreenBar Pro es la mejor opción general para teletrabajo por su sensor ultrasónico de presencia y potencia de 1000 lux; la ScreenBar Halo destaca para setups nocturnos gracias a su luz trasera ambiental y mando inalámbrico; la ScreenBar Original sigue siendo la más compacta y asequible; y la e-Reading Desk Lamp es la alternativa de pie para mesas amplias o dibujo sin depender del monitor.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de lámparas ergonómicas BenQ en Amazon",
+    "headers": [
+      "Modelo BenQ",
+      "Iluminancia central",
+      "Control / Sensor",
+      "Luz trasera / Extras",
+      "Alimentación requerida"
+    ],
+    "rows": [
+      [
+        "BenQ ScreenBar Halo",
+        "~800 lux (a 45 cm)",
+        "Mando giratorio inalámbrico (3x AAA)",
+        "Sí (LED trasero ambiental integrado)",
+        "USB-A 5V / 1.5A (7.5 W)"
+      ],
+      [
+        "BenQ ScreenBar Pro",
+        "1000 lux (área 85 x 50 cm)",
+        "Botones en barra + Sensor ultrasónico",
+        "No (pero mayor amplitud frontal)",
+        "USB-C + Adaptador 5V/3A incluido"
+      ],
+      [
+        "BenQ ScreenBar Original",
+        "~740 lux (a 45 cm)",
+        "Táctil en barra + Sensor luz",
+        "No (solo luz frontal asimétrica)",
+        "USB-A 5V / 1A (5 W)"
+      ],
+      [
+        "BenQ e-Reading Desk Lamp",
+        "Hasta 1800 lux (en centro)",
+        "Dial metálico superior + Sensor luz",
+        "Brazo articulado de amplia cobertura (90 cm)",
+        "Adaptador de corriente AC/DC 18 W"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BenQ ScreenBar Pro Barra de Luz para Monitor",
+      "badge": "Mejor en Productividad",
+      "bestFor": "Jornadas largas de teletrabajo, programadores y editores que buscan encendido automático y máxima cobertura en el escritorio",
+      "powerAndLumens": "15 W máx · 1000 lux centrales (cobertura 85 x 50 cm)",
+      "kelvinAndCri": "2700K – 6500K · CRI > 95 · Cero parpadeo IEEE 1789",
+      "protocolOrSocket": "USB-C con adaptador de pared incluido · Pinza compatible 0,43–6,5 cm",
+      "priceRange": "135–149 € / $",
+      "keySpecs": [
+        "Sensor ultrasónico de presencia: enciende al sentarte y apaga a los 5 min",
+        "Pinza patentada de tercera generación compatible con monitores curvos y webcam",
+        "Iluminación asimétrica de amplio espectro (1000 lux reales)",
+        "Ajuste automático de brillo según luz ambiental de la sala"
+      ],
+      "pros": [
+        "Incluye adaptador de corriente dedicado para entregar toda la potencia sin fallos USB",
+        "La pinza no presiona los biseles ultrafinos ni tapa cámaras web",
+        "Cobertura lateral mucho más amplia que la Original y la Halo"
+      ],
+      "cons": [
+        "No incluye mando inalámbrico separado ni luz trasera ambiental",
+        "Precio elevado frente a barras genéricas"
+      ],
+      "analysis": "La BenQ ScreenBar Pro representa la evolución más práctica de la gama de barras de monitor. A diferencia de la generación anterior, abandona la alimentación limitada a 5 W y da el salto a USB-C con un adaptador de pared incluido en la caja, lo que le permite alcanzar unos contundentes 1000 lux sobre un área de trabajo de 85 x 50 cm. Su gran acierto ergonómico es el sensor ultrasónico integrado: detecta cuando te sientas frente al ordenador para encender la barra automáticamente y la apaga tras cinco minutos de ausencia. Además, su nueva pinza con contrapeso se adapta a monitores de entre 0,43 y 6,5 cm de grosor (incluidos paneles curvos 1000R) sin ejercer presión peligrosa sobre la pantalla ni estorbar si montas una webcam encima.",
+      "queryES": "BenQ ScreenBar Pro lampara monitor",
+      "queryUS": "BenQ ScreenBar Pro monitor light bar"
+    },
+    {
+      "name": "BenQ ScreenBar Halo Barra con Luz Trasera",
+      "badge": "Mejor Setup Nocturno",
+      "bestFor": "Quienes trabajan o juegan de noche con la luz de la habitación apagada y buscan máximo confort visual",
+      "powerAndLumens": "6.5 W · ~800 lux frontales + luz ambiental trasera",
+      "kelvinAndCri": "2700K – 6500K · CRI > 95",
+      "protocolOrSocket": "USB-A (5V / 1.5A mínimo) + Mando inalámbrico RF",
+      "priceRange": "159–169 € / $",
+      "keySpecs": [
+        "Doble fuente LED: barra frontal asimétrica + retroiluminación trasera",
+        "Mando inalámbrico circular metálico con memoria de favorito",
+        "Compatible con monitores planos y curvos (1000R–1800R)",
+        "Cero reflejos en pantalla gracias a su reflector óptico de aluminio"
+      ],
+      "pros": [
+        "La luz trasera reduce drásticamente el contraste entre el monitor brillante y la pared oscura",
+        "El dial inalámbrico es comodísimo para regular brillo y Kelvin sin estirar el brazo",
+        "Acabado premium en aluminio cepillado"
+      ],
+      "cons": [
+        "El mando utiliza 3 pilas AAA (no es recargable por USB-C) y entra en reposo frecuente",
+        "No incluye enchufe de pared; exige puerto USB de al menos 1.5 A"
+      ],
+      "analysis": "La BenQ ScreenBar Halo sigue siendo la favorita de los setups minimalistas y nocturnos gracias a dos elementos diferenciales: su módulo LED trasero (bias lighting) y su mando giratorio inalámbrico. Cuando trabajas a oscuras, mirar un monitor brillante rodeado de una pared negra fatiga la pupila por el alto contraste; la luz trasera de la Halo baña suavemente la pared posterior y elimina esa tensión ocular sin generar brillos en el panel. Su óptica frontal asimétrica mantiene intacta la precisión del color (CRI > 95) sobre el teclado y cuadernos. Su punto débil frente a la nueva ScreenBar Pro es que depende de un puerto USB capaz de entregar 1.5 A estables y que el dial inalámbrico consume tres pilas AAA cada varios meses, además de requerir un toque para despertar antes de girar.",
+      "queryES": "BenQ ScreenBar Halo lampara monitor",
+      "queryUS": "BenQ ScreenBar Halo monitor light bar"
+    },
+    {
+      "name": "BenQ ScreenBar Original (Plus / Estándar)",
+      "badge": "Mejor Calidad-Precio BenQ",
+      "bestFor": "Escritorios compactos de 100–120 cm y usuarios que quieren la óptica asimétrica BenQ al menor coste",
+      "powerAndLumens": "5 W · ~740 lux centrales",
+      "kelvinAndCri": "2700K – 6500K (8 niveles Kelvin) · CRI > 95",
+      "protocolOrSocket": "USB-A 5V / 1A · Botones táctiles en la barra",
+      "priceRange": "99–115 € / $",
+      "keySpecs": [
+        "Óptica asimétrica original que ilumina solo el escritorio y nunca la pantalla",
+        "Sensor de luz ambiental integrado con botón de atenuación automática",
+        "Alimentación sencilla desde casi cualquier puerto USB del monitor o PC",
+        "Diseño ligero y compacto de 45 cm de ancho"
+      ],
+      "pros": [
+        "Consume solo 5 W y funciona sin problemas desde el USB del propio monitor",
+        "Misma calidad cromática CRI > 95 que sus hermanas mayores",
+        "Ocupa cero espacio en la mesa"
+      ],
+      "cons": [
+        "Menos compatible con monitores muy curvos o biseles traseros irregulares",
+        "Sin luz trasera ni sensor de presencia"
+      ],
+      "analysis": "La BenQ ScreenBar Original fue el producto que popularizó las barras de luz asimétricas para monitor y, años después, mantiene una vigencia envidiable para escritorios estándar con pantallas planas de 24 a 27 pulgadas. Con apenas 5 W de consumo, logra entregar más de 700 lux en la zona de escritura y teclado manteniendo un CRI superior a 95 y cero parpadeo. Su gran ventaja frente a alternativas baratas de 30–40 euros radica en la geometría del reflector interno: corta el haz justo antes de tocar el panel mate o brillante del monitor, evitando esa neblina blanquecina que arruina el contraste en las barras económicas. Si no necesitas retroiluminación trasera ni mando inalámbrico, ofrece el corazón óptico de BenQ por unos 50 euros menos que la Halo.",
+      "queryES": "BenQ ScreenBar lampara monitor LED",
+      "queryUS": "BenQ ScreenBar LED monitor light"
+    },
+    {
+      "name": "BenQ e-Reading Desk Lamp (Lámpara de Escritorio)",
+      "badge": "Mejor para Dibujo y Lectura",
+      "bestFor": "Mesas de arquitectura, lectura en papel, manualidades o setups con doble monitor donde una barra no cabe",
+      "powerAndLumens": "18 W · hasta 1800 lux centrales · 900 lm",
+      "kelvinAndCri": "2700K – 5700K · CRI > 95",
+      "protocolOrSocket": "Base pesada de escritorio · Enchufe AC/DC incluido",
+      "priceRange": "189–215 € / $",
+      "keySpecs": [
+        "Cabezal curvo 'Smile' diseñado para cubrir mesas de hasta 90 cm de ancho",
+        "Brazo articulado de aluminio con rótula esférica de precisión",
+        "Control rotativo superior para ajustar brillo y temperatura al instante",
+        "Sensor ambiental con modos dedicados para lectura en pantalla y papel"
+      ],
+      "pros": [
+        "Cobertura homogénea un 150 % más ancha que una lámpara de escritorio tradicional",
+        "Potencia muy superior (hasta 1800 lux) para dibujo técnico, costura o estudio",
+        "No depende de ningún monitor ni ocupa el bisel de la pantalla"
+      ],
+      "cons": [
+        "Base pesada que ocupa espacio real sobre el escritorio",
+        "Precio elevado cercano a los 200 euros"
+      ],
+      "analysis": "La BenQ e-Reading Desk Lamp no compite por el bisel del monitor, sino que sustituye al flexo tradicional con una ingeniería óptica sobresaliente. Su característico cabezal curvo de aluminio reparte la luz de forma elíptica a lo largo de 90 centímetros de escritorio, logrando una transición suave entre el centro de trabajo y los laterales sin crear un círculo cegador en medio del folio. Al entregar hasta 1800 lux con un CRI superior a 95, resulta imbatible para ilustradores, estudiantes de arquitectura, lectura prolongada de libros o mesas amplias con dos pantallas donde una única barra centrada dejaría un lado en penumbra. Su rótula esférica permite dirigir el haz con un dedo y mantener la posición firme durante años sin que el brazo ceda.",
+      "queryES": "BenQ e-Reading Desk Lamp lampara escritorio",
+      "queryUS": "BenQ e-Reading LED Desk Lamp"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué la óptica asimétrica BenQ evita la fatiga ocular frente a un flexo normal",
+      "level": 2,
+      "paragraphs": [
+        "Un flexo convencional emite luz en forma de cono simétrico: si lo colocas detrás o al lado del portátil, parte del haz rebota directamente contra el cristal de la pantalla y parte entra de forma oblicua en tus ojos. Para compensarlo, tendemos a subir el brillo del monitor, acelerando el cansancio visual al final de la jornada.",
+        "Las barras ScreenBar utilizan un reflector parabólico asimétrico diseñado con precisión milimétrica. Todo el flujo luminoso de los diodos LED queda dirigido hacia abajo en un ángulo controlado hacia el teclado, el ratón y los documentos, dejando la superficie del monitor completamente libre de reflejos. Al mantener una iluminancia uniforme de 500 a 1000 lux sobre la mesa, tus pupilas no tienen que reajustarse constantemente entre la pantalla brillante y el teclado oscuro."
+      ],
+      "bullets": [
+        "Cumplen la norma europea EN 12464-1 para puestos de trabajo con pantalla (mínimo 500 lux en plano de trabajo).",
+        "Drivers libres de parpadeo (flicker-free) certificados bajo estándar IEEE 1789.",
+        "Índice de reproducción cromática CRI > 95 para no falsear colores en bocetos, telas o fotografías impresas."
+      ]
+    },
+    {
+      "heading": "Compatibilidad con monitores curvos, ultrapanorámicos y webcams",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un monitor curvo (1800R, 1500R o 1000R) o un panel ultrawide de 34 a 49 pulgadas, la elección del modelo importa mucho. La ScreenBar Original posee una pinza pensada para biseles planos estándar y puede quedar inestable o proyectar un ligero halo en los extremos de monitores muy curvados.",
+        "Para pantallas curvas o gruesas, la ScreenBar Halo incluye un accesorio adaptador específico, mientras que la ScreenBar Pro estrena una pinza de tercera generación con rango de apertura de 0,43 a 6,5 cm que abraza sin esfuerzo tanto paneles OLED ultrafinos como monitores gaming robustos. Además, si usas webcam externa sobre el monitor, la ScreenBar Pro y la Halo permiten apoyar la cámara sobre la propia carcasa plana de la barra o mediante el soporte magnético accesorio."
+      ],
+      "callout": {
+        "label": "Advertencia eléctrica USB",
+        "text": "Nunca conectes la ScreenBar Halo a un puerto USB 2.0 antiguo del teclado o de un hub pasivo sin alimentación: al exigir 1,5 A de pico al encender ambos LEDs (frontal y trasero), la barra parpadeará o se apagará sola. Usa un cargador de pared USB de 5V/2A."
+      }
+    },
+    {
+      "heading": "Consumo eléctrico y vida útil real de los diodos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque su precio es superior al de barras genéricas, las lámparas BenQ están diseñadas para durar más de 50 000 horas de uso continuo (más de 15 años a razón de 8 horas diarias). Su cuerpo íntegro de aleación de aluminio actúa como disipador pasivo silencioso, evitando que los LED se degraden por calor.",
+        "En términos de gasto energético, incluso el modelo más potente —la ScreenBar Pro a 15 W al 100 % de brillo durante 8 horas al día— consume apenas 3,6 kWh al mes (alrededor de 0,65 € / $ mensuales), y gracias a su sensor de presencia ultrasónico evita quedarse encendida toda la noche por descuido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra: cuál de las 4 BenQ encaja en tu escritorio",
+    "paragraphs": [
+      "Elige la BenQ ScreenBar Pro si teletrabajas muchas horas, quieres olvidarte de encender y apagar la luz gracias al sensor ultrasónico y buscas la máxima anchura de iluminación (85 x 50 cm) con adaptador de pared incluido. Es la compra más redonda de la gama actual.",
+      "Quédate con la BenQ ScreenBar Halo si tu prioridad es jugar, editar vídeo o leer de noche con la habitación a oscuras y valoras el confort de la luz trasera y el dial inalámbrico. Opta por la Original si tienes un monitor plano estándar y presupuesto más ajustado, o por la e-Reading Desk Lamp si dibujas, lees libros físicos a diario o trabajas con dos monitores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Merece la pena pagar la diferencia de una BenQ ScreenBar frente a la barra de Xiaomi?",
+      "answer": "La Xiaomi Mi Computer Monitor Light Bar ofrece una excelente relación calidad-precio por unos 40–50 €, pero alcanza alrededor de 500 lux, tiene menor uniformidad lateral y carece de adaptador de pared o sensor de presencia. Las BenQ duplican la iluminancia (hasta 1000 lux en la Pro), ofrecen CRI > 95 real certificado y mejor recorte óptico en pantallas brillantes."
+    },
+    {
+      "question": "¿La ScreenBar Pro funciona con cualquier monitor curvo?",
+      "answer": "Sí. Su pinza renovada admite grosores desde 0,43 cm hasta 6,5 cm y es compatible con la gran mayoría de monitores curvos de 1000R a 1800R sin dañar paneles OLED ni IPS sin marco."
+    },
+    {
+      "question": "¿La luz trasera de la ScreenBar Halo puede encenderse de forma independiente?",
+      "answer": "Sí. Desde el mando inalámbrico puedes alternar entre solo luz frontal, solo luz trasera ambiental, o ambas encendidas simultáneamente, ajustando el nivel de brillo y la temperatura Kelvin."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "tabla-temperatura-color-kelvin-1800k-a-6500k"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": 64,
+  "slug": "como-conectar-dos-sensores-movimiento-en-paralelo-pasillo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Cómo Conectar Dos Sensores de Movimiento en Paralelo en un Pasillo o Escalera",
+  "metaDescription": "Cableado exacto uniendo salidas L' en paralelo para encender las mismas lámparas desde los dos extremos sin cortocircuitos ni realimentaciones.",
+  "primaryKeyword": "conectar dos sensores de movimiento en paralelo",
+  "secondaryKeywords": [
+    "conectar dos sensores de movimiento en paralelo guia",
+    "conectar dos sensores de movimiento en paralelo calculo",
+    "conectar dos sensores de movimiento en paralelo consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Sensores PIR 230V / 120V (3 hilos)",
+    "lumensRange": "Carga LED hasta 300–400 W",
+    "kelvinRange": "Compatible con cualquier lámpara",
+    "criOrIp": "IP20 interior · IP44/IP54 garaje",
+    "keyAlert": "Ambos sensores deben compartir exactamente la misma fase (L) y el mismo neutro (N) antes de unir sus salidas L'."
+  },
+  "amazonBrandsModels": [
+    "Steinel IS 1 / Garza 360°"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1658,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar dos sensores de movimiento en paralelo y controlar las mismas lámparas desde ambos extremos de un pasillo o escalera, alimenta los dos detectores con la misma fase (L) y el mismo neutro (N), y une sus bornes de salida conmutada (L' o A) mediante un cable puente hacia la fase de las luminarias. Así, cuando cualquiera de los dos detecte presencia, cerrará el circuito sin provocar cortocircuitos.",
+  "comparisonTable": {
+    "caption": "Identificación de bornes y función eléctrica en conexión paralelo de sensores PIR",
+    "headers": [
+      "Borne del sensor",
+      "Color habitual (EU / LATAM)",
+      "Conexión en Sensor 1 y Sensor 2",
+      "Destino final del conductor",
+      "Regla de seguridad"
+    ],
+    "rows": [
+      [
+        "L (Fase de entrada)",
+        "Marrón o Negro / Negro",
+        "Unidos a la misma línea de fase",
+        "Magnetotérmico de alumbrado (10A)",
+        "Nunca mezclar fases distintas (trifásica)"
+      ],
+      [
+        "N (Neutro)",
+        "Azul / Blanco",
+        "Puenteados en paralelo",
+        "Barra de neutro y neutro de lámparas",
+        "Imprescindible en sensores de 3 hilos"
+      ],
+      [
+        "L' o A (Salida conmutada)",
+        "Rojo o Negro / Rojo",
+        "Unidos entre sí en regleta",
+        "Borne de fase de los focos o plafones",
+        "Usar sensores con relé mecánico, no triac"
+      ],
+      [
+        "PE (Tierra, si existe)",
+        "Verde-Amarillo / Verde",
+        "No suele llevar el sensor PIR",
+        "Carcasa metálica de luminarias",
+        "Continuidad obligatoria en portalámparas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinel IS 1 Detector de Movimiento PIR 120°",
+      "badge": "Referencia Profesional",
+      "bestFor": "Pasillos largos, rellanos de escalera y portales donde se conectan dos o más unidades en paralelo",
+      "powerAndLumens": "Soporta hasta 500 W carga óhmica / 300 W LED",
+      "kelvinAndCri": "Sensor crepuscular 2–2000 lux · Temporizador 8 s – 35 min",
+      "protocolOrSocket": "220–240 V AC (3 hilos con relé mecánico) · IP54",
+      "priceRange": "20–26 € / $",
+      "keySpecs": [
+        "Relé mecánico libre de fugas compatible con LED",
+        "Alcance frontal de hasta 10 m y giro de cabezal 30°",
+        "Regulación de sensibilidad lumínica (lux) y tiempo",
+        "Bornes amplios para cable rígido o flexible de 1,5 mm²"
+      ],
+      "pros": [
+        "Admite conexión en paralelo de varios sensores sin parpadeos",
+        "Protección IP54 apta para pasillos semiexteriores o garajes",
+        "No produce zumbidos ni enciende débilmente los LED apagados"
+      ],
+      "cons": [
+        "No funciona en instalaciones antiguas de solo 2 hilos sin neutro",
+        "Requiere montaje en superficie o caja de derivación visible"
+      ],
+      "analysis": "El Steinel IS 1 destaca frente a detectores económicos de 2 hilos porque incorpora un relé electromecánico de corte limpio capaz de conmutar cargas LED capacitivas sin generar corrientes residuales. Al instalar dos unidades en paralelo en los extremos de un pasillo de 8 a 15 metros, su cabezal orientable permite ajustar el lóbulo de detección de 120° para evitar falsos disparos si hay puertas abiertas hacia dormitorios. Sus bornes admiten perfectamente conductores de 1,5 mm² duplicados o conectados mediante regleta, y el ajuste independiente de umbral crepuscular (de 2 a 2000 lux) garantiza que las bombillas de 806 lm o los downlights del techo solo se activen cuando falta luz natural. Si buscas un modelo de techo empotrable de 360°, la alternativa Garza 360° ofrece el mismo esquema de 3 hilos (L, N, L') a menor coste.",
+      "queryES": "Steinel IS 1 detector movimiento infrarrojos",
+      "queryUS": "Steinel IS 1 motion detector sensor"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los dos sensores deben tener relé y compartir la misma fase",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pelar un solo cable, verifica que ambos detectores pertenezcan al mismo circuito de alumbrado (mismo magnetotérmico de 10 A en España o breaker de 15 A en América). En viviendas o edificios con acometida trifásica, conectar un sensor a la fase R y otro a la fase S provocaría un cortocircuito directo de 400 V (o 208 V) en el instante en que ambos se activaran simultáneamente y unieran sus salidas L'.",
+        "El segundo requisito técnico es que los sensores sean de 3 hilos (L, N, L') con relé mecánico interno. Los detectores antiguos de 2 hilos —diseñados para sustituir interruptores simples sin cable neutro— dejan pasar una pequeña corriente a través de las bombillas para alimentar su propia electrónica. Si conectas dos modelos de 2 hilos en paralelo con lámparas LED de 7 W a 12 W, las luminarias parpadearán o quedarán ligeramente encendidas de forma permanente."
+      ],
+      "bullets": [
+        "Verifica con un multímetro que entre los bornes L de ambos puntos haya 0 V antes de empezar.",
+        "Descarta sensores de estado sólido (triac) si vas a controlar tiras LED o drivers electrónicos en paralelo.",
+        "La sección reglamentaria para alumbrado en España (REBT) es 1,5 mm² (calibre 14 AWG en sistemas de 120 V)."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si el sensor hace un pequeño 'clic' audible al detectar movimiento, lleva relé mecánico y es totalmente seguro para unir varias salidas L' en paralelo con cargas LED."
+      }
+    },
+    {
+      "heading": "Esquema paso a paso para cablear dos detectores en paralelo",
+      "level": 2,
+      "paragraphs": [
+        "El circuito funciona exactamente igual que una puerta lógica OR: basta con que el Sensor 1 o el Sensor 2 cierre su contacto interno para que llegue tensión a la lámpara. Si ambos detectan a la vez porque una persona camina por el centro del pasillo, las dos salidas L' entregan la misma fase en el mismo punto eléctrico, sin diferencia de potencial ni retorno dañino.",
+        "Para ejecutar el empalme de forma limpia, lleva tres conductores hasta el primer sensor (L, N y retorno L'), y prolonga esos mismos tres conductores hasta el segundo sensor. En instalaciones existentes con dos interruptores conmutados antiguos, puedes reutilizar los dos hilos viajeros que iban entre mecanismos: uno servirá para llevar la fase directa L al segundo sensor y el otro para traer su salida L' de vuelta a la caja de registro."
+      ],
+      "bullets": [
+        "Paso 1: Corta la corriente general en el cuadro eléctrico y comprueba ausencia de tensión.",
+        "Paso 2: Conecta el cable de fase (marrón/negro) al borne L del Sensor 1 y puentéalo hasta el borne L del Sensor 2.",
+        "Paso 3: Conecta el cable neutro (azul/blanco) al borne N de ambos sensores y también al borne neutro de las luminarias.",
+        "Paso 4: Une el borne L' (o A) del Sensor 1 con el borne L' del Sensor 2 y llévalos juntos al borne de fase de las lámparas."
+      ]
+    },
+    {
+      "heading": "Ajuste de temporizadores, umbral lux y cálculo de carga LED",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual tras cablear correctamente el paralelo es dejar descompensados los tiempos de encendido. Si el Sensor 1 está ajustado a 30 segundos y el Sensor 2 a 2 minutos, al entrar por el lado del Sensor 1 la luz se apagará rápido, mientras que al entrar por el extremo opuesto tardará cuatro veces más. Iguala ambos potenciómetros de tiempo (TIME) entre 45 y 90 segundos para pasillos de tránsito y entre 2 y 3 minutos para escaleras de varias plantas.",
+        "Respecto a la potencia conectada, la mayoría de detectores domésticos soportan 1000 W en lámparas halógenas, pero limitan la carga LED a 200 W o 300 W debido al pico de corriente de arranque (inrush current) de los condensadores de los drivers. Si un pasillo tiene 6 downlights LED de 12 W (72 W totales), estás muy por debajo del límite; nunca superes el 60 % de la potencia LED declarada por el fabricante para evitar que los contactos del relé queden soldados."
+      ],
+      "callout": {
+        "label": "Dato técnico de consumo",
+        "text": "Dos sensores PIR en reposo consumen alrededor de 0,5 W cada uno (1 W en total), lo que equivale a unos 0,72 kWh al mes: menos de 0,15 € / $ mensuales de gasto continuo."
+      }
+    },
+    {
+      "heading": "Cómo añadir un interruptor manual de encendido continuo (opcional)",
+      "level": 2,
+      "paragraphs": [
+        "En pasillos de trabajo, limpieza o mudanzas suele ser útil forzar el encendido permanente sin esperar a que expire el temporizador. Para lograrlo, basta con intercalar un interruptor unipolar estándar en paralelo con las salidas L' de los sensores: su entrada se conecta a la misma fase L y su salida va directamente a la línea común L' de las lámparas.",
+        "Cuando ese interruptor esté cerrado, las bombillas permanecerán encendidas de forma indefinida independientemente de lo que detecten los sensores PIR. Al volver a abrirlo, el control automático por movimiento recupera el mando al instante sin desconfigurar los temporizadores."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de comprobación antes de dar tensión",
+    "paragraphs": [
+      "Antes de cerrar las tapas de los sensores y subir el magnetotérmico, revisa que no haya hilos de cobre expuestos fuera de las regletas y que las cubiertas de plástico queden bien fijadas. Ajusta inicialmente el dial de luminosidad (LUX) al símbolo del sol para probar el funcionamiento de día, caminando desde ambos extremos del pasillo para verificar que las zonas de cobertura se solapan en el centro.",
+      "Una vez comprobado el disparo correcto desde los dos lados, gira el dial LUX hacia la luna hasta encontrar el punto exacto de penumbra en el que deseas que empiece a actuar la iluminación automática. Si necesitas cubrir pasillos en forma de L o con zonas ciegas tras columnas, recuerda que puedes añadir un tercer sensor exactamente con la misma regla de paralelo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se queman los sensores si ambos detectan movimiento al mismo tiempo?",
+      "answer": "No. Al estar alimentados por la misma fase (L) y unir sus salidas conmutadas (L'), cuando ambos relés se cierran a la vez simplemente ponen en paralelo dos contactos que llevan exactamente el mismo potencial eléctrico. No existe diferencia de voltaje entre ellos, por lo que no circula corriente de cortocircuito ni se dañan las placas electrónicas."
+    },
+    {
+      "question": "¿Puedo conectar un sensor PIR y un sensor radar mmWave en paralelo?",
+      "answer": "Sí, siempre que ambos funcionen a la misma tensión de red (230 V o 120 V), dispongan de salida por relé mecánico de 3 hilos (L, N, L') y estén conectados a la misma fase y neutro. Esta combinación es muy útil cuando hay un tramo recto largo cubierto por PIR y una esquina ciega cubierta por radar."
+    },
+    {
+      "question": "¿Por qué las bombillas LED parpadean o no se apagan del todo con dos sensores?",
+      "answer": "Ocurre cuando se utilizan sensores de 2 hilos (sin neutro) o modelos electrónicos con salida por triac en lugar de relé mecánico. Estos dispositivos dejan pasar una corriente residual de unos pocos miliamperios que carga el condensador de las bombillas LED. La solución definitiva es cambiar a sensores de 3 hilos con relé o instalar un condensador compensador (bypass) en paralelo con la primera lámpara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "mejores-luces-nocturnas-sensor-movimiento-pasillos-armarios",
+    "mejores-sensores-presencia-humana-mmwave-domotica"
+  ]
+}

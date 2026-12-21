@@ -1,0 +1,170 @@
+{
+  "id": 184,
+  "slug": "como-configurar-comportamiento-tras-corte-luz-bombillas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Cómo Evitar que las Bombillas Inteligentes se Enciendan Tras un Corte de Luz",
+  "metaDescription": "Activa el ajuste Power-On Behavior (Último Estado o Apagado) en Philips Hue, Tapo, WiZ, Xiaomi y Govee para no despertarte a las 3 AM.",
+  "primaryKeyword": "bombillas inteligentes se encienden tras corte de luz",
+  "secondaryKeywords": [
+    "bombillas inteligentes se encienden tras corte de luz guia",
+    "bombillas inteligentes se encienden tras corte de luz calculo",
+    "bombillas inteligentes se encienden tras corte de luz consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips Hue White & Color"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Zigbee / Wi-Fi / Matter",
+    "lumensRange": "806 – 1600 lm",
+    "kelvinRange": "2000K – 6500K + RGB",
+    "criOrIp": "Memoria EEPROM no volátil",
+    "keyAlert": "Si configuras el modo 'Mantener apagada' tras corte eléctrico, un interruptor de pared normal dejará de encender la bombilla con un solo clic."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1400,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que tus bombillas inteligentes se enciendan solas al volver la electricidad de madrugada, entra en los ajustes de cada dispositivo dentro de su aplicación oficial y cambia el parámetro 'Comportamiento al encender' (Power-On Behavior) de 'Encendido predeterminado' a 'Recuperar último estado' o 'Permanecer apagada'.",
+  "comparisonTable": {
+    "caption": "Ruta exacta de configuración del ajuste Power-On Behavior en los principales ecosistemas",
+    "headers": [
+      "Marca / Ecosistema",
+      "Ruta exacta en la aplicación",
+      "Opciones disponibles",
+      "Soporte para recuperar apagado"
+    ],
+    "rows": [
+      [
+        "Philips Hue (Bridge / BT)",
+        "Ajustes > Luces > [Bombilla] > Comportamiento al encender",
+        "Predeterminado / Recuperar último estado / Personalizado",
+        "Sí (mantiene el estado previo al corte)"
+      ],
+      [
+        "TP-Link Tapo (L530E / L535E)",
+        "Dispositivo > Engranaje > Estado predeterminado",
+        "Último estado / Estado personalizado",
+        "Sí (permite fijar Apagado o Último estado)"
+      ],
+      [
+        "WiZ (v2 App)",
+        "Ajustes > Luces > [Bombilla] > WiZclick / Protección cortes",
+        "Encendido WiZclick o Recuperar tras corte",
+        "Sí (activando Recuperación de fallo eléctrico)"
+      ],
+      [
+        "Xiaomi / Yeelight",
+        "Dispositivo > Menú (...) > Estado predeterminado de luz",
+        "Encender / Recuperar estado automático",
+        "Sí (requiere firmware actualizado)"
+      ],
+      [
+        "Govee Home",
+        "Dispositivo > Engranaje > Estado tras encendido (en modelos compatibles)",
+        "Encendido / Último estado",
+        "Parcial (depende del modelo y revisión)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue White & Color",
+      "badge": "Memoria más fiable",
+      "bestFor": "Dormitorios y viviendas con microcortes frecuentes donde se busca fiabilidad total",
+      "powerAndLumens": "11W (equiv. 75W) · 1100 lm (100 lm/W)",
+      "kelvinAndCri": "2000K – 6500K + 16M colores · CRI ≥ 80",
+      "protocolOrSocket": "E27 / E26 · Zigbee + Bluetooth + Matter (vía Bridge)",
+      "priceRange": "45–55 € / $",
+      "keySpecs": [
+        "Memoria EEPROM interna para Power Loss Recovery por bombilla",
+        "Compatible con doble pulso rápido de seguridad en interruptor",
+        "Regulación estable hasta el 1% en escenas nocturnas",
+        "Actualizaciones de firmware automáticas vía Hue Bridge"
+      ],
+      "pros": [
+        "Permite elegir 'Recuperar último estado' con respuesta instantánea sin depender del router",
+        "Un doble clic rápido en el interruptor de pared fuerza el encendido de emergencia si falla el móvil",
+        "Regulación mínima ultrabaja ideal para pasillos y habitaciones"
+      ],
+      "cons": [
+        "Precio muy superior al de alternativas Wi-Fi como Tapo o WiZ",
+        "Requiere Hue Bridge para automatizaciones avanzadas y Matter"
+      ],
+      "analysis": "Philips Hue fue uno de los primeros fabricantes en implementar de serie la memoria no volátil de recuperación ante cortes eléctricos tras las quejas masivas de usuarios que se despertaban con el dormitorio al 100% de brillo. La ventaja técnica de las Hue White & Color de generación actual (800 lm y 1100 lm) radica en que almacenan el parámetro Power-On Behavior directamente en la memoria interna del chip Zigbee, no en la nube. Si se va la luz y vuelve sin que haya internet o mientras el router tarda dos minutos en reiniciar, la bombilla consulta su propio registro local en menos de 100 milisegundos y permanece apagada si así estaba antes del corte.",
+      "queryES": "Philips Hue White and Color Ambiance E27",
+      "queryUS": "Philips Hue White and Color Ambiance E26"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los fabricantes activan el encendido automático de fábrica",
+      "level": 2,
+      "paragraphs": [
+        "El motivo por el que casi cualquier bombilla inteligente nueva se enciende al 100% en blanco cálido o neutro tras un corte eléctrico no es un fallo de programación, sino una decisión de usabilidad para el interruptor físico de la pared. El usuario promedio sigue accionando el interruptor tradicional al entrar en una habitación. Si la bombilla recordara por defecto el último estado 'apagado' realizado desde el móvil o Alexa, al apagar y volver a encender el interruptor de pared la luz seguiría apagada y parecería averiada.",
+        "Por ese motivo, el firmware de fábrica prioriza que cortar y restituir la corriente actúe como un encendido manual inmediato. El efecto secundario indeseado aparece cuando ocurre un microcorte de medio segundo en la red eléctrica o salta el diferencial de madrugada: todas las bombillas de la casa interpretan que alguien ha pulsado el interruptor y se iluminan al máximo brillo simultáneamente."
+      ],
+      "callout": {
+        "label": "Precaución con interruptores físicos",
+        "text": "Si dejas configurado 'Último estado' y apagaste la bombilla desde la app, al pulsar el interruptor tradicional de la pared una sola vez no encenderá. En Philips Hue y WiZ puedes forzar el encendido realizando un apagado-encendido rápido dos veces seguidas."
+      }
+    },
+    {
+      "heading": "Diferencia entre Último Estado, Apagado y Encendido Personalizado",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de la marca, la aplicación ofrece hasta tres modos de recuperación ante un corte eléctrico. 'Recuperar último estado' (Power Loss Recovery) guarda en la memoria EEPROM de la bombilla si estaba encendida o apagada antes del apagón, además de su color e intensidad. Si estabas viendo una película con la luz apagada y se va la electricidad a las 3:00 AM, al volver permanecerá apagada; si estabas leyendo con la luz al 40%, volverá exactamente al 40%.",
+        "La segunda opción es 'Estado personalizado' o 'Permanecer apagada', disponible en modelos como TP-Link Tapo o Philips Hue. Resulta muy útil en dormitorios infantiles o habitaciones de invitados donde no quieres que un corte eléctrico despierte a nadie bajo ninguna circunstancia, aunque obliga a controlar siempre la luz mediante interruptor inteligente inalámbrico, mando o voz. La tercera vía en ecosistemas como WiZ consiste en activar la 'Protección contra cortes eléctricos': distingue entre un corte breve accidental y una pulsación deliberada del interruptor."
+      ],
+      "bullets": [
+        "En dormitorios: configura 'Último estado' o 'Personalizado al 1% en rojo/ámbar' si usas el interruptor de pared ocasionalmente.",
+        "En pasillos y salones con interruptores físicos tradicionales: mantén el modo 'Encendido personalizado al 60% y 2700K' si prefieres que el interruptor funcione siempre.",
+        "En segundas residencias: evita el encendido predeterminado al 100%, ya que un microcorte puede dejar la casa iluminada durante semanas."
+      ]
+    },
+    {
+      "heading": "Qué hacer si tus bombillas Wi-Fi económicas no tienen memoria de corte",
+      "level": 2,
+      "paragraphs": [
+        "Algunas bombillas Wi-Fi de marca blanca basadas en plataformas genéricas Tuya/Smart Life o modelos antiguos de primera generación carecen de ajuste Power-On Behavior en su firmware. En ese caso, si sufres microcortes habituales en tu zona, existen dos soluciones prácticas sin tener que tirar las bombillas.",
+        "La primera consiste en crear una automatización de respaldo en Alexa, Google Home o Home Assistant: si el estado de la bombilla cambia a 'Encendido' durante la franja horaria de 01:00 a 07:00 (o cuando no hay nadie en casa según geolocalización), el sistema envía orden de apagado automático tras unos segundos. Tiene un pequeño inconveniente: tras un apagón largo, el router Wi-Fi tarda entre 60 y 120 segundos en recuperar conexión, tiempo durante el cual la luz permanecerá encendida. La segunda solución definitiva es sustituir las bombillas del dormitorio por modelos con memoria local Zigbee, Matter o Tapo/WiZ actualizados."
+      ]
+    },
+    {
+      "heading": "Cómo combinar bombillas inteligentes e interruptores sin perder el control",
+      "level": 2,
+      "paragraphs": [
+        "Para disfrutar de la protección contra apagones sin condenar a las visitas a usar el teléfono móvil, la mejor arquitectura doméstica separa la alimentación continua de la orden de encendido. Puedes instalar un botón inalámbrico (como el Philips Hue Dimmer Switch, el Tapo S200B o un pulsador Zigbee) justo al lado o encima del mecanismo existente, manteniendo el interruptor de pared puenteado o bloqueado con una tapa protectora.",
+        "De esta forma, la bombilla recibe corriente ininterrumpida las 24 horas y puedes configurar sin miedo el modo 'Recuperar último estado' en todas las estancias. Cualquier persona que entre en la habitación pulsará el botón inalámbrico con total naturalidad, y si ocurre un corte eléctrico a medianoche la casa seguirá completamente a oscuras al restablecerse el suministro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las bombillas inteligentes tardan varios días en gastar su memoria o fallan tras varios microcortes seguidos?",
+      "answer": "Algunas marcas como WiZ utilizan una secuencia de dos o tres cortes rápidos para diferenciar un apagón del interruptor físico; si la compañía eléctrica realiza tres microcortes en menos de cinco segundos, la bombilla puede interpretar que has accionado el modo de emparejamiento o el encendido de emergencia."
+    },
+    {
+      "question": "¿Se pierde la configuración de corte de luz si cambio de router o de contraseña Wi-Fi?",
+      "answer": "No debería perderse si el ajuste se guarda en la memoria local de la bombilla (como ocurre en Hue, Tapo o Matter), pero si haces un reseteo de fábrica encendiendo y apagando cinco veces seguidas para vincularla a una red nueva, todos los parámetros vuelven a los valores predeterminados y tendrás que reactivar 'Último estado' en la app."
+    },
+    {
+      "question": "¿Las bombillas compatibles con Matter tienen ajuste de comportamiento tras corte de luz?",
+      "answer": "El estándar Matter contempla el atributo StartUpOnOff dentro del clúster On/Off, aunque no todas las apps controladoras (como Apple Home o Google Home) muestran el selector en su interfaz. Por ello conviene configurar primero el ajuste desde la aplicación nativa del fabricante (Tapo, Nanoleaf, Hue) y después operar el día a día desde Matter."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

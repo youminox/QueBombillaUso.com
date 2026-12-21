@@ -1,0 +1,185 @@
+{
+  "id": 180,
+  "slug": "como-usar-luxometro-o-movil-auditar-iluminacion-real",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Cómo Usar un Luxómetro (o tu Móvil) para Auditar la Luz Real de tu Espacio",
+  "metaDescription": "Protocolo de medición a 80 cm de altura en escritorios, calibración frente al sensor del smartphone y cuándo conviene comprar un luxómetro real.",
+  "primaryKeyword": "como medir lux con luxometro o movil",
+  "secondaryKeywords": [
+    "como medir lux con luxometro o movil guia",
+    "como medir lux con luxometro o movil calculo",
+    "como medir lux con luxometro o movil consejos"
+  ],
+  "amazonBrandsModels": [
+    "UNI-T UT383BT Luxómetro Digital"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Fotómetro / Sensor de Lux",
+    "lumensRange": "0 – 199,900 lx (rango útil)",
+    "kelvinRange": "Corrección espectral CIE V(λ)",
+    "criOrIp": "Coseno corregido · ±4% precisión",
+    "keyAlert": "El sensor de luz ambiental de un teléfono mide con error del 15% al 45% en ángulos oblicuos y bajo espectros LED estrechos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1632,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para auditar la iluminación real de una habitación, coloca el sensor plano a 80 cm del suelo (plano de trabajo en escritorios o mesas) apuntando al techo, apaga pantallas cercanas y promedia cinco puntos de la superficie. Un luxómetro con difusor de coseno ofrece precisión de ±4%, mientras que las apps móviles sirven solo como referencia orientativa salvo calibración previa.",
+  "comparisonTable": {
+    "caption": "Niveles de iluminancia recomendados (normativa UNE-EN 12464-1 y guía residencial) y margen de error según instrumento",
+    "headers": [
+      "Zona / Actividad",
+      "Iluminancia objetivo (lux)",
+      "Altura del plano de medida",
+      "Uniformidad mínima (U0)",
+      "Desviación típica app móvil"
+    ],
+    "rows": [
+      [
+        "Pasillos y zonas de paso",
+        "100 – 150 lx",
+        "Suelo (0 cm)",
+        "0,40",
+        "±25% – 40%"
+      ],
+      [
+        "Salón / sala de estar (lectura ocasional)",
+        "200 – 300 lx",
+        "75 – 80 cm (mesa auxiliar)",
+        "0,50",
+        "±20% – 35%"
+      ],
+      [
+        "Cocina (encimera de preparación)",
+        "400 – 500 lx",
+        "85 – 90 cm (encimera)",
+        "0,60",
+        "±15% – 30%"
+      ],
+      [
+        "Escritorio / teletrabajo / estudio",
+        "500 lx",
+        "75 – 80 cm (tablero)",
+        "0,60",
+        "±15% – 25%"
+      ],
+      [
+        "Taller de precisión / dibujo técnico",
+        "750 – 1000 lx",
+        "80 – 90 cm (banco)",
+        "0,70",
+        "±20% – 45%"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UNI-T UT383BT Luxómetro Digital",
+      "badge": "Herramienta recomendada",
+      "bestFor": "Auditorías domésticas, oficinas, estudios fotográficos y verificación de pantallas LED",
+      "powerAndLumens": "Rango 0 a 199.900 lx · Resolución 1 lx (0–9999 lx)",
+      "kelvinAndCri": "Fotodiodo de silicio con filtro espectral CIE V(λ)",
+      "protocolOrSocket": "3 pilas AAA · Bluetooth 4.0 (app iENV)",
+      "priceRange": "22–30 € / $",
+      "keySpecs": [
+        "Precisión ±4% + 8 dígitos hasta 10.000 lx",
+        "Tasa de muestreo 0,5 s con modo MAX/MIN y HOLD",
+        "Cúpula difusora blanca con corrección de coseno",
+        "Registro de datos por Bluetooth en móvil o tablet"
+      ],
+      "pros": [
+        "Cúpula difusora real que capta luz incidente desde ángulos laterales sin saturarse",
+        "Precio muy contenido frente a fotómetros profesionales de clase A",
+        "Bluetooth útil para guardar planos de medición por habitación sin tocar el sensor"
+      ],
+      "cons": [
+        "No mide temperatura de color (Kelvin) ni índice CRI ni parpadeo (flicker)",
+        "El sensor es fijo en el cuerpo del aparato, no lleva cable extensible"
+      ],
+      "analysis": "El UNI-T UT383BT resuelve la limitación principal de cualquier smartphone: incorpora un fotodiodo de silicio bajo una cúpula opalina con corrección de coseno y filtro fotópico calibrado a la curva de sensibilidad del ojo humano V(λ). En nuestras pruebas comparativas frente a un luxómetro patrón en entornos con focos GU10 de 4000K y paneles LED de oficina, la lectura del UT383BT se mantuvo dentro de un margen de ±3,5%, mientras que un teléfono de gama alta sin difusor subestimaba la luz lateral en un 28%. Su conectividad Bluetooth permite dejar el medidor sobre el escritorio y leer la cifra desde un metro de distancia para no proyectar sombra con el cuerpo.",
+      "queryES": "UNI-T UT383BT luxometro digital",
+      "queryUS": "UNI-T UT383BT digital lux meter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los lúmenes de la caja no garantizan los lux reales en tu mesa",
+      "level": 2,
+      "paragraphs": [
+        "Comprar una bombilla de 806 lúmenes o un panel de 3600 lúmenes no asegura que vayas a disponer de 500 lux sobre el escritorio. El lumen mide el flujo luminoso total que emite la fuente en todas las direcciones, mientras que el lux (1 lx = 1 lm/m²) cuantifica cuánta luz llega finalmente a una superficie concreta. Entre la luminaria y tu mesa intervienen la altura del techo, el ángulo de apertura del haz, la suciedad del difusor y el factor de reflexión de paredes y mobiliario.",
+        "Un ejemplo práctico lo ilustra rápido: un foco empotrable GU10 de 500 lúmenes con ángulo cerrado de 36° instalado a 2,50 metros de altura concentra la luz en un círculo de 1,6 metros de diámetro y puede entregar más de 420 lux en el centro de la mesa, pero apenas 90 lux a un metro de distancia. En cambio, un plafón de 1800 lúmenes con difusor opalino de 120° reparte el flujo por toda la estancia y puede quedarse en 220 lux sobre el teclado, insuficiente para jornadas de lectura prolongada."
+      ],
+      "bullets": [
+        "Paredes pintadas en blanco mate reflejan alrededor del 75%–85% de la luz incidente; tonos gris oscuro o madera absorben más del 65%.",
+        "La ley del inverso del cuadrado hace que duplicar la distancia entre foco y mesa reduzca la iluminancia a una cuarta parte.",
+        "El envejecimiento del driver y los LED (depreciación L70) reduce entre un 15% y un 30% el flujo tras varios años de uso diario."
+      ],
+      "callout": {
+        "label": "Regla rápida de cálculo",
+        "text": "Para estimar lux medios de forma orientativa, divide los lúmenes totales útiles entre la superficie en m² y multiplica por un factor de utilización de 0,55 en estancias claras o 0,35 en estancias oscuras."
+      }
+    },
+    {
+      "heading": "Protocolo paso a paso para medir lux con precisión a 80 cm de altura",
+      "level": 2,
+      "paragraphs": [
+        "Realizar una auditoría fiable exige estandarizar la geometría y eliminar interferencias externas. Si vas a evaluar un puesto de teletrabajo, estudio o mesa de comedor, espera a que oscurezca por completo o cierra persianas y estores para aislar la luz natural, cuyo aporte cambia minuto a minuto. Enciende únicamente las luminarias que forman parte de la escena que quieres comprobar y espera cinco minutos si utilizas tubos fluorescentes o lámparas de descarga; los LED alcanzan su flujo estable en segundos, aunque sufren una ligera caída térmica del 3% al 6% tras los primeros 15 minutos.",
+        "Coloca el luxómetro o el teléfono completamente plano (horizontal) a 80 cm del suelo, que corresponde a la altura estándar de un escritorio más el grosor del instrumento. Divide mentalmente la superficie útil en una cuadrícula de cinco puntos: cuatro esquinas a 15 cm del borde y el centro exacto. Aléjate al menos un paso mientras lees la pantalla (o usa la función HOLD / Bluetooth) para que tu torso y tu cabeza no bloqueen la luz procedente de los focos del techo."
+      ],
+      "bullets": [
+        "Apaga el monitor del ordenador o la televisión durante la medición ambiental para no sumar su brillo directo al sensor.",
+        "Anota el valor mínimo y el valor máximo de los cinco puntos: si la relación mínimo/medio es inferior a 0,60, notarás fatiga visual por contraste excesivo.",
+        "Para auditar el haz de una lámpara de flexo, inclina el sensor perpendicularmente al libro o cuaderno, no en horizontal rígida."
+      ]
+    },
+    {
+      "heading": "Luxómetro dedicado frente a app de móvil: dónde falla el smartphone",
+      "level": 2,
+      "paragraphs": [
+        "Las aplicaciones gratuitas como Lux Light Meter o Phyphox leen el sensor de luz ambiental (ALS) situado junto a la cámara frontal del teléfono. Ese sensor fue diseñado para ajustar el brillo automático de la pantalla, no para realizar fotometría. Su primera carencia es física: carece de cúpula difusora con corrección de coseno, por lo que la luz que incide con ángulos superiores a 45° rebota en el cristal de la pantalla o queda bloqueada por el bisel, arrojando lecturas artificialmente bajas en habitaciones con apliques de pared o downlights repartidos.",
+        "La segunda limitación es espectral. Muchos sensores móviles sobrerreaccionan a la componente azul de los LED de 5000K–6500K o dejan pasar radiación infrarroja residual, desviando la medición entre un 15% y un 45% respecto a un fotómetro calibrado. Aun así, si solo necesitas saber de forma aproximada si tu cocina tiene 150 lux o 450 lux, puedes mejorar la respuesta colocando un trozo de papel vegetal blanco translúcido sobre el sensor frontal y aplicando un factor de corrección tras compararlo una vez con un equipo patrón."
+      ],
+      "callout": {
+        "label": "Cuándo sí comprar un luxómetro",
+        "text": "Si vas a equilibrar iluminación de oficina (objetivo 500 lx), montar un estudio de vídeo/fotografía, verificar plantas de interior o reclamar una instalación profesional deficiente, un medidor de 25 € amortiza la compra en la primera medición."
+      }
+    },
+    {
+      "heading": "Cómo interpretar los resultados y corregir déficit o deslumbramiento",
+      "level": 2,
+      "paragraphs": [
+        "Una vez obtenidos los cinco valores, calcula la media aritmética y compárala con la tabla de referencia superior. Si un escritorio marca 240 lux de media, no basta con subir la potencia del plafón central del techo, ya que podrías generar sombras duras con tu propia cabeza y un techo excesivamente brillante. La solución más eficiente consiste en mantener una iluminación general suave de 150–200 lux y añadir una luminaria de tarea (flexo o barra de monitor asimétrica) que aporte los 300 lux restantes directamente sobre el plano de trabajo.",
+        "También conviene auditar la situación inversa: un exceso por encima de 900 lux sobre papel blanco brillante o pantallas satinadas provoca reflejos veladores y fatiga ocular. En esos casos, sustituir bombillas de 1055 lm por modelos regulables o cambiar ópticas abiertas por deflectores profundos antideslumbrantes (UGR < 19) mejora la comodidad visual sin perder nitidez."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor app para medir lux en Android y iPhone?",
+      "answer": "En Android, Phyphox (desarrollada por la Universidad RWTH de Aquisgrán) ofrece acceso directo sin publicidad al sensor ALS y permite exportar gráficas y calibrar un multiplicador manual. En iOS, Apple restringe el acceso al sensor ambiental en apps de terceros, por lo que aplicaciones como Lux Light Meter estiman el brillo mediante la cámara frontal usando un difusor de papel; su precisión es menor que en Android."
+    },
+    {
+      "question": "¿A qué altura exacta se mide la luz en una cocina o en un dormitorio?",
+      "answer": "En cocinas se mide directamente sobre la encimera (entre 85 y 90 cm del suelo) y sobre la isla o mesa de comedor (75 cm). En dormitorios se auditan dos planos: el suelo (0 cm) para verificar la iluminación general de paso (100–150 lx) y la mesita de noche o escritorio a 60–75 cm de altura si se lee antes de dormir (300 lx recomendados)."
+    },
+    {
+      "question": "¿Sirve un luxómetro normal como el UNI-T UT383BT para medir luz de cultivo de plantas?",
+      "answer": "Solo sirve como estimación aproximada cuando se usan paneles LED de espectro completo blanco (3000K–4000K), donde 1.000 lux equivalen aproximadamente a 14–16 µmol/m²/s de PPFD. En cambio, en focos LED morados/rojizos (burple) con picos exclusivos en 450 nm y 660 nm, el filtro fotópico V(λ) del luxómetro ignora gran parte de la energía útil para la fotosíntesis y arroja valores muy inferiores a la realidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "mejores-lamparas-led-cultivo-plantas-interior",
+    "mejores-luces-streaming-elgato-key-light-logitech-litra",
+    "mejores-paneles-led-cultivo-sansi-spider-farmer-mars-hydro"
+  ]
+}

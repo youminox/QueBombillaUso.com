@@ -1,0 +1,171 @@
+{
+  "id": 190,
+  "slug": "que-significa-clase-i-tierra-vs-clase-ii-doble-aislamiento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Luminarias Clase I (Con Tierra) vs Clase II (Doble Aislamiento): Qué Implica",
+  "metaDescription": "Qué significan los símbolos del cuadrado doble y la toma de tierra al cambiar un plafón en viviendas antiguas que no tienen cable verde-amarillo.",
+  "primaryKeyword": "iluminacion clase i vs clase ii doble aislamiento",
+  "secondaryKeywords": [
+    "iluminacion clase i vs clase ii doble aislamiento guia",
+    "iluminacion clase i vs clase ii doble aislamiento calculo",
+    "iluminacion clase i vs clase ii doble aislamiento consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips Mauve Plafón Clase II"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Luminarias techo / apliques AC",
+    "lumensRange": "1200 – 2500 lm habituales",
+    "kelvinRange": "2700K – 4000K según estancia",
+    "criOrIp": "Clase I (Tierra) vs Clase II (Cuadrado doble)",
+    "keyAlert": "Si tu techo antiguo solo tiene dos cables (fase y neutro, sin cable verde-amarillo), instala únicamente luminarias Clase II."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1432,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una luminaria Clase I tiene partes metálicas accesibles y exige obligatoriamente conexión a toma de tierra (cable verde-amarillo) para derivar fugas eléctricas y hacer saltar el diferencial. Una luminaria Clase II, identificada por el símbolo de dos cuadrados concéntricos, incorpora doble aislamiento eléctrico y NO necesita ni debe conectarse a tierra, siendo la opción segura para pisos antiguos sin cable de tierra.",
+  "comparisonTable": {
+    "caption": "Diferencias normativas y de instalación entre luminarias Clase I, Clase II y Clase III",
+    "headers": [
+      "Clase eléctrica",
+      "Símbolo en etiqueta",
+      "Toma de tierra",
+      "Material típico",
+      "Uso recomendado en vivienda"
+    ],
+    "rows": [
+      [
+        "Clase I",
+        "Símbolo de tierra (tres rayas) en borne",
+        "Obligatoria (cable verde-amarillo)",
+        "Chasis metálico (acero, aluminio, latón)",
+        "Viviendas con instalación moderna y tierra funcional"
+      ],
+      [
+        "Clase II",
+        "Doble cuadrado concéntrico",
+        "Prohibida / Innecesaria (solo L y N)",
+        "Policarbonato, ABS o metal con doble funda interna",
+        "Viviendas antiguas sin tierra y baños (junto con IP44)"
+      ],
+      [
+        "Clase III",
+        "Número romano III dentro de un rombo",
+        "No lleva (trabaja en MBTS < 50V)",
+        "Tiras LED 12V/24V y focos con driver externo",
+        "Interior de duchas (zona 1), muebles y jardines"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Mauve Plafón LED Techo Clase II (17W)",
+      "badge": "Referencia Clase II segura",
+      "bestFor": "Pisos antiguos sin toma de tierra en el techo, pasillos, dormitorios y cocinas",
+      "powerAndLumens": "17W · 2000 lm (117 lm/W)",
+      "kelvinAndCri": "2700K o 4000K · CRI ≥ 80",
+      "protocolOrSocket": "Conexión directa 220-240V (2 bornes L y N) · Clase II",
+      "priceRange": "25–35 € / $",
+      "keySpecs": [
+        "Certificación eléctrica Clase II con doble aislamiento completo",
+        "Carcasa trasera y difusor sintético sin partes conductoras accesibles",
+        "Regleta de conexión rápida de solo 2 polos (Fase y Neutro)",
+        "2000 lúmenes reales equivalentes a dos bombillas de 75W"
+      ],
+      "pros": [
+        "Instalación 100% conforme a normativa en techos con solo dos cables",
+        "Luz homogénea sin deslumbramiento gracias al difusor opalino",
+        "Vida útil estimada de 15.000 a 20.000 horas sin mantenimiento"
+      ],
+      "cons": [
+        "Módulo LED integrado (al final de su vida útil se sustituye el plafón completo)",
+        "Estética minimalista básica si buscas lámparas decorativas colgantes"
+      ],
+      "analysis": "Al abrir el punto de luz de una vivienda construida antes de los años noventa en España o Latinoamérica, es muy frecuente encontrar únicamente dos cables saliendo del techo: fase y neutro, sin rastro del conductor verde-amarillo de protección. El plafón Philips Mauve de 17W está diseñado específicamente bajo certificación Clase II (doble cuadrado concéntrico), lo que garantiza que ninguna pieza exterior pueda quedar bajo tensión aunque falle un aislamiento interno. Con sus 2000 lúmenes cubre con solvencia habitaciones de 12 a 16 m² consumiendo apenas 2.55 kWh al mes con un uso de 5 horas diarias. Su regleta admite cables rígidos o flexibles sin necesidad de empalmar tierra.",
+      "queryES": "Philips Mauve plafon LED techo 17W",
+      "queryUS": "Philips LED ceiling light flush mount Class II"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué significan exactamente los símbolos de Clase I y Clase II",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras la etiqueta trasera de un plafón, aplique o downlight, las siglas técnicas responden a la norma internacional IEC 61140 sobre protección contra choques eléctricos. Una luminaria de Clase I basa su seguridad en un aislamiento básico más la conexión obligatoria de todas sus partes metálicas accesibles al conductor de tierra (cable verde-amarillo en Europa o verde/desnudo en América). Si un cable interno se suelta y toca la carcasa de aluminio o acero, la corriente se deriva a tierra y hace saltar el interruptor diferencial en milisegundos antes de que alguien toque la lámpara.",
+        "Una luminaria de Clase II, identificada universalmente por dos cuadrados uno dentro del otro, sustituye la dependencia del cable de tierra por un doble aislamiento (o aislamiento reforzado) entre las partes eléctricas activas y cualquier superficie que puedas tocar. Incluso si el primer aislamiento del cableado interno se deteriora por el calor o el paso de los años, una segunda barrera aislante impide que la carcasa exterior conduzca electricidad."
+      ],
+      "bullets": [
+        "Clase I: lleva borne marcado con el símbolo de tierra (┴ invertida) o cable verde-amarillo en la base metálica.",
+        "Clase II: lleva el icono del cuadrado doble; su regleta solo tiene dos entradas (L y N).",
+        "Nunca cortes ni dejes sin conectar el cable de tierra en una lámpara Clase I."
+      ],
+      "callout": {
+        "label": "Regla de oro en reformas",
+        "text": "Si en tu caja del techo solo bajan dos cables y no puedes pasar un cable de tierra hasta el cuadro eléctrico, descarta cualquier lámpara metálica Clase I y elige siempre Clase II."
+      }
+    },
+    {
+      "heading": "El peligro real de instalar una lámpara Clase I sin cable de tierra",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran una lámpara colgante metálica o un foco de carril bonito, suben a la escalera, ven que de su techo solo salen dos cables (por ejemplo azul y marrón, o negro y blanco) y deciden conectar solo esos dos, dejando el tornillo de tierra de la lámpara vacío. Aunque la bombilla encenderá con normalidad, la instalación queda en una situación de riesgo eléctrico latente.",
+        "Si con el tiempo una vibración, un calentamiento del casquillo o la humedad del techo provoca que el conductor de fase toque el soporte metálico, toda la estructura de la lámpara quedará energizada a 230V (o 120V). Como no hay tierra, el interruptor diferencial no saltará de inmediato: esperará a que una persona toque la lámpara para limpiar el polvo o cambiar la bombilla, cerrando el circuito a través de su cuerpo. En baños o terrazas húmedas, este fallo puede resultar grave."
+      ],
+      "bullets": [
+        "En lámparas colgantes metálicas, el cable de fase puede rozar el tubo roscado con el giro del portalámparas.",
+        "Las luminarias económicas de acero pintado suelen ser Clase I aunque no parezcan industriales.",
+        "En inspecciones eléctricas (como el REBT en España o NOM-001 en México), una Clase I sin tierra es defecto grave."
+      ]
+    },
+    {
+      "heading": "Qué hacer si ya tienes cable de tierra pero compras un plafón Clase II",
+      "level": 2,
+      "paragraphs": [
+        "Al revés no existe ningún problema: instalar una luminaria Clase II en una vivienda moderna que sí dispone de cable verde-amarillo es totalmente seguro y habitual. La mayoría de downlights empotrables con driver plástico y plafones LED residenciales actuales son Clase II. En ese caso, simplemente conecta la fase (marrón, negro o gris) al borne L y el neutro (azul o blanco) al borne N del plafón.",
+        "¿Qué haces con el cable verde-amarillo que sobra en el techo? Nunca lo cortes al ras ni lo dejes pelado tocando la chapa o el driver. Colócale una clema o conector rápido individual (tipo Wago de 1 vía) o protégelo con un capuchón aislante y déjalo recogido con holgura dentro de la caja o hueco del falso techo. Así quedará disponible si en el futuro instalas una luminaria metálica Clase I."
+      ]
+    },
+    {
+      "heading": "Clase II frente a grado IP: por qué no debes confundirlos en el baño",
+      "level": 2,
+      "paragraphs": [
+        "Es común confundir la clase eléctrica (I, II, III) con el índice de protección frente a agua y polvo (IP44, IP65). Son parámetros independientes que se complementan. Un plafón puede ser Clase II (doble aislamiento) pero tener IP20, lo que significa que no está sellado contra salpicaduras de agua y no debe ponerse encima de una bañera o ducha.",
+        "Para cuartos de baño, terrazas semicubiertas o cocinas con mucha condensación, busca luminarias que combinen Clase II + IP44 como mínimo en zona de lavabo o techo general. Si vas a instalar un foco justo dentro de la cabina de ducha (a menos de 2.25 metros de altura), la normativa exige además trabajar en Muy Baja Tensión de Seguridad (Clase III a 12V o 24V) con el transformador alojado fuera de la zona húmeda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo sé si una lámpara es Clase I o Clase II antes de comprarla?",
+      "answer": "Revisa la ficha técnica del fabricante o la etiqueta de especificaciones: si aparece el icono de dos cuadrados uno dentro del otro, es Clase II. Si la regleta de conexión incluye un tercer tornillo o cable verde-amarillo unido al chasis metálico, es Clase I."
+    },
+    {
+      "question": "¿Puedo conectar el cable de tierra a una luminaria Clase II?",
+      "answer": "No, las luminarias Clase II no traen borne de tierra y está prohibido perforar o adaptar su carcasa para añadirle una conexión a tierra, ya que romperías la certificación del doble aislamiento. Solo debes aislar el cable verde-amarillo del techo con una clema."
+    },
+    {
+      "question": "¿Todas las lámparas metálicas son Clase I?",
+      "answer": "La gran mayoría sí, pero existen excepciones. Algunos apliques y lámparas de diseño con exterior metálico logran certificación Clase II incorporando una caja interna cerrada de policarbonato que aísla por completo los cables y el casquillo del metal exterior."
+    },
+    {
+      "question": "¿Qué hago si mi techo tiene cable de tierra pero dudo si funciona?",
+      "answer": "Puedes comprobarlo con un multímetro midiendo tensión entre fase y tierra (debe dar ~230V en Europa o ~120V en América) y entre neutro y tierra (cercano a 0V), o usar un comprobador de enchufes en el circuito correspondiente. Si no hay tierra real, usa Clase II."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

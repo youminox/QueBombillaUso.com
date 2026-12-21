@@ -1,0 +1,195 @@
+{
+  "id": 287,
+  "slug": "osram-ledvance-vs-philips-bombillas-led",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "OSRAM / Ledvance vs Philips LED: Comparativa de Calidad y Duración",
+  "metaDescription": "Enfrentamos a los dos gigantes de la iluminación en E27, GU10 y tubos T8: eficacia lm/W, CRI, comportamiento en reguladores y precio por pack.",
+  "primaryKeyword": "osram vs philips bombillas led",
+  "secondaryKeywords": [
+    "osram vs philips bombillas led amazon",
+    "osram vs philips bombillas led opiniones",
+    "osram vs philips bombillas led especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Philips LED EyeComfort / Master",
+    "OSRAM / Ledvance Superstar / Parathom"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / E14 / GU10 / Tubos T8",
+    "lumensRange": "470 – 1521 lm (equivalentes 40W–100W)",
+    "kelvinRange": "2700K / 3000K / 4000K / 6500K",
+    "criOrIp": "CRI 80–97 (Master/Parathom Pro) · IP20",
+    "keyAlert": "Evita las gamas de entrada más baratas de ambas marcas si buscas regulación por Triac o CRI ≥ 90; exige series EyeComfort/Master o Superstar/Parathom."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1550,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Philips LED (Signify) ofrece una ligera ventaja en confort visual gracias a su certificación EyeComfort de bajo parpadeo (flicker-free) y lidera en eficiencia extrema con su serie Ultra Efficient de hasta 210 lm/W. OSRAM / Ledvance compite de tú a tú en durabilidad térmica, variedad de ópticas profesionales (Parathom / Superstar) y mejor precio por pack en Amazon para sustituciones masivas de focos GU10 y tubos T8.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre gamas medias y profesionales de Philips LED y OSRAM / Ledvance",
+    "headers": [
+      "Criterio técnico",
+      "Philips LED (EyeComfort / Master)",
+      "OSRAM / Ledvance (Superstar / Parathom)"
+    ],
+    "rows": [
+      [
+        "Eficacia luminosa estándar",
+        "105–135 lm/W (hasta 210 lm/W en Ultra Efficient)",
+        "100–130 lm/W (hasta 185 lm/W en serie Clase A)"
+      ],
+      [
+        "Índice de Reproducción Cromática",
+        "CRI ≥ 80 (gama CorePro/Estándar) · CRI ≥ 90 (Master Value)",
+        "CRI ≥ 80 (Value/Base) · CRI ≥ 90–97 (Parathom Pro)"
+      ],
+      [
+        "Control de parpadeo (Flicker)",
+        "Estándar EyeComfort (SVM ≤ 0.4, PstLM ≤ 1.0)",
+        "Bajo parpadeo en gamas Superstar/Parathom (< 5 %)"
+      ],
+      [
+        "Vida útil declarada (L70)",
+        "15.000 h (estándar) · 25.000–50.000 h (Master / Ultra)",
+        "15.000–25.000 h (Superstar) · 40.000 h (Parathom Pro)"
+      ],
+      [
+        "Comportamiento con dimmer Triac",
+        "Muy estable en gama Master ExpertColor y WarmGlow",
+        "Excelente curva de atenuación en OSRAM Superstar Dimmable"
+      ],
+      [
+        "Voltaje disponible (ES / LATAM)",
+        "220–240V (Europa/Cono Sur) y 110–127V (México/US)",
+        "220–240V (Europa/Cono Sur) y versiones 100–240V en tubos"
+      ],
+      [
+        "Precio medio por unidad (pack)",
+        "3,00 – 5,50 € / $ (gama media) · 8–12 € (Master)",
+        "2,30 – 4,50 € / $ (packs múltiples) · 7–10 € (Parathom)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips LED EyeComfort / Master Value (E27 y GU10)",
+      "badge": "Mejor Confort Visual",
+      "bestFor": "Salones, dormitorios y despachos con muchas horas de uso diario donde prima evitar la fatiga ocular",
+      "powerAndLumens": "7W–8.5W (806–1055 lm E27) · 4.9W (345–575 lm GU10)",
+      "kelvinAndCri": "2700K / 3000K / 4000K · CRI 80 (EyeComfort) y CRI 90 (Master)",
+      "protocolOrSocket": "E27 / E14 / GU10 · 220–240V (ES) y 120V (US/MX)",
+      "priceRange": "14–22 € / $ (packs de 3 a 6 uds.)",
+      "keySpecs": [
+        "Certificación EyeComfort con estroboscopia y parpadeo reducidos al mínimo",
+        "Tecnología WarmGlow en modelos regulables (baja de 2700K a 2200K al atenuar)",
+        "Óptica de policarbonato esmerilado o vidrio según serie con haz uniforme",
+        "Opciones Master Value GU10 con CRI 90 para resaltar texturas y madera"
+      ],
+      "pros": [
+        "Ausencia real de parpadeo perceptible incluso al grabar con cámara de móvil",
+        "La línea WarmGlow imita la calidez de una halógena al bajar la intensidad",
+        "Catálogo de eficiencia Clase A líder del mercado (50.000 horas de vida)"
+      ],
+      "cons": [
+        "Precio por bombilla ligeramente superior al de los packs económicos de Ledvance",
+        "Algunas series básicas CorePro mantienen CRI 80 justo para cocinas o baños exigentes"
+      ],
+      "analysis": "Philips, bajo el paraguas de Signify, ha centrado su ingeniería residencial en la calidad fotométrica percibida por el ojo humano. Su sello EyeComfort no es simple marketing: garantiza valores de modulación temporal de luz muy estrictos para que el driver interno no genere microparpadeos de 100 Hz que provocan dolor de cabeza tras varias horas de lectura o teletrabajo. En formatos E27 de 806 y 1055 lúmenes, sus difusores ofrecen una distribución omnidireccional muy limpia sin sombras en el cuello del casquillo. Si damos el salto a su gama profesional Master Value para focos GU10 empotrados, el salto a CRI 90 mejora notablemente la reproducción de tonos rojizos y pieles en baños y cocinas. Además, sus variantes regulables WarmGlow reducen la temperatura de color conforme giras el potenciómetro, algo que pocas marcas igualan con tanta naturalidad.",
+      "queryES": "Philips LED EyeComfort E27 GU10 pack",
+      "queryUS": "Philips LED E27 GU10 Warm Glow CRI 90"
+    },
+    {
+      "name": "OSRAM / Ledvance Superstar & Parathom (E27, GU10 y Tubos T8)",
+      "badge": "Mejor Relación Calidad-Precio en Packs",
+      "bestFor": "Reformas completas, locales comerciales, garajes y sustitución masiva de focos empotrables y tubos",
+      "powerAndLumens": "7.5W–10W (806–1521 lm E27) · 4.3W–6.9W (350–575 lm GU10)",
+      "kelvinAndCri": "2700K / 3000K / 4000K / 6500K · CRI 80–97 (Parathom Pro)",
+      "protocolOrSocket": "E27 / E14 / GU10 / G13 (T8) · 220–240V",
+      "priceRange": "12–19 € / $ (packs de 4 a 10 uds.)",
+      "keySpecs": [
+        "Cuerpo de vidrio completo en versiones Retrofit Classic con estética fiel al halógeno",
+        "Serie Parathom Pro con CRI 90–97 y hasta 40.000 horas de duración L70",
+        "Amplia disponibilidad de ángulos en GU10 (36° acento y 60°/120° baño general)",
+        "Tubos LED SubstiTUBE T8 con cebador incluido para sustitución directa CCG/KVG"
+      ],
+      "pros": [
+        "Packs muy competitivos en Amazon sin sacrificar estabilidad del driver",
+        "Excelente disipación térmica en la gama profesional Parathom para uso continuo",
+        "Los tubos Ledvance SubstiTUBE son referencia absoluta en garajes y oficinas"
+      ],
+      "cons": [
+        "La nomenclatura dual (OSRAM en consumo vs Ledvance en profesional) confunde al comprar",
+        "Las series más básicas (Value / Base) tienen menos años de garantía que Superstar"
+      ],
+      "analysis": "Tras la escisión comercial que originó Ledvance, la marca mantiene la fabricación de las bombillas de consumo bajo el histórico nombre OSRAM y reserva Ledvance para la línea profesional, aunque ambas comparten arquitectura electrónica de primer nivel. En comparativas reales de laboratorio, la serie OSRAM Superstar Glass destaca por utilizar ampollas de vidrio reales que disipan mejor el calor que el plástico barato y evitan el amarilleamiento tras años de uso. En focos GU10 regulables, los modelos Superstar Dimmable muestran una compatibilidad sobresaliente con reguladores Triac antiguos de marcas como Simon o Schneider sin emitir zumbidos eléctricos. Donde OSRAM/Ledvance saca una ventaja clara es en iluminación lineal y packs de gran volumen: sus tubos LED T8 SubstiTUBE de vidrio antiastillas y sus cajas de 6 o 10 focos GU10 suelen costar entre un 15 % y un 25 % menos que los equivalentes directos de Philips.",
+      "queryES": "OSRAM Ledvance Superstar Parathom LED E27 GU10",
+      "queryUS": "OSRAM Ledvance Parathom LED bulb GU10 E27"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencias reales entre gamas: no compares una serie básica con una profesional",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comparar OSRAM y Philips consiste en enfrentar una bombilla económica de supermercado de una marca contra la serie profesional de la otra. Ambas compañías dividen su catálogo en tres escalones muy claros. En Philips, el escalón básico es CorePro (15.000 h, CRI 80), el residencial cuidado es EyeComfort y el profesional es Master (25.000–50.000 h, CRI 90+, drivers robustos).",
+        "En el bando alemán, la gama de acceso se denomina Value o Base, el escalón doméstico superior es Superstar (vidrio, mejor regulación y hasta 25.000 horas) y la línea industrial o comercial es Parathom / Ledvance Performance (hasta 40.000 horas y CRI 90–97). A igualdad de escalón, las tasas de fallo en los primeros 3 años se sitúan por debajo del 1,5 % en ambos fabricantes."
+      ],
+      "callout": {
+        "label": "Regla de compra inteligente",
+        "text": "Para pasillos o trasteros basta la gama de entrada; para el baño (maquillaje), la cocina o el salón, exige siempre Philips Master o OSRAM Parathom con CRI ≥ 90."
+      }
+    },
+    {
+      "heading": "Comportamiento en reguladores de pared (dimmers) y luminarias cerradas",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a instalar las bombillas en un circuito controlado por un regulador giratorio o pulsador de pared antiguo (corte de fase Triac), la electrónica del driver resulta decisiva. Philips destaca con su tecnología WarmGlow en modelos regulables, que desplaza el tono de 2700K a un acogedor 2200K tipo vela al bajar del 30 % de brillo.",
+        "Por su parte, los modelos OSRAM Superstar Dimmable suelen tolerar mejor cargas mínimas bajas en reguladores de corte de principio de fase sin producir parpadeos al 15 % de intensidad. En apliques estancos o globos cerrados sin ventilación, conviene no pasar de 8–9W reales en ninguno de los dos fabricantes para evitar que el exceso térmico acorte la vida de los condensadores electrolíticos internos."
+      ]
+    },
+    {
+      "heading": "Consumo eléctrico y ahorro anual en factura",
+      "level": 2,
+      "paragraphs": [
+        "En eficacia estándar (105 a 125 lm/W), la diferencia de consumo entre una bombilla Philips de 8W (806 lm) y una OSRAM de 8,5W (806 lm) es irrelevante: apenas 0,55 kWh al año encendida 3 horas diarias (unos 0,10 € al año). Sin embargo, si buscas el máximo ahorro en luminarias encendidas más de 8 horas al día —como comercios, pasillos comunitarios o cocinas abiertas—, la serie Philips Ultra Efficient alcanza los 210 lm/W (4W para 840 lm), superando la barrera del 40 % de ahorro adicional frente a un LED convencional."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto cerrado: qué marca elegir según tu instalación",
+    "paragraphs": [
+      "Elige Philips LED si priorizas el máximo confort visual en zonas de lectura y descanso gracias a su estándar EyeComfort sin parpadeos, si buscas bombillas regulables con efecto cálido WarmGlow o si quieres instalar luminarias Clase A (Ultra Efficient) de 50.000 horas en puntos de luz que permanecen encendidos casi todo el día.",
+      "Elige OSRAM / Ledvance si vas a cambiar de golpe 10, 20 o 30 focos GU10 o bombillas E27 en una vivienda o local, si necesitas tubos LED T8 fiables para garajes y oficinas, o si buscas bombillas de filamento en vidrio con un precio por unidad más contenido en packs múltiples."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿OSRAM y Ledvance son la misma marca?",
+      "answer": "Sí en origen tecnológico. Ledvance nació como la división de lámparas generales escindida de OSRAM. Hoy comercializan bombillas residenciales bajo la marca OSRAM (como Superstar o Classic) y luminarias, tubos y lámparas profesionales bajo la marca Ledvance, manteniendo estándares de calidad equivalentes."
+    },
+    {
+      "question": "¿Qué temperatura de color es mejor en ambas marcas para casa?",
+      "answer": "Tanto en Philips como en OSRAM, elige 2700K (blanco muy cálido) para salones y dormitorios, 3000K (blanco cálido neutro) para cocinas y baños modernos, y 4000K (blanco neutro) exclusivamente para zonas de trabajo, garajes o trasteros. Evita los 6500K en estancias habitables."
+    },
+    {
+      "question": "¿Sirven las bombillas de Amazon.es en México, Colombia o Estados Unidos?",
+      "answer": "No compres bombillas europeas de 220–240V para redes de 110–127V porque apenas iluminarán o no encenderán el driver, aunque el casquillo E27/E26 sea físicamente parecido. Si estás en México, Colombia o EE. UU., adquiere las versiones específicas de 120V/127V con rosca E26."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "cuantos-lumenes-por-metro-cuadrado-necesita-cada-habitacion"
+  ]
+}

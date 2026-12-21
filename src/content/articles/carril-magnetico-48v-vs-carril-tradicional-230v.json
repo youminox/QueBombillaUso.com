@@ -1,0 +1,178 @@
+{
+  "id": 238,
+  "slug": "carril-magnetico-48v-vs-carril-tradicional-230v",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Carril Magnético 48V vs Carril Tradicional 230V: Precio, Obra y Ventajas",
+  "metaDescription": "Comparamos ambos sistemas de focos en carril para reformas: necesidad de falso techo para empotrar, ubicación del driver 48V y flexibilidad estética.",
+  "primaryKeyword": "carril magnetico 48v vs carril 230v diferencias",
+  "secondaryKeywords": [
+    "carril magnetico 48v vs carril 230v diferencias guia",
+    "carril magnetico 48v vs carril 230v diferencias calculo",
+    "carril magnetico 48v vs carril 230v diferencias consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Carril 48V DC vs Carril Monofásico/Trifásico 230V",
+    "lumensRange": "600 – 1800 lm por luminaria lineal o foco",
+    "kelvinRange": "2700K – 4000K (DALI / Zigbee opcional)",
+    "criOrIp": "CRI ≥ 90 · IP20 interior · SELV 48V",
+    "keyAlert": "El carril magnético 48V empotrado exige falso techo con al menos 65 mm de plenum y un registro accesible para el driver."
+  },
+  "amazonBrandsModels": [
+    "Paulmann URail Sistema Carril 230V"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1351,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El carril magnético de 48V ofrece una estética arquitectónica minimalista, permite mover luminarias lineales y focos con la mano sin riesgo eléctrico gracias a su muy baja tensión y admite regulación DALI o Tuya, pero cuesta entre 2,5 y 4 veces más que un carril tradicional de 230V y exige ubicar un driver externo accesible.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica y económica: carril magnético 48V frente a carril tradicional 230V",
+    "headers": [
+      "Criterio técnico",
+      "Carril Magnético 48V DC",
+      "Carril Tradicional 230V (1F / 3F)",
+      "Ventaja práctica",
+      "Observación de obra"
+    ],
+    "rows": [
+      [
+        "Tensión de trabajo",
+        "48V DC (Muy Baja Tensión SELV)",
+        "220-240V AC (o 120V en América)",
+        "48V en seguridad táctil",
+        "El 48V permite manipular módulos en caliente"
+      ],
+      [
+        "Necesidad de driver externo",
+        "Sí, obligatorio (100W a 300W)",
+        "No (cada foco lleva su driver o GU10)",
+        "230V en simplicidad",
+        "El driver 48V necesita trampilla de registro"
+      ],
+      [
+        "Estética e integración",
+        "Perfil fino de 20-26 mm empotrable enrasado",
+        "Perfil de 35 mm y focos colgantes visibles",
+        "48V en minimalismo",
+        "El empotrado trimless exige masilla en pladur"
+      ],
+      [
+        "Variedad de luminarias",
+        "Lineales opal, micro-ópticas, colgantes, orientables",
+        "Focos cilíndricos orientables y lámparas colgantes",
+        "48V en versatilidad",
+        "Cada fabricante 48V usa su ancho de carril"
+      ],
+      [
+        "Presupuesto por 4 m + 5 puntos",
+        "450 – 850 € / $ según marca",
+        "140 – 280 € / $ con focos GU10",
+        "230V en coste",
+        "Diferencia de hasta 3x a igualdad de lúmenes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Paulmann URail Sistema Carril 230V (Kit + Focos)",
+      "badge": "Referencia Carril 230V Modular",
+      "bestFor": "Reformas sin falso techo o presupuestos ajustados que buscan fiabilidad y bombillas intercambiables",
+      "powerAndLumens": "Hasta 1000W de carga total en carril · Focos GU10 de 350–600 lm",
+      "kelvinAndCri": "Depende de bombilla GU10 (2700K–4000K · CRI ≥ 90)",
+      "protocolOrSocket": "Carril monofásico 230V · Casquillo GU10 o LED integrado",
+      "priceRange": "120–190 € / $ kit base",
+      "keySpecs": [
+        "Conexión directa a punto de luz existente en techo de hormigón o escayola",
+        "Compatible con conectores en L, T, X y extensores flexibles",
+        "Admite focos con casquillo estándar GU10 fácilmente reemplazables",
+        "Acabados en blanco mate, negro mate y cromo satinado"
+      ],
+      "pros": [
+        "No necesita fuente de alimentación externa ni falso techo para instalarse",
+        "Si falla una bombilla GU10 se cambia por 6 € sin depender del fabricante",
+        "Soporta hasta 1.000W por tramo, suficiente para salones y cocinas enteras"
+      ],
+      "cons": [
+        "Los focos sobresalen más del techo que en un sistema magnético empotrado",
+        "No permite encajar barras lineales continuas enrasadas dentro del perfil"
+      ],
+      "analysis": "El sistema Paulmann URail representa la cara más práctica del carril tradicional a 230V en vivienda. Se atornilla directamente sobre techo de yeso, madera o ladrillo aprovechando un único punto de luz existente, sin abrir rozas ni montar trampillas para drivers. Su gran ventaja a largo plazo frente a muchos carriles magnéticos propietarios es la estandarización: si eliges adaptadores con portalámparas GU10, podrás actualizar las bombillas dentro de cinco años a modelos más eficientes o inteligentes (como Philips Hue o WiZ) sin cambiar el carril.",
+      "queryES": "Paulmann URail carril 230V",
+      "queryUS": "track lighting system H-type 120V GU10"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencias constructivas: tensión 48V SELV frente a red directa",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia fundamental entre ambos sistemas no es solo estética, sino eléctrica. El carril tradicional trabaja directamente a la tensión de red (220-240V en España y Cono Sur, 120V en Norteamérica y México), de modo que sus pletinas internas de cobre quedan protegidas dentro de una guía estrecha y cada foco incorpora su propio adaptador mecánico con pestaña de bloqueo.",
+        "Por el contrario, el carril magnético opera a 48V en corriente continua (muy baja tensión de seguridad o SELV). Eso permite tocar los carriles conductores sin riesgo de electrocución y fijar las luminarias mediante imanes de neodimio y un clic mecánico lateral. Para lograr esos 48V hace falta intercalar una fuente de alimentación externa (driver) entre el cuadro o el interruptor y el comienzo del carril."
+      ],
+      "callout": {
+        "label": "Regla de dimensionado del driver 48V",
+        "text": "Suma los vatios de todos los módulos que planeas poner en el carril y multiplica por 1,25 para dejar un margen de seguridad del 25%. Por ejemplo, para 80W en focos, instala un driver de al menos 100W."
+      }
+    },
+    {
+      "heading": "Obra necesaria: cuándo exige falso techo y dónde esconder el driver",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a instalar carril magnético empotrado (con o sin marco trimless), necesitas obligatoriamente un falso techo de placas de yeso laminado con una cámara libre de entre 55 y 75 mm de profundidad, además de refuerzos metálicos a ambos lados del perfil para que el peso no raje el pladur. Aunque también existen perfiles magnéticos de superficie para techos de hormigón, su altura visual (unos 50 mm) resta parte de la limpieza estética del sistema.",
+        "El segundo punto crítico en obra es dónde alojar el transformador de 48V. Un driver de 150W o 200W suele medir unos 220 x 65 x 35 mm y genera calor que debe disiparse. Nunca lo dejes enterrado y sellado en el pladur: colócalo junto a una trampilla de registro, encima de un armario cercano o dentro de un registro en el cuadro eléctrico si la distancia del cableado (y su sección, mínimo 2,5 mm² para evitar caídas de tensión en 48V) lo permite."
+      ]
+    },
+    {
+      "heading": "Comparativa de presupuesto real y compatibilidad futura",
+      "level": 2,
+      "paragraphs": [
+        "Para un salón estándar donde quieras cubrir un recorrido de 4 metros en forma de L con 3 focos orientables y 2 módulos lineales difusos, un carril magnético 48V de calidad media-alta ronda entre 500 € y 800 € sumando perfiles, conectores eléctricos, fuente de 150W y luminarias. La alternativa en carril monofásico de 230V con focos orientables GU10 de CRI 90 cuesta entre 150 € y 250 €.",
+        "También debes valorar la compatibilidad a futuro: en el mundo del carril de 230V, los estándares monofásico (como URail o H-Type en EE. UU.) y trifásico europeo permiten mezclar focos de distintas marcas. En 48V magnético, en cambio, cada fabricante varía ligeramente la anchura del canal (18 mm, 20 mm, 26 mm) y la posición de las pletinas, por lo que quedarás atado a esa marca para comprar módulos extra."
+      ]
+    },
+    {
+      "heading": "Cómo elegir entre 48V y 230V según tu reforma",
+      "level": 2,
+      "paragraphs": [
+        "Elige carril magnético de 48V si estás haciendo una reforma integral con falso techo nuevo, buscas líneas arquitectónicas continuas que suban por la pared hacia el techo, quieres combinar luz lineal difusa con microfocos sin deslumbramiento y vas a integrar regulación profesional DALI-2 o Zigbee.",
+        "Elige carril tradicional de 230V si tu techo es de hormigón o bovedilla sin pladur, si quieres resolver la iluminación en una tarde sin obras de escayola, o si prefieres mantener los costes controlados con bombillas sustituibles durante décadas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de comprar tu sistema de carril",
+    "paragraphs": [
+      "En sistemas de 48V, verifica antes de pagar si el driver incluido admite el protocolo de control que deseas (On/Off estándar, corte de fase TRIAC, 0-10V, DALI o Tuya Zigbee), ya que un driver básico no se puede regular desde un interruptor dimmer de pared. Comprueba también que todos los codos y uniones en L incluyan el puente eléctrico interno.",
+      "En sistemas de 230V, prioriza los carriles con adaptadores intercambiables y focos con aro retranqueado (panal de abeja o visera profunda) si van a quedar cerca del sofá o de la mesa del comedor, evitando así mirar directamente al chip LED."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede poner un carril magnético 48V en superficie sin falso techo?",
+      "answer": "Sí, existen perfiles magnéticos de superficie y suspendidos que se atornillan directamente al techo de hormigón. En ese caso, si el driver no va integrado dentro de un florón de techo voluminoso, tendrás que ocultarlo en un falso techo cercano, sobre un mueble o en una caja de registro."
+    },
+    {
+      "question": "¿Qué pasa si se estropea un foco o el driver del carril magnético?",
+      "answer": "Si falla un módulo concreto, se desengancha con la mano en segundos sin cortar la luz general de la casa. Si falla el driver de 48V, dejarán de encender todas las luminarias de ese carril hasta que se sustituya la fuente de alimentación."
+    },
+    {
+      "question": "¿Qué diferencia hay entre carril 230V monofásico y trifásico?",
+      "answer": "El carril monofásico tiene un único circuito de encendido (todos los focos se encienden a la vez) y es el más compacto para viviendas. El carril trifásico (muy usado en tiendas y oficinas) incorpora 3 fases independientes, permitiendo encender grupos distintos de focos desde tres interruptores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

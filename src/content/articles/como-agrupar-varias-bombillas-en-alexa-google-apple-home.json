@@ -1,0 +1,161 @@
+{
+  "id": 152,
+  "slug": "como-agrupar-varias-bombillas-en-alexa-google-apple-home",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Cómo Agrupar Varias Bombillas de una Misma Lámpara en Alexa y Home",
+  "metaDescription": "Configura grupos sincronizados sin retardo tipo efecto palomitas para lámparas de varios casquillos E14 o techos con 6 focos GU10.",
+  "primaryKeyword": "como agrupar bombillas inteligentes alexa google home",
+  "secondaryKeywords": [
+    "como agrupar bombillas inteligentes alexa google home guia",
+    "como agrupar bombillas inteligentes alexa google home calculo",
+    "como agrupar bombillas inteligentes alexa google home consejos"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo L630 GU10"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Grupos de iluminación Wi-Fi / Zigbee / Matter",
+    "lumensRange": "Sincronización de 2 a 12+ bombillas",
+    "kelvinRange": "2200K – 6500K + RGB sincronizado",
+    "criOrIp": "Latencia < 100 ms (Zigbee/Matter) vs 300–900 ms (Wi-Fi nube)",
+    "keyAlert": "Si agrupas en Alexa o Google Home bombillas Wi-Fi sin crear primero el grupo en la app del fabricante, sufrirás encendido escalonado ('efecto palomitas')."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1170,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para agrupar varias bombillas de una misma lámpara o techo sin retardos ni encendidos descompasados, crea primero el 'Grupo de dispositivos' dentro de la aplicación nativa del fabricante (Tapo, Philips Hue, Wiz o Smart Life) y después asígnalo a la habitación correspondiente en Amazon Alexa, Google Home o Apple Home. De este modo, se envía un único paquete de red en lugar de órdenes individuales.",
+  "comparisonTable": {
+    "caption": "Sincronización de grupos de bombillas según plataforma y protocolo",
+    "headers": [
+      "Plataforma / Método",
+      "Protocolo recomendado",
+      "¿Sufre efecto palomitas?",
+      "Cambio de brillo/color conjunto",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Grupo en App nativa (Tapo / Hue / Wiz)",
+        "Zigbee / Wi-Fi local",
+        "No (encendido simultáneo)",
+        "Sí, un único deslizador",
+        "Control fluido y escenas exactas"
+      ],
+      [
+        "Amazon Alexa (Grupo de habitación)",
+        "Cualquiera (mejor Matter/Zigbee)",
+        "Leve en Wi-Fi nube (4–8 focos)",
+        "Sí, por voz y app",
+        "Permite decir 'Alexa, enciende la luz' por Echo cercano"
+      ],
+      [
+        "Google Home (Agrupación por estancia)",
+        "Wi-Fi / Matter",
+        "Moderado si no hay grupo nativo",
+        "Sí, tarjeta única de 'Luces'",
+        "Interfaz muy limpia en Android"
+      ],
+      [
+        "Apple Home (Agrupar como un accesorio)",
+        "HomeKit / Matter / Thread",
+        "Mínimo (< 150 ms)",
+        "Sí, se fusionan en 1 solo icono",
+        "Las 6 bombillas parecen una sola lámpara física"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo L630 GU10 Pack 4 (Wi-Fi + Agrupación Local)",
+      "badge": "Fácil Agrupación en Techo",
+      "bestFor": "Techos de cocina, pasillo o salón con 4 a 8 focos empotrables GU10",
+      "powerAndLumens": "3.7W · 350 lm por foco (equiv. 50W halógena)",
+      "kelvinAndCri": "2200K–6500K + 16M colores · CRI ≥ 80",
+      "protocolOrSocket": "GU10 · Wi-Fi 2.4 GHz (sin hub)",
+      "priceRange": "32–42 € / $ (pack 4 uds)",
+      "keySpecs": [
+        "Agrupación nativa en app Tapo como una sola luminaria virtual",
+        "Regulación de brillo del 1% al 100% sin parpadeo",
+        "Ángulo de apertura de 40° ideal para downlights",
+        "Compatible con Amazon Alexa y Google Home"
+      ],
+      "pros": [
+        "Al agruparlas en la app Tapo responden casi al unísono",
+        "No requiere comprar puente o hub adicional",
+        "Buen rendimiento en regulación de blanco cálido a frío"
+      ],
+      "cons": [
+        "Con más de 8–10 bombillas Wi-Fi en el mismo router puede saturar la banda 2.4 GHz",
+        "No es compatible de forma nativa con Apple HomeKit (solo versiones Matter como L535E)"
+      ],
+      "analysis": "Cuando sustituyes seis focos halógenos GU10 del techo del salón por bombillas inteligentes, el mayor dolor de cabeza es controlarlas una por una o sufrir retardos de medio segundo entre cada foco. El pack de TP-Link Tapo L630 destaca precisamente porque su aplicación permite fusionar varios focos en un 'Grupo de luces' antes de exportarlos a Alexa o Google Home. En lugar de mandar seis órdenes independientes a través de la nube, la app gestiona el conjunto de forma coordinada. Para techos de hasta 6 focos con un router doméstico moderno funciona con gran fiabilidad; si tu proyecto supera los 12–15 focos en toda la vivienda, conviene valorar Zigbee (Philips Hue o Ikea Dirigera) para no sobrecargar el Wi-Fi.",
+      "queryES": "TP-Link Tapo L630 GU10 pack 4",
+      "queryUS": "TP-Link Tapo smart GU10 bulb"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué ocurre el 'efecto palomitas' y cómo eliminarlo de raíz",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una lámpara de araña con cinco bombillas E14 Wi-Fi o un falso techo con ocho focos GU10 y las agrupas únicamente dentro de Alexa o Google Home, notarás que al dar la orden de encendido las bombillas se iluminan una tras otra con un desfase de entre 200 milisegundos y 1 segundo. Ese encendido escalonado se conoce en domótica como 'efecto palomitas'.",
+        "La causa es técnica: cuando Alexa recibe 'enciende el salón', envía seis peticiones HTTP/MQTT secuenciales a los servidores en la nube del fabricante, y cada bombilla responde cuando su conexión Wi-Fi procesa el mensaje. En cambio, si creas el grupo dentro de la app del fabricante (o utilizas bombillas Zigbee/Thread donde el coordinador envía un comando multicast de grupo en 1 sola trama), todas las bombillas cambian de estado en menos de 100 milisegundos."
+      ],
+      "bullets": [
+        "Regla 1: agrupa primero en la app de la marca (Tapo, Wiz, Hue, Tuya/Smart Life).",
+        "Regla 2: si usas Zigbee (Hue, Aqara, Ikea), el grupo Zigbee nativo es instantáneo incluso sin internet.",
+        "Regla 3: evita mezclar marcas distintas dentro de una misma lámpara física."
+      ]
+    },
+    {
+      "heading": "Paso a paso en Amazon Alexa, Google Home y Apple Home",
+      "level": 2,
+      "paragraphs": [
+        "En Apple Home (HomeKit) el proceso es el más limpio a nivel de interfaz: abre los ajustes de una de las bombillas, pulsa 'Agrupar con otros accesorios', selecciona las demás bombillas de la misma lámpara y asígnales un nombre único (por ejemplo, 'Lámpara Comedor'). A partir de ese momento, Apple Home las fusiona en un único botón con un solo regulador de brillo y color.",
+        "En Amazon Alexa, ve a la pestaña Dispositivos, pulsa '+' > 'Añadir grupo' > 'Crear una estancia o grupo de dispositivos'. Añade las bombillas de la lámpara y, muy importante, vincula también el altavoz Echo de esa habitación al mismo grupo. Así podrás decir simplemente 'Alexa, enciende la luz' sin tener que recordar nombres largos. En Google Home, basta con asignar todas las bombillas a la misma 'Habitación'; Google agrupa automáticamente los iconos bajo un control maestro de 'Luces' en la parte superior de la estancia."
+      ],
+      "callout": {
+        "label": "Truco para lámparas con interruptor de pared",
+        "text": "Configura en la app de las bombillas el estado 'Tras corte de corriente' en 'Último estado' o 'Encendido predeterminado', pero nunca en 'Apagado'. Así, si alguien pulsa el interruptor físico de la pared, la lámpara seguirá funcionando como una normal."
+      }
+    },
+    {
+      "heading": "Límites prácticos: Wi-Fi vs. Zigbee vs. Matter en grupos grandes",
+      "level": 2,
+      "paragraphs": [
+        "Para una lámpara de techo de 3 a 6 bombillas, el protocolo Wi-Fi 2.4 GHz actual funciona sin problemas siempre que la señal llegue con al menos -65 dBm. Sin embargo, si planeas instalar 20 o 30 focos empotrables inteligentes en un salón-cocina abierto, conectar 30 dispositivos Wi-Fi al router doméstico provocará desconexiones aleatorias y retardos frecuentes.",
+        "En instalaciones con más de 10 puntos de luz agrupados, el estándar Zigbee 3.0 (con puente Philips Hue o coordinador Zigbee2MQTT) o Matter sobre Thread es muy superior porque crea una red en malla entre las propias bombillas conectadas a corriente, garantizando encendidos simultáneos perfectos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo agrupar bombillas de distintas marcas en Alexa o Google Home?",
+      "answer": "Sí, tanto Alexa como Google Home permiten meter en una misma habitación o grupo bombillas de Philips Hue, Tapo, Ikea o Tuya. Sin embargo, al pertenecer a nubes distintas, es casi seguro que notarás un ligero desfase de encendido y diferencias de tono blanco (4000K de una marca rara vez coincide exacto con 4000K de otra)."
+    },
+    {
+      "question": "¿Por qué una de las bombillas del grupo aparece 'Sin respuesta' a menudo?",
+      "answer": "Ocurre habitualmente por dos motivos: o alguien apagó el interruptor físico de pared sin darse cuenta, o una bombilla dentro de una tulipa metálica cerrada tiene mala cobertura Wi-Fi. En lámparas con pantalla metálica cerrada, Zigbee funciona mucho mejor que Wi-Fi."
+    },
+    {
+      "question": "¿Es mejor poner 6 bombillas inteligentes o un interruptor inteligente en la pared?",
+      "answer": "Si solo quieres encender, apagar o regular la intensidad de todos los focos a la vez y no necesitas cambiar el color (RGB) ni la temperatura Kelvin, instalar un único interruptor o dimmer inteligente en la pared es mucho más barato, estable y cómodo para toda la familia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

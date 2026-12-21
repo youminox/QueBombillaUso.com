@@ -1,0 +1,189 @@
+{
+  "id": 212,
+  "slug": "amortizacion-roi-cambiar-paneles-fluorescentes-60x60-a-led",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Cuándo Compensa Cambiar Tubos Fluorescentes 60×60 de Oficina a Paneles LED",
+  "metaDescription": "Ejemplo numérico real de consumo (4×18W + balasto = 86W frente a panel LED de 36W) y meses exactos de retorno de la inversión en jornada laboral.",
+  "primaryKeyword": "ahorro cambiar paneles fluorescentes 60x60 a led",
+  "secondaryKeywords": [
+    "ahorro cambiar paneles fluorescentes 60x60 a led guia",
+    "ahorro cambiar paneles fluorescentes 60x60 a led calculo",
+    "ahorro cambiar paneles fluorescentes 60x60 a led consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips CoreLine Panel 60x60"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Panel LED 60×60 cm (595×595 mm)",
+    "lumensRange": "3600 – 4320 lm",
+    "kelvinRange": "4000K (Neutro oficina)",
+    "criOrIp": "CRI ≥ 80 · UGR < 19 · IP20/IP44",
+    "keyAlert": "Una pantalla fluorescente 4×18W con reactancia ferromagnética consume 86W reales, no 72W: ignora la potencia nominal del tubo al calcular el ROI."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1576,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cambiar una pantalla fluorescente 60×60 de 4×18W (86W reales con balasto) por un panel LED de 36W ahorra 50W por luminaria, reduciendo el consumo eléctrico en un 58 %. En una oficina con jornada de 10 horas diarias y tarifa media de 0,18 €/kWh (o equivalente en Latinoamérica), cada panel se amortiza en 11 a 14 meses solo en factura eléctrica, sin contar el ahorro en cebadores y tubos.",
+  "comparisonTable": {
+    "caption": "Comparativa de consumo y amortización por luminaria 60×60 en jornada de 2.500 horas/año",
+    "headers": [
+      "Parámetro técnico",
+      "Pantalla 4×18W Fluorescente (balasto)",
+      "Panel LED Estándar 36W",
+      "Panel LED Alta Eficacia 32W UGR<19",
+      "Diferencia neta anual"
+    ],
+    "rows": [
+      [
+        "Potencia real medida en red",
+        "86 W (72 W tubos + 14 W balasto)",
+        "36 W (driver incluido)",
+        "32 W (driver Philips Xitanium)",
+        "-50 W a -54 W (-58 % / -63 %)"
+      ],
+      [
+        "Flujo luminoso útil",
+        "3.200 – 3.500 lm (pérdida en óptica)",
+        "3.600 – 4.000 lm",
+        "4.100 – 4.320 lm",
+        "+15 % a +25 % más luz útil"
+      ],
+      [
+        "Consumo anual (2.500 h)",
+        "215 kWh / año",
+        "90 kWh / año",
+        "80 kWh / año",
+        "125 – 135 kWh ahorrados"
+      ],
+      [
+        "Coste eléctrico (0,18 €/kWh)",
+        "38,70 € / año",
+        "16,20 € / año",
+        "14,40 € / año",
+        "22,50 – 24,30 € ahorro/año"
+      ],
+      [
+        "Mantenimiento (tubos/cebadores)",
+        "12 € / año (prorrateado)",
+        "0 € (50.000 h L80)",
+        "0 € (50.000 h L80)",
+        "+12 € ahorro anual adicional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips CoreLine Panel RC132V G5 36W 4000K UGR19",
+      "badge": "Estándar Profesional Oficina",
+      "bestFor": "Oficinas, clínicas y despachos con falso techo registrable 60×60 que trabajan más de 8 horas al día",
+      "powerAndLumens": "34W–36W · 4.320 lm (120 lm/W reales)",
+      "kelvinAndCri": "4000K · CRI ≥ 80 · UGR < 19",
+      "protocolOrSocket": "220-240V AC · Driver externo rápido (opcional DALI)",
+      "priceRange": "32–42 € / $",
+      "keySpecs": [
+        "Eficacia fotométrica certificada de 120 lm/W",
+        "Óptica microprismática antideslumbramiento UGR < 19",
+        "Vida útil L80 de 50.000 horas sin parpadeo (Flicker-free)",
+        "Conector rápido Wieland/push-in para montaje en 3 minutos"
+      ],
+      "pros": [
+        "Sustituye directamente la placa de escayola o registrable de 595×595 mm",
+        "Cumple normativa europea EN 12464-1 para puestos con pantallas de ordenador",
+        "Driver de alta eficiencia con factor de potencia > 0,90"
+      ],
+      "cons": [
+        "No incluye marco de superficie si el techo es de hormigón visto",
+        "Versión estándar no regulable (para DALI sube el precio)"
+      ],
+      "analysis": "El Philips CoreLine RC132V es la referencia de mercado cuando buscas calcular un retorno de inversión fiable sin sorpresas de degradación prematura. A diferencia de paneles económicos de 18 € cuyo difusor amarillea a los dos años y cuyo driver pierde factor de potencia, este modelo mantiene el flujo luminoso por encima del 80 % pasadas las 50.000 horas de uso. Sus 4.320 lúmenes con solo 36W (120 lm/W) superan la iluminancia efectiva en mesa de trabajo de una antigua pantalla de 4 tubos de 18W, porque el LED emite de forma direccional hacia abajo sin pérdidas por reflexión interna en la carcasa metálica. Además, su difusor microprismático mantiene el índice UGR por debajo de 19, evitando reflejos molestos en monitores.",
+      "queryES": "Philips CoreLine Panel LED 60x60 4000K UGR19",
+      "queryUS": "Philips CoreLine LED Panel 60x60 4000K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El error de los 72W: cuánto consume realmente una pantalla fluorescente 4×18W",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un responsable de compras o un electricista estima el ahorro al cambiar paneles fluorescentes 60×60 a LED, suele sumar la potencia serigrafiada en los cuatro tubos: 4 × 18W = 72W. Ese cálculo es incorrecto en instalaciones con más de diez años de antigüedad. Las pantallas clásicas montan reactancias ferromagnéticas (balastos inductivos) y cebadores para generar el pico de encendido y limitar la corriente del arco eléctrico.",
+        "Cada balasto electromagnético disipa entre 6W y 8W en forma de calor. Como una luminaria de cuatro tubos suele llevar dos balastos dobles o cuatro simples, la potencia activa real medida con pinza amperimétrica en el cuadro asciende a 84W–88W por pantalla. Además, su factor de potencia ronda el 0,55 si no tienen condensador de compensación, generando energía reactiva penalizable en contratos comerciales."
+      ],
+      "bullets": [
+        "Tubos T8 18W (60 cm): 72W nominales totales.",
+        "Pérdida térmica en reactancias ferromagnéticas: +12W a +16W constantes.",
+        "Consumo real medido en red: 86W por luminaria (0,086 kWh cada hora)."
+      ],
+      "callout": {
+        "label": "Dato de instalador",
+        "text": "Si tu oficina tiene balastos electrónicos modernos (sin cebadores visibles), el consumo real de los 4×18W baja a unos 74W–76W. Aun así, un panel LED de 34W–36W reduce el gasto eléctrico a menos de la mitad."
+      }
+    },
+    {
+      "heading": "Cálculo paso a paso de los meses de amortización (ROI real)",
+      "level": 2,
+      "paragraphs": [
+        "Para saber en cuántos meses recuperas la inversión, solo necesitas cuatro variables: diferencia de vatios (ΔW), horas de encendido anual, precio real del kWh (con impuestos y peajes) y coste del panel LED puesto en techo. Tomemos como ejemplo una oficina estándar en España o capitales de Latinoamérica con tarifa comercial media equivalente a 0,18 €/kWh (unos 0,19 USD/kWh en países como México tarifa DAC/comercial o Colombia estrato comercial) y una jornada de 10 horas de lunes a viernes (2.500 horas al año).",
+        "Al sustituir cada pantalla de 86W por un panel LED de 36W ahorras 50W continuos. Multiplicado por 2.500 horas anuales, el ahorro energético es de 125 kWh al año por luminaria. A 0,18 €/kWh, cada panel deja de gastar 22,50 € anuales en electricidad. Si el panel profesional cuesta 35 € (IVA aparte en empresa) y la instalación interna en falso techo registrable se realiza en 5 minutos sin obras, el retorno puro por electricidad es de 18,6 meses. Si añadimos los 12 € anuales que cuesta reponer tubos fundidos y cebadores, el ROI real cae a 12 meses exactos."
+      ],
+      "bullets": [
+        "Fórmula rápida: Meses ROI = (Coste Panel ÷ ((ΔW × Horas/año ÷ 1000) × €/kWh + Mantenimiento anual)) × 12.",
+        "En comercios abiertos 12 horas/día y sábados (3.600 h/año): el panel se paga en solo 8 a 9 meses.",
+        "En pasillos o almacenes encendidos 2 horas/día (500 h/año): el ROI sube a más de 4 años; aquí solo compensa cambiar cuando fallen los balastos."
+      ]
+    },
+    {
+      "heading": "Impacto oculto en el aire acondicionado y en la factura reactiva",
+      "level": 2,
+      "paragraphs": [
+        "En locales climatizados durante seis o siete meses al año, el ahorro de cambiar fluorescentes por LED no termina en la línea de iluminación. Un falso techo lleno de reactancias ferromagnéticas actúa como un radiador oculto: cada pantalla de 86W disipa gran parte de esa energía en calor por encima de la placa de escayola, aumentando la carga térmica que debe extraer el equipo de aire acondicionado.",
+        "En oficinas de 200 m² con 30 luminarias, pasar de 2.580W en fluorescentes a 1.080W en paneles LED elimina 1.500W de carga térmica directa en la estancia. Según estudios de climatización terciaria, esto reduce en torno a un 8 %–10 % el esfuerzo de refrigeración en verano, acortando el retorno de inversión global en otros dos meses adicionales en climas cálidos."
+      ]
+    },
+    {
+      "heading": "Panel LED completo vs tubos LED T8 en la carcasa antigua: qué conviene",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente para abaratar el presupuesto inicial es mantener la pantalla metálica antigua, anular el balasto y colocar cuatro tubos LED T8 de 60 cm (unos 9W cada uno, 36W en total). Aunque el consumo eléctrico final es idéntico al de un panel LED de 36W, la fotometría y el coste de mano de obra suelen jugar en contra de los tubos.",
+        "Recablear una pantalla 4×18W para puenteo directo a 220V-240V (o 110V-127V) lleva a un electricista entre 15 y 20 minutos por luminaria, mientras que desconectar la pantalla vieja y enchufar un panel LED plano con conector rápido toma apenas 4 minutos. Además, las rejillas de aluminio antiguas acumulan polvo y reducen la uniformidad lumínica, mientras que un panel LED nuevo rejuvenece visualmente el techo y ofrece óptica UGR < 19 certificada."
+      ],
+      "callout": {
+        "label": "Cuándo NO compensa cambiar todavía",
+        "text": "Si tienes un trastero, archivo o garaje privado con menos de 1 hora de uso diario, el ahorro anual será de apenas 2 € por pantalla. En ese escenario, espera a que muera el balasto o instala un sensor de presencia antes de sustituir la luminaria."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos lux pierdo o gano al pasar de 4 tubos fluorescentes de 18W a un panel LED de 36W?",
+      "answer": "Ganas entre un 15 % y un 25 % de iluminancia útil sobre el escritorio. Aunque cuatro tubos nuevos suman unos 5.400 lúmenes brutos, la carcasa metálica y la rejilla absorben casi el 40 % de la luz emitida hacia arriba y los lados. Un panel LED de 36W emite sus 3.800–4.300 lúmenes directamente hacia abajo en un ángulo de 90°–110°, logrando fácilmente 500 lux reglamentarios en oficina."
+    },
+    {
+      "question": "¿Qué temperatura de color y UGR debo elegir para una oficina?",
+      "answer": "El estándar ergonómico para oficinas, consultas y aulas es 4000K (blanco neutro), que favorece la concentración sin resultar tan frío ni clínico como el 6000K/6500K. Si hay pantallas de ordenador, exige un índice de deslumbramiento unificado UGR < 19 (difusor microprismático) para evitar fatiga visual."
+    },
+    {
+      "question": "¿Puedo aprovechar los agujeros del techo si paso de fluorescentes a paneles LED?",
+      "answer": "En falsos techos registrables (placas cuadradas de 60×60 cm apoyadas en perfilería metálica en T), el panel LED de 595×595 mm encaja exactamente en el mismo hueco sin hacer cortes ni obra. Si el techo es de pladur continuo o escayola fija, necesitarás un kit de muelles de empotrar o un marco de superficie."
+    },
+    {
+      "question": "¿Sirven los mismos paneles LED de 220V en España y en Latinoamérica?",
+      "answer": "No siempre. Muchos paneles europeos económicos llevan driver fijo para 220–240V AC, por lo que no encenderán o parpadearán en redes de 110–127V como México, Colombia o Perú (donde coexisten ambas tensiones en comercios). Si compras para América, verifica que el driver indique rango multivoltaje 100–277V AC."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "mejores-lamparas-led-cultivo-plantas-interior",
+    "mejores-luces-streaming-elgato-key-light-logitech-litra",
+    "mejores-paneles-led-cultivo-sansi-spider-farmer-mars-hydro"
+  ]
+}

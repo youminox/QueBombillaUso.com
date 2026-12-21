@@ -1,0 +1,178 @@
+{
+  "id": 192,
+  "slug": "como-anular-temporalmente-sensor-movimiento-modo-fijo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Cómo Dejar Fija una Luz con Sensor de Movimiento Cuando Quieras (Bypass)",
+  "metaDescription": "Instalación de un conmutador manual o función de doble pulsación en sensores modernos para mantener la luz encendida durante cenas o limpiezas.",
+  "primaryKeyword": "dejar fija luz con sensor de movimiento interruptor",
+  "secondaryKeywords": [
+    "dejar fija luz con sensor de movimiento interruptor guia",
+    "dejar fija luz con sensor de movimiento interruptor calculo",
+    "dejar fija luz con sensor de movimiento interruptor consejos"
+  ],
+  "amazonBrandsModels": [
+    "Steinel IS 140-2"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Sensor PIR 220-240V / 120V + Conmutador",
+    "lumensRange": "Compatible hasta 1000W LED según relé",
+    "kelvinRange": "Independiente del color de la lámpara",
+    "criOrIp": "IP44 / IP54 exterior · Bypass eléctrico",
+    "keyAlert": "Nunca conectes un interruptor en paralelo sin respetar que ambos provengan de la misma fase y circuito magnetotérmico."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1473,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para dejar fija una luz con sensor de movimiento tienes dos métodos seguros: usar la función de encendido permanente integrada en sensores modernos (mediante doble corte rápido del interruptor de pared en menos de 1–2 segundos), o cablear un conmutador de tres posiciones (Automático / Apagado / Fijo) o un interruptor en paralelo entre la fase directa y la salida de carga L' del detector.",
+  "comparisonTable": {
+    "caption": "Métodos para anular temporalmente un sensor de movimiento y dejar la luz fija",
+    "headers": [
+      "Método de bypass",
+      "Requiere cablear",
+      "Permite apagar del todo",
+      "Duración del modo fijo",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Doble pulsación en interruptor (Override)",
+        "No (solo interruptor serie existente)",
+        "Sí",
+        "4 a 8 horas o hasta amanecer",
+        "Sensores PIR modernos con electrónica interna"
+      ],
+      [
+        "Conmutador 3 posiciones (I - 0 - II)",
+        "Sí (1 cable extra desde caja)",
+        "Sí (posición central 0)",
+        "Indefinida hasta volver a Automático",
+        "Porches, garajes y entradas con uso mixto"
+      ],
+      [
+        "Interruptor auxiliar en paralelo a L'",
+        "Sí (puente entre Fase L y retorno L')",
+        "Solo si hay otro corte general",
+        "Indefinida hasta abrir el interruptor",
+        "Añadir botón físico de cena junto al sensor"
+      ],
+      [
+        "Relé inteligente Wi-Fi / Zigbee en paralelo",
+        "Sí (módulo tras pulsador)",
+        "Según esquema",
+        "Programable por app o voz",
+        "Casas domotizadas con Alexa o Home Assistant"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinel IS 140-2 Sensor de Movimiento Exterior PIR",
+      "badge": "Sensor con anulación por interruptor",
+      "bestFor": "Entradas, porches, terrazas y garajes donde se necesita detección precisa y modo manual ocasional",
+      "powerAndLumens": "Soporta carga LED hasta 300W–500W (según factor de potencia) · < 0.6W en reposo",
+      "kelvinAndCri": "Compatible con cualquier luminaria 230V · Ajuste crepuscular 2–2000 lux",
+      "protocolOrSocket": "Conexión 3 hilos (L, N, L') · IP54 exterior",
+      "priceRange": "32–45 € / $",
+      "keySpecs": [
+        "Cobertura PIR de 140° con alcance regulable hasta 14 metros",
+        "Cabezal orientable horizontal (180°) y vertical (90°) para evitar falsos disparos",
+        "Función de luz continua de 4 horas mediante conmutación rápida de red",
+        "Temporización ajustable de 8 segundos a 35 minutos"
+      ],
+      "pros": [
+        "Relé interno de alta calidad que no se queda pegado con drivers LED",
+        "Detección muy fiable sin disparos por viento o lluvia ligera",
+        "Permite activar luz fija sin tirar cables adicionales si ya hay interruptor previo"
+      ],
+      "cons": [
+        "En exteriores muy expuestos conviene protegerlo bajo alero aunque sea IP54",
+        "No incluye interruptor físico; el modo fijo exige pulsación rápida desde el cuadro o tecla"
+      ],
+      "analysis": "Muchos sensores económicos fallan en dos aspectos críticos cuando controlan focos LED: sus relés acaban soldándose por el pico de arranque capacitivo y carecen de modo manual. El Steinel IS 140-2 soluciona ambos puntos con ingeniería alemana muy probada. Al cablearlo tras un interruptor de pared normal, permite usar el sensor en automático cada noche (consumiendo apenas 0.6W en espera) y, cuando organizas una cena en el jardín o necesitas limpiar el garaje, basta con apagar y encender dos veces rápidas el interruptor para forzar la luz fija continua o combinarlo con un conmutador I-0-II gracias a sus bornes claramente separados.",
+      "queryES": "Steinel IS 140-2 sensor movimiento",
+      "queryUS": "Steinel IS 140-2 motion detector"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Método 1 sin cables extra: la función de doble pulsación (Override)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir cajas de registro o pasar cables nuevos por el tubo corrugado, comprueba el manual de tu sensor actual o de tu foco con detector integrado. Un porcentaje muy alto de detectores PIR fabricados en los últimos diez años incorpora una función de anulación temporal oculta llamada Override o Luz Continua. Funciona alimentando el sensor a través de un interruptor convencional de pared.",
+        "Para activarla, cuando el sensor está encendido en modo automático, apaga el interruptor de la pared y vuelve a encenderlo rápidamente dos veces en menos de dos segundos (ON -> OFF -> ON -> OFF -> ON, o un corte breve de 1 segundo según fabricante). El microcontrolador del sensor interpreta ese patrón eléctrico y mantiene el relé cerrado de forma fija durante 4 horas, 8 horas o hasta que el sensor crepuscular detecte el amanecer, momento en que vuelve automáticamente al modo por movimiento."
+      ],
+      "bullets": [
+        "Ventaja clave: cero obra y cero cableado adicional.",
+        "Si olvidas quitar el modo fijo al irte a dormir, muchos modelos regresan solos a automático al amanecer.",
+        "Comprueba en la ficha técnica si tu sensor soporta 'manual override' antes de comprar."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si el foco con sensor está conectado directo al magnetotérmico sin interruptor de pared, no podrás activar el modo Override cómodamente; en ese caso te conviene instalar un conmutador."
+      }
+    },
+    {
+      "heading": "Método 2 eléctrico definitivo: instalar un conmutador 3 posiciones (Automático / 0 / Fijo)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas un control manual inequívoco —por ejemplo en el porche de casa o en un garaje donde trabajas a menudo—, la solución profesional más limpia es sustituir el interruptor simple por un conmutador de tres posiciones (1 - 0 - 2) o un conmutador con punto neutro central. Este mecanismo tiene una entrada común y dos salidas independientes, además de la posición central de apagado total.",
+        "En este montaje, la fase (cable marrón o negro) entra al borne común del conmutador. La salida 1 alimenta el borne L (entrada de línea) del sensor de movimiento, dejando la instalación en modo automático habitual. La salida 2 se conecta directamente al cable de retorno hacia la lámpara (el mismo cable que sale del borne L' del sensor). Al bascular la tecla a la posición 2, la corriente salta por encima del sensor y enciende el foco de forma indefinida; en la posición central 0 apagas todo por completo (útil si sales de vacaciones o cambias una bombilla)."
+      ],
+      "bullets": [
+        "Posición I: corriente al sensor -> luz automática por movimiento.",
+        "Posición 0: corte total de fase -> luz siempre apagada (ni el sensor consume).",
+        "Posición II: puente directo a la lámpara -> luz fija continua sin límite de tiempo."
+      ]
+    },
+    {
+      "heading": "Método 3: interruptor auxiliar en paralelo a la salida del sensor (L')",
+      "level": 2,
+      "paragraphs": [
+        "Si tu sensor ya recibe fase fija directa las 24 horas y no quieres instalar un conmutador de tres posiciones, puedes añadir un interruptor unipolar estándar en paralelo al contacto interno del detector. El esquema es muy sencillo: tomas la fase de entrada (borne L) y la llevas a un borne del interruptor manual; del otro borne del interruptor sacas un cable conectado al borne de salida hacia la bombilla (L' o A).",
+        "Mientras el interruptor esté abierto, el sensor manda sobre la luz con normalidad. Cuando cierras el interruptor, envías fase directa al cable L' de la lámpara y la luz queda fija aunque salgas de la habitación. Eso sí, recuerda una precaución eléctrica fundamental: el cable de fase del interruptor y el del sensor deben pertenecer exactamente al mismo circuito de alumbrado (mismo magnetotérmico y mismo diferencial). Mezclar fases de distintos circuitos o líneas de fuerza puede provocar disparos del diferencial o retornos peligrosos durante el mantenimiento."
+      ]
+    },
+    {
+      "heading": "Precauciones con cargas LED y falsos encendidos tras el bypass",
+      "level": 2,
+      "paragraphs": [
+        "Al usar un sensor con interruptores en paralelo o pilotos luminosos (esas pequeñas luces de neón o LED dentro de la tecla del interruptor para verlo a oscuras), puede aparecer un síntoma molesto: el foco LED exterior parpadea débilmente o se queda ligeramente encendido por la noche aunque el sensor esté en reposo. Esto se debe a la pequeña corriente que deja pasar el piloto del interruptor o a sensores antiguos de 2 hilos sin neutro.",
+        "Para evitarlo, utiliza siempre sensores de 3 hilos (Fase, Neutro y Retorno L') con relé mecánico físico (no triac electrónico) y retira cualquier piloto luminoso de las teclas que controlen el circuito. Desconecta siempre el interruptor general en el cuadro eléctrico antes de manipular bornes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se estropea el sensor de movimiento si le meto corriente por la salida L' con un interruptor en paralelo?",
+      "answer": "No, siempre que la fase provenga del mismo circuito eléctrico que alimenta el borne L del sensor. Cuando el relé del sensor se cierre al detectar movimiento, simplemente habrá la misma fase en ambos lados del contacto sin cortocircuito alguno."
+    },
+    {
+      "question": "¿Puedo dejar fija una luz solar exterior con sensor de movimiento?",
+      "answer": "Solo si el propio foco solar incluye un botón físico o mando a distancia con modo de luz continua tenue/media. Los focos solares no se conectan a la red de 230V/120V y, por su batería limitada, suelen durar entre 2 y 5 horas en modo fijo antes de agotarse."
+    },
+    {
+      "question": "¿Por qué mi sensor de movimiento hace doble clic pero no se queda fijo?",
+      "answer": "No todos los detectores incorporan la función Override de doble pulsación, especialmente los modelos muy económicos o de interior empotrables básicos. Además, en algunos modelos la secuencia requiere apagar y encender dentro de una ventana muy exacta (por ejemplo entre 0.5 y 1.5 segundos)."
+    },
+    {
+      "question": "¿Qué diferencia hay entre usar un conmutador I-0-II y un interruptor en paralelo?",
+      "answer": "El conmutador I-0-II permite elegir Automático, Apagado total o Fijo, desconectando por completo el sensor cuando no lo necesitas. Un interruptor en paralelo solo añade el modo Fijo al modo Automático, sin permitir apagar el sensor si pasa un animal o hace viento fuerte."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "mejores-luces-nocturnas-sensor-movimiento-pasillos-armarios",
+    "mejores-sensores-presencia-humana-mmwave-domotica"
+  ]
+}

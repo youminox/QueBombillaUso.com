@@ -1,0 +1,156 @@
+{
+  "id": 244,
+  "slug": "que-es-factor-potencia-cos-phi-iluminacion-comercial",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Factor de Potencia (cos φ) en Iluminación LED: Cuándo Importa en Locales",
+  "metaDescription": "Diferencia entre energía activa y reactiva en oficinas o talleres con decenas de luminarias y por qué elegir drivers con PF > 0.90 evita recargos.",
+  "primaryKeyword": "que es factor de potencia cos phi iluminacion led",
+  "secondaryKeywords": [
+    "que es factor de potencia cos phi iluminacion led guia",
+    "que es factor de potencia cos phi iluminacion led calculo",
+    "que es factor de potencia cos phi iluminacion led consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Drivers LED Comerciales · PF ≥ 0.90 (PFC activo)",
+    "lumensRange": "Pantallas y campanas: 4000 – 20000 lm",
+    "kelvinRange": "4000K (oficinas/tiendas) · 5000K (naves)",
+    "criOrIp": "PF > 0.90 · THD < 15% · IP65 talleres",
+    "keyAlert": "En viviendas el contador solo cobra energía activa (kWh), pero en locales y naves con >15 kW contratados un PF < 0.90 genera penalizaciones por reactiva."
+  },
+  "amazonBrandsModels": [
+    "Philips CoreLine / Ledvance Damp Proof"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1171,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El factor de potencia (FP o cos φ en cargas lineales) mide el porcentaje de energía eléctrica que una luminaria LED transforma realmente en luz y calor útil (potencia activa en W) frente a la potencia total demandada a la red (potencia aparente en VA). En oficinas, tiendas y talleres, exigir drivers con factor de potencia superior a 0,90 evita recargos por energía reactiva y sobrecalentamiento de líneas.",
+  "comparisonTable": {
+    "caption": "Impacto del factor de potencia en una instalación comercial de 50 pantallas LED de 40W (2.000W activos)",
+    "headers": [
+      "Calidad del driver LED",
+      "Factor de potencia (PF)",
+      "Potencia aparente demandada (VA)",
+      "Corriente a 230V",
+      "Impacto en el local comercial"
+    ],
+    "rows": [
+      [
+        "Driver doméstico básico (sin PFC)",
+        "0,50",
+        "4.000 VA (el doble)",
+        "17,39 A",
+        "Disparo de protecciones y penalización reactiva"
+      ],
+      [
+        "Driver gama media (PFC pasivo)",
+        "0,75",
+        "2.667 VA",
+        "11,59 A",
+        "Mayor sección de cable requerida; riesgo de recargo"
+      ],
+      [
+        "Driver profesional (PFC activo)",
+        "0,95",
+        "2.105 VA",
+        "9,15 A",
+        "Cero recargos por reactiva; línea desahogada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ledvance Damp Proof Compact Pantalla Estanca LED IP65 (PF > 0.90)",
+      "badge": "Estándar Comercial Sin Penalización",
+      "bestFor": "Talleres, garajes comunitarios, almacenes y trastiendas que operan muchas horas al día",
+      "powerAndLumens": "44W · 5280 lm (120 lm/W) · versión 1500 mm",
+      "kelvinAndCri": "4000K Blanco Neutro · CRI ≥ 80",
+      "protocolOrSocket": "Conexión directa 220-240V · Factor de potencia > 0,90",
+      "priceRange": "28–38 € / $ unidad",
+      "keySpecs": [
+        "Factor de potencia > 0,90 con corrección activa integrada",
+        "Protección IP65 contra polvo/humedad y resistencia IK08 a impactos",
+        "Cableado pasante interno para interconectar varias pantallas en línea",
+        "Garantía comercial de 5 años y 50.000 horas de vida útil (L70)"
+      ],
+      "pros": [
+        "Evita sobrecargar magnetotérmicos cuando se instalan decenas en serie",
+        "Muy rápida de instalar gracias a los clips de acero inoxidable deslizantes",
+        "Rendimiento de 120 lm/W con baja distorsión armónica"
+      ],
+      "cons": [
+        "Diseño industrial funcional no pensado para techos decorativos de oficina",
+        "Modelo europeo 220-240V (verificar versión en países de 110-127V)"
+      ],
+      "analysis": "En naves, garajes o talleres donde se encienden entre 20 y 60 luminarias lineales durante 10 horas al día, instalar pantallas económicas sin corrección del factor de potencia es un error costoso. La gama Ledvance Damp Proof Compact (equivalente en prestaciones profesionales a la serie Philips CoreLine WT120C) incorpora drivers electrónicos con PF superior a 0,90, lo que significa que prácticamente toda la corriente que circula por el cableado se convierte en flujo luminoso útil (5.280 lúmenes con solo 44W) sin generar picos reactivos ni calentar innecesariamente los conductores.",
+      "queryES": "Ledvance Damp Proof 1500 44W IP65",
+      "queryUS": "Philips CoreLine LED vapor tight IP65"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Potencia activa (W), reactiva (VAr) y aparente (VA) explicadas sin fórmulas complejas",
+      "level": 2,
+      "paragraphs": [
+        "Para entender el factor de potencia suele usarse la metáfora clásica de una jarra de cerveza: la cerveza líquida que realmente te quita la sed es la potencia activa (medida en vatios, W), la espuma superior representa la potencia reactiva o distorsionante (VAr) y el volumen total de la jarra es la potencia aparente (VA).",
+        "En una bombilla incandescente antigua (carga puramente resistiva), no había espuma: el factor de potencia era 1,00. Sin embargo, las luminarias LED funcionan en corriente continua y necesitan un driver electrónico con puente rectificador y condensadores. Si ese driver es barato y carece de circuito corrector (PFC), deforma la onda sinusoidal de la red y hace que el factor de potencia caiga a 0,50 o 0,60."
+      ],
+      "callout": {
+        "label": "Matiz técnico: cos φ vs Factor de Potencia (PF)",
+        "text": "Aunque en obra suelen usarse como sinónimos, el cos φ mide solo el desfase entre tensión y corriente en cargas lineales (motores), mientras que en electrónica LED el Factor de Potencia real (PF) incluye además la distorsión armónica total (THD)."
+      }
+    },
+    {
+      "heading": "Por qué un factor de potencia bajo cuesta dinero en locales y oficinas",
+      "level": 2,
+      "paragraphs": [
+        "En una vivienda particular (tarifas domésticas de menos de 10 o 15 kW), el contador eléctrico solo factura la energía activa (kWh), por lo que una bombilla de 9W con PF 0,50 no encarece directamente tu recibo de la luz. Pero la historia cambia radicalmente en locales comerciales, clínicas, talleres y comunidades de vecinos con tarifas trifásicas de mayor potencia (como la tarifa 3.0TD en España o tarifas comerciales en México/Colombia).",
+        "Las compañías distribuidoras penalizan en factura cuando el factor de potencia global de la instalación cae por debajo de 0,95 (o 0,90 según país y tarifa). Además, como demuestra nuestra tabla superior, 50 pantallas con PF 0,50 demandan 17,39 amperios por la línea para dar la misma luz que un sistema de PF 0,95 demandando solo 9,15 amperios. Eso obliga a instalar cables más gruesos y provoca disparos inesperados en los interruptores automáticos."
+      ]
+    },
+    {
+      "heading": "Qué exigir en la ficha técnica de drivers para iluminación comercial",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar presupuestos de paneles LED 60x60 para oficinas, campanas UFO para naves o proyectores de tienda, no mires únicamente los lúmenes por vatio. Exige tres parámetros en la hoja técnica del driver (Philips Xitanium, Osram Optotronic, Tridonic o Mean Well): Factor de potencia PF ≥ 0,90 (ideal ≥ 0,95 a plena carga), Distorsión Armónica Total THD < 15% y corriente de irrupción (inrush current) controlada.",
+        "La corriente de irrupción es otro detalle vital: al encender 30 paneles LED a la vez desde un único interruptor, los condensadores de los drivers provocan un pico de arranque instantáneo que puede hacer saltar un magnetotérmico estándar de curva C si no se reparte la carga en varios circuitos o contactores."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo comprobar si tus luminarias actuales tienen buen factor de potencia",
+    "paragraphs": [
+      "Si ya tienes un local en marcha y sospechas que tus paneles LED económicos están penalizando la factura o saturando los circuitos, revisa el cuerpo del driver o la etiqueta de la luminaria: debe aparecer impreso 'PF > 0.9' o 'λ ≥ 0.90'. Si indica 'PF 0.5' o directamente omite el dato, carece de corrección activa.",
+      "También puedes medirlo al instante con un vatímetro de enchufe doméstico o una pinza amperimétrica de potencia: si una pantalla anuncia 40W pero la pinza mide 0,34A a 230V (78 VA), su factor de potencia real es de apenas 0,51 y conviene sustituir los drivers cuando toque mantenimiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Me cobran energía reactiva en casa si uso bombillas LED baratas con PF 0,5?",
+      "answer": "No. En suministros residenciales estándar (por ejemplo, tarifa 2.0TD hasta 15 kW en España o tarifas domésticas en Latinoamérica), las eléctricas no facturan energía reactiva al usuario doméstico. El único inconveniente es que ocupan más margen de amperaje en tus magnetotérmicos si tienes muchísimas."
+    },
+    {
+      "question": "¿A partir de qué potencia de luminaria suele ser obligatorio el PF > 0,90 en Europa?",
+      "answer": "El Reglamento de Ecodiseño de la Unión Europea exige que las fuentes de luz LED con potencia superior a 25W tengan un factor de desplazamiento mínimo de 0,90, mientras que entre 5W y 25W permite valores más bajos (0,50 a 0,70). Por eso en paneles y campanas profesionales siempre debe superar 0,90."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una batería de condensadores y usar drivers con PF > 0,90?",
+      "answer": "Una batería de condensadores compensa la reactiva inductiva clásica de motores y transformadores antiguos, pero no corrige bien la distorsión armónica que generan cientos de drivers LED baratos. Comprar luminarias con PFC activo (PF > 0,90 y THD < 15%) resuelve el problema desde el origen."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "mejores-lamparas-led-cultivo-plantas-interior",
+    "mejores-luces-streaming-elgato-key-light-logitech-litra",
+    "mejores-paneles-led-cultivo-sansi-spider-farmer-mars-hydro"
+  ]
+}

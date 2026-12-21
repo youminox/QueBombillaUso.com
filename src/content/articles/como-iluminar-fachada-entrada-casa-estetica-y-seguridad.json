@@ -1,0 +1,179 @@
+{
+  "id": 178,
+  "slug": "como-iluminar-fachada-entrada-casa-estetica-y-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-solares-y-exterior-jardin",
+  "title": "Cómo Iluminar la Fachada y Entrada de Casa: Estética y Disuasión",
+  "metaDescription": "Combinación ideal de apliques bidireccionales suaves de 2700K en fachada con proyectores de sensor orientados hacia el acceso vehicular.",
+  "primaryKeyword": "como iluminar fachada y entrada casa",
+  "secondaryKeywords": [
+    "como iluminar fachada y entrada casa guia",
+    "como iluminar fachada y entrada casa calculo",
+    "como iluminar fachada y entrada casa consejos"
+  ],
+  "amazonBrandsModels": [
+    "Steinel XLED Home 2"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Aplique IP54/IP65 + Proyector con sensor PIR",
+    "lumensRange": "400 lm (aplique) / 1400 lm (proyector)",
+    "kelvinRange": "2700K – 3000K (fachada) / 3000K–4000K (seguridad)",
+    "criOrIp": "CRI ≥ 80 · IP44 mínimo bajo alero, IP65 expuesto",
+    "keyAlert": "Evita proyectores de 4000 lm encendidos toda la noche: crean sombras negras duras que facilitan el ocultamiento y deslumbran a la calle."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1444,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La iluminación óptima de fachada combina dos capas: apliques bidireccionales cálidos (2700K–3000K, 350–600 lm, IP54/IP65) encendidos por horario o crepuscular para aportar estética arquitectónica y visibilidad continua en la puerta, más un proyector LED con sensor PIR (1200–1500 lm) orientado hacia abajo en el acceso peatonal o de garaje como elemento disuasorio.",
+  "comparisonTable": {
+    "caption": "Capas de iluminación recomendadas para fachada, porche y acceso vehicular",
+    "headers": [
+      "Zona de la vivienda",
+      "Tipo de luminaria",
+      "Flujo y Kelvin",
+      "Grado IP mínimo",
+      "Sistema de encendido"
+    ],
+    "rows": [
+      [
+        "Muros de fachada y columnas",
+        "Aplique bidireccional (Up & Down)",
+        "350 – 600 lm · 2700K–3000K",
+        "IP54 (cubierto) / IP65 (expuesto)",
+        "Reloj astronómico o crepuscular"
+      ],
+      [
+        "Puerta principal y cerradura",
+        "Aplique difuso o plafón de porche",
+        "500 – 800 lm · 2700K–3000K",
+        "IP44 mínimo bajo techo",
+        "Crepuscular + interruptor interior"
+      ],
+      [
+        "Acceso garaje y paso lateral",
+        "Proyector LED orientable con PIR",
+        "1200 – 1600 lm · 3000K–4000K",
+        "IP44 / IP65",
+        "Sensor PIR infrarrojo (140°–180°)"
+      ],
+      [
+        "Camino peatonal y escalones",
+        "Balizas bajas o empotrables suelo",
+        "100 – 250 lm · 2700K–3000K",
+        "IP65 / IP67 (suelo)",
+        "Crepuscular o temporizador"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinel XLED Home 2",
+      "badge": "Referencia en Seguridad Exterior",
+      "bestFor": "Entradas de garaje, patios laterales y accesos que requieren detección PIR sin falsos avisos",
+      "powerAndLumens": "13.7W · 1550 lm reales (113 lm/W)",
+      "kelvinAndCri": "3000K cálido-neutro · CRI ≥ 80",
+      "protocolOrSocket": "220–240V AC · Cabezal giratorio 180° + PIR 180°",
+      "priceRange": "55–75 €",
+      "keySpecs": [
+        "Panel LED plano giratorio 180° en horizontal y vertical",
+        "Sensor infrarrojo pasivo (PIR) de precisión con alcance hasta 10 metros",
+        "Grado de protección IP44 resistente a lluvia y salpicaduras en fachada",
+        "Gestión térmica HCRM que garantiza vida útil superior a 50.000 horas"
+      ],
+      "pros": [
+        "Excelente inmunidad frente a ráfagas de viento, ramas o coches lejanos si se orienta bien",
+        "Difusor opal de gran superficie que evita el deslumbramiento agresivo al abrir la puerta",
+        "Luz de 3000K muy agradable que no choca con apliques cálidos de fachada"
+      ],
+      "cons": [
+        "Grado IP44 pensado para pared vertical o bajo alero; no es sumergible ni IP66 para zonas de viento marino extremo",
+        "No incluye conectividad Wi-Fi ni integración directa con apps domóticas"
+      ],
+      "analysis": "El Steinel XLED Home 2 demuestra que un proyector de seguridad no tiene por qué convertir la entrada de casa en un estadio de fútbol cegador. Con 13,7W entrega 1550 lúmenes limpios a 3000K a través de un panel plano opalizado totalmente orientable, eliminando el deslumbramiento puntual de los focos LED COB baratos. Su sensor PIR de 180° se orienta de forma independiente al panel luminoso, permitiendo apuntar la detección exclusivamente dentro de tu parcela y dejar la acera pública fuera del radio de disparo.",
+      "queryES": "Steinel XLED Home 2 proyector LED sensor 3000K",
+      "queryUS": "Steinel XLED Home 2 outdoor LED floodlight motion sensor"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El equilibrio entre estética arquitectónica y efecto disuasorio",
+      "level": 2,
+      "paragraphs": [
+        "Una fachada iluminada únicamente con un foco potente en la esquina resulta inhóspita para las visitas y poco efectiva en términos de seguridad real. La luz excesivamente intensa desde un único punto genera un contraste brutal entre zonas quemadas y sombras cerradas detrás de setos, vehículos o esquinas, creando ángulos muertos donde cualquiera puede ocultarse sin ser visto desde la calle o por una cámara de vigilancia.",
+        "La estrategia utilizada en arquitectura residencial consiste en separar la iluminación permanente de baja intensidad de la iluminación reactiva de seguridad. Una base suave de apliques bidireccionales de 350 a 500 lúmenes a 2700K–3000K mantiene la casa acogedora y permite que los vecinos o cámaras distingan siluetas sin deslumbramiento. A esta base se suma un proyector con sensor de movimiento apagado en reposo que salta al instante cuando alguien cruza el umbral privado."
+      ],
+      "bullets": [
+        "Efecto psicológico del encendido súbito: un proyector de 1400–1600 lm que se activa repentinamente al detectar movimiento resulta mucho más disuasorio que una luz fija que el intruso ya ha estudiado.",
+        "Compatibilidad con cámaras CCTV: evita que un foco apunte de frente hacia la lente de la cámara o cegará el sensor nocturno (blooming). Sitúa siempre la luminaria por encima o por detrás del ángulo de visión de la cámara."
+      ]
+    },
+    {
+      "heading": "Apliques bidireccionales (Up & Down) y altura de montaje",
+      "level": 2,
+      "paragraphs": [
+        "Los apliques de fachada con doble haz hacia arriba y hacia abajo dibujan dos conos de luz estilizados sobre el revestimiento, aportando ritmo vertical entre ventanas o flanqueando la puerta principal. Para que la composición resulte proporcionada, instálalos a una altura entre 1,70 y 1,90 metros del suelo (aproximadamente al nivel de los ojos) y con una separación mínima de 25–30 cm respecto a marcos de ventanas o bajantes.",
+        "En viviendas con fachadas de ladrillo visto o piedra natural, elige apliques con haces regulables mediante aletas internas: podrás abrir el haz inferior a 60° para bañar el paso y cerrar el haz superior a 15° para proyectar una columna elegante hacia el alero sin invadir las ventanas del dormitorio superior. Si la pared es muy oscura (pizarra o pintura antracita), sube el flujo de 400 lm a 700 lm para compensar la baja reflectancia."
+      ],
+      "callout": {
+        "label": "Regla para puertas de entrada",
+        "text": "Sitúa el aplique de la puerta principal en el lado de la cerradura y el tirador (nunca en el lado de las bisagras) o instala dos apliques simétricos a ambos lados para evitar que tu propia sombra tape la llave."
+      }
+    },
+    {
+      "heading": "Grados IP reales y protección frente a lluvia, polvo e insectos",
+      "level": 2,
+      "paragraphs": [
+        "El exterior somete a las luminarias a cambios térmicos bruscos, humedad condensada y radiación solar. Antes de comprar, verifica el índice de protección IP (Ingress Protection). Un aplique instalado bajo un porche techado o un alero de más de 50 cm funciona con seguridad con grado IP44 (protegido contra salpicaduras). Sin embargo, cualquier luminaria expuesta directamente a lluvia lateral y viento necesita mínimo IP54 o IP65.",
+        "Otro enemigo habitual en fachadas son los insectos nocturnos. Las temperaturas frías de 5000K–6500K contienen un porcentaje mayor de espectro azul que atrae mosquitos y polillas hacia la puerta de entrada. Usar 2700K o 3000K reduce drásticamente la atracción de insectos mientras mantiene una estética cálida y respetuosa con el cielo nocturno (evitando contaminación lumínica hacia arriba si el aplique apunta hacia abajo bajo alero)."
+      ],
+      "bullets": [
+        "En zonas costeras (< 5 km del mar): descarta apliques de acero pintado barato y exige aluminio fundido con tratamiento anticorrosión o policarbonato técnico con tornillería en acero inoxidable A4.",
+        "Sellado del cableado: al pasar el tubo corrugado desde el interior de la vivienda hacia la fachada, sella el hueco con silicona neutra para evitar que entre humedad o condensación dentro del aplique."
+      ]
+    },
+    {
+      "heading": "Automatización inteligente: crepuscular, reloj astronómico y consumo",
+      "level": 2,
+      "paragraphs": [
+        "Dejar los apliques de fachada encendidos por olvido durante el día dispara el gasto y acorta la vida del LED. El control más fiable se logra mediante un interruptor horario astronómico en el cuadro eléctrico (calcula la hora exacta de puesta y salida del sol según tu código postal durante todo el año sin requerir sensores externos que se ensucien) o mediante un relé Wi-Fi tipo Shelly integrado detrás del interruptor interior.",
+        "Una buena rutina nocturna mantiene los apliques de fachada encendidos desde el ocaso hasta la 01:00 de la madrugada (consumo insignificante: 4 apliques de 6W durante 6 horas gastan solo 0,144 kWh/día, unos 4,3 kWh al mes) y deja únicamente activo el proyector con sensor de movimiento desde la 01:00 hasta el amanecer."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Planificación rápida antes de instalar tu iluminación exterior",
+    "paragraphs": [
+      "Dibuja primero un croquis sencillo de tu fachada diferenciando las zonas de paso (puerta, escalones y garaje) de los paños ciegos decorativos. Asigna temperaturas homogéneas (todas en 2700K o 3000K) para evitar el efecto patchwork de mezclar luces amarillas con proyectores blancos azulados.",
+      "Si no dispones de punto eléctrico cableado en el jardín o acceso lateral, puedes apoyar la zona vehicular con proyectores solares de panel separado, pero mantén siempre alimentación cableada a 230V/120V en la puerta principal para garantizar encendido fiable tras varios días nublados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos lúmenes debe tener un foco de seguridad para la entrada del garaje?",
+      "answer": "Para una zona de garaje o patio de entre 15 y 30 m² con el foco instalado a 2,5–3 metros de altura, 1200 a 1600 lúmenes reales son más que suficientes. Superar los 2500–3000 lm en un acceso residencial suele provocar deslumbramiento severo al entrar con el coche."
+    },
+    {
+      "question": "¿Es mejor un sensor crepuscular en la fachada o un temporizador horario?",
+      "answer": "El temporizador astronómico en el cuadro eléctrico es más limpio y fiable porque no se dispara por sombras de nubes tormentosas ni le afecta la suciedad en la fotocélula, además de permitir programar el apagado automático a medianoche."
+    },
+    {
+      "question": "¿Qué altura es la correcta para un proyector con sensor de movimiento?",
+      "answer": "La altura óptima de montaje para un sensor PIR exterior está entre 2,20 y 2,80 metros. Por debajo de 2 metros resulta accesible para vandalismo, y por encima de 3,5 metros el sensor pierde sensibilidad al movimiento frontal y tiende a dispararse tarde."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-focos-solares-exterior-sensor-movimiento",
+    "mejores-guirnaldas-luces-exterior-ip65-terraza",
+    "mejores-proyectores-led-exterior-cableados-ip66",
+    "mejores-luces-solares-jardin-caminos-vallas"
+  ]
+}

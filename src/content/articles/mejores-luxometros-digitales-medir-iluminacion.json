@@ -1,0 +1,252 @@
+{
+  "id": 123,
+  "slug": "mejores-luxometros-digitales-medir-iluminacion",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Mejores Luxómetros Digitales para Auditar la Iluminación Real",
+  "metaDescription": "Mide con precisión los lux en oficinas, estudios fotográficos, talleres o plantas: comparamos UNI-T UT383BT, Dr.Meter LX1330B y medidores Bluetooth.",
+  "primaryKeyword": "mejores luxometros digitales medir luz",
+  "secondaryKeywords": [
+    "mejores luxometros digitales medir luz amazon",
+    "mejores luxometros digitales medir luz opiniones",
+    "mejores luxometros digitales medir luz especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "UNI-T UT383BT Luxómetro Bluetooth",
+    "Dr.Meter LX1330B Digital 200.000 Lux",
+    "HoldPeak HP-881D Luxómetro",
+    "BTMETER BT-881E"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Fotómetro Digital con Fotodiodo de Silicio (Corrección Coseno)",
+    "lumensRange": "Rango de medida: 0 – 200.000 Lux (y Fc)",
+    "kelvinRange": "Curva fotópica CIE V(λ)",
+    "criOrIp": "Precisión típica: ±(4% + 8 dígitos)",
+    "keyAlert": "Las apps de luxómetro del móvil usan el sensor de proximidad/luz frontal sin filtro CIE ni corrección coseno y fallan hasta un 50% bajo LEDs."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "10 min de lectura",
+  "wordCount": 1935,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para auditar la iluminación real en oficinas, talleres o cultivos con fiabilidad, el UNI-T UT383BT es el mejor luxómetro compacto por su conectividad Bluetooth para registrar datos desde el móvil; si prefieres un sensor separado con cable extensible para medir sin proyectar sombra con tu cuerpo, el Dr.Meter LX1330B o el BTMETER BT-881E ofrecen rango hasta 200.000–300.000 lux.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores luxómetros digitales disponibles en Amazon",
+    "headers": [
+      "Modelo",
+      "Rango de medición",
+      "Tipo de sensor",
+      "Precisión declarada",
+      "Extras destacados"
+    ],
+    "rows": [
+      [
+        "UNI-T UT383BT",
+        "0 – 199.900 Lux (y Fc)",
+        "Integrado en cabezal fijo",
+        "±(4% + 8 dígitos) ≤ 10.000 lx",
+        "Bluetooth + App iENV para gráficas y CSV"
+      ],
+      [
+        "Dr.Meter LX1330B",
+        "0 – 200.000 Lux",
+        "Sonda separada con cable espiral",
+        "±(4% + 10 dígitos) ≤ 10.000 lx",
+        "Sonda independiente para evitar sombras"
+      ],
+      [
+        "HoldPeak HP-881D",
+        "0,1 – 400.000 Lux",
+        "Cabezal giratorio 270° integrado",
+        "±(4% + 10 dígitos)",
+        "Memoria 33 lecturas + termómetro ambiente"
+      ],
+      [
+        "BTMETER BT-881E",
+        "0,1 – 300.000 Lux",
+        "Sonda giratoria 270° / Cable según versión",
+        "±(4% + 10 dígitos)",
+        "Pantalla retroiluminada + modos MAX/MIN/HOLD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UNI-T UT383BT Luxómetro Digital Bluetooth",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Auditorías en oficinas, instaladores eléctricos, home office y registro de datos en móvil",
+      "powerAndLumens": "Rango: 0 a 199.900 Lux (0 a 18.500 Fc)",
+      "kelvinAndCri": "Fotodiodo de silicio con filtro fotópico CIE",
+      "protocolOrSocket": "3 pilas AAA · Bluetooth 4.0 (App iENV iOS/Android)",
+      "priceRange": "24–32 € / $",
+      "keySpecs": [
+        "Exportación de curvas y tablas de medición en tiempo real vía Bluetooth",
+        "Frecuencia de muestreo de 0,5 segundos con retención de lectura (HOLD) y MAX/MIN",
+        "Pantalla LCD retroiluminada clara de leer en naves o garajes oscuros",
+        "Indicador de sobrecarga y apagado automático configurable"
+      ],
+      "pros": [
+        "Puedes dejar el luxómetro sobre el escritorio y leer la cifra desde lejos en el móvil sin proyectar sombra",
+        "Fabricante de instrumentación reconocida (UNI-T) con buena repetibilidad entre medidas",
+        "Compacto y ligero para llevar en la bolsa de herramientas"
+      ],
+      "cons": [
+        "La app iENV es funcional y técnica, pero tiene una interfaz anticuada",
+        "El sensor va fijo en el cuerpo del aparato (aunque el Bluetooth compensa no tener cable)"
+      ],
+      "analysis": "El UNI-T UT383BT resuelve con inteligencia la mayor limitación de los luxómetros de bolsillo: cuando colocas un medidor de una sola pieza sobre una mesa o bajo un foco y te acercas para leer la pantalla, tu propia cabeza bloquea parte de la luz y falsea la lectura. Al incorporar Bluetooth, puedes apoyar el UT383BT sobre el plano de trabajo, apartarte dos metros y leer el valor exacto en tu teléfono o registrar la uniformidad de toda una oficina en cuestión de minutos. Con un rango hasta casi 200.000 lux, sirve tanto para medir los 50 lux de un pasillo como la luz solar directa en exteriores.",
+      "queryES": "UNI-T UT383BT luxometro Bluetooth",
+      "queryUS": "UNI-T UT383BT digital light meter Bluetooth"
+    },
+    {
+      "name": "Dr.Meter LX1330B Luxómetro Digital 200.000 Lux",
+      "badge": "Mejor Sonda con Cable",
+      "bestFor": "Técnicos de prevención laboral, talleres, almacenes y fotografía sin depender del móvil",
+      "powerAndLumens": "Rango: 0 a 200.000 Lux (en 4 escalas)",
+      "kelvinAndCri": "Sensor fotodiodo con corrección coseno",
+      "protocolOrSocket": "1 pila de 9V · Sonda separada con cable espiral",
+      "priceRange": "32–42 € / $",
+      "keySpecs": [
+        "Sensor externo conectado por cable extensible para orientar hacia la fuente sin mover la pantalla",
+        "Selección de rango manual (200 / 2.000 / 20.000 / 200.000 lux) con alta resolución en niveles bajos",
+        "Botón Data Hold y Peak Hold para capturar picos de luz",
+        "Incluye estuche rígido de transporte y tapa protectora del fotodiodo"
+      ],
+      "pros": [
+        "La sonda separada facilita medir dentro de armarios, bajo estanterías o frente a luminarias altas",
+        "Lectura muy estable y rápida sin depender de emparejamientos Bluetooth",
+        "Escala dedicada de 0–200 lux con resolución de 0,1 lux para pasillos y alumbrado de emergencia"
+      ],
+      "cons": [
+        "Usa pila cuadrada de 9V en lugar de AAA",
+        "No tiene retroiluminación de pantalla en algunas remesas ni memoria interna de registros"
+      ],
+      "analysis": "El Dr.Meter LX1330B es un clásico entre técnicos de prevención de riesgos laborales, electricistas e ingenieros de mantenimiento por una razón práctica: su sensor fotodiodo está completamente separado del cuerpo del instrumento mediante un cable en espiral. Esto permite apoyar o sujetar la cúpula blanca difusora exactamente sobre la mesa de trabajo o en el punto de lectura mientras sostienes la pantalla en la mano a la altura de tus ojos. Su escala de 200 lux con decimales resulta especialmente útil para comprobar alumbrados de emergencia y salidas de evacuación.",
+      "queryES": "Dr.Meter LX1330B luxometro digital",
+      "queryUS": "Dr.Meter LX1330B digital illuminance light meter"
+    },
+    {
+      "name": "HoldPeak HP-881D Luxómetro Digital 400.000 Lux",
+      "badge": "Mayor Rango y Cabezal 270°",
+      "bestFor": "Cultivo interior (estimación sobre LEDs blancos), exteriores soleados y estudios de vídeo",
+      "powerAndLumens": "Rango: 0,1 a 400.000 Lux (y Fc)",
+      "kelvinAndCri": "Fotodiodo de silicio + sensor de temperatura ambiente",
+      "protocolOrSocket": "2 pilas AAA · Cabezal giratorio 270°",
+      "priceRange": "25–35 € / $",
+      "keySpecs": [
+        "Cabezal superior rotatorio 270° para orientar el sensor hacia el techo o foco sin girar la pantalla",
+        "Memoria interna para guardar hasta 33 mediciones directamente en el equipo",
+        "Rango extendido hasta 400.000 lux que nunca satura bajo focos concentrados o sol directo",
+        "Medición simultánea de temperatura ambiental (°C / °F)"
+      ],
+      "pros": [
+        "El giro de 270° del sensor soluciona casi todas las posturas incómodas de lectura",
+        "Almacenamiento interno de 33 puntos sin necesidad de papel y boli ni teléfono",
+        "Incluye funda de transporte y pilas estándar AAA"
+      ],
+      "cons": [
+        "Al medir paneles de cultivo LED con espectro morado/rojo puro, cualquier luxómetro subestima la radiación PAR real",
+        "Botones pequeños si se maneja con guantes de obra"
+      ],
+      "analysis": "El HoldPeak HP-881D destaca por su ergonomía todo en uno. En lugar de llevar un cable colgando que puede engancharse o romperse con los años, integra el sensor en una torreta superior que gira 270 grados: puedes apuntar el sensor hacia el techo o hacia una ventana lateral mientras mantienes la pantalla LCD mirando hacia ti. Con un techo de medición de 400.000 lux y memoria interna para 33 puntos, es una herramienta excelente para recorrer una nave industrial o un estudio fotográfico anotando la uniformidad de cada zona.",
+      "queryES": "HoldPeak HP-881D luxometro digital",
+      "queryUS": "HoldPeak HP-881D digital lux meter"
+    },
+    {
+      "name": "BTMETER BT-881E Luxómetro Digital 300.000 Lux",
+      "badge": "Alternativa Sólida Multifunción",
+      "bestFor": "Uso mixto doméstico y profesional en talleres, oficinas y comprobación de faros",
+      "powerAndLumens": "Rango: 0,1 a 300.000 Lux (0,01 a 30.000 Fc)",
+      "kelvinAndCri": "Sensor fotodiodo con respuesta 2 veces/seg",
+      "protocolOrSocket": "2 pilas AAA · Cabezal giratorio 270°",
+      "priceRange": "24–33 € / $",
+      "keySpecs": [
+        "Pantalla LCD retroiluminada con gráfico de barras analógico además del valor numérico",
+        "Modos MAX, MIN, Data Hold y medición de temperatura",
+        "Cabezal giratorio 270° para mediciones horizontales y verticales cómodas",
+        "Muestreo rápido (2 lecturas por segundo)"
+      ],
+      "pros": [
+        "El gráfico de barras inferior ayuda a detectar rápidamente fluctuaciones o zonas de máxima intensidad",
+        "Buena relación precisión-precio para uso habitual en taller o vivienda",
+        "Muy fácil de manejar desde el primer minuto"
+      ],
+      "cons": [
+        "No incluye conectividad Bluetooth ni puerto USB para PC",
+        "No es un instrumento calibrado con certificado ISO trazable (como modelos de 300 €)"
+      ],
+      "analysis": "El BTMETER BT-881E comparte arquitectura práctica con el HoldPeak y añade una pantalla retroiluminada con barra analógica en la parte inferior. Esa barra visual resulta sorprendentemente útil cuando buscas el punto exacto donde un foco proyecta su máximo haz o cuando compruebas la caída progresiva de luz al alejarte de una ventana. Con rango hasta 300.000 lux y muestreo de dos veces por segundo, cubre sobradamente las necesidades de cualquier instalador eléctrico, fotógrafo o aficionado exigente.",
+      "queryES": "BTMETER BT-881E luxometro",
+      "queryUS": "BTMETER BT-881E digital lux meter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las apps de luxómetro del móvil no sirven para medir LEDs",
+      "level": 2,
+      "paragraphs": [
+        "Instalar una aplicación gratuita en el smartphone parece la vía rápida para medir si una oficina tiene los 500 lux reglamentarios, pero los resultados suelen desviarse entre un 30% y un 60%. El motivo es físico: el sensor de luz ambiental de un teléfono está escondido bajo el cristal de la pantalla y diseñado únicamente para ajustar el brillo automático del móvil, no para fotometría.",
+        "Un luxómetro dedicado incorpora una cúpula blanca difusora con corrección coseno (que pondera correctamente la luz que llega en ángulos oblicuos) y un filtro óptico ajustado a la curva fotópica CIE V(λ) del ojo humano. Sin ese filtro, el sensor reacciona en exceso a la luz azul o infrarroja de los LEDs modernos arrojando cifras irreales."
+      ],
+      "bullets": [
+        "Corrección coseno: imprescindible para medir luz difusa de techo sin que la inclinación del sensor falsee el dato.",
+        "Filtro V(λ): imita la sensibilidad real del ojo humano (pico en 555 nm verde-amarillo)."
+      ]
+    },
+    {
+      "heading": "Cómo medir correctamente una habitación o puesto de trabajo en 4 pasos",
+      "level": 2,
+      "paragraphs": [
+        "1. Estabiliza las lámparas: enciende toda la iluminación durante al menos 10 o 15 minutos antes de medir (los LEDs estabilizan su temperatura y bajan ligeramente su flujo inicial al calentarse; los fluorescentes aún más). Cierra persianas si quieres auditar exclusivamente la luz artificial.",
+        "2. Coloca el sensor a la altura del plano de trabajo: en oficinas y escritorios se mide en horizontal a 75–85 cm del suelo; en pasillos y garajes, a nivel del suelo o a 15 cm. Mantén tu cuerpo separado del sensor (usando Bluetooth en el UT383BT o el cable del LX1330B) y no vistas ropa blanca muy reflectante pegada al sensor.",
+        "3. Toma una cuadrícula de puntos: no midas solo justo debajo de la lámpara. Toma al menos 6 a 9 lecturas repartidas por el espacio (centro y esquinas) y calcula la media aritmética para conocer la iluminancia media real y comprobar que no hay zonas por debajo del 50% de la media."
+      ],
+      "callout": {
+        "label": "Niveles de referencia (Norma EN 12464-1)",
+        "text": "Pasillos y garajes: 100–150 lx · Cocina y zonas de estar: 200–300 lx · Oficinas, lectura y estudio: 500 lx · Talleres de precisión y dibujo técnico: 750–1.000 lx."
+      }
+    },
+    {
+      "heading": "Luxómetros vs medidores PAR/PPFD en cultivo interior",
+      "level": 2,
+      "paragraphs": [
+        "Si cultivas plantas en interior, ten clara una distinción clave: los luxómetros miden la luz ponderada para el ojo humano (muy sensible al verde y poco al rojo profundo de 660 nm o azul de 450 nm). Con paneles LED de espectro completo blanco cálido/neutro (3000K–4000K), puedes estimar el PPFD multiplicando los lux por un factor aproximado de 0,013 a 0,015 (por ejemplo, 40.000 lux equivalen a unos 560 µmol/m²/s).",
+        "Sin embargo, si usas focos antiguos 'blurple' (rojos y azules puros sin fósforo blanco), un luxómetro estándar dará lecturas muy bajas y engañosas porque ignora gran parte de la radiación fotosintética útil para la planta. En ese caso concreto hace falta un medidor cuántico PAR dedicado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo elegir según tu perfil de uso",
+    "paragraphs": [
+      "Para auditorías rápidas en viviendas, oficinas, estudio y comparativas de bombillas, el UNI-T UT383BT es el más cómodo gracias a su Bluetooth que te permite apartarte del sensor y guardar gráficas en el móvil. Si trabajas en obra, mantenimiento industrial o prevención laboral y prefieres cero dependencias de aplicaciones, el Dr.Meter LX1330B con sonda de cable espiral es más práctico.",
+      "Por último, recuerda que estos equipos domésticos/semiprofesionales ofrecen una precisión de ±4%, más que suficiente para verificar si una estancia cumple la normativa o si un foco rinde lo prometido. Solo si necesitas emitir certificados oficiales legales ante inspección de trabajo deberás invertir en un luxómetro Clase A/B con certificado de calibración ENAC/ISO trazable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre Lux y Lúmenes al usar un luxómetro?",
+      "answer": "El lumen (lm) mide la cantidad total de luz que sale de la bombilla en todas direcciones. El lux (lx) mide cuánta de esa luz llega realmente a una superficie de un metro cuadrado (1 lux = 1 lumen/m²). El luxómetro mide lux en el punto exacto donde trabajas o lees."
+    },
+    {
+      "question": "¿Qué rango máximo de lux necesito si solo voy a medir en interiores?",
+      "answer": "En interiores raramente superarás los 1.500 o 2.000 lux sobre una mesa (una oficina bien iluminada ronda 500 lux). No obstante, todos los modelos recomendados llegan a 200.000–400.000 lux, lo que te permite medir también bajo luz solar directa (unos 80.000–100.000 lux) o junto a paneles de cultivo."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que calibrar un luxómetro digital?",
+      "answer": "Para uso particular, fotografía o comprobaciones de instalador, la deriva del fotodiodo de silicio es mínima durante años si guardas el sensor con su tapa protectora lejos del calor extremo. En entornos de certificación laboral oficial se recalibran anualmente en laboratorio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "que-es-deslumbramiento-ugr-19-oficinas-y-estudios",
+    "normativa-iluminacion-oficinas-comercios-talleres-lux",
+    "que-son-par-ppfd-dli-lamparas-led-plantas-interior"
+  ]
+}

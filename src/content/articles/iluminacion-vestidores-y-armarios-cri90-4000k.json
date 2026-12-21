@@ -1,0 +1,173 @@
+{
+  "id": 142,
+  "slug": "iluminacion-vestidores-y-armarios-cri90-4000k",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Cómo Iluminar un Vestidor o Armario para No Confundir Azul Marino y Negro",
+  "metaDescription": "El papel del índice CRI 90+ y la luz neutra de 4000K en ropa oscura, además de sensores de puerta y barras recargables sin cables.",
+  "primaryKeyword": "como iluminar vestidor y armario por dentro",
+  "secondaryKeywords": [
+    "como iluminar vestidor y armario por dentro guia",
+    "como iluminar vestidor y armario por dentro calculo",
+    "como iluminar vestidor y armario por dentro consejos"
+  ],
+  "amazonBrandsModels": [
+    "OUILA Luz Armario LED Sensor"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tira LED 24V / Barra Recargable / Downlight",
+    "lumensRange": "300 – 500 lux sobre prendas",
+    "kelvinRange": "3500K – 4000K (Blanco Neutro)",
+    "criOrIp": "CRI ≥ 90 (R9 > 50) · IP20",
+    "keyAlert": "Una bombilla cálida 2700K con CRI 80 aplasta los tonos azules y hace indistinguible el azul marino del negro."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1515,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para distinguir sin fallos el azul marino del negro en un vestidor o armario, necesitas iluminación en blanco neutro de 4000K (o 3500K como mínimo) combinada con un índice de reproducción cromática CRI ≥ 90. Además, conviene colocar la fuente de luz por delante de las perchas —no al fondo del armario— para iluminar la cara frontal de la ropa y evitar que tu propia sombra tape los colores.",
+  "comparisonTable": {
+    "caption": "Comparativa de soluciones para iluminar armarios y vestidores según instalación disponible",
+    "headers": [
+      "Solución luminosa",
+      "Temperatura y CRI ideal",
+      "Instalación",
+      "Ventaja principal",
+      "Limitación"
+    ],
+    "rows": [
+      [
+        "Tira LED COB 24V en perfil aluminio 45°",
+        "4000K · CRI ≥ 90",
+        "Cableada con driver + sensor puerta",
+        "Luz continua sin puntos y ángulo directo a perchas",
+        "Requiere toma de corriente y canalización"
+      ],
+      [
+        "Barra LED recargable USB-C con sensor PIR",
+        "4000K · CRI 80–90",
+        "Magnética sin cables (adhesivo 3M)",
+        "Instalación en 2 minutos en cualquier armario",
+        "Hay que recargar batería cada 3–6 semanas"
+      ],
+      [
+        "Downlights empotrables orientables (techo vestidor)",
+        "4000K · CRI ≥ 90",
+        "Techo falso (220-240V / 120V)",
+        "Iluminación general de 300–400 lux sin sombras",
+        "Si está mal ubicado, tu cuerpo da sombra al armario"
+      ],
+      [
+        "Barra de colgar con perfil LED integrado",
+        "3500K–4000K · CRI ≥ 90",
+        "Cableada 12V/24V",
+        "Ilumina justo debajo del tubo hacia camisas",
+        "No ilumina el estante superior (altillo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OUILA Luz Armario LED Sensor Movimiento USB-C (36–40 cm)",
+      "badge": "Solución Rápida Sin Cables",
+      "bestFor": "Armarios empotrados sin toma eléctrica interior, zapateros, altillos y cajoneras profundas",
+      "powerAndLumens": "2.5W – 4W · ~250 – 350 lm",
+      "kelvinAndCri": "3000K / 4000K / 6000K seleccionable · CRI ≥ 85",
+      "protocolOrSocket": "Batería recargable USB-C (1000–1800 mAh) · Imán",
+      "priceRange": "15–24 € / $ (pack de 2)",
+      "keySpecs": [
+        "3 temperaturas de color regulables con botón (usa 4000K para ropa)",
+        "Sensor PIR integrado con modo automático nocturno o continuo al abrir puerta",
+        "Fijación magnética sobre chapa adhesiva para descolgar y cargar por USB-C",
+        "Difusor lateral antirreflejos que proyecta la luz hacia dentro del módulo"
+      ],
+      "pros": [
+        "Cero obras ni cables visibles dentro de armarios ya montados",
+        "Permite fijar el modo 4000K neutro y regular la intensidad",
+        "Se desmonta en un segundo gracias a los imanes para recargarla"
+      ],
+      "cons": [
+        "Con uso frecuente hay que recargarla cada 3 a 5 semanas",
+        "No alcanza el CRI ≥ 95 de una tira COB profesional 24V, aunque rinde muy bien en 4000K"
+      ],
+      "analysis": "Cuando el armario ya está instalado y no hay un punto de luz cercano, pasar cables de 24V suele exigir taladrar costados o desmontar molduras. Las barras recargables OUILA con carga USB-C resuelven el problema en minutos gracias a su soporte magnético. Su ventaja práctica frente a regletas básicas de pilas AAA es doble: incorpora batería de litio recargable y permite seleccionar exactamente el tono blanco neutro de 4000K con regulación continua, evitando el clásico blanco azulado de 6500K de las luces baratas de armario. Para obtener la mejor lectura de color posible en abrigos y trajes, colócala en la cara interior del marco superior orientada hacia las perchas en un ángulo ligero hacia dentro.",
+      "queryES": "OUILA luz armario LED sensor movimiento USB-C",
+      "queryUS": "under cabinet closet LED light motion sensor USB-C 4000K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué confundes azul marino, negro y marrón oscuro bajo mala luz",
+      "level": 2,
+      "paragraphs": [
+        "El ojo humano distingue el azul marino del negro gracias a la pequeña fracción de luz azul y cian (longitudes de onda entre 440 y 490 nm) que refleja el tejido azul oscuro frente al negro, que absorbe casi todo el espectro. Las bombillas cálidas de 2700K emiten muy poca energía en la banda azul y concentran su espectro en amarillos y rojos. Al iluminar un pantalón azul marino con 2700K, apenas hay fotones azules disponibles para rebotar hacia tu retina, de modo que la tela se percibe prácticamente negra.",
+        "A esto se suma el índice de reproducción cromática (CRI o Ra). Un LED económico de CRI 80 presenta huecos espectrales importantes, especialmente en rojos profundos (valor R9 bajo) y tonos saturados. Al subir a 4000K (blanco neutro equilibrado) con un CRI ≥ 90, la fuente de luz entrega un espectro mucho más completo y homogéneo. Así puedes diferenciar al instante entre azul marino, negro carbón, gris antracita o verde botella, además de detectar manchas o pelusas antes de salir de casa."
+      ],
+      "bullets": [
+        "Evita 2700K dentro del armario: cálido y acogedor para dormir, pero pésimo para combinar ropa.",
+        "Evita 6000K–6500K: excesivamente frío y artificial, altera los tonos crema, beige y maquillaje.",
+        "El punto óptimo de sastrería y vestidor es 3500K–4000K con CRI ≥ 90."
+      ]
+    },
+    {
+      "heading": "Dónde colocar exactamente las luces para no proyectar tu propia sombra",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la mejor bombilla de 4000K y CRI 95, un vestidor fracasa si los focos del techo están mal ubicados. El error más común consiste en colocar downlights justo en el centro del pasillo del vestidor o pegados a la pared opuesta: en cuanto te acercas a mirar las perchas, tu espalda bloquea el haz de luz y deja el interior del estante en penumbra.",
+        "En vestidores con techo técnico, la regla de colocación es alinear los focos empotrables o rieles a 40–50 cm de distancia respecto a la línea frontal de los armarios, utilizando ópticas orientables o de haz medio (36°–45°) apuntando ligeramente hacia las prendas. Dentro de armarios cerrados con puertas abatibles o correderas, la tira LED o barra debe ir en el borde delantero superior del módulo (justo detrás de la puerta) dentro de un perfil de aluminio inclinado a 45° hacia el interior, nunca en el fondo pegada a la trasera del mueble."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si instalas tiras LED verticales en los laterales del armario, pégalas a 3–5 cm del borde delantero mirando hacia el centro del hueco. Así iluminas uniformemente desde el estante superior hasta los cajones inferiores sin deslumbrarte al mirar dentro."
+      }
+    },
+    {
+      "heading": "Sensores de puerta vs sensores de movimiento PIR en armarios",
+      "level": 2,
+      "paragraphs": [
+        "Al automatizar el encendido interior del armario existen dos tecnologías de detección que conviene no mezclar. El sensor de proximidad por infrarrojos de corto alcance (sensor de puerta IR) detecta si hay un obstáculo a menos de 5–8 cm: cuando cierras la puerta, la luz se apaga al instante; cuando la abres, se enciende de forma inmediata sin depender de si detecta movimiento corporal. Es la solución ideal para tiras cableadas de 12V o 24V en armarios con puertas abatibles o correderas.",
+        "Por su parte, el sensor PIR estándar detecta movimiento térmico en la habitación. Funciona muy bien en vestidores abiertos o barras recargables de interior siempre que la puerta bloquee su campo de visión cuando está cerrada. No obstante, en armarios con puertas de cristal translúcido o rejilla, un sensor PIR puede dispararse cada vez que pasas por el dormitorio y agotar la batería en pocos días."
+      ],
+      "bullets": [
+        "Puertas opacas (madera/laca): funcionan bien tanto sensores de puerta IR como barras con sensor PIR.",
+        "Puertas de cristal o vestidor abierto: usa sensor de contacto magnético/IR en puerta o interruptor de paso general."
+      ]
+    },
+    {
+      "heading": "Cálculo rápido de potencia en tiras LED y downlights para vestidor",
+      "level": 2,
+      "paragraphs": [
+        "Para un vestidor de unos 4 a 6 m², busca una iluminancia general de 300 a 400 lux en el suelo y entre 400 y 500 lux sobre el plano vertical de las prendas y el espejo. Esto se consigue combinando dos o tres downlights de 7W–9W (unos 700–900 lm cada uno, CRI ≥ 90, 4000K) con tiras LED interiores de 8W a 10W por metro lineal (unos 800–1000 lm/m). Si usas tiras COB de 24V, obtendrás una línea de luz continua sin puntos brillantes reflejados en prendas satinadas o botones metálicos.",
+        "En el caso de instalar tiras LED en perfil vertical dentro de un armario de 2 metros de altura por módulo, bastan tiras de 5W–7W/m para no encandilar al abrir la puerta por la mañana temprano. Si el vestidor incluye un tocador o espejo de cuerpo entero, sitúa dos apliques lineales verticales a los lados del espejo (a la altura del rostro) en 3500K–4000K CRI 90+ para eliminar sombras bajo ojos y barbilla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor 3000K o 4000K para un vestidor conectado al dormitorio?",
+      "answer": "Si el vestidor es un cuarto independiente o armario cerrado, 4000K es claramente superior para distinguir colores oscuros. Si es un vestidor totalmente abierto al dormitorio y te preocupa que parezca demasiado frío de noche, puedes usar 3500K o instalar un doble circuito: downlights de 3000K para ambiente general y tiras de 4000K CRI 90+ dentro de los módulos."
+    },
+    {
+      "question": "¿Cuántos lúmenes necesito por cada metro de armario?",
+      "answer": "Para iluminación interior de baldas y barras de colgar, entre 500 y 800 lúmenes por metro lineal de perfil son suficientes si la tira está bien orientada a 45° hacia la ropa. En armarios muy oscuros (interiores en nogal, antracita o negro mate), conviene subir a 900–1000 lm/m porque la madera oscura absorbe gran parte de la luz."
+    },
+    {
+      "question": "¿Se calientan las tiras LED dentro de un armario de madera cerrado?",
+      "answer": "Las tiras LED de baja potencia (5W–10W/m) montadas dentro de un perfil de aluminio apenas alcanzan 35–42 °C, una temperatura totalmente segura para la madera y los tejidos. Además, como el armario solo permanece encendido unos minutos mientras te vistes, el riesgo térmico es prácticamente nulo siempre que la fuente de alimentación (driver) esté ventilada fuera del hueco cerrado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

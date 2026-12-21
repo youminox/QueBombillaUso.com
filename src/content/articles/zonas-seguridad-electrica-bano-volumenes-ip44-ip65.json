@@ -1,0 +1,168 @@
+{
+  "id": 43,
+  "slug": "zonas-seguridad-electrica-bano-volumenes-ip44-ip65",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Zonas Eléctricas del Baño (Volúmenes 0, 1, 2 y 3) y Grado IP Exigido",
+  "metaDescription": "Qué luminarias e índices IP (IPX7, IP65, IP44) exige el reglamento sobre bañera, ducha y lavabo para instalar focos y espejos LED con total seguridad.",
+  "primaryKeyword": "zonas seguridad electrica bano grados ip44 ip65",
+  "secondaryKeywords": [
+    "zonas seguridad electrica bano grados ip44 ip65 guia",
+    "zonas seguridad electrica bano grados ip44 ip65 calculo",
+    "zonas seguridad electrica bano grados ip44 ip65 consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips MyBathroom IP44 / Downlight IP65"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Luminarias de Baño · Muy Baja Tensión (MBTS) / IP44–IPX7",
+    "lumensRange": "300–500 lm/m² (general) + 500 lm espejo",
+    "kelvinRange": "3000K–4000K · CRI ≥ 90 recomendado en espejo",
+    "criOrIp": "Vol. 0: IPX7 · Vol. 1: IPX5/IP65 · Vol. 2: IP44",
+    "keyAlert": "Nunca instales downlights IP20 estándar a menos de 2,25 m de altura sobre el plato de ducha o bañera."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1475,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las zonas eléctricas del baño dividen la estancia en Volúmenes 0, 1, 2 y 3 (o zona exterior) según la proximidad al agua. El Volumen 0 (interior de bañera o ducha) exige IPX7 a máximo 12V AC/DC; el Volumen 1 (hasta 2,25 m de altura sobre la ducha) requiere al menos IPX4/IPX5 (recomendado IP65) y alimentación de muy baja tensión o circuito diferencial de 30 mA; el Volumen 2 (0,60 m alrededor) exige IP44 mínimo.",
+  "comparisonTable": {
+    "caption": "Resumen normativo de volúmenes de seguridad eléctrica en cuartos de baño (ITC-BT-27 / IEC 60364-7-701)",
+    "headers": [
+      "Volumen / Zona",
+      "Delimitación física exacta",
+      "Grado IP mínimo",
+      "Tensión admitida",
+      "Luminarias permitidas"
+    ],
+    "rows": [
+      [
+        "Volumen 0",
+        "Interior del vaso de bañera o plato de ducha",
+        "IPX7 (inmersión)",
+        "MBTS máx. 12V AC / 30V DC",
+        "Tiras o focos subacuáticos con fuente fuera del vol."
+      ],
+      [
+        "Volumen 1",
+        "Vertical sobre bañera/ducha hasta 2,25 m de altura",
+        "IPX4 (IP65 en chorro)",
+        "MBTS ≤ 25V AC o 230V con dif. 30 mA",
+        "Focos empotrables IP65 y tiras LED 12V/24V IP65"
+      ],
+      [
+        "Volumen 2",
+        "Franja de 0,60 m fuera del Vol. 1 hasta 2,25 m alto",
+        "IPX4 / IP44 mínimo",
+        "230V/120V con diferencial ≤ 30 mA",
+        "Apliques de espejo IP44, plafones IP44"
+      ],
+      [
+        "Zona exterior (antiguo Vol. 3)",
+        "A partir de 0,60 m del borde y techo > 2,25 m",
+        "IP20 / IP21 (IP44 ideal)",
+        "230V/120V con diferencial ≤ 30 mA",
+        "Downlights estándar, extractores y enchufes con toma tierra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Downlight LED Empotrable Baño IP65 / IP44",
+      "badge": "Referencia Segura para Ducha y Baño",
+      "bestFor": "Techos sobre plato de ducha (Volumen 1) y zona general de baño húmedo",
+      "powerAndLumens": "8W–10W · 800–1000 lm (100 lm/W)",
+      "kelvinAndCri": "4000K Blanco Neutro o 3000K Cálido · CRI ≥ 80–90",
+      "protocolOrSocket": "220–240V AC · Doble aislamiento Clase II · IP65 frontal",
+      "priceRange": "15–22 € / $",
+      "keySpecs": [
+        "Sellado frontal IP65 frente a vapor directo de ducha y salpicaduras",
+        "Clase II de aislamiento eléctrico sin necesidad de toma de tierra en luminaria",
+        "Difusor opalino antideslumbramiento para techos bajos",
+        "Corte estándar de 68–75 mm o 150 mm según versión"
+      ],
+      "pros": [
+        "Cumple con holgura tanto en Volumen 1 (sobre ducha) como en Volumen 2",
+        "Evita la entrada de condensación que oxida los muelles y placas LED baratas",
+        "Driver Philips estable sin parpadeo perceptible"
+      ],
+      "cons": [
+        "El módulo LED integrado no permite cambiar solo la bombilla GU10",
+        "La parte trasera sobre el falso techo suele ser IP20, requiere techo seco arriba"
+      ],
+      "analysis": "Instalar un foco empotrable Philips específico para baño con frontal IP65 resuelve el punto más crítico de cualquier reforma: la vertical sobre la ducha o bañera. Aunque el falso techo esté a 2,40 metros (técnicamente por encima de los 2,25 m del Volumen 1), el vapor caliente ascendente condensa gotas de agua dentro de los focos convencionales IP20 en cuestión de meses, provocando cortocircuitos en el casquillo GU10 o manchas oscuras en el reflector. Este modelo incorpora una junta tórica perimetral contra el techo, óptica sellada IP65 y aislamiento Clase II, manteniendo intactos tanto el driver como la seguridad de la instalación bajo diferencial de 30 mA.",
+      "queryES": "Philips foco empotrable LED baño IP65",
+      "queryUS": "Philips LED recessed downlight bathroom IP65"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué existen los volúmenes eléctricos en el baño y qué norma los rige",
+      "level": 2,
+      "paragraphs": [
+        "El cuerpo humano mojado y descalzo sobre suelo húmedo reduce drásticamente su resistencia eléctrica interna (de unos 2.500 ohmios en seco a menos de 500–1.000 ohmios). Una tensión que en el salón apenas produciría un cosquilleo puede resultar fatal en la ducha. Para estandarizar la protección, la normativa europea (IEC 60364-7-701, traspuesta en España como ITC-BT-27 del REBT) y los códigos eléctricos equivalentes en Latinoamérica delimitan el cuarto de baño en cuatro áreas concéntricas de riesgo.",
+        "La regla de oro es sencilla: cuanto más cerca está la luminaria de la zona donde cae el agua o se acumula vapor denso, mayor debe ser su índice de estanqueidad (segundo dígito del código IP) y más baja debe ser su tensión de funcionamiento. Además, toda la línea eléctrica que alimenta el baño debe estar protegida obligatoriamente por un interruptor diferencial de alta sensibilidad de 30 mA (0,03 A)."
+      ],
+      "bullets": [
+        "El primer dígito de IP (ej. el '6' en IP65) mide protección contra polvo sólido.",
+        "El segundo dígito (ej. '4', '5' o '7') mide protección contra agua por salpicadura, chorro o inmersión.",
+        "Una luminaria 'IPX4' significa que no ha sido ensayada contra polvo ('X'), pero sí resiste salpicaduras desde cualquier ángulo."
+      ]
+    },
+    {
+      "heading": "Análisis detallado: Volumen 0, Volumen 1, Volumen 2 y zona exterior",
+      "level": 2,
+      "paragraphs": [
+        "El Volumen 0 comprende el interior mismo de la bañera o del plato de ducha hasta el borde superior de rebose. Aquí solo pueden instalarse luminarias certificadas IPX7 (resistentes a inmersión temporal) alimentadas mediante Muy Baja Tensión de Seguridad (MBTS) de como máximo 12V en corriente alterna o 30V en continua, ubicando siempre el transformador fuera de los volúmenes 0 y 1.",
+        "El Volumen 1 sube verticalmente desde el perímetro de la bañera o ducha hasta los 2,25 metros de altura desde el suelo (o hasta la altura del rociador fijo si está más alto). Exige protección mínima IPX4, aunque en duchas con cabezal móvil o chorros laterales la práctica profesional recomienda IP65. El Volumen 2 se extiende 60 centímetros horizontalmente hacia afuera desde el límite del Volumen 1 (también hasta 2,25 m de altura) y abarca la zona del lavabo cuando está próximo a la ducha; requiere IP44 mínimo. Todo lo que queda más allá de esos 60 cm o por encima de 2,25 m forma la zona exterior (antiguo Volumen 3), donde se permiten luminarias IP20/IP21, aunque en techos bajos con poca ventilación conviene montar IP44."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si tu techo mide 2,35 metros, el downlight justo encima de la ducha queda técnicamente a 10 cm fuera del Volumen 1, pero recibirá todo el vapor caliente de forma directa. Instala siempre IP65 encima de la ducha aunque la norma no te obligue estrictamente."
+      }
+    },
+    {
+      "heading": "Cómo afecta una mampara fija y dónde colocar el espejo LED e interruptores",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle práctico muy útil es que las mamparas de vidrio fijas, muros de obra o tabiques que superan los 2,25 metros de altura modifican el contorno real de los volúmenes. Si una mampara cerrada separa la ducha del lavabo, la distancia de 60 cm del Volumen 2 se mide rodeando el borde libre de la mampara (como si estiraras una cuerda alrededor), en lugar de atravesar el cristal en línea recta. Esto permite colocar el espejo iluminado del lavabo con seguridad incluso en baños estrechos.",
+        "Respecto a los interruptores de luz y bases de enchufe (para secador o cepillo eléctrico), está terminantemente prohibido instalarlos dentro de los volúmenes 0, 1 y 2. Deben ubicarse en la zona exterior (a más de 60 cm del plato de ducha o bañera) o, en el caso de interruptores, fuera del baño junto a la puerta. La única excepción en Volumen 2 son las tomas para afeitadora eléctrica alimentadas mediante transformador de aislamiento."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico para elegir luminarias de baño sin riesgos",
+    "paragraphs": [
+      "Antes de comprar apliques o focos empotrables para el baño, dibuja un croquis rápido con la medida desde el borde del plato de ducha o bañera hasta el espejo y hasta la altura real del falso techo. Para cualquier punto situado sobre la ducha o a menos de 60 cm de ella, filtra exclusivamente por IP65 (en ducha) o IP44 (en espejo y zona general).",
+      "Si vas a instalar tiras LED en hornacinas dentro de la ducha, elige tiras encapsuladas en silicona IP67/IP68 a 12V o 24V DC y deja la fuente de alimentación alojada en el falso techo fuera de los volúmenes 0 y 1, dentro de una caja accesible para mantenimiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner focos empotrables normales IP20 en el techo del baño si mide 2,50 metros?",
+      "answer": "Reglamentariamente, por encima de 2,25 metros de altura estás fuera del Volumen 1 y se admite IP20, pero técnicamente es una mala idea encima de la ducha o bañera. El vapor ascendente entra por las rendijas del aro GU10, oxida los muelles y puede hacer saltar el diferencial. Sobre la ducha conviene instalar siempre aros o downlights estancos IP44 o IP65."
+    },
+    {
+      "question": "¿Qué grado IP necesita un espejo LED retroiluminado sobre el lavabo?",
+      "answer": "Si el borde del espejo queda a menos de 60 cm del plato de ducha o bañera (Volumen 2), debe tener obligatoriamente certificación IP44 o superior. Si el lavabo está a más de 60 cm de la ducha, un IP44 sigue siendo muy recomendable para proteger las tiras LED traseras frente a la condensación diaria tras ducharse con agua caliente."
+    },
+    {
+      "question": "¿Qué diferencia hay entre IP44 e IP65 en luminarias de baño?",
+      "answer": "IP44 protege contra objetos sólidos mayores de 1 mm y contra salpicaduras de agua suaves desde cualquier dirección (ideal para apliques de espejo y techo general). IP65 garantiza estanqueidad total frente al polvo y resiste chorros directos de agua a presión (obligatorio si la luminaria puede recibir agua directa de la alcachofa de la ducha o vapor denso constante)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

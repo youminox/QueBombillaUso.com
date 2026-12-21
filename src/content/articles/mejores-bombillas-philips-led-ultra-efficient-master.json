@@ -1,0 +1,245 @@
+{
+  "id": 61,
+  "slug": "mejores-bombillas-philips-led-ultra-efficient-master",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Mejores Bombillas Philips LED: Ultra Efficient, WarmGlow y Master",
+  "metaDescription": "Guía completa de la gama Philips LED en Amazon: diferencias reales entre Ultra Efficient Clase A, EyeComfort, WarmGlow regulable y Master ExpertColor.",
+  "primaryKeyword": "mejores bombillas philips led",
+  "secondaryKeywords": [
+    "mejores bombillas philips led amazon",
+    "mejores bombillas philips led opiniones",
+    "mejores bombillas philips led especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Philips LED Ultra Efficient Clase A",
+    "Philips WarmGlow E27/E14",
+    "Philips Master LEDspot GU10",
+    "Philips CorePro LED"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / E14 / GU10 (220–240V)",
+    "lumensRange": "345 – 1521 lm (hasta 210 lm/W)",
+    "kelvinRange": "2200K–2700K / 3000K / 4000K",
+    "criOrIp": "CRI 80 a CRI 97 (ExpertColor)",
+    "keyAlert": "No todas las Philips LED son regulables: solo las líneas marcadas como 'Dimmable' o 'WarmGlow' admiten dimmer."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "9 min de lectura",
+  "wordCount": 1812,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de Philips LED (Signify), la gama Philips Ultra Efficient Clase A es la mejor por ahorro eléctrico (210 lm/W y 50.000 h de vida útil); Philips WarmGlow lidera en regulación cálida analógica (2700K a 2200K); Philips Master ExpertColor GU10 domina en fidelidad cromática (CRI 97); y Philips CorePro ofrece la mejor relación coste-fiabilidad para equipar toda la vivienda.",
+  "comparisonTable": {
+    "caption": "Comparativa de las 4 gamas principales de bombillas Philips LED en Amazon",
+    "headers": [
+      "Gama Philips LED",
+      "Eficacia / Clase UE",
+      "CRI y Temperatura",
+      "Regulable (Dimmer)",
+      "Vida útil y uso ideal"
+    ],
+    "rows": [
+      [
+        "Philips Ultra Efficient A",
+        "~210 lm/W (Clase A)",
+        "CRI 80 · 2700K / 4000K",
+        "No (versiones estándar)",
+        "50.000 h · Uso intensivo diario"
+      ],
+      [
+        "Philips WarmGlow",
+        "~100 lm/W (Clase E/F)",
+        "CRI 80–90 · 2700K→2200K",
+        "Sí (Triac / corte fase)",
+        "15.000 h · Salón con dimmer"
+      ],
+      [
+        "Philips Master ExpertColor",
+        "~75–90 lm/W (Clase F)",
+        "CRI 97 · 2700K / 3000K / 4000K",
+        "Sí (DimTone en modelos)",
+        "40.000 h · Focos GU10 / Arte"
+      ],
+      [
+        "Philips CorePro LED",
+        "~105 lm/W (Clase E/F)",
+        "CRI 80 · 2700K / 3000K / 4000K",
+        "Según referencia (Dim)",
+        "15.000 h · Toda la casa / packs"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips LED Ultra Efficient E27 (Clase A · 4W = 840 lm / 7,3W = 1521 lm)",
+      "badge": "Máximo Ahorro Energético",
+      "bestFor": "Pasillos, cocinas, oficinas domésticas y lámparas encendidas más de 6 horas al día",
+      "powerAndLumens": "4 W · 840 lm (210 lm/W) / 7,3 W · 1521 lm",
+      "kelvinAndCri": "2700K o 4000K · CRI ≥ 80 · EyeComfort",
+      "protocolOrSocket": "E27 (220–240V) · No regulable",
+      "priceRange": "8–13 € / $ (unidad)",
+      "keySpecs": [
+        "Etiqueta energética europea Clase A real con eficacia récord de 210 lm/W",
+        "Consume un 60 % menos electricidad que una bombilla LED convencional de igual brillo",
+        "Vida útil estimada de 50.000 horas (más de 3 veces superior a un LED estándar)",
+        "Filamento de zafiro/LED de alta eficiencia con disipación en gas inerte"
+      ],
+      "pros": [
+        "Amortiza su precio extra en menos de un año en puntos de luz de uso prolongado",
+        "Calor residual mínimo incluso tras 10 horas encendida en lámparas cerradas",
+        "Certificación EyeComfort libre de parpadeo y deslumbramiento reducido"
+      ],
+      "cons": [
+        "No compatible con reguladores de intensidad (dimmers)",
+        "En formato filamento transparente puede deslumbrar si se mira directamente sin pantalla"
+      ],
+      "analysis": "La serie Philips LED Ultra Efficient marcó un hito técnico al ser la primera gama doméstica en alcanzar la exigente Clase A de la nueva etiqueta energética europea. Mientras una bombilla LED estándar necesita entre 8,5 W y 10 W para entregar unos 806 lúmenes, la versión Ultra Efficient logra 840 lúmenes consumiendo apenas 4 W (210 lm/W), y su hermana mayor alcanza 1521 lúmenes (equivalente a 100W) con solo 7,3 W. Su durabilidad de 50.000 horas —aproximadamente 45 años con 3 horas de uso diario— la convierte en la opción más rentable para vestíbulos de comunidades, cocinas y despachos donde la luz permanece encendida muchas horas.",
+      "queryES": "Philips LED Ultra Efficient E27 Clase A",
+      "queryUS": "Philips Ultra Efficient LED A19 bulb"
+    },
+    {
+      "name": "Philips WarmGlow LED (E27 / E14 / GU10 Regulable)",
+      "badge": "Mejor Regulación Analógica",
+      "bestFor": "Salones, comedores y dormitorios con regulador de pared tradicional (dimmer rotativo o pulsador)",
+      "powerAndLumens": "5,5–8,5 W · 470 a 806 lm",
+      "kelvinAndCri": "2700K al 100 % → 2200K al 10 % · CRI 80–90",
+      "protocolOrSocket": "E27 / E14 / GU10 (220–240V) · Dimmable",
+      "priceRange": "7–12 € / $",
+      "keySpecs": [
+        "Efecto WarmGlow: cuanto más bajas la intensidad, más cálido se vuelve el tono (hasta 2200K)",
+        "Imita la curva térmica natural de las bombillas incandescentes y halógenas clásicas",
+        "Compatible con la mayoría de reguladores LED de corte de fase (Leading/Trailing Edge)",
+        "Disponible en formatos A60, vela E14 y dicroica GU10"
+      ],
+      "pros": [
+        "Evita esa luz grisácea triste de los LEDs regulables baratos al bajar al 20 %",
+        "Regulación suave y silenciosa sin necesidad de Wi-Fi ni aplicaciones móviles",
+        "Excelente estética para lámparas de comedor sobre mesas de madera"
+      ],
+      "cons": [
+        "Requiere un regulador compatible con cargas LED bajas (algunos dimmers antiguos de 40W mínimos parpadean)",
+        "Eficacia luminosa estándar (~95–105 lm/W), inferior a la gama Ultra Efficient"
+      ],
+      "analysis": "Quien echa de menos la calidez íntima de las antiguas bombillas halógenas al atenuar la luz del salón suele decepcionarse con las bombillas LED regulables convencionales: estas bajan los lúmenes pero mantienen un blanco estático de 2700K que parece apagado y frío. Philips WarmGlow resuelve ese problema físico incorporando diodos adicionales de tono ámbar que toman protagonismo a medida que giras el regulador de pared, pasando progresivamente de 2700K al 100 % hasta un acogedor 2200K al mínimo. Es la mejor elección si tienes interruptores regulables de pared en casa.",
+      "queryES": "Philips WarmGlow LED regulable E27",
+      "queryUS": "Philips Warm Glow dimmable LED bulb"
+    },
+    {
+      "name": "Philips Master LEDspot ExpertColor GU10",
+      "badge": "Máxima Fidelidad Cromática (CRI 97)",
+      "bestFor": "Focos empotrados de cocina, vestidores, baños de maquillaje, cuadros y comercios exigentes",
+      "powerAndLumens": "3,9 W / 5,5 W · 265 a 385 lm útiles (90°/36°)",
+      "kelvinAndCri": "2700K / 3000K / 4000K · CRI Ra 97 (R9 > 80)",
+      "protocolOrSocket": "GU10 (220–240V) · Dimmable",
+      "priceRange": "10–15 € / $",
+      "keySpecs": [
+        "Índice de reproducción cromática excepcional de CRI 97 (casi idéntico a la luz natural/halógena)",
+        "Lente óptica profunda que evita deslumbramiento lateral en techos bajos",
+        "Vida útil profesional de 40.000 horas con driver de alta estabilidad",
+        "Ángulos de apertura seleccionables (25°, 36° acento o 60° general)"
+      ],
+      "pros": [
+        "Reproduce rojos, piel, maquillaje y maderas nobles con una riqueza inalcanzable para LEDs CRI 80",
+        "Estética de lente frontal limpia muy similar al foco dicroico halógeno",
+        "Regulación profunda compatible con reguladores profesionales"
+      ],
+      "cons": [
+        "Flujo total más moderado (~355–385 lm) que exige colocar focos cada 1,2–1,5 m",
+        "Precio por unidad notablemente superior a las gamas CorePro o de supermercado"
+      ],
+      "analysis": "La línea profesional Philips Master ExpertColor es el secreto mejor guardado de interioristas y diseñadores de iluminación. Frente al estándar doméstico de CRI 80 (donde los tonos rojos de la carne, la piel o los muebles de cerezo pierden viveza), las ExpertColor GU10 alcanzan un impresionante CRI 97 con un valor R9 superior a 80. Si vas a iluminar un vestidor donde necesitas distinguir negro de azul marino, un baño frente al espejo o una galería de cuadros en el pasillo, la diferencia visual frente a una bombilla económica de 2 euros es inmediata.",
+      "queryES": "Philips Master LEDspot ExpertColor GU10 CRI 97",
+      "queryUS": "Philips Master LEDspot ExpertColor GU10"
+    },
+    {
+      "name": "Philips CorePro LED (Packs E27 / E14 / GU10)",
+      "badge": "Mejor Calidad-Precio Todo Terreno",
+      "bestFor": "Renovar todas las bombillas de una vivienda o piso de alquiler con fiabilidad Philips a bajo coste",
+      "powerAndLumens": "4,6 W – 13 W · 470 a 1521 lm",
+      "kelvinAndCri": "2700K / 3000K / 4000K / 6500K · CRI 80",
+      "protocolOrSocket": "E27 / E14 / GU10 (220–240V)",
+      "priceRange": "12–22 € / $ (packs 4–6 uds.)",
+      "keySpecs": [
+        "Packs múltiples muy económicos en Amazon (alrededor de 2,50–3,50 € por bombilla)",
+        "Cumplimiento estricto del estándar Philips EyeComfort sin parpadeos molestos",
+        "Amplia variedad de potencias desde 470 lm hasta 1521 lm y 2000 lm",
+        "Encendido instantáneo al 100 % sin tiempos de calentamiento"
+      ],
+      "pros": [
+        "Control de calidad eléctrico y térmico muy superior a marcas blancas sin certificar",
+        "Mantiene la consistencia de color Kelvin entre bombillas del mismo lote",
+        "Disponible en prácticamente cualquier casquillo y forma"
+      ],
+      "cons": [
+        "La mayoría de packs económicos CorePro son NO regulables",
+        "Vida útil estándar de 15.000 horas frente a las 50.000 h de Ultra Efficient"
+      ],
+      "analysis": "Philips CorePro es la gama profesional de batalla pensada para electricistas y reformas completas donde necesitas comprar 15 o 20 bombillas idénticas sin gastar 12 euros en cada una. Aunque no llega a las cifras récord de eficiencia de Ultra Efficient ni al CRI 97 de ExpertColor, ofrece drivers estables libres de parpadeos, tolerancias estrictas de temperatura de color (para que cuatro focos en línea del mismo pasillo tengan exactamente el mismo tono blanco) y un coste por unidad muy contenido en packs.",
+      "queryES": "Philips CorePro LED E27 pack bombillas",
+      "queryUS": "Philips CorePro LED bulb pack"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo descifrar las etiquetas de Philips: EyeComfort, Clase A, WarmGlow y Master",
+      "level": 2,
+      "paragraphs": [
+        "El catálogo de iluminación de Philips (fabricado por Signify) puede resultar confuso en Amazon porque conviven tres líneas paralelas: la gama doméstica de supermercado (cajas moradas/azules), la gama profesional (cajas blancas/verdes CorePro y Master) y la gama inteligente (Philips Hue y Philips WiZ). Todas las líneas modernas comparten el sello EyeComfort.",
+        "EyeComfort garantiza que la bombilla cumple límites estrictos de parpadeo (flicker PstLM ≤ 1,0), efecto estroboscópico (SVM ≤ 0,4), seguridad fotobiológica azul y ausencia de zumbido audible. A partir de esa base común, cada subgama añade su especialidad: eficiencia extrema (Ultra Efficient), cambio de calidez al regular (WarmGlow) o fidelidad cromática de museo (Master ExpertColor)."
+      ],
+      "bullets": [
+        "CorePro: gama estándar fiable para uso general en packs ahorro.",
+        "Ultra Efficient (Clase A): 210 lm/W y 50.000 h para puntos de luz encendidos muchas horas.",
+        "WarmGlow: regulación analógica que baja de 2700K a 2200K con dimmer de pared.",
+        "Master ExpertColor: CRI 97 profesional para focos GU10 y espacios exigentes."
+      ],
+      "callout": {
+        "label": "Cuidado con Philips Hue vs Philips WiZ",
+        "text": "Si buscas bombillas inteligentes Wi-Fi económicas de Philips sin puente, pertenecen a la submarca 'Philips Smart LED (WiZ Connected)'. Si buscas Zigbee y sincronización de cine/juegos, pertenecen a 'Philips Hue'."
+      }
+    },
+    {
+      "heading": "Cuándo compensa pagar el extra de Philips frente a marcas blancas baratas",
+      "level": 2,
+      "paragraphs": [
+        "Una bombilla sin marca de 1,50 euros puede declarar los mismos 806 lúmenes y 2700K en la caja, pero suele recortar en el componente más crítico: los condensadores electrolíticos y el filtrado del driver AC/DC. Eso provoca dos problemas habituales: parpadeo invisible a 100 Hz que genera fatiga visual y desviación cromática (bombillas del mismo paquete que lucen una rosada y otra verdosa).",
+        "En lámparas de uso ocasional (un trastero que enciendes diez minutos a la semana) una bombilla básica cumple. Pero en salones, cocinas y dormitorios donde pasas horas bajo la luz artificial, invertir entre 3 y 10 euros en gamas Philips CorePro, WarmGlow o Ultra Efficient garantiza estabilidad cromática durante años y un ahorro real en factura eléctrica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu gama Philips LED en Amazon",
+    "paragraphs": [
+      "Empieza comprobando si el interruptor de la habitación es un encendido estándar (ON/OFF) o un regulador de intensidad (dimmer). Si tienes regulador de pared, descarta Ultra Efficient y CorePro estándar y ve directo a Philips WarmGlow o Master DimTone.",
+      "Si el interruptor es normal, divide la casa por horas de uso: coloca Philips Ultra Efficient Clase A en la cocina, el salón y el pasillo principal (donde se amortizan rápido por sus 210 lm/W), y equipa los dormitorios y baños secundarios con packs Philips CorePro en 2700K y 4000K respectivamente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto ahorra realmente una bombilla Philips Ultra Efficient Clase A frente a un LED normal?",
+      "answer": "Al consumir 4 W en lugar de 9 W para dar ~806–840 lúmenes, ahorra unos 5 W por hora. Si está encendida 6 horas al día durante un año (2.190 horas), ahorra aproximadamente 11 kWh anuales por bombilla (entre 1,80 € y 2,50 € al año según tarifa), amortizándose en unos 2 años y durando hasta 50.000 horas."
+    },
+    {
+      "question": "¿Puedo usar una bombilla Philips LED normal de 220–240V en México o Colombia?",
+      "answer": "No compres las versiones europeas E27 (220–240V) para redes de 110–127V como México, Colombia o EE. UU., ya que lucirán muy tenues o no encenderán. En Amazon.com o Amazon.com.mx debes elegir las variantes Philips LED con casquillo E26 certificadas para 120V."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Philips CorePro y Philips Master?",
+      "answer": "CorePro es la gama profesional económica (15.000–25.000 h, CRI 80) pensada para reposición masiva y presupuesto ajustado. Master es la gama alta de proyecto (40.000–50.000 h, ópticas más precisas y CRI 90–97 en ExpertColor) diseñada para comercio, hostelería y arquitectura residencial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "cuantos-lumenes-por-metro-cuadrado-necesita-cada-habitacion"
+  ]
+}

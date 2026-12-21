@@ -1,0 +1,187 @@
+{
+  "id": 132,
+  "slug": "como-evitar-bandas-negras-parpadeo-video-bajo-luces-led",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Cómo Evitar Bandas Negras (Rolling Shutter) al Grabar Vídeo Bajo Luces LED",
+  "metaDescription": "Relación entre velocidad de obturación (1/50 o 1/100 en 50Hz Europa vs 1/60 en 60Hz Latam) y drivers PWM de luminarias económicas.",
+  "primaryKeyword": "como evitar bandas negras parpadeo video luces led",
+  "secondaryKeywords": [
+    "como evitar bandas negras parpadeo video luces led guia",
+    "como evitar bandas negras parpadeo video luces led calculo",
+    "como evitar bandas negras parpadeo video luces led consejos"
+  ],
+  "amazonBrandsModels": [
+    "Elgato Key Light / Logitech Litra"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Driver CC (Corriente Constante) / Flicker-Free",
+    "lumensRange": "800 – 2800 lm (Estudio)",
+    "kelvinRange": "2900K – 7000K",
+    "criOrIp": "CRI ≥ 92 · PstLM < 1.0 · SVM < 0.4",
+    "keyAlert": "Evita bombillas domésticas regulables por triac o tiras LED con PWM por debajo de 20 kHz al grabar a 60 fps o en cámara lenta."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "10 min de lectura",
+  "wordCount": 1940,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Para eliminar las bandas negras (banding) al grabar vídeo bajo luces LED, sincroniza la velocidad de obturación de tu cámara con la frecuencia de la red eléctrica: usa 1/50 s o 1/100 s en países de 50 Hz (España, Argentina, Chile) y 1/60 s o 1/120 s en redes de 60 Hz (México, Colombia, Perú, EE. UU.). Si el parpadeo persiste a distintas velocidades, el origen es un driver PWM económico y necesitas luminarias de corriente constante (flicker-free).",
+  "comparisonTable": {
+    "caption": "Velocidades de obturación seguras según frecuencia eléctrica y tasa de fotogramas (fps)",
+    "headers": [
+      "Región y Frecuencia de Red",
+      "Frecuencia de Parpadeo LED",
+      "Grabación a 24 / 25 fps",
+      "Grabación a 30 / 50 / 60 fps",
+      "Riesgo de Banding en Drivers PWM"
+    ],
+    "rows": [
+      [
+        "España, Argentina, Chile, Uruguay (50 Hz)",
+        "100 Hz (2x ciclo CA)",
+        "1/50 s (óptimo) o 1/100 s",
+        "1/50 s (25p) o 1/100 s (50p)",
+        "Alto si usas obturación 1/60 o 1/125"
+      ],
+      [
+        "México, Colombia, Perú, EE. UU. (60 Hz)",
+        "120 Hz (2x ciclo CA)",
+        "1/60 s (óptimo) o 1/120 s",
+        "1/60 s (30p) o 1/120 s (60p)",
+        "Alto si usas obturación 1/50 o 1/100"
+      ],
+      [
+        "Cámara lenta (120 / 240 fps)",
+        "100 Hz / 120 Hz (red)",
+        "No compatible con LED estándar",
+        "1/240 s o 1/500 s (solo CC)",
+        "Crítico: exige driver DC puro (>25 kHz)"
+      ],
+      [
+        "Paneles de estudio (Elgato / Godox / Neewer)",
+        "Corriente continua o PWM >25 kHz",
+        "Cualquier velocidad (1/48–1/1000)",
+        "Cualquier velocidad sin bandas",
+        "Nulo (certificado Flicker-Free)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Key Light Air (Panel LED Wi-Fi Flicker-Free)",
+      "badge": "Solución Definitiva Vídeo",
+      "bestFor": "Creadores de contenido, videollamadas y grabación en 4K/60fps sin parpadeo",
+      "powerAndLumens": "25W · 1400 lm (hasta 2800 lm en Key Light estándar)",
+      "kelvinAndCri": "2900K – 7000K · CRI ≥ 92",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz · Alimentación CC 13V / 2A",
+      "priceRange": "115–135 € / $",
+      "keySpecs": [
+        "Driver de corriente continua sin modulación PWM visible hasta 1/4000 s",
+        "80 LEDs OSRAM de alta fidelidad cromática con difusor multicapa",
+        "Regulación digital del 1 % al 100 % sin caída de frecuencia",
+        "Compatible con red de 100–240V (50/60 Hz) para España y Latinoamérica"
+      ],
+      "pros": [
+        "Elimina por completo las bandas negras incluso en cámara lenta a 120 fps",
+        "Control preciso de temperatura Kelvin desde PC, Mac o móvil",
+        "Emisión lateral edge-lit que reduce la fatiga ocular frente a aros de luz"
+      ],
+      "cons": [
+        "Precio muy superior al de una bombilla doméstica o aro LED básico",
+        "Requiere conexión Wi-Fi estable para ajustar parámetros desde la app"
+      ],
+      "analysis": "Cuando las bombillas LED del techo o las tiras decorativas arruinan una grabación con franjas oscuras móviles, la causa casi siempre reside en un driver barato que rectifica la corriente alterna sin condensadores suficientes o regula el brillo mediante PWM de baja frecuencia (entre 200 Hz y 1.000 Hz). Elgato Key Light Air resuelve este problema de raíz porque integra una fuente externa de corriente continua (CC) y electrónica de regulación lineal de alta frecuencia. En pruebas de obturación rápida a 1/500 s y 1/1000 s, el sensor CMOS de cualquier cámara o teléfono no registra variación lumínica alguna. Además, su espectro con CRI superior a 92 evita los tonos verdosos o magenta típicos de los focos económicos, entregando pieles naturales tanto en grabaciones a 24 fps como en directos a 60 fps.",
+      "queryES": "Elgato Key Light Air panel LED",
+      "queryUS": "Elgato Key Light Air"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué aparecen bandas negras en el vídeo: física del Rolling Shutter y el parpadeo LED",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las cámaras modernas —desde teléfonos móviles hasta cámaras sin espejo— utilizan sensores CMOS con obturación electrónica progresiva, conocida como rolling shutter. A diferencia de un obturador mecánico global que expone todo el fotograma a la vez, el sensor CMOS lee la imagen línea por línea de arriba abajo en cuestión de milisegundos. Si la luz LED de la habitación oscila en intensidad mientras el sensor realiza ese barrido vertical, unas filas de píxeles captarán el pico de brillo del LED y otras captarán el valle de oscuridad, generando franjas horizontales oscuras que suben o bajan por la pantalla.",
+        "Aunque el ojo humano no perciba el parpadeo por encima de 70 Hz u 80 Hz, las luces LED domésticas conectadas a la red alterna sufren dos tipos de fluctuación. El primero es el rizado de la red eléctrica: en España, Argentina o Chile la corriente alterna oscila a 50 Hz (100 pulsos por segundo tras el puente rectificador), mientras que en México, Colombia, Perú o Estados Unidos oscila a 60 Hz (120 pulsos por segundo). El segundo origen es la regulación PWM (Modulación por Ancho de Pulsos), donde un microchip apaga y enciende el LED miles de veces por segundo para bajar el brillo."
+      ],
+      "bullets": [
+        "Bombillas LED baratas sin condensador electrolítico suficiente presentan un índice de parpadeo (Flicker Percent) superior al 30 % a 100/120 Hz.",
+        "Tiras LED RGB y reguladores de pared (dimmers) por corte de fase suelen trabajar con PWM entre 150 Hz y 1.200 Hz, imposibles de sincronizar con la cámara.",
+        "Cuanto más rápida es la velocidad de obturación (por ejemplo 1/250 s o 1/500 s en exteriores mixtos o deportes), más estrechas y marcadas se vuelven las bandas negras."
+      ],
+      "callout": {
+        "label": "Dato técnico de cámara",
+        "text": "Si grabas en modo automático con un iPhone o Android bajo luz artificial fuerte, el teléfono subirá la velocidad de obturación a 1/300 s o 1/800 s para no quemar la imagen, disparando inmediatamente el efecto banding aunque la luz parezca estable."
+      }
+    },
+    {
+      "heading": "Regla de sincronización: 1/50 s en 50 Hz (España/Cono Sur) frente a 1/60 s en 60 Hz (México/Colombia/EE. UU.)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no puedes cambiar las luminarias de la habitación —por ejemplo, al grabar en una oficina, aula o evento con focos empotrables de techo—, la única defensa inmediata consiste en igualar el tiempo de exposición de cada línea del sensor con un múltiplo exacto del ciclo de la red eléctrica. Si cada píxel permanece expuesto exactamente durante un ciclo completo de onda rectificada (10 milisegundos en redes de 50 Hz o 8,33 milisegundos en redes de 60 Hz), todas las líneas del sensor acumularán la misma cantidad total de luz y las bandas desaparecerán.",
+        "En España y países con red de 50 Hz, debes fijar tu cámara en modo manual (M) o prioridad de obturación (S/Tv) a 1/50 s (para grabar a 24 o 25 fps) o a 1/100 s (para grabar a 50 fps). En cambio, en México, Colombia, Perú o Estados Unidos, donde la red opera a 60 Hz, la velocidad correcta es 1/60 s (para 24 o 30 fps) o 1/120 s (para 60 fps). En el caso del cine a 24 fps, usar 1/50 s en Europa o 1/60 s en América mantiene además un desenfoque de movimiento muy cercano a la regla cinematográfica de los 180 grados."
+      ],
+      "bullets": [
+        "Activa la opción 'Anti-parpadeo' (Anti-Flicker) o 'Escaneo sincronizado' (Synchro Scan) si tu cámara Sony, Canon, Panasonic o Fujifilm la incluye, permitiendo ajustes finos como 1/50.3 s o 1/119.8 s.",
+        "En móviles, utiliza aplicaciones con control manual de obturación como Blackmagic Camera (iOS/Android), Filmic Pro o el modo Pro de vídeo nativo.",
+        "Evita mezclar en una misma toma luminarias conectadas a fases distintas o combinar luz natural intensa que obligue a usar obturaciones de 1/1000 s."
+      ]
+    },
+    {
+      "heading": "Qué ocurre con el PWM de tiras LED y bombillas regulables al bajar el brillo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran una bombilla inteligente E27/E26 o un aro LED económico y comprueban que al 100 % de potencia no genera bandas negras, pero en cuanto bajan el brillo al 40 % o 50 % aparecen franjas oscuras diagonales o verticales muy agresivas. Esto ocurre porque el controlador interno mantiene la corriente constante al máximo, pero regula la luminosidad apagando el LED durante microintervalos mediante PWM. Al 50 % de brillo, el LED pasa la mitad del tiempo completamente apagado.",
+        "Si la frecuencia de ese PWM es inferior a 3.000 Hz, prácticamente ninguna velocidad de obturación estándar logrará ocultar el parpadeo en vídeo, ya que los ciclos de apagado no coinciden con los 50 Hz ni los 60 Hz de la red eléctrica. Por eso, si necesitas atenuar una luz doméstica durante una grabación sin cambiar de foco, es preferible dejar la bombilla o tira LED al 100 % de su potencia y reducir la luz físicamente alejando la luminaria, interponiendo un difusor translúcido o cerrando el diafragma de la cámara."
+      ],
+      "callout": {
+        "label": "Truco de rodaje rápido",
+        "text": "Deja los focos domésticos regulables al 100 % de brillo (donde el ciclo de trabajo PWM es continuo) y controla la exposición de la cámara con el ISO o con un filtro ND, nunca atenuando el dimmer barato."
+      }
+    },
+    {
+      "heading": "Cómo identificar luminarias verdaderamente Flicker-Free antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "En iluminación profesional y doméstica de calidad, el estándar europeo de diseño ecológico (ERP) exige medir el parpadeo mediante dos métricas objetivas: PstLM (parpadeo a corto plazo, idealmente menor a 1,0) y SVM (efecto estroboscópico, idealmente menor a 0,4). Sin embargo, un LED con SVM de 0,4 sigue pudiendo mostrar ligeras bandas si grabas a 120 fps o con obturación de 1/500 s. Para producción audiovisual seria, busca especificaciones explícitas de driver CC (Corriente Constante) o frecuencias de modulación superiores a 20 kHz – 25 kHz.",
+        "Un método casero infalible antes de grabar una entrevista o curso consiste en abrir la cámara del teléfono en modo cámara lenta (120 fps o 240 fps) o fijar la obturación manual en 1/500 s y apuntar directamente hacia la lámpara o hacia una pared blanca iluminada por ella. Si la imagen se mantiene completamente limpia y uniforme sin ondas oscuras desplazándose, la luminaria es segura para cualquier tipo de grabación."
+      ],
+      "bullets": [
+        "En paneles de estudio (Elgato, Godox, Aputure, Amaran, Logitech Litra), el fabricante especifica 'Flicker-Free' hasta velocidades de obturación muy altas.",
+        "Para iluminación ambiental de fondo (prácticos en estanterías o lámparas de pie), marcas como Philips Hue o bombillas Philips Ultra Efficient utilizan drivers de mayor calidad que las genéricas sin marca.",
+        "Si utilizas tiras LED COB de 24V en el fondo del estudio, aliméntalas con una fuente de alimentación Mean Well de corriente continua y un controlador PWM de alta frecuencia (>16 kHz)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué veo bandas negras en el vídeo si a simple vista la luz LED no parpadea?",
+      "answer": "El ojo humano integra los destellos de luz por encima de unos 70 Hz y los percibe como luz continua, pero el sensor CMOS de la cámara lee la imagen línea a línea (rolling shutter) en milisegundos. Cada línea capta un instante distinto de la oscilación de 100 Hz, 120 Hz o del PWM del LED, dibujando franjas oscuras en el archivo de vídeo."
+    },
+    {
+      "question": "¿Qué velocidad de obturación debo usar para evitar parpadeo en España y Latinoamérica?",
+      "answer": "En España, Argentina, Chile y Uruguay (red de 50 Hz) debes usar 1/50 s o 1/100 s. En México, Colombia, Perú, Centroamérica y Estados Unidos (red de 60 Hz) debes configurar 1/60 s o 1/120 s. Si grabas a 24 fps, 1/50 s en zonas de 50 Hz y 1/60 s en zonas de 60 Hz evitan el banding."
+    },
+    {
+      "question": "¿Cómo quitar las bandas negras de un vídeo ya grabado?",
+      "answer": "Si el vídeo ya está grabado con banding leve, puedes atenuarlo en edición usando plugins de eliminación de parpadeo como 'Flicker Free' de Digital Anarchy, el efecto nativo 'Eliminar parpadeo' de DaVinci Resolve Studio o duplicando la pista de vídeo desplazada un fotograma al 50 % de opacidad, aunque si las bandas son muy oscuras la pérdida de nitidez será notable."
+    },
+    {
+      "question": "¿Las bombillas inteligentes Wi-Fi o Zigbee parpadean al grabar?",
+      "answer": "Depende del modelo y del nivel de brillo. Al 100 % de potencia suelen ser bastante estables, pero muchas bombillas inteligentes económicas utilizan PWM de baja frecuencia (entre 400 Hz y 1.000 Hz) para atenuar el brillo o mezclar colores RGB, provocando bandas diagonales rápidas al bajar del 80 %."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "mejores-lamparas-led-cultivo-plantas-interior",
+    "mejores-luces-streaming-elgato-key-light-logitech-litra",
+    "mejores-paneles-led-cultivo-sansi-spider-farmer-mars-hydro"
+  ]
+}

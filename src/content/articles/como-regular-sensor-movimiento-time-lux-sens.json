@@ -1,0 +1,169 @@
+{
+  "id": 48,
+  "slug": "como-regular-sensor-movimiento-time-lux-sens",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Cómo Regular un Sensor de Movimiento (TIME, LUX y SENS) Sin Fallos",
+  "metaDescription": "Ajuste paso a paso de los 3 potenciómetros de cualquier detector cableado para evitar que salte de día, con mascotas o que apague demasiado rápido.",
+  "primaryKeyword": "como regular tornillos sensor movimiento time lux sens",
+  "secondaryKeywords": [
+    "como regular tornillos sensor movimiento time lux sens guia",
+    "como regular tornillos sensor movimiento time lux sens calculo",
+    "como regular tornillos sensor movimiento time lux sens consejos"
+  ],
+  "amazonBrandsModels": [
+    "Steinel IS 140-2"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Potenciómetros PIR · TIME / LUX / SENS",
+    "lumensRange": "Carga máx. 100–300W LED",
+    "kelvinRange": "Umbral crepuscular 2 – 2,000 lux",
+    "criOrIp": "Tiempo 10 s – 15 min · Alcance 2 – 14 m",
+    "keyAlert": "Ajusta primero TIME al mínimo para hacer pruebas rápidas y regula LUX al anochecer real, nunca a plena luz del día."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1291,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para regular un sensor de movimiento correctamente, gira primero TIME al mínimo (10 segundos) para probar el encendido sin esperar; sitúa LUX hacia el símbolo de la luna (entre 5 y 20 lux) justo al caer la tarde para que no se active de día; y ajusta SENS al 60–75 % para cubrir la zona de paso evitando falsos disparos por mascotas o tráfico en la calle.",
+  "comparisonTable": {
+    "caption": "Guía rápida de ajuste para los 3 potenciómetros según ubicación",
+    "headers": [
+      "Ubicación del sensor",
+      "TIME (Temporización)",
+      "LUX (Umbral de luz)",
+      "SENS (Sensibilidad)",
+      "Objetivo práctico"
+    ],
+    "rows": [
+      [
+        "Pasillo interior sin ventanas",
+        "45 s – 2 min",
+        "Al máximo (Sol / 2000 lx)",
+        "70 – 90 %",
+        "Debe encender siempre al entrar, incluso de día"
+      ],
+      [
+        "Portal o entrada exterior cubierto",
+        "1 – 3 min",
+        "10 – 30 lux (Media luna)",
+        "60 – 75 %",
+        "Solo activa al anochecer al acercarse a la puerta"
+      ],
+      [
+        "Jardín o acceso con mascotas",
+        "2 – 5 min",
+        "5 – 15 lux (Luna)",
+        "40 – 60 %",
+        "Reduce falsas alarmas por perros, gatos o ramas"
+      ],
+      [
+        "Garaje comunitario o trastero",
+        "3 – 5 min",
+        "Al máximo o 50 lux",
+        "80 – 100 %",
+        "Evita quedarse a oscuras al descargar el coche"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinel IS 140-2 Sensor Movimiento Exterior IP54",
+      "badge": "Referencia Profesional PIR",
+      "bestFor": "Fachadas, garajes y entradas donde se busca regulación precisa sin falsos disparos por viento.",
+      "powerAndLumens": "Soporta hasta 1,000W carga óhmica / ~250W LED",
+      "kelvinAndCri": "Umbral crepuscular ajustable 2 – 2,000 lux",
+      "protocolOrSocket": "Cableado 230V (3 hilos) · IP54 · 140°",
+      "priceRange": "32 – 42 €",
+      "keySpecs": [
+        "Cobertura de 140 grados con alcance regulable de 2 a 14 metros",
+        "Cabezal giratorio 180° en horizontal y 90° en vertical",
+        "Incluye láminas obturadoras para enmascarar zonas de paso público",
+        "Temporización ajustable de 8 segundos a 35 minutos"
+      ],
+      "pros": [
+        "Óptica Fresnel alemana mucho más estable frente a cambios térmicos que sensores genéricos",
+        "Potenciómetros bien etiquetados y accesibles bajo tapa abatible",
+        "Relé robusto compatible con múltiples focos LED en paralelo"
+      ],
+      "cons": [
+        "Precio superior al de detectores básicos de 10–15 euros",
+        "Solo disponible en voltaje de red europea 220-240V"
+      ],
+      "analysis": "Cuando un sensor barato se enciende solo cada vez que pasa un coche o sopla aire caliente, el problema rara vez es solo la regulación: suele ser una lente Fresnel de baja calidad. El Steinel IS 140-2 es el estándar de referencia para instaladores en exteriores cubiertos y portales gracias a su cabezal orientable de doble eje y a las mascarillas físicas incluidas para recortar la acera. Sus potenciómetros TIME y LUX responden con progresividad real sin saltos bruscos al girar el destornillador.",
+      "queryES": "Steinel IS 140-2 sensor movimiento exterior",
+      "queryUS": "Steinel IS 140-2 motion detector"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué controla exactamente cada tornillo: TIME, LUX y SENS",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los detectores infrarrojos pasivos (PIR) cableados —tanto independientes como integrados en focos proyectores— incorporan dos o tres pequeños potenciómetros giratorios en la parte inferior o bajo una tapa de goma. Aunque los iconos varían ligeramente según el fabricante, su función eléctrica es universal.",
+        "TIME determina cuánto tiempo permanece cerrado el relé interno alimentando la bombilla después de detectar el último movimiento. LUX (a veces marcado con un sol y una luna) fija el nivel de claridad ambiental por debajo del cual el sensor tiene permiso para encenderse. Por último, SENS (o DIST) ajusta la ganancia del amplificador infrarrojo o el alcance efectivo en metros, aunque no todos los modelos económicos incluyen este tercer tornillo."
+      ],
+      "bullets": [
+        "TIME: suele ir de 10 segundos (±3 s) hasta 7, 10 o 15 minutos según el modelo.",
+        "LUX: va desde ~2–5 lux (noche cerrada, símbolo luna) hasta ~2,000 lux (pleno día, símbolo sol).",
+        "SENS: regula la sensibilidad térmica/distancia; al mínimo reduce falsos disparos pero acorta la detección."
+      ]
+    },
+    {
+      "heading": "Método paso a paso para calibrar el sensor en 5 minutos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al ajustar un detector recién instalado es dejar el tornillo TIME en 5 minutos y el LUX en posición intermedia durante la mañana. Al hacerlo así, cada prueba te obliga a esperar cinco minutos eternos para ver si se apaga, y nunca sabes si el umbral crepuscular coincide con el ocaso real.",
+        "Sigue este orden exacto: primero coloca TIME al mínimo (10 s) y LUX al máximo (icono del sol) para validar a plena luz del día que el cableado funciona y el foco enciende al caminar frente a él. Segundo, ajusta el ángulo físico del cabezal y el potenciómetro SENS caminando por los bordes de la zona que quieres cubrir hasta que dispare justo donde deseas. Tercero, espera al anochecer —al nivel exacto de penumbra en el que ya necesitas luz— y gira lentamente el tornillo LUX hacia la luna hasta que el foco deje de encenderse, retrocediendo un milímetro hacia el sol para fijar ese punto exacto. Por último, sube TIME a 1–3 minutos según tu uso."
+      ],
+      "callout": {
+        "label": "Regla de oro tras cortar la luz",
+        "text": "Muchos sensores PIR necesitan entre 30 y 60 segundos de precalentamiento al recibir corriente por primera vez (o tras un apagón), tiempo durante el cual mantienen la luz encendida fija antes de obedecer a los potenciómetros."
+      }
+    },
+    {
+      "heading": "Cómo evitar que el sensor se quede encendido fijo o salte con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Si el foco no se apaga nunca tras superar el tiempo programado, revisa dos causas antes de dar el sensor por averiado. Primero, comprueba que no hayas activado accidentalmente el modo de anulación manual: muchos detectores interpretan dos cortes rápidos del interruptor de pared (apagar-encender en menos de 2 segundos) como orden de luz continua fija. Segundo, verifica el consumo del foco conectado: si el relé sufrió un pico inductivo o usas un sensor de 2 hilos sin neutro con bombillas LED de muy baja potencia, el driver puede quedarse cebado.",
+        "Para evitar falsos encendidos por perros o gatos en el jardín, recuerda que los sensores PIR detectan cambios bruscos de calor en movimiento horizontal. Inclinar el sensor ligeramente hacia arriba, montarlo a 2.2 metros de altura, bajar SENS al 50 % o pegar cinta aislante opaca en la mitad inferior de la lente Fresnel bloquea el haz bajo a ras de suelo mientras mantiene intacta la detección a la altura del torso humano."
+      ]
+    },
+    {
+      "heading": "Errores de orientación física que ningún tornillo puede corregir",
+      "level": 2,
+      "paragraphs": [
+        "Un detector infrarrojo es mucho más sensible al movimiento transversal (caminar cruzando de izquierda a derecha frente a la lente) que al movimiento frontal directo hacia el sensor. Si lo colocas apuntando de frente al final de un pasillo largo, tardará en activarse hasta que estés a dos o tres metros de distancia.",
+        "Asimismo, evita orientar la lente hacia salidas de aire acondicionado, calderas, cristales soleados o ramas de árboles que se mueven con el viento y proyectan cambios rápidos de sol y sombra en el suelo. Ningún ajuste de SENS compensará una fuente de calor variable apuntando directo al sensor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hacia qué símbolo debo girar el tornillo LUX para que solo funcione de noche?",
+      "answer": "Debes girarlo hacia el símbolo de la luna (valor mínimo, normalmente entre 3 y 20 lux). Si lo dejas en el símbolo del sol (2,000 lux), el detector encenderá la luz tanto de día como de noche cada vez que detecte movimiento."
+    },
+    {
+      "question": "¿Por qué mi sensor de movimiento se queda encendido todo el tiempo?",
+      "answer": "Las tres causas habituales son: estar aún en los 40 segundos iniciales de precalentamiento tras darle corriente, haber activado el modo luz fija mediante un doble clic rápido en el interruptor de pared, o tener un relé interno pegado tras conectar demasiados focos LED sin respetar la carga capacitiva máxima."
+    },
+    {
+      "question": "¿Qué hago si el sensor tarda mucho en detectarme al caminar hacia él?",
+      "answer": "Los sensores PIR detectan mejor los desplazamientos laterales que los frontales. Orienta el cabezal ligeramente en diagonal respecto al camino de entrada (unos 30–45 grados) y sube el potenciómetro SENS al 75–85 % si el modelo dispone de él."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "mejores-luces-nocturnas-sensor-movimiento-pasillos-armarios",
+    "mejores-sensores-presencia-humana-mmwave-domotica"
+  ]
+}

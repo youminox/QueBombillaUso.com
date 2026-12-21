@@ -1,0 +1,185 @@
+{
+  "id": 140,
+  "slug": "altura-y-tamano-exacto-lampara-colgante-mesa-comedor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "A Qué Altura y Qué Diámetro Debe Tener una Lámpara Sobre la Mesa del Comedor",
+  "metaDescription": "Fórmula exacta de centímetros desde el tablero (75–85 cm) y proporción respecto al ancho de la mesa o isla de cocina para no deslumbrar al sentarse.",
+  "primaryKeyword": "altura lampara colgante sobre mesa comedor",
+  "secondaryKeywords": [
+    "altura lampara colgante sobre mesa comedor guia",
+    "altura lampara colgante sobre mesa comedor calculo",
+    "altura lampara colgante sobre mesa comedor consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips WarmGlow E27 Regulable"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / Luminaria Colgante",
+    "lumensRange": "806 – 1521 lm totales",
+    "kelvinRange": "2200K – 3000K",
+    "criOrIp": "CRI ≥ 90 · IP20",
+    "keyAlert": "Medir siempre desde el tablero de la mesa hasta la base de la pantalla (75–85 cm), nunca desde el suelo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1766,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lámpara colgante sobre la mesa del comedor debe quedar entre 75 y 85 cm por encima del tablero, midiendo desde la superficie de la mesa hasta el borde inferior de la pantalla. En cuanto al diámetro, la luminaria debe medir entre la mitad y dos tercios del ancho de la mesa (o entre un tercio y la mitad en mesas redondas) para iluminar sin deslumbrar ni estorbar la visual.",
+  "comparisonTable": {
+    "caption": "Medidas recomendadas de altura, diámetro y flujo luminoso según el tipo de mesa",
+    "headers": [
+      "Formato de mesa",
+      "Dimensiones típicas",
+      "Altura sobre tablero",
+      "Diámetro o largo luminaria",
+      "Flujo total recomendado"
+    ],
+    "rows": [
+      [
+        "Redonda pequeña (4 plazas)",
+        "90 – 110 cm diámetro",
+        "75 – 80 cm",
+        "35 – 50 cm (1 colgante)",
+        "800 – 1055 lm"
+      ],
+      [
+        "Redonda grande (6 plazas)",
+        "120 – 150 cm diámetro",
+        "78 – 85 cm",
+        "50 – 70 cm (1 colgante)",
+        "1200 – 1600 lm"
+      ],
+      [
+        "Rectangular estándar (6 plazas)",
+        "160 – 180 × 90 cm",
+        "75 – 85 cm",
+        "90 – 120 cm lineal o 2 de 30 cm",
+        "1400 – 1800 lm"
+      ],
+      [
+        "Rectangular XL (8–10 plazas)",
+        "220 – 260 × 100 cm",
+        "80 – 90 cm",
+        "140 – 170 cm lineal o 3 de 25 cm",
+        "2000 – 2600 lm"
+      ],
+      [
+        "Isla de cocina con taburetes",
+        "180 – 240 × 90 cm",
+        "75 – 85 cm",
+        "2 o 3 colgantes separados 60 cm",
+        "1600 – 2400 lm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips WarmGlow E27 Regulable (8.8W · 806 lm)",
+      "badge": "Ideal para Comedor",
+      "bestFor": "Lámparas colgantes abiertas o semitransparentes sobre mesa de comedor con regulador de pared",
+      "powerAndLumens": "8.8W · 806 lm (91 lm/W)",
+      "kelvinAndCri": "2700K a 2200K al atenuar · CRI ≥ 90",
+      "protocolOrSocket": "E27 (220-240V) / E26 (120V en versión US) · Dimmer TRIAC",
+      "priceRange": "8–12 € / $",
+      "keySpecs": [
+        "Efecto WarmGlow: la temperatura baja de 2700K a 2200K al regular",
+        "Índice de reproducción cromática CRI 90 para colores naturales en alimentos",
+        "Compatible con la mayoría de reguladores de corte de fase (trailing edge)",
+        "Vida útil nominal de 15.000 horas sin parpadeo perceptible"
+      ],
+      "pros": [
+        "Permite pasar de luz funcional para trabajar o cenar a ambiente cálido de sobremesa",
+        "CRI 90 evita que carnes, ensaladas y maderas se vean apagadas",
+        "Disponible en bulbo estándar A60 y globo G95 para pantallas abiertas"
+      ],
+      "cons": [
+        "Requiere dimmer LED compatible para bajar por debajo del 20% sin zumbido",
+        "Un solo foco de 806 lm se queda corto en mesas de más de 160 cm"
+      ],
+      "analysis": "En una lámpara de comedor la fuente de luz queda muy cerca del campo visual, por lo que la calidad cromática y la capacidad de atenuación marcan la diferencia real entre un comedor acogedor y uno molesto. La Philips WarmGlow E27 resuelve el problema clásico de las bombillas LED convencionales que, al atenuarse, mantienen un tono frío o artificial. Al reducir la intensidad mediante un regulador de pared, su curva espectral desciende progresivamente desde 2700K hasta unos 2200K muy cercanos a la incandescencia clásica. Con 806 lúmenes reales y CRI ≥ 90, reproduce con fidelidad el tono de los platos y la veta de mesas de roble o nogal. Para comedores españoles y sudamericanos se utiliza el casquillo E27 a 220-240V, mientras que en México y Estados Unidos existe su equivalente directo E26 a 120V.",
+      "queryES": "Philips WarmGlow E27 806lm CRI 90 regulable",
+      "queryUS": "Philips WarmGlow E26 dimmable LED bulb CRI 90"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La regla de los 75 a 85 cm y por qué se mide desde el tablero",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al colgar una luminaria de comedor es tomar la altura desde el suelo (por ejemplo, a 210 cm) como si fuera una lámpara de paso. Sin embargo, bajo la mesa nadie camina: las personas están sentadas, con los ojos situados aproximadamente entre 110 y 125 cm del suelo, mientras que la superficie estándar de una mesa mide entre 74 y 76 cm. Si cuelgas la lámpara demasiado alta, pierdes intimidad visual y el cono de luz se dispersa hacia las paredes en lugar de concentrar la luminancia sobre los platos. Si la bajas por debajo de 70 cm, obstaculiza el contacto visual con quien está enfrente y genera calor o deslumbramiento directo.",
+        "Mantener entre 75 y 85 cm libres desde la cara superior del tablero hasta el borde inferior de la pantalla garantiza un ángulo de apantallamiento cómodo. En techos altos superiores a 2,80 metros conviene subir ligeramente hasta los 85–90 cm para equilibrar las proporciones verticales de la estancia sin que la campana quede aislada visualmente del techo. En techos bajos de 2,40 a 2,50 metros, situarla en 75 cm exactos mantiene la ligereza del conjunto y evita que la pantalla invada la línea de visión al estar de pie."
+      ],
+      "bullets": [
+        "Pantalla opaca dirigida hacia abajo (campana metálica): 75–80 cm desde el tablero.",
+        "Pantalla de vidrio opal o textil translúcido: 80–85 cm para suavizar el brillo lateral.",
+        "Luminaria con bombillas vistas sin difusor: mínimo 85 cm y uso obligatorio de filamento ámbar o regulador."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Antes de cortar el cable definitivo, sujeta la lámpara con cinta de carrocero o bridas provisionales, siéntate en las sillas de ambos extremos de la mesa y comprueba que no ves el punto luminoso directo de la bombilla."
+      }
+    },
+    {
+      "heading": "Cómo calcular el diámetro o largo exacto según la forma de la mesa",
+      "level": 2,
+      "paragraphs": [
+        "La proporción en planta entre luminaria y mesa evita tanto el efecto 'lámpara diminuta perdida en el centro' como las pantallas sobredimensionadas que amenazan la cabeza al levantarse. Para una mesa rectangular, el ancho o diámetro de una lámpara única debe situarse entre la mitad y dos tercios del ancho de la mesa. Si la mesa mide 90 cm de ancho, el diámetro ideal de una campana o estructura está entre 45 y 60 cm. Cuando se opta por una barra lineal sobre mesa rectangular de 180 cm, la barra debe medir entre 100 y 130 cm, dejando al menos 25–30 cm libres en cada extremo para que no sobresalga del borde.",
+        "En mesas redondas u cuadradas la referencia es más estricta: el diámetro de la lámpara debe oscilar entre 1/3 y 1/2 del diámetro de la mesa. Una mesa circular de 120 cm funciona de forma equilibrada con una luminaria de 45 a 55 cm. Si prefieres instalar dos o tres colgantes pequeños en fila sobre una mesa larga o una isla de cocina, calcula una separación mínima de 60 cm entre centros y deja al menos 30 cm desde los bordes exteriores de los focos extremos hasta los límites laterales del tablero."
+      ],
+      "bullets": [
+        "Mesa 140 × 80 cm: 1 colgante de 40–50 cm o barra de 80–90 cm.",
+        "Mesa 200 × 100 cm: barra lineal de 120–140 cm o 2 colgantes de 35–40 cm.",
+        "Mesa extensible: centra el punto de luz respecto a la posición habitual cerrada y usa un florón descentrado o riel si la abres con frecuencia."
+      ]
+    },
+    {
+      "heading": "Lúmenes, temperatura de color y control del deslumbramiento (UGR)",
+      "level": 2,
+      "paragraphs": [
+        "Sobre la superficie del comedor se recomienda alcanzar entre 200 y 300 lux para comer cómodamente, y hasta 400 lux si la mesa se utiliza también para teletrabajar, estudiar o hacer deberes. En la práctica, esto equivale a entre 800 y 1.000 lúmenes en mesas pequeñas de 4 comensales y entre 1.400 y 2.200 lúmenes en mesas de 6 a 8 plazas. Repartir esos lúmenes en dos o tres casquillos E27/E14 en lugar de una sola bombilla muy potente reduce drásticamente las sombras duras sobre los platos y mejora la uniformidad.",
+        "La temperatura de color óptima para comedor doméstico se sitúa entre 2700K (blanco cálido) y 3000K (blanco cálido neutro). Temperaturas de 4000K o superiores enfrían los tonos de la comida y generan sensación de oficina o cafetería rápida. Además, exigir un CRI ≥ 90 asegura que los rojos, naranjas y verdes de los alimentos se perciban vivos y naturales. Si la luminaria tiene la bombilla parcialmente expuesta, elige modelos con cúpula plateada (mirror top), cristal opalino o filamento regulable con dimmer TRIAC para evitar el deslumbramiento directo."
+      ]
+    },
+    {
+      "heading": "Qué hacer cuando el punto de luz del techo no está centrado",
+      "level": 2,
+      "paragraphs": [
+        "Es muy frecuente que la caja de registro del techo esté desplazada respecto a la ubicación real de la mesa del comedor, especialmente en salones rectangulares. Evita mover la mesa solo para hacerla coincidir con el cable: la circulación alrededor de las sillas debe mandar sobre la instalación eléctrica. La solución limpia y sin obras consiste en utilizar un kit de florón descentrado con tensor o gancho de techo atornillado con taco adecuado al tipo de forjado (bovedilla, pladur con taco basculante o madera).",
+        "Al usar un cable textil decorativo con caída en catenaria suave hasta el punto exacto sobre el centro de la mesa, conviene dejar unos 15–20 cm extra de longitud de cable respecto a la vertical recta para que la curva resulte natural y no someta a tensión las bornas del casquillo. Si el techo es de pladur y la lámpara supera los 4 kg, utiliza siempre un anclaje metálico tipo Molly o vuelco capaz de soportar tracción vertical, nunca un taco plástico estándar de pared."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué altura pongo la lámpara si tengo una mesa extensible?",
+      "answer": "Mide siempre los 75–85 cm desde el tablero y centra la lámpara en la posición en la que usas la mesa el 90% del tiempo (normalmente cerrada). Si la extiendes a menudo, una luminaria lineal regulable en altura con sistema de poleas o dos colgantes separados 70 cm cubrirán mejor la longitud extra sin quedar descompensados."
+    },
+    {
+      "question": "¿Cuántos centímetros debe haber entre dos lámparas colgantes sobre la mesa?",
+      "answer": "La separación recomendada entre centros de dos lámparas colgantes es de 60 a 75 cm en mesas de 160–200 cm, manteniendo al menos 30 cm libres desde cada pantalla hasta los extremos de la mesa. Si las pantallas son muy anchas (más de 35 cm), asegúrate de que queden mínimo 25–30 cm de aire entre sus bordes."
+    },
+    {
+      "question": "¿Qué bombilla es mejor para una lámpara de comedor con pantalla abierta?",
+      "answer": "Si la bombilla queda a la vista al sentarse, usa una bombilla LED E27/E26 de cristal opalino (blanco lechoso) o con cúpula espejada superior (Half Chrome), de entre 2700K y 2200K, CRI ≥ 90 y regulable. Evita las bombillas de plástico transparente con diodos SMD visibles porque producen puntos de deslumbramiento muy molestos."
+    },
+    {
+      "question": "¿Sirve la misma altura de 75–85 cm para una isla de cocina?",
+      "answer": "Sí, sobre islas y barras de cocina con taburetes se aplica exactamente el mismo rango de 75 a 85 cm desde la encimera hasta la base de los colgantes. En islas donde se cocina o se trabaja de pie con frecuencia, conviene situarse en la parte alta del rango (80–85 cm) para no golpear las pantallas con utensilios ni bloquear la vista hacia el salón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "mejores-lamparas-mesita-noche-tactiles-inteligentes"
+  ]
+}

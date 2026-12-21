@@ -1,0 +1,165 @@
+{
+  "id": 160,
+  "slug": "como-poner-luz-nocturna-tenue-automatica-madrugada-bano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Cómo Configurar Luz Nocturna Ultratenue en el Baño de 00:00 a 07:00",
+  "metaDescription": "Automatiza que tus focos o tiras se enciendan al 100% 4000K de día y al 5% 2200K de madrugada con sensor de presencia para no espabilarte.",
+  "primaryKeyword": "luz nocturna automatica tenue madrugada bano",
+  "secondaryKeywords": [
+    "luz nocturna automatica tenue madrugada bano guia",
+    "luz nocturna automatica tenue madrugada bano calculo",
+    "luz nocturna automatica tenue madrugada bano consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips Hue Motion Sensor + Hue GU10"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Sensor Zigbee/mmWave + Focos GU10 / Tira 24V",
+    "lumensRange": "5 – 25 lm de madrugada / 350 lm de día",
+    "kelvinRange": "2000K – 2200K noche / 4000K día",
+    "criOrIp": "IP44 mínimo en zona de baño",
+    "keyAlert": "Evita luz azul (> 3000K) y brillos superiores a 30 lux de madrugada para no suprimir la melatonina ni dificultar volver a dormir."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1412,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para tener luz nocturna automática en el baño sin deslumbrarte de madrugada, combina un sensor de movimiento o presencia IP44 con bombillas o tiras LED regulables mediante franjas horarias: programa una escena diurna (07:00–00:00) al 100 % en 4000K y una escena nocturna (00:00–07:00) al 1 %–5 % en 2000K–2200K. Si colocas una tira LED 24V bajo el mueble suspendido, lograrás guiar el paso con apenas 10 lux en el suelo.",
+  "comparisonTable": {
+    "caption": "Programación fotométrica recomendada por franja horaria en cuartos de baño",
+    "headers": [
+      "Franja horaria",
+      "Intensidad / Brillo",
+      "Temperatura (Kelvin)",
+      "Iluminancia objetivo",
+      "Efecto fisiológico"
+    ],
+    "rows": [
+      [
+        "07:00 – 21:00 (Día / Aseo)",
+        "80 % – 100 %",
+        "4000K (Blanco neutro)",
+        "300 – 500 lux en espejo",
+        "Máxima nitidez para afeitado y maquillaje"
+      ],
+      [
+        "21:00 – 00:00 (Tarde-noche)",
+        "50 % – 70 %",
+        "2700K – 3000K (Cálida)",
+        "100 – 150 lux",
+        "Transición relajante antes de acostarse"
+      ],
+      [
+        "00:00 – 07:00 (Madrugada)",
+        "1 % – 5 % (Ultratenue)",
+        "2000K – 2200K (Ámbar)",
+        "5 – 15 lux en suelo",
+        "Preserva melatonina; permite volver a dormir"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue Motion Sensor + Hue GU10",
+      "badge": "Sistema Más Fiable Sin Retardo",
+      "bestFor": "Baños con focos empotrados GU10 que buscan transición horaria perfecta y atenuación real al 1 %",
+      "powerAndLumens": "4.2W por GU10 · 350 lm máx. (regulación ultrabaja hasta < 3 lm)",
+      "kelvinAndCri": "2200K – 6500K (White Ambiance) · CRI ≥ 80–90",
+      "protocolOrSocket": "Zigbee 3.0 (requiere Hue Bridge) · IP42 sensor",
+      "priceRange": "75 – 95 € / $ (kit sensor + 2 focos)",
+      "keySpecs": [
+        "Sensor PIR con fotocélula de lux integrada y temporizador configurable",
+        "Atenuación profunda real sin parpadeos hasta el 1 % de flujo",
+        "Programación nativa de franjas horarias (Día vs. Luz Nocturna) en la app Hue",
+        "Pila del sensor con autonomía superior a 2 años"
+      ],
+      "pros": [
+        "Encendido casi instantáneo (< 0,2 s) al entrar por la puerta sin depender de la nube",
+        "La regulación mínima al 1 % en 2200K es genuinamente tenue, a diferencia de bombillas Wi-Fi baratas",
+        "Permite anular la activación si ya hay suficiente luz natural por la ventana"
+      ],
+      "cons": [
+        "Requiere disponer del Hue Bridge para gestionar automatizaciones horarias avanzadas",
+        "Inversión inicial superior frente a un foco convencional o tira a pilas"
+      ],
+      "analysis": "La combinación del Philips Hue Motion Sensor con bombillas Hue White Ambiance GU10 resuelve el mayor defecto de la mayoría de focos inteligentes económicos: la incapacidad de bajar realmente por debajo del 10 % de brillo real. En un baño de 4 o 5 m² a las tres de la mañana, un foco de 350 lúmenes al 10 % sigue emitiendo 35 lúmenes directos hacia los ojos, suficiente para contraer las pupilas. Hue logra descender de forma lineal y sin parpadeos hasta un 1 % real en tono ámbar de 2200K, mientras que la app oficial incluye de serie el perfil 'Luz nocturna' entre las 00:00 y las 07:00 sin tener que programar reglas complejas.",
+      "queryES": "Philips Hue Motion Sensor GU10 White Ambiance",
+      "queryUS": "Philips Hue Motion Sensor GU10 White Ambiance"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el 10 % de una bombilla normal sigue siendo demasiado brillante de madrugada",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tus ojos llevan tres horas adaptados a la oscuridad del dormitorio (visión escotópica), la sensibilidad retiniana aumenta miles de veces. Encender un plafón de baño de 1.500 lúmenes a las 03:30 de la madrugada provoca un choque luminoso que dispara la señal de alerta en las células ganglionares ipRGC de la retina, frenando la secreción de melatonina y dificultando conciliar el sueño de nuevo durante 30 a 45 minutos.",
+        "Incluso si compras una bombilla Wi-Fi estándar y la regulas al '1 %' en la aplicación, muchos drivers económicos cortan la corriente por debajo del 8 % o 10 % real, entregando unos 50 a 80 lúmenes de golpe. Para una luz nocturna de baño verdaderamente confortable, necesitas que el flujo emitido en la madrugada no supere los 5 a 20 lúmenes totales, preferiblemente en espectro cálido-ámbar (2000K–2200K) con mínima emisión de longitud de onda azul (460–480 nm)."
+      ],
+      "bullets": [
+        "Comprueba la especificación de atenuación mínima: los drivers Zigbee de gama media-alta (Philips Hue, Ikea Tradfri modernos o drivers DALI/0-10V) bajan mucho más suave que los Wi-Fi económicos.",
+        "Si ya tienes focos muy potentes en el techo y no quieres cambiarlos, instala una tira LED independiente de bajo flujo debajo del mueble del lavabo."
+      ],
+      "callout": {
+        "label": "Truco de iluminación indirecta",
+        "text": "Encender un único foco GU10 situado sobre la ducha o una tira LED bajo el lavabo apuntando al suelo reduce la luminancia directa en los ojos en más de un 80 % frente a encender la luz del espejo."
+      }
+    },
+    {
+      "heading": "Dónde colocar el sensor de movimiento o presencia (y cómo evitar que se apague en la ducha)",
+      "level": 2,
+      "paragraphs": [
+        "La ubicación del sensor determina si la automatización es cómoda o frustrante. Un sensor infrarrojo pasivo (PIR) estándar detecta cambios térmicos en movimiento transversal, pero no atraviesa mamparas de cristal templado ni cortinas de ducha opacas. Si colocas un sensor PIR justo encima de la puerta apuntando solo al lavabo, la luz se apagará a los dos minutos mientras estás dentro de la ducha.",
+        "Para baños con mampara de cristal, tienes dos opciones eficaces: orientar un sensor PIR desde la esquina opuesta mirando en diagonal hacia la puerta y la zona de entrada de la ducha, o dar el salto a un sensor de presencia humana por radar milimétrico (mmWave de 24 GHz o 60 GHz, como el Aqara FP2 o Sonoff SNZB-06P). Los sensores mmWave detectan micro-movimientos respiratorios incluso detrás de mamparas de vidrio, garantizando que la luz no se apague jamás mientras permaneces en el baño."
+      ],
+      "bullets": [
+        "Mantén el sensor fuera de la Zona 1 (interior de ducha/bañera) salvo que cuente con certificación IP65 o IP67.",
+        "Ajusta el retardo de apagado (cooldown) entre 2 y 3 minutos de día, y redúcelo a 60–90 segundos de madrugada."
+      ]
+    },
+    {
+      "heading": "Paso a paso: cómo crear las dos escenas horarias sin que el interruptor falle",
+      "level": 2,
+      "paragraphs": [
+        "El error clásico al automatizar un baño es dejar el interruptor tradicional de la pared cortando la corriente. Si alguien apaga el interruptor al salir de noche, el sensor no podrá encender los focos inteligentes de madrugada. La forma limpia de resolverlo es mantener alimentación continua hacia los focos (puenteando el interruptor o usando un interruptor inteligente en modo relé desacoplado) y usar el sensor como disparador principal.",
+        "En la aplicación de tu ecosistema (Philips Hue, Home Assistant, Apple Home o Alexa), crea dos automatizaciones separadas con restricción horaria. La primera se dispara al detectar movimiento entre las 07:00 y las 23:59 y enciende la escena 'Baño Día' (100 % brillo, 4000K). La segunda se dispara entre las 00:00 y las 06:59 y activa la escena 'Madrugada' (3 % brillo, 2200K, o encendido exclusivo de la tira bajo mueble). Añade una condición de apagado automático tras 90 segundos sin presencia."
+      ]
+    },
+    {
+      "heading": "Alternativa sin domótica: tira LED bajo el lavabo con sensor PIR y fotocélula",
+      "level": 2,
+      "paragraphs": [
+        "Si vives de alquiler o no quieres configurar hubs Zigbee ni tocar interruptores de pared, puedes lograr un efecto muy similar instalando una tira LED adhesiva de 24V (o 5V recargable por USB-C) debajo del zócalo del mueble de baño. Existen kits con mini-sensor PIR y fotocélula que se fijan en el lateral inferior del mueble, a 15 cm del suelo.",
+        "Al entrar al baño a oscuras, el sensor detecta tus pies al instante y proyecta un baño de luz cálida rasante sobre el pavimento sin iluminar el techo ni el espejo. De este modo puedes seguir usando el interruptor tradicional del techo durante el día con total normalidad y reservar la tira inferior exclusivamente para los desplazamientos nocturnos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué temperatura de color es mejor para la luz nocturna del baño?",
+      "answer": "Entre 2000K y 2200K (blanco muy cálido o ámbar). A esta temperatura se reduce drásticamente el pico de luz azul que inhibe la melatonina, permitiendo orientarte con seguridad en el baño sin despertar el cerebro por completo."
+    },
+    {
+      "question": "¿Qué grado IP necesito para focos y sensores dentro del cuarto de baño?",
+      "answer": "En la zona general del techo alejada de la ducha basta con IP44 frente a salpicaduras y condensación de vapor. Justo encima de la bañera o dentro de la cabina de ducha (Zona 1 a menos de 2,25 m de altura) es obligatorio usar luminarias IP65 y preferiblemente de muy baja tensión (12V o 24V)."
+    },
+    {
+      "question": "¿Por qué parpadea mi foco cuando lo pongo al 2 % de madrugada?",
+      "answer": "Ocurre cuando intentas regular una bombilla no compatible o usas un regulador de pared antiguo (Triac) con bombillas LED de baja carga. Con bombillas inteligentes nativas de calidad (como Philips Hue o drivers LED 24V PWM de alta frecuencia) la atenuación al 1–5 % es estable y sin parpadeos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "mejores-luces-nocturnas-sensor-movimiento-pasillos-armarios",
+    "mejores-sensores-presencia-humana-mmwave-domotica"
+  ]
+}

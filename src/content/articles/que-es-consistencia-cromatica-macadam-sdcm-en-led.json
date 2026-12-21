@@ -1,0 +1,179 @@
+{
+  "id": 260,
+  "slug": "que-es-consistencia-cromatica-macadam-sdcm-en-led",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Elipses de MacAdam (SDCM < 3 vs > 6): Por Qué Dos Focos 3000K Se Ven Distintos",
+  "metaDescription": "Cómo interpretar el parámetro SDCM en fichas profesionales para garantizar que todos los focos de un pasillo o tienda tengan exactamente el mismo tono.",
+  "primaryKeyword": "que es macadam sdcm consistencia color led",
+  "secondaryKeywords": [
+    "que es macadam sdcm consistencia color led guia",
+    "que es macadam sdcm consistencia color led calculo",
+    "que es macadam sdcm consistencia color led consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips Master LEDspot ExpertColor"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Parámetro fotométrico SDCM (Standard Deviation of Color Matching)",
+    "lumensRange": "Aplica a focos GU10, downlights, tiras LED y campanas",
+    "kelvinRange": "Crítico en 2700K, 3000K y 4000K sobre paredes claras",
+    "criOrIp": "Estándar profesional: SDCM ≤ 3 · Uso general: SDCM ≤ 5",
+    "keyAlert": "Dos bombillas etiquetadas como '3000K' con SDCM > 6 pueden verse una ligeramente verdosa y la otra rosada al proyectarse sobre la misma pared blanca."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1345,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las elipses de MacAdam (medidas en pasos SDCM) indican cuánto puede desviarse el color real de un LED respecto a su punto teórico en el diagrama cromático. Un valor SDCM ≤ 3 garantiza que el ojo humano no percibirá diferencias de tono entre focos de un mismo pasillo o tienda, mientras que un SDCM > 6 provoca variaciones visibles entre tintes verdosos y rosados.",
+  "comparisonTable": {
+    "caption": "Escala práctica de pasos SDCM (Elipses de MacAdam) en iluminación LED",
+    "headers": [
+      "Valor SDCM",
+      "Percepción del ojo humano",
+      "Desviación aprox. en 3000K",
+      "Aplicación recomendada",
+      "Gama habitual de producto"
+    ],
+    "rows": [
+      [
+        "SDCM ≤ 2",
+        "Imperceptible incluso lado a lado",
+        "± 45K (aprox.)",
+        "Museos, joyerías, galerías de arte, fotografía",
+        "LED arquitectónico / estudio"
+      ],
+      [
+        "SDCM ≤ 3 (Estándar Pro)",
+        "Uniforme a simple vista en uso normal",
+        "± 75K",
+        "Tiendas, oficinas, cocinas y pasillos residenciales",
+        "Philips Master, Osram Parathom Pro"
+      ],
+      [
+        "SDCM 4 – 5",
+        "Ligera variación detectable en pared blanca",
+        "± 120K – 150K",
+        "Vivienda general, garajes, exteriores",
+        "Gama media doméstica (cumple mínimo UE)"
+      ],
+      [
+        "SDCM ≥ 6",
+        "Diferencias claras de tono (verde/rosa)",
+        "± 200K o más",
+        "No recomendado para focos en línea",
+        "Bombillas ultra económicas sin binning"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Master LEDspot ExpertColor",
+      "badge": "Referencia SDCM ≤ 3 y CRI 97",
+      "bestFor": "Pasillos largos, tiendas, escaparates, cocinas de diseño y galerías con múltiples focos en línea",
+      "powerAndLumens": "5.5W · 355 a 400 lm según Kelvin (equiv. halógeno 50W)",
+      "kelvinAndCri": "2700K / 3000K / 4000K · CRI 97 · Consistencia cromática estricta",
+      "protocolOrSocket": "GU10 · 220–240V AC · Regulable con la mayoría de dimmers · Haz 24° o 36°",
+      "priceRange": "9–13 € / $ por unidad",
+      "keySpecs": [
+        "Control estricto de binning cromático (consistencia entre lotes)",
+        "Índice de reproducción cromática CRI 97 con alto R9 (rojos intensos)",
+        "Óptica de acabado limpio sin efecto arcoíris ni halo amarillo",
+        "Vida útil profesional de 40.000 horas (L70)"
+      ],
+      "pros": [
+        "Todos los focos de un mismo pasillo proyectan exactamente el mismo blanco",
+        "Fidelidad cromática de nivel galería o boutique (CRI 97)",
+        "Regulación suave compatible con reguladores profesionales"
+      ],
+      "cons": [
+        "Cuesta el doble o triple que un foco GU10 genérico de supermercado",
+        "No es inteligente (sin Wi-Fi ni Zigbee)"
+      ],
+      "analysis": "El Philips Master LEDspot ExpertColor es el ejemplo claro de por qué la ficha técnica importa más que los lúmenes en proyectos exigentes. Mientras que los packs genéricos de 2 € mezclan diodos de distintos lotes de fabricación, la serie Master ExpertColor aplica una selección estricta (binning) que mantiene la consistencia cromática dentro de márgenes profesionales junto a un CRI de 97. Al instalar ocho o diez focos seguidos en un pasillo blanco o sobre un expositor comercial, el haz de cada luminaria se funde con el siguiente sin delatar saltos hacia el verde o el magenta. Además, su vida útil de 40.000 horas reduce las sustituciones escalonadas, que es el otro momento crítico donde suelen notarse diferencias de color entre focos viejos y nuevos.",
+      "queryES": "Philips Master LEDspot ExpertColor GU10 3000K",
+      "queryUS": "Philips Master ExpertColor GU10 3000K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué dos bombillas etiquetadas como '3000K' pueden verse distintas",
+      "level": 2,
+      "paragraphs": [
+        "Durante la fabricación de chips LED azules recubiertos de fósforo, es físicamente imposible que todos los diodos de una oblea emitan exactamente la misma longitud de onda. Para evitar desperdiciar producción, los fabricantes clasifican los LED por lotes llamados 'bins' según su coordenada exacta en el diagrama de color CIE 1931.",
+        "El problema es que una misma temperatura de color correlacionada (por ejemplo, 3000K) no es un punto único, sino una línea completa que cruza por encima y por debajo de la curva del cuerpo negro. Un foco situado ligeramente por encima de esa curva se percibirá con un matiz verdoso, mientras que otro situado por debajo se verá ligeramente rosado o magenta, aunque ambos pongan '3000K' en la caja."
+      ],
+      "bullets": [
+        "Por encima de la curva Planckiana (+Duv): tinte ligeramente verdoso/amarillento.",
+        "Por debajo de la curva Planckiana (-Duv): tinte ligeramente rosado/ámbar."
+      ]
+    },
+    {
+      "heading": "Qué miden exactamente las elipses de MacAdam (SDCM)",
+      "level": 2,
+      "paragraphs": [
+        "En la década de 1940, el investigador David MacAdam demostró que el ojo humano no percibe la variación de color igual en todas las direcciones del espectro, sino dentro de pequeñas áreas ovaladas llamadas elipses de MacAdam. Un paso (1 SDCM) representa el límite estadístico en el que un observador estándar apenas distingue dos fuentes de luz puestas una junto a la otra.",
+        "En iluminación LED comercial se utiliza el múltiplo SDCM para certificar la tolerancia de fabricación: 3 SDCM significa que cualquier luminaria de ese modelo caerá dentro de una elipse tres veces mayor que el umbral mínimo perceptible. La normativa europea de diseño ecológico exige un máximo de 6 SDCM para lámparas LED domésticas, pero en proyectos de interiorismo sobre paredes blancas ese margen ya resulta demasiado ancho."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si vas a iluminar un pasillo largo o una pared lisa con bañadores de pared, exige siempre SDCM ≤ 3 en la ficha técnica y compra un par de unidades de repuesto del mismo lote por si falla alguna en el futuro."
+      }
+    },
+    {
+      "heading": "Dónde se nota más un mal SDCM (y dónde da casi igual)",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia cromática se vuelve evidente cuando concurren tres factores: varios focos idénticos alineados a menos de 1,5 metros entre sí, haces direccionales (GU10, carriles o tiras LED sin difusor) y superficies neutras blancas o gris claro que actúan como pantalla de proyección.",
+        "En cambio, si colocas una única bombilla E27 dentro de una lámpara de pantalla textil en el salón, o iluminas un jardín con árboles y piedra, un SDCM 5 pasará completamente desapercibido. Por eso conviene invertir en SDCM ≤ 3 en empotrables de cocina, pasillos, escaparates y tiras LED arquitectónicas, sin obsesionarse en lámparas aisladas."
+      ],
+      "bullets": [
+        "Crítico: focos GU10 bañando pared blanca, tiras LED en foseados continuos, tiendas de ropa.",
+        "Poco crítico: lámparas colgantes individuales, bombillas de mesilla, faroles exteriores."
+      ]
+    },
+    {
+      "heading": "Cómo evitar diferencias de color al reponer focos fundidos años después",
+      "level": 2,
+      "paragraphs": [
+        "Incluso partiendo de focos con SDCM ≤ 3, los fósforos de los LED experimentan un ligero desplazamiento cromático tras miles de horas de funcionamiento (y el calor acumulado en el falso techo acelera ese cambio). Si se funde un foco a los cuatro años y compras otro modelo distinto, casi seguro notarás el contraste.",
+        "Para minimizar el problema en reformas o locales comerciales, anota en el cuadro eléctrico la marca, modelo exacto, Kelvin y referencia de lote instalados, y guarda dos o tres focos de reserva en el trastero. Así garantizarás uniformidad visual durante toda la vida de la instalación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Dónde buscar el dato SDCM antes de comprar",
+    "paragraphs": [
+      "El valor SDCM rara vez aparece impreso en grande en el frontal de la caja de cartón de tiendas de bricolaje; normalmente figura en la hoja técnica PDF del fabricante ('Color Consistency: < 3 SDCM' o 'MacAdam steps ≤ 3'). Si una marca económica omite por completo el parámetro SDCM en su documentación oficial, asume que trabaja en el límite legal de SDCM 6.",
+      "Combina siempre un buen SDCM (≤ 3) con un CRI ≥ 90 si buscas calidad profesional: el SDCM asegura que todas las bombillas tengan el mismo tono blanco entre sí, mientras que el CRI asegura que los objetos iluminados muestren sus colores reales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un SDCM bajo significa mejor reproducción cromática (CRI)?",
+      "answer": "No necesariamente, son parámetros distintos. El CRI (Ra) mide con qué fidelidad una luz muestra los colores de los objetos, mientras que el SDCM mide la consistencia de color entre una bombilla y otra del mismo modelo. Un foco puede tener CRI 90 y mala consistencia (SDCM 6), o viceversa."
+    },
+    {
+      "question": "¿Qué valor de SDCM necesito para los focos de mi cocina o pasillo?",
+      "answer": "Para un pasillo o cocina con paredes blancas y varios downlights o GU10 seguidos, busca un valor SDCM ≤ 3 (o máximo 4). A partir de SDCM 5 o 6 es frecuente notar que un foco tira ligeramente hacia el verde o el amarillo respecto al de al lado."
+    },
+    {
+      "question": "¿Por qué las tiras LED baratas cambian de tono a lo largo del rollo?",
+      "answer": "En tiras muy económicas se sueldan diodos de distintos lotes (bins) sin control SDCM estricto, o bien se produce una caída de tensión en tiras de 12V demasiado largas que altera el brillo y el matiz en el último tramo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "mejores-lamparas-led-cultivo-plantas-interior",
+    "mejores-luces-streaming-elgato-key-light-logitech-litra",
+    "mejores-paneles-led-cultivo-sansi-spider-farmer-mars-hydro"
+  ]
+}

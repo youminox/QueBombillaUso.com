@@ -1,0 +1,180 @@
+{
+  "id": 256,
+  "slug": "altura-y-angulo-optimo-detector-movimiento-fachada-entrada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Altura y Orientación Óptima de un Detector de Movimiento en Exterior",
+  "metaDescription": "Por qué un PIR detecta mucho mejor el movimiento tangencial (cruzando) que frontal y la altura exacta de 2,0 a 2,5 m para cubrir entradas y garajes.",
+  "primaryKeyword": "altura optima instalar sensor movimiento exterior",
+  "secondaryKeywords": [
+    "altura optima instalar sensor movimiento exterior guia",
+    "altura optima instalar sensor movimiento exterior calculo",
+    "altura optima instalar sensor movimiento exterior consejos"
+  ],
+  "amazonBrandsModels": [
+    "Steinel IS 140-2"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Detector PIR exterior 140°–180° (cableado 230V/120V)",
+    "lumensRange": "Soporta carga LED hasta 300W–1000W según relé",
+    "kelvinRange": "Ajuste crepuscular 2 – 2000 lux · Temporizador 8s – 35m",
+    "criOrIp": "IP54 mínimo para fachada expuesta",
+    "keyAlert": "Evita apuntar el sensor directamente hacia la vía pública, arbustos móviles o salidas de aire caliente para eliminar falsos disparos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1409,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La altura óptima para instalar un detector de movimiento PIR en fachada es entre 2,0 y 2,5 metros respecto al suelo, inclinado ligeramente hacia abajo. A esa cota protege el equipo frente a golpes, evita disparos por mascotas pequeñas y maximiza las zonas de cruce. Además, recuerda orientarlo de forma perpendicular al paso, ya que un PIR detecta hasta 3 veces mejor el movimiento tangencial que el frontal.",
+  "comparisonTable": {
+    "caption": "Comportamiento del sensor PIR según altura de montaje y ángulo de aproximación",
+    "headers": [
+      "Altura de montaje",
+      "Alcance tangencial (cruzando)",
+      "Alcance radial (de frente)",
+      "Sensibilidad a mascotas",
+      "Recomendación de uso"
+    ],
+    "rows": [
+      [
+        "< 1,5 metros",
+        "6 – 8 m",
+        "2 – 3 m",
+        "Alta (gatos, perros)",
+        "Solo balizas bajas o escalones"
+      ],
+      [
+        "2,0 – 2,5 metros (Óptimo)",
+        "12 – 14 m",
+        "4 – 5 m",
+        "Baja / Controlable",
+        "Puertas de entrada, porches y garajes"
+      ],
+      [
+        "3,0 – 3,5 metros",
+        "10 – 12 m (zona muerta bajo sensor)",
+        "3 – 4 m",
+        "Muy baja",
+        "Naves o fachadas altas inclinando 30°"
+      ],
+      [
+        "> 4,0 metros",
+        "Pierde definición térmica",
+        "< 2 m (tarda en disparar)",
+        "Nula",
+        "No recomendado para PIR estándar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinel IS 140-2",
+      "badge": "Referencia Profesional PIR",
+      "bestFor": "Entradas de vivienda, rampas de garaje, laterales de jardín y porches expuestos a lluvia",
+      "powerAndLumens": "Conmuta hasta 1000W halógenos o ~300W en carga LED real · Consumo reposo < 0.5W",
+      "kelvinAndCri": "Sensor crepuscular regulable de 2 a 2000 lux · Temporizador de 8 s a 35 min",
+      "protocolOrSocket": "220–240V AC (cableado 3 hilos con neutro) · Ángulo 140° basculante · IP54",
+      "priceRange": "32–42 € / $",
+      "keySpecs": [
+        "Cabezal esférico orientable 180° en horizontal y 90° en vertical",
+        "Alcance máximo real de hasta 14 metros en movimiento tangencial",
+        "Incluye láminas adhesivas de enmascaramiento para recortar zonas de detección",
+        "Protección IP54 frente a lluvia directa y polvo"
+      ],
+      "pros": [
+        "Relé mecánico robusto apto para picos de arranque de drivers LED",
+        "Rótula muy precisa para ajustar la zona de barrido sin mover la base",
+        "Regulación limpia de tiempo y lux mediante diales inferiores accesibles"
+      ],
+      "cons": [
+        "Requiere cable neutro en la caja de conexión para alimentar su electrónica",
+        "En redes de 110–127V se debe buscar la versión específica de 120V"
+      ],
+      "analysis": "El Steinel IS 140-2 es uno de los detectores de movimiento exteriores más instalados por electricistas cuando un foco con sensor integrado barato empieza a fallar o a dispararse con el viento. Su lente de Fresnel de 140 grados montada sobre una rótula orientable (180° horizontal y 90° vertical) permite fijarlo cómodamente en la pared a 2,2 metros y apuntar el haz exactamente hacia el camino de acceso, dejando fuera la acera pública gracias a las máscaras de recorte incluidas. Soporta hasta 300W reales en luminarias LED (donde muchos sensores baratos acaban con el relé soldado por las corrientes de irrupción de los drivers) y ofrece un ajuste de umbral crepuscular muy fino entre 2 y 2000 lux para que no encienda las luces a plena tarde.",
+      "queryES": "Steinel IS 140-2 detector movimiento exterior",
+      "queryUS": "Steinel IS 140-2 outdoor motion sensor"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué la altura de 2,0 a 2,5 metros es el estándar técnico",
+      "level": 2,
+      "paragraphs": [
+        "Un detector infrarrojo pasivo (PIR) no mide distancia como un radar; divide el espacio frente a su lente de Fresnel en múltiples haces o segmentos térmicos invisibles. Cuando un cuerpo humano (a unos 36 °C) cruza de un segmento a otro frente a un fondo más frío (suelo o pared), el sensor detecta el cambio brusco de radiación infrarroja y cierra el relé.",
+        "Si montas el detector demasiado bajo (por debajo de 1,5 m), queda al alcance de manipulaciones y cualquier perro o gato cruzará varios haces provocando encendidos continuos. Si lo subes por encima de 3,5 metros, el calor corporal llega atenuado y se crea una amplia zona ciega justo debajo de la puerta donde la luz tarda demasiado en encenderse."
+      ],
+      "bullets": [
+        "Altura ideal en puerta peatonal: 2,0 a 2,3 metros.",
+        "Altura ideal en puerta de garaje: 2,4 a 2,8 metros (evita que el techo de vehículos altos bloquee el haz).",
+        "Inclinación vertical recomendada: entre 10° y 20° hacia el suelo según la distancia a cubrir."
+      ]
+    },
+    {
+      "heading": "Movimiento tangencial vs. radial: el error que arruina la detección",
+      "level": 2,
+      "paragraphs": [
+        "El fallo de instalación más frecuente ocurre cuando alguien coloca el sensor justo encima del marco de la puerta apuntando recto hacia un pasillo largo. Si caminas directamente hacia el sensor (movimiento radial o frontal), permaneces dentro del mismo cono térmico durante varios metros y el PIR apenas percibe contraste hasta que estás a 3 o 4 metros de la puerta.",
+        "Para lograr el alcance nominal de 12 o 14 metros que promete la caja, debes ubicar el detector desplazado hacia un lateral (o girar su cabezal) de modo que quien entra corte perpendicularmente los haces de la lente (movimiento tangencial). Así, el primer paso dentro del jardín o rampa dispara el encendido de inmediato."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si tu fachada obliga a aproximarse de frente al sensor (por ejemplo, un camino recto estrecho), monta el detector en la esquina lateral del porche apuntando en diagonal a 45° hacia el sendero."
+      }
+    },
+    {
+      "heading": "Cómo evitar falsos disparos por calle, viento y fuentes de calor",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los sensores PIR no detectan el movimiento de hojas por sí solas, sí disparan cuando el viento mueve ramas calientes por el sol frente a una pared fría, o cuando las luces de un coche que pasa por la calle calientan brevemente un seto cercano. Nunca orientes el sensor hacia calderas, unidades exteriores de aire acondicionado ni hacia la calzada.",
+        "Si la zona de paso linda con la acera pública, utiliza las pequeñas piezas plásticas de enmascaramiento (o cinta aislante opaca por el interior/exterior de la lente según indique el fabricante) para tapar la franja superior de la lente de Fresnel y limitar el alcance justo hasta tu valla."
+      ],
+      "bullets": [
+        "Ajuste crepuscular (LUX): déjalo entre 10 y 30 lux (crepúsculo avanzado) para que no encienda en días nublados.",
+        "Temporizador (TIME): ajusta 1 a 3 minutos en entradas peatonales y 3 a 5 minutos en garajes."
+      ]
+    },
+    {
+      "heading": "Instalación segura: cableado y grado IP en fachada",
+      "level": 2,
+      "paragraphs": [
+        "Todo detector exterior conectado a 220–240V (o 120V en América del Norte) debe contar como mínimo con certificación IP54 si recibe lluvia lateral, o IP65 si está totalmente a la intemperie sin alero. Además, asegúrate de pasar el cable por la membrana de goma trasera o inferior respetando el bucle de goteo para que el agua no resbale hacia los bornes.",
+        "Ten en cuenta que la mayoría de sensores PIR electrónicos de 3 hilos necesitan cable neutro en el punto de montaje. Si en la caja de tu antiguo interruptor solo tienes fase y vuelta de lámpara, deberás bajar un neutro desde la caja de registro más cercana o elegir un detector específico de 2 hilos compatible con cargas LED de baja potencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de ajuste paso a paso tras el montaje",
+    "paragraphs": [
+      "Una vez atornillado el sensor a entre 2,0 y 2,5 metros y conectado con la corriente cortada, gira el dial de tiempo (TIME) al mínimo (8–10 segundos) y el dial crepuscular (LUX) al símbolo del sol (2000 lux) para hacer las pruebas de cobertura a plena luz del día. Camina por todos los accesos habituales y verifica el punto exacto donde salta el relé.",
+      "Cuando el ángulo y las máscaras de recorte estén afinados, devuelve el dial TIME a tu preferencia (habitualmente 2 minutos) y baja el dial LUX casi al símbolo de la luna (10–20 lux) al caer la tarde, justo en el instante en que consideres que ya hace falta luz artificial en tu entrada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A qué altura exacta pongo un sensor de movimiento para que no lo active mi perro?",
+      "answer": "Móntalo entre 2,2 y 2,5 metros de altura e inclina la rótula ligeramente hacia el horizonte en lugar de apuntar demasiado al suelo. Si aun así detecta animales de menos de 20 kg, coloca la máscara inferior o una tira de cinta opaca en la parte baja de la lente."
+    },
+    {
+      "question": "¿Por qué mi sensor exterior se enciende solo por la noche sin que pase nadie?",
+      "answer": "Las causas habituales son cambios bruscos de temperatura por salidas de humos o aire acondicionado, faros de coches reflejando en cristales, ramas movidas por viento caliente o insectos grandes caminando directamente sobre la lente."
+    },
+    {
+      "question": "¿Es mejor un detector PIR o uno de microondas (radar) en fachada exterior?",
+      "answer": "Para exterior es casi siempre mejor un PIR. Los sensores de microondas atraviesan cristales, puertas de madera y vallas finas, por lo que pueden encender la luz cuando alguien camina dentro de casa o por la acera del vecino."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "mejores-luces-nocturnas-sensor-movimiento-pasillos-armarios",
+    "mejores-sensores-presencia-humana-mmwave-domotica"
+  ]
+}

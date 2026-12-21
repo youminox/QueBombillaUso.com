@@ -1,0 +1,188 @@
+{
+  "id": 172,
+  "slug": "como-iluminar-cuadros-estanterias-y-paredes-piedra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Cómo Iluminar Cuadros, Librerías y Paredes de Piedra (Wall-Washing)",
+  "metaDescription": "Ángulo exacto de 30° en focos orientables, distancia desde el muro para resaltar texturas con luz rasante y elección de CRI 95+ sin radiación UV.",
+  "primaryKeyword": "como iluminar cuadros y paredes de piedra",
+  "secondaryKeywords": [
+    "como iluminar cuadros y paredes de piedra guia",
+    "como iluminar cuadros y paredes de piedra calculo",
+    "como iluminar cuadros y paredes de piedra consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips Master LEDspot ExpertColor GU10"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "GU10 / Carril orientable / Tira 24V",
+    "lumensRange": "350 – 550 lm por foco",
+    "kelvinRange": "2700K – 3000K",
+    "criOrIp": "CRI ≥ 95 (R9 > 80) · IP20",
+    "keyAlert": "Evita colocar focos a menos de 15 cm en cuadros barnizados o generarás reflejos especulares directos hacia el espectador."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "9 min de lectura",
+  "wordCount": 1739,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminar cuadros sin reflejos, sitúa el foco orientable en el techo formando un ángulo exacto de 30° respecto a la vertical del lienzo (distancia a la pared igual a la mitad de la altura del techo al centro de la obra). Para paredes de piedra, aplica luz rasante (grazing) colocando los focos a 15–25 cm del muro. Usa siempre LED CRI ≥ 95 a 2700K–3000K sin emisión UV.",
+  "comparisonTable": {
+    "caption": "Parámetros fotométricos recomendados según superficie vertical",
+    "headers": [
+      "Superficie / Elemento",
+      "Técnica lumínica",
+      "Distancia al muro (D)",
+      "Ángulo de haz (Beam)",
+      "CRI y Kelvin ideales"
+    ],
+    "rows": [
+      [
+        "Cuadro al óleo o con cristal",
+        "Acento a 30° exactos",
+        "D = 0,58 × (H_techo - H_centro)",
+        "24° – 36° (spot medio)",
+        "CRI ≥ 95 (R9 > 80) · 2700K–3000K"
+      ],
+      [
+        "Pared de piedra o ladrillo visto",
+        "Luz rasante (Wall-Grazing)",
+        "15 cm – 25 cm desde el muro",
+        "10° – 24° (haz cerrado)",
+        "CRI ≥ 90 · 2700K–3000K"
+      ],
+      [
+        "Muro liso o galería continua",
+        "Baño de pared (Wall-Washing)",
+        "60 cm – 90 cm desde el muro",
+        "40° – 60° (haz abierto)",
+        "CRI ≥ 90 · 3000K"
+      ],
+      [
+        "Librería y estanterías abiertas",
+        "Tira LED empotrada en balda",
+        "3 cm – 5 cm del frente interior",
+        "120° con perfil difusor opal",
+        "CRI ≥ 90 · 2700K–3000K (24V)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Master LEDspot ExpertColor GU10 5.5W",
+      "badge": "Referencia en Fidelidad de Color",
+      "bestFor": "Iluminación de museos domésticos, cuadros, esculturas y muros con textura",
+      "powerAndLumens": "5.5W · 355–400 lm (equiv. 50W halógena)",
+      "kelvinAndCri": "2700K o 3000K · CRI 97 (R9 > 85)",
+      "protocolOrSocket": "GU10 · 220–240V AC (Regulable Triac)",
+      "priceRange": "9–13 € / $",
+      "keySpecs": [
+        "Índice de reproducción cromática CRI 97 con espectro rojo profundo R9 > 85",
+        "Óptica disponible en 25° (cuadros y piedra) y 36° (baño suave)",
+        "Cero emisión ultravioleta (UV) e infrarroja (IR) para proteger pigmentos",
+        "Regulación profunda compatible con dimmers de corte de fase"
+      ],
+      "pros": [
+        "Reproduce rojos, ocres y tonos madera con exactitud fotográfica",
+        "Lente de baja dispersión sin halos amarillentos en los bordes del haz",
+        "Vida útil nominal de 40.000 horas con driver sin parpadeo perceptible"
+      ],
+      "cons": [
+        "Precio superior al de una dicroica estándar CRI 80",
+        "En redes de 110–127V (México/USA) requiere buscar la variante GU10 120V"
+      ],
+      "analysis": "La gama ExpertColor de Philips sustituye con solvencia a las antiguas halógenas dicroicas en iluminación de acento. Su espectro personalizado eleva el parámetro R9 por encima de 85, evitando que los cuadros con tonos cálidos, retratos o maderas nobles se vean apagados o verdosos bajo el LED. La óptica de 25° concentra la intensidad en candelas (cd) necesaria para atravesar la altura de un salón estándar de 2,60 m y dibujar sombras nítidas sobre mampostería o piedra natural sin desbordar hacia el techo.",
+      "queryES": "Philips Master LEDspot ExpertColor GU10 927 25D",
+      "queryUS": "Philips Master LEDspot ExpertColor GU10 2700K CRI 97"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La regla trigonométrica de los 30° para iluminar cuadros sin reflejos",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al colocar focos empotrados sobre un cuadro consiste en situarlos demasiado cerca de la pared o excesivamente alejados hacia el centro de la estancia. Si el foco está a 15 cm del muro, el haz incide de forma casi paralela al lienzo, generando sombras alargadas desde el marco superior y dejando la parte inferior en penumbra. Por el contrario, si se coloca a más de 1,20 m, el ángulo de incidencia supera los 45° y el observador recibe el reflejo directo de la fuente sobre el cristal o el barniz.",
+        "La geometría óptica establece un ángulo de 30° respecto a la vertical como punto óptimo para la iluminación de obras de arte. A 30°, la reflexión especular rebota hacia el suelo en lugar de dirigirse a los ojos del espectador (situados habitualmente a 1,60 m de altura). Para calcular la distancia exacta desde la pared hasta el eje del foco en el techo, aplica la fórmula D = tan(30°) × (H_techo - H_centro), donde tan(30°) ≈ 0,58. En un techo de 2,60 m con el centro del cuadro a 1,50 m del suelo, la diferencia vertical es 1,10 m; multiplicado por 0,58, el foco debe instalarse a 64 cm de la pared."
+      ],
+      "bullets": [
+        "Cuadros estrechos (< 70 cm de ancho): utiliza un único foco orientable con haz de 24° a 30°.",
+        "Obras apaisadas (> 120 cm de ancho): emplea dos focos separados entre sí la mitad del ancho del lienzo.",
+        "Marcos profundos o molduras barrocas: aumenta ligeramente el ángulo a 32°–35° para evitar que la parte superior del marco proyecte sombra sobre la tela."
+      ],
+      "callout": {
+        "label": "Regla de oro anti-deslumbramiento",
+        "text": "Si iluminas un cuadro con cristal antirreflejo o sin cristal, nunca superes un ratio de luminancia de 3:1 respecto a la iluminación ambiental del salón o la vista se fatigará al leer la sala."
+      }
+    },
+    {
+      "heading": "Wall-Grazing vs. Wall-Washing en paredes de piedra y ladrillo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos términos suelen confundirse en reformas residenciales, el wall-washing (baño de pared) y el wall-grazing (luz rasante) persiguen objetivos arquitectónicos opuestos. El wall-washing busca homogeneizar un paramento liso mediante focos separados entre 60 y 90 cm de la pared, con ópticas abiertas de 40° a 60° o reflectores asimétricos. Al incidir de forma oblicua y suave, oculta pequeñas imperfecciones del yeso o la pintura y amplía visualmente la sensación de anchura en pasillos y salones.",
+        "En una pared de piedra natural, pizarra, mampostería o panelado 3D, el baño uniforme aniquila el relieve. Para resaltar cada arista y junta necesitas aplicar wall-grazing: acerca el punto de luz a tan solo 15–25 cm del plano vertical y elige un haz cerrado de 10° a 24° (o una tira LED en perfil de aluminio empotrado en el foseado del techo). Al caer casi en vertical rasando las protuberancias de la piedra, cada relieve proyecta una micro-sombra definida hacia abajo, multiplicando la profundidad táctil del muro."
+      ],
+      "bullets": [
+        "Separación entre focos en wall-grazing: iguala la distancia entre focos a 1,5 veces su distancia a la pared (si están a 20 cm del muro, sepáralos unos 30–40 cm entre sí para evitar festones irregulares si buscas continuidad, o 60 cm si quieres arcos de luz marcados).",
+        "Evita temperaturas frías (5000K–6500K) sobre piedra caliza o madera: la luz cálida de 2700K o 3000K realza los matices terrosos sin volver grisácea la textura."
+      ]
+    },
+    {
+      "heading": "Cómo iluminar librerías y estanterías abiertas sin cables a la vista",
+      "level": 2,
+      "paragraphs": [
+        "Iluminar una estantería desde el techo rara vez funciona: la balda superior bloquea el haz y deja los estantes intermedios e inferiores en sombra absoluta. La solución profesional pasa por integrar iluminación lineal en el interior de cada hueco. Las tiras LED de 24V tipo COB (Chip-on-Board) o SMD de alta densidad (120 LEDs/m) alojadas en perfiles de aluminio empotrados de 10×10 mm permiten obtener un trazo continuo sin puntos visibles reflejados sobre los lomos de los libros o jarrones.",
+        "El perfil debe fresarse o adherirse en el tercio delantero de la cara inferior de cada balda, a unos 3–5 cm del borde frontal. De este modo, el canto de madera oculta la fuente luminosa a la vista directa mientras el haz se proyecta hacia el interior de los objetos. Si la librería tiene trasera de melamina brillante o cristal, inclina el perfil 45° hacia el fondo usando una canaleta angular para eliminar reflejos molestos."
+      ],
+      "bullets": [
+        "Potencia recomendada en estanterías: 4,8W a 7W por metro lineal (unos 450–650 lm/m) es suficiente para acento decorativo sin convertir el mueble en un foco deslumbrante.",
+        "Alimentación segura: calcula la suma total de metros de tira (ej. 6 baldas × 1,2 m = 7,2 m × 6W/m = 43,2W) y dimensiona un driver de 24V DC de al menos 60W (dejando un margen del 25%)."
+      ]
+    },
+    {
+      "heading": "Por qué el CRI 95+ y la ausencia de UV son obligatorios en arte",
+      "level": 2,
+      "paragraphs": [
+        "Las bombillas LED domésticas económicas declaran un CRI 80, suficiente para zonas de paso pero deficiente en saturación cromática. El estándar Ra mide únicamente los primeros ocho tonos pastel y omite el índice R9 (rojo saturado), que en un LED básico suele caer por debajo de 10. Cuando iluminas un retrato, una acuarela o una pared de ladrillo rojo con un foco CRI 80, los tonos cálidos pierden vibración y los blancos adquieren un matiz cian o verdoso.",
+        "Además del espectro visible, las antiguas lámparas halógenas de 12V o 230V emitían radiación infrarroja (calor directo sobre el lienzo que reseca los aceites) y ultravioleta (que degrada pigmentos orgánicos y papel fotográfico). Un foco LED profesional de gama alta (CRI 95–97) carece de picos UV e IR, permitiendo mantener una iluminancia de 150 a 200 lux sobre la obra durante horas sin deterioro fotoquímico acelerado."
+      ],
+      "callout": {
+        "label": "Dato técnico de consumo",
+        "text": "Cuatro focos Philips ExpertColor de 5,5W encendidos 4 horas diarias consumen 0,088 kWh al día (2,64 kWh al mes), menos de 0,50 € mensuales en España o unos 0,40 USD en Latinoamérica."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista de comprobación antes de perforar el falso techo",
+    "paragraphs": [
+      "Antes de abrir coronas en el pladur o instalar un carril electrificado, verifica tres variables físicas: la altura útil del falso techo (necesitas al menos 7–9 cm libres para alojar un foco orientable GU10 con inclinación de 30°), la presencia de montantes metálicos justo a 60 cm de la pared y el voltaje de tu instalación (220–240V en España, Argentina, Chile o Perú; 110–127V en México y Colombia).",
+      "Si el cuadro o la composición artística cambia de tamaño con frecuencia, prioriza un carril monofásico de superficie o empotrado frente a los empotrados fijos. El carril te permite desplazar los proyectores lateralmente y sustituir ópticas de 24° por 36° en segundos sin obras."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos lúmenes necesito para iluminar un cuadro de tamaño medio?",
+      "answer": "Para un cuadro estándar de 80×100 cm situado a 2–2,5 metros de un foco de techo, un módulo de 350 a 450 lúmenes con ángulo de haz de 24°–30° proporciona entre 200 y 300 lux sobre la superficie, logrando un contraste elegante frente a una iluminación ambiental de salón de 100–150 lux."
+    },
+    {
+      "question": "¿Es mejor usar un aplique de cuadro integrado o focos empotrados en el techo?",
+      "answer": "Los focos orientables en el techo ofrecen una luz más uniforme de arriba abajo y no introducen elementos metálicos sobre el marco. Los apliques específicos de cuadro solo son recomendables cuando no existe falso techo o cuando la pared es tan alta (más de 3,5 m) que un foco de techo dispersaría demasiado el haz."
+    },
+    {
+      "question": "¿Qué temperatura de color queda mejor en una pared de piedra blanca o gris?",
+      "answer": "En piedra caliza crema, travertino o ladrillo rústico, 2700K aporta calidez y textura orgánica. En piedra pizarra oscura, hormigón visto o cuarcita blanca moderna, 3000K mantiene la neutralidad del gris sin amarillear la piedra ni enfriar en exceso el ambiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "mejores-lamparas-mesita-noche-tactiles-inteligentes"
+  ]
+}

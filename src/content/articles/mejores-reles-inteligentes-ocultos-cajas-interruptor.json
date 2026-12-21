@@ -1,0 +1,249 @@
+{
+  "id": 233,
+  "slug": "mejores-reles-inteligentes-ocultos-cajas-interruptor",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Mejores Relés Inteligentes Ocultos para Mantener tus Interruptores",
+  "metaDescription": "Haz inteligentes tus luces sin cambiar los marcos ni mecanismos de pared: comparamos Sonoff ZBMINIL2, Shelly 1 Mini Gen3, Aqara T1 y Philips Hue Wall Switch.",
+  "primaryKeyword": "mejores reles inteligentes ocultos luces",
+  "secondaryKeywords": [
+    "mejores reles inteligentes ocultos luces amazon",
+    "mejores reles inteligentes ocultos luces opiniones",
+    "mejores reles inteligentes ocultos luces especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Sonoff ZBMINIL2 Extreme",
+    "Shelly 1 Mini Gen3",
+    "Philips Hue Módulo Interruptor Pared",
+    "Aqara Single Switch Module T1"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Módulo Relé Empotrado (Zigbee / Wi-Fi / BLE)",
+    "lumensRange": "Controla luminarias LED hasta 6A–10A",
+    "kelvinRange": "Compatible con cualquier bombilla o foco existente",
+    "criOrIp": "Sin Neutro (ZBMINIL2 / Hue) · Con Neutro (Shelly Mini)",
+    "keyAlert": "Mide la profundidad de tu caja de mecanismo antes de comprar: en cajas antiguas poco profundas (35–40 mm), solo caben módulos 'Mini' o 'Extreme' sin neutro."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "9 min de lectura",
+  "wordCount": 1799,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores relés inteligentes ocultos para conservar tus interruptores de pared son el Sonoff ZBMINIL2 Extreme si no tienes cable neutro y buscas tamaño mínimo, el Shelly 1 Mini Gen3 si tienes neutro y prefieres Wi-Fi directo sin hub, el Philips Hue Wall Switch Module si usas bombillas Hue y quieres evitar que corten la corriente, y el Aqara T1 (con o sin neutro) para hogares integrados en Apple HomeKit.",
+  "comparisonTable": {
+    "caption": "Comparativa de micromódulos relé ocultos para caja de mecanismo",
+    "headers": [
+      "Modelo",
+      "Protocolo",
+      "¿Requiere Neutro?",
+      "Dimensiones (mm)",
+      "Carga máx. y uso ideal"
+    ],
+    "rows": [
+      [
+        "Sonoff ZBMINIL2 Extreme",
+        "Zigbee 3.0",
+        "No (solo Fase)",
+        "39,5 × 32 × 18,4 mm",
+        "6A (hasta ~1.380W) · Cajas muy estrechas sin neutro"
+      ],
+      [
+        "Shelly 1 Mini Gen3",
+        "Wi-Fi + Bluetooth (Matter vía firmware)",
+        "Sí (Neutro obligatorio)",
+        "29 × 34 × 16 mm",
+        "8A (contacto seco) · Máxima potencia Wi-Fi sin hub"
+      ],
+      [
+        "Philips Hue Módulo Interruptor Pared",
+        "Zigbee (pila CR2450)",
+        "No (va a pila, sin 230V)",
+        "43,3 × 38 × 10,2 mm",
+        "Solo señal para bombillas Hue · Mantiene corriente fija"
+      ],
+      [
+        "Aqara Single Switch Module T1",
+        "Zigbee 3.0",
+        "Dos versiones: Con / Sin Neutro",
+        "42,9 × 40 × 19,9 mm",
+        "5A (sin neutro) / 10A (con neutro) · Apple HomeKit"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sonoff ZBMINIL2 Extreme (Zigbee Sin Neutro)",
+      "badge": "Mejor Sin Cable Neutro",
+      "bestFor": "Viviendas antiguas de España y Latinoamérica sin cable neutro en la caja del interruptor y con poco fondo",
+      "powerAndLumens": "Hasta 6A (1.380W en 230V) · Carga mínima 3W LED",
+      "kelvinAndCri": "Mantiene tus bombillas LED convencionales o halógenas",
+      "protocolOrSocket": "Zigbee 3.0 (Requiere Hub Zigbee / Echo / Home Assistant)",
+      "priceRange": "13–17 € / $",
+      "keySpecs": [
+        "Tamaño ultracompacto: solo 18,4 mm de grosor",
+        "Funciona sin cable neutro ni condensador bypass en la mayoría de LEDs ≥ 3W",
+        "Soporta conmutadores (dos o más puntos de luz) y pulsadores",
+        "Certificación CE y carcasa ignífuga PC V0"
+      ],
+      "pros": [
+        "Cabe literalmente detrás de cualquier mecanismo estándar sin picar la pared",
+        "No exige tirar cable neutro desde la caja de registro",
+        "Integración nativa perfecta con Zigbee2MQTT, ZHA y app eWeLink"
+      ],
+      "cons": [
+        "Al no llevar neutro, actúa como dispositivo final Zigbee (no hace de repetidor de señal)",
+        "No sirve para motores, ventiladores de techo o cargas superiores a 6A"
+      ],
+      "analysis": "El Sonoff ZBMINIL2 Extreme ha resuelto el quebradero de cabeza más común en reformas de iluminación: en el 80 % de las cajas de interruptor solo bajan dos cables (fase y vuelta a la lámpara). Con apenas 18,4 mm de profundidad, entra holgadamente detrás de mecanismos Simon, Niessen o Schneider sin forzar los bornes. A diferencia de módulos antiguos sin neutro que obligaban a instalar un condensador paralelo en la lámpara para evitar parpadeos, el ZBMINIL2 funciona limpio con cargas LED desde 3W en la mayoría de instalaciones y mantiene intacto el tacto mecánico de tu interruptor de siempre.",
+      "queryES": "Sonoff ZBMINIL2 Extreme Zigbee sin neutro",
+      "queryUS": "Sonoff ZBMINIL2 Extreme no neutral Zigbee"
+    },
+    {
+      "name": "Shelly 1 Mini Gen3 (Wi-Fi Contacto Seco)",
+      "badge": "Mejor Wi-Fi Sin Hub",
+      "bestFor": "Cajas con cable neutro disponible o cajas de derivación en el techo donde quieres control Wi-Fi local y contacto seco",
+      "powerAndLumens": "Hasta 8A (2.000W en 240V) · Contacto seco libre de potencial",
+      "kelvinAndCri": "Controla cualquier luminaria, tira LED 12V/24V o timbre",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz + Bluetooth (Repetidor BLE + Scripting)",
+      "priceRange": "15–19 € / $",
+      "keySpecs": [
+        "Dimensiones minúsculas de 29 × 34 × 16 mm (35 % más pequeño que el Shelly 1 clásico)",
+        "Procesador ESP-Shelly-C38F con 8 MB de flash",
+        "Control local 100 % sin nube, API REST, MQTT y webhooks",
+        "Modo interruptor separado (Detached Mode) ideal para bombillas inteligentes"
+      ],
+      "pros": [
+        "No necesita ningún hub externo: se conecta directo a tu router Wi-Fi",
+        "El contacto seco permite conmutar circuitos de 12V, 24V o 230V de forma independiente",
+        "Tamaño minúsculo que facilita el cableado incluso en cajas llenas"
+      ],
+      "cons": [
+        "Exige cable neutro obligatorio en la caja donde lo instales",
+        "Mayor consumo en espera (~0,8W) que un módulo Zigbee"
+      ],
+      "analysis": "Si tienes cable neutro en la caja del interruptor (o vas a ocultarlo arriba, en la caja de registro o el falso techo junto al foco), el Shelly 1 Mini Gen3 es el rey de la versatilidad. Su volumen es tan reducido que cabe en cualquier rincón, y su relé de contacto seco (I/O aislado) te permite controlar desde un grupo de focos GU10 a 230V hasta una fuente de tira LED de 24V. Además, su firmware permite activar el modo 'Detached': el interruptor físico deja de cortar el relé y pasa a enviar una orden por red a tus bombillas inteligentes, evitando que las visitas apaguen la corriente.",
+      "queryES": "Shelly 1 Mini Gen3 rele WiFi",
+      "queryUS": "Shelly 1 Mini Gen3 smart relay"
+    },
+    {
+      "name": "Philips Hue Módulo de Interruptor de Pared (Wall Switch Module)",
+      "badge": "Especial Bombillas Hue",
+      "bestFor": "Hogares con bombillas Philips Hue que quieren seguir usando los interruptores de pared de diseño sin apagarlas",
+      "powerAndLumens": "Alimentado por pila CR2450 (hasta 5 años) · Sin carga eléctrica",
+      "kelvinAndCri": "Cicla hasta 3 escenas Hue desde tu interruptor normal",
+      "protocolOrSocket": "Zigbee · Requiere Philips Hue Bridge",
+      "priceRange": "36–42 € / $ (pack 2 uds ~68 €)",
+      "keySpecs": [
+        "Grosor ultradelgado de 10,2 mm",
+        "Incluye clema Wago para puentear la fase y dejar las bombillas siempre alimentadas",
+        "Dos canales de entrada para interruptores dobles",
+        "Compatible con interruptores basculantes y pulsadores"
+      ],
+      "pros": [
+        "Tus bombillas Hue nunca pierden la conexión cuando alguien pulsa la pared",
+        "Permite elegir hasta 3 escenas distintas pulsando el interruptor varias veces",
+        "No necesita cable neutro ni conexión de alimentación a 230V"
+      ],
+      "cons": [
+        "Precio elevado para ser solo un transmisor a pilas",
+        "Cuando se agote la pila a los 3–5 años hay que abrir el mecanismo de pared"
+      ],
+      "analysis": "El módulo de pared de Philips Hue juega en una liga distinta a Shelly o Sonoff: no es un relé que abra o cierre el circuito eléctrico de una bombilla tonta, sino un transmisor Zigbee a pila que convierte tu interruptor tradicional en un mando Hue oculto. Al instalarlo, puenteas los cables de fase y vuelta con la clema incluida para que tus bombillas Hue reciban corriente continua las 24 horas, y conectas los bornes del interruptor físico al módulo. Así conservas tus marcos decorativos de pared y cualquiera puede encender, apagar o cambiar de escena sin desconectar jamás las luces inteligentes.",
+      "queryES": "Philips Hue modulo interruptor de pared",
+      "queryUS": "Philips Hue Wall Switch Module"
+    },
+    {
+      "name": "Aqara Single Switch Module T1 (Con o Sin Neutro)",
+      "badge": "Mejor para Apple HomeKit",
+      "bestFor": "Usuarios de Apple Home / Siri que quieren integrar interruptores ocultos con estabilidad Zigbee 3.0",
+      "powerAndLumens": "Hasta 5A (versión sin neutro) / 10A (versión con neutro)",
+      "kelvinAndCri": "Compatible con cualquier lámpara LED o halógena",
+      "protocolOrSocket": "Zigbee 3.0 (Requiere Hub Aqara M2/M3/E1 o Zigbee2MQTT)",
+      "priceRange": "26–34 € / $",
+      "keySpecs": [
+        "Disponible en variante 'No Neutral' y variante 'With Neutral' (con medición de consumo)",
+        "Protección térmica y contra sobrecargas integrada",
+        "Exposición nativa a Apple HomeKit y Matter vía Hub Aqara",
+        "Memoria de estado configurable tras corte de luz"
+      ],
+      "pros": [
+        "Integración nativa impecable en la app Casa de Apple (HomeKit)",
+        "La versión con neutro mide el consumo eléctrico real en kWh",
+        "Muy estable en mallas Zigbee grandes"
+      ],
+      "cons": [
+        "Con 42,9 × 40 × 19,9 mm es algo más ancho que el Sonoff ZBMINIL2 o el Shelly Mini",
+        "Requiere comprobar bien al comprar si eliges la caja con o sin neutro"
+      ],
+      "analysis": "Aqara ofrece con el T1 una de las integraciones más limpias para quienes viven en el ecosistema Apple HomeKit sin querer montar servidores externos. Al disponer de dos variantes claramente diferenciadas (con neutro de 10A con medidor de potencia y sin neutro de 5A), cubre tanto reformas nuevas como pisos antiguos. Eso sí, sus casi 43 mm de ancho y 20 mm de fondo requieren cajas universales estándar de al menos 45–50 mm de profundidad para no aplastar los cables.",
+      "queryES": "Aqara Single Switch Module T1 Zigbee",
+      "queryUS": "Aqara Single Switch Module T1"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Con neutro vs sin neutro: cómo saber qué hay dentro de tu caja",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir un relé oculto, corta el magnetotérmico general de iluminación, desenrosca el marco de un interruptor y asómate a la caja. En la mayoría de instalaciones antiguas verás únicamente dos cables llegando al mecanismo: la fase (marrón, negro o gris) y el retorno hacia la lámpara.",
+        "Si además ves un cable azul (en Europa) o blanco (en Norteamérica/México) conectado en una regleta al fondo de la caja sin pasar por el interruptor, tienes cable neutro y puedes montar módulos más potentes como el Shelly 1 Mini Gen3. Si no hay neutro, limita tu búsqueda al Sonoff ZBMINIL2, Aqara T1 No-Neutral o el módulo a pila de Philips Hue."
+      ],
+      "bullets": [
+        "Nunca confundas el cable de tierra (amarillo-verde) con un neutro: jamás uses la tierra para alimentar un relé.",
+        "En llaves conmutadas (dos interruptores que encienden el mismo pasillo), el relé suele instalarse en la caja donde está el retorno directo a la lámpara."
+      ],
+      "callout": {
+        "label": "Truco de espacio",
+        "text": "Si tu caja de mecanismo es muy poco profunda (35 mm), instala el relé arriba, en la caja de registro/derivación donde sí suele haber cable neutro y espacio de sobra, usando el cable de vuelta existente como entrada de control."
+      }
+    },
+    {
+      "heading": "Modo interruptor vs modo pulsador: qué cambia al pulsar la pared",
+      "level": 2,
+      "paragraphs": [
+        "Un relé oculto detecta el cambio en el mecanismo físico. Si mantienes tus interruptores basculantes de toda la vida (modo Edge/Toggle), el relé alternará la luz cada vez que cambies la tecla de posición. Esto implica que si apagas desde el móvil, la tecla física quedará invertida respecto a su posición habitual, algo totalmente normal en circuitos conmutados.",
+        "Si cambias el muelle interno del mecanismo o montas un pulsador momentáneo (como los de timbre), cada toque enciende o apaga manteniendo la tecla siempre en la misma posición de reposo."
+      ]
+    },
+    {
+      "heading": "Cuándo elegir relé oculto frente a bombillas inteligentes",
+      "level": 2,
+      "paragraphs": [
+        "El relé oculto es la opción ganadora en lámparas de araña con 6 u 8 bombillas E14, focos empotrables especiales o tiras LED con driver propio donde cambiar cada punto por bombillas inteligentes costaría una fortuna. A cambio de perder el cambio de color RGB, ganas control por voz, horarios y automatizaciones gastando un único módulo de 15 €."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista de comprobación antes de comprar tu relé oculto",
+    "paragraphs": [
+      "Mide la profundidad libre detrás de tu interruptor (necesitas unos 20 mm extra libres), confirma si existe cable neutro en la caja y suma los vatios totales de las bombillas que cuelgan de ese interruptor para no superar la carga máxima del relé (normalmente 5A–8A en modelos mini). Recuerda trabajar siempre con el diferencial o magnetotérmico bajado y verificar ausencia de tensión con un buscapolos o multímetro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un relé oculto para controlar luces conmutadas desde dos puntos?",
+      "answer": "Sí, tanto el Sonoff ZBMINIL2 como el Shelly 1 Mini Gen3 y el Aqara T1 soportan interruptores conmutados, siempre que conectes la entrada SW del relé al cable común que vuelve de los conmutadores hacia la lámpara."
+    },
+    {
+      "question": "¿Un relé sin neutro necesita condensador bypass en la lámpara?",
+      "answer": "Los modelos antiguos lo exigían casi siempre. En el Sonoff ZBMINIL2 no suele hacer falta si la suma de las bombillas LED supera los 3W–5W; solo si notas un ligero parpadeo o brillo residual apagado tendrás que añadir un bypass en paralelo en la lámpara."
+    },
+    {
+      "question": "¿Sirven estos relés para regular la intensidad (dimmer) de las bombillas?",
+      "answer": "No. Los cuatro modelos analizados son interruptores Todo/Nada (ON/OFF). Si quieres regular brillo desde la pared necesitas un dimmer oculto específico como el Shelly Dimmer 2 o el Sonoff D1."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

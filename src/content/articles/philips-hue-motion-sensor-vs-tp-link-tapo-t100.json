@@ -1,0 +1,223 @@
+{
+  "id": 229,
+  "slug": "philips-hue-motion-sensor-vs-tp-link-tapo-t100",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Philips Hue Motion Sensor vs TP-Link Tapo T100: Comparativa PIR",
+  "metaDescription": "Enfrentamos los dos detectores inalámbricos más populares: velocidad de disparo, sensor de lux integrado, necesidad de hub y coste del kit.",
+  "primaryKeyword": "philips hue motion sensor vs tapo t100",
+  "secondaryKeywords": [
+    "philips hue motion sensor vs tapo t100 amazon",
+    "philips hue motion sensor vs tapo t100 opiniones",
+    "philips hue motion sensor vs tapo t100 especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Philips Hue Motion Sensor",
+    "TP-Link Tapo T100 + Hub H100"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Sensor PIR inalámbrico (Zigbee vs Sub-1GHz)",
+    "lumensRange": "Disparo por lux configurable (1–1000+ lx)",
+    "kelvinRange": "Escenas día/noche según ecosistema",
+    "criOrIp": "IP42 (Hue) · IP20 (Tapo T100)",
+    "keyAlert": "Ninguno de los dos funciona directo por Wi-Fi sin puente: el Hue exige Hue Bridge (o coordinador Zigbee) y el Tapo T100 requiere obligatoriamente el Hub Tapo H100."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1652,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Philips Hue Motion Sensor es superior si ya tienes Hue Bridge o Home Assistant (Zigbee): dispara en menos de 0,5 segundos, mide temperatura e iluminación en lux con gran precisión y resiste mejor la humedad en baños (IP42). El TP-Link Tapo T100 gana por precio de entrada incluso sumando su Hub H100 y destaca en alcance de señal Sub-1GHz a través de paredes gruesas.",
+  "comparisonTable": {
+    "caption": "Philips Hue Motion Sensor (V2) vs TP-Link Tapo T100: especificaciones técnicas",
+    "headers": [
+      "Parámetro",
+      "Philips Hue Motion Sensor",
+      "TP-Link Tapo T100",
+      "Ventaja",
+      "Nota práctica"
+    ],
+    "rows": [
+      [
+        "Protocolo y Hub necesario",
+        "Zigbee 3.0 (Hue Bridge o coordinador Zigbee)",
+        "Sub-1GHz 868/922 MHz (Hub Tapo H100)",
+        "Empate según ecosistema",
+        "Hue funciona en local con Hue Bridge; Tapo H100 también permite automatización local básica"
+      ],
+      [
+        "Latencia de encendido",
+        "< 0,5 segundos (casi instantáneo)",
+        "0,8 – 1,5 segundos",
+        "Philips Hue",
+        "Crucial al entrar a un pasillo oscuro o escalera"
+      ],
+      [
+        "Sensor de luz (Lux) integrado",
+        "Sí, calibrable por umbral exacto",
+        "Básico (en modelos recientes/app Tapo por franja)",
+        "Philips Hue",
+        "Hue permite ajustar sensibilidad día/noche con precisión"
+      ],
+      [
+        "Sensor de temperatura",
+        "Sí (integrado)",
+        "No",
+        "Philips Hue",
+        "Útil para rutinas en Apple Home o Home Assistant"
+      ],
+      [
+        "Alcance y ángulo PIR",
+        "Hasta 5 m · 100° H / 82° V",
+        "Hasta 7 m · 120°",
+        "Tapo T100",
+        "Tapo cubre pasillos más largos con un solo sensor"
+      ],
+      [
+        "Batería y autonomía",
+        "2× AAA (~2 años)",
+        "1× CR2450 (~1 a 2 años)",
+        "Philips Hue",
+        "Pilas AAA más baratas y fáciles de encontrar"
+      ],
+      [
+        "Precio sensor / kit con hub",
+        "~40–45 € / ~90 € con Bridge",
+        "~18–22 € / ~38–42 € con H100",
+        "Tapo T100",
+        "Tapo cuesta menos de la mitad por cada punto adicional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue Motion Sensor (Sensor de Movimiento Interior)",
+      "badge": "Más Rápido y Preciso",
+      "bestFor": "Usuarios con bombillas Philips Hue, Apple HomeKit, Matter (vía Bridge) o Home Assistant Zigbee",
+      "powerAndLumens": "2× AAA · Sensor de iluminancia (lux) + temperatura",
+      "kelvinAndCri": "Dispara escenas cálidas nocturnas (2200K) o diurnas (4000K)",
+      "protocolOrSocket": "Zigbee 3.0 · Requiere Philips Hue Bridge",
+      "priceRange": "39–46 € / $",
+      "keySpecs": [
+        "Tiempo de respuesta inferior a 500 ms",
+        "Soporte magnético orientable + tornillo incluido",
+        "Trípode/base plana para apoyar sobre estanterías",
+        "Doble franja horaria nativa (luz suave de noche, plena de día)"
+      ],
+      "pros": [
+        "Encendido prácticamente instantáneo que iguala a un interruptor cableado",
+        "Sensor de luz ambiental muy fiable para no encender bombillas si hay sol",
+        "Compatible con Zigbee2MQTT y ZHA sin necesidad de nube"
+      ],
+      "cons": [
+        "Precio elevado por unidad si necesitas cubrir 4 o 5 estancias",
+        "Inútil por sí solo sin Hue Bridge o dongle Zigbee compatible"
+      ],
+      "analysis": "El Philips Hue Motion Sensor sigue siendo la referencia en domótica de iluminación residencial por un motivo físico: su latencia. Cuando abres la puerta del baño o pisas el pasillo a medianoche, la bombilla se enciende en menos de medio segundo, evitando esa sensación incómoda de dar dos pasos a oscuras. Además, su soporte magnético esférico permite orientarlo con exactitud hacia la zona de paso y evitar falsos disparos por mascotas. En la app Hue puedes definir dos comportamientos horarios distintos: durante el día activa la escena brillante al 100 % solo si los lux caen por debajo de tu umbral, y de 23:00 a 07:00 enciende una luz tenue al 15 % en 2200K para no desvelarte. Si usas Zigbee2MQTT o Home Assistant, expone ocupación, lux y temperatura al instante en red local.",
+      "queryES": "Philips Hue Motion Sensor sensor movimiento",
+      "queryUS": "Philips Hue Smart Motion Sensor"
+    },
+    {
+      "name": "TP-Link Tapo T100 + Hub Tapo H100",
+      "badge": "Mejor Coste por Estancia",
+      "bestFor": "Hogares con bombillas o tiras Tapo Wi-Fi/Matter que buscan automatizar pasillos y trasteros gastando poco",
+      "powerAndLumens": "1× CR2450 · Detección hasta 7 m y 120°",
+      "kelvinAndCri": "Activa escenas y bombillas Tapo (L530E / L535E) o enchufes P100",
+      "protocolOrSocket": "Sub-1GHz 868 MHz (EU) / 922 MHz (US) · Requiere Hub H100",
+      "priceRange": "18–22 € (sensor) · ~40 € (kit con H100)",
+      "keySpecs": [
+        "Protocolo Sub-1GHz de muy largo alcance a través de tabiques",
+        "Tres niveles de sensibilidad (3 m, 5 m, 7 m)",
+        "Cabezal giratorio 360° con adhesivo 3M",
+        "Integración con Alexa, Google Home y Matter (vía Hub H100)"
+      ],
+      "pros": [
+        "Precio imbatible tanto en el kit inicial como al añadir sensores extra",
+        "La banda Sub-1GHz atraviesa paredes de ladrillo y hormigón mejor que Zigbee 2.4 GHz",
+        "Ángulo amplio de 120° que cubre bien recibidores y garajes"
+      ],
+      "cons": [
+        "Latencia ligeramente superior (alrededor de 1 segundo frente a 0,5 s de Hue)",
+        "Usa pila de botón CR2450 y no incluye sensor de temperatura"
+      ],
+      "analysis": "El TP-Link Tapo T100 democratiza la automatización de luces sin cablear sensores empotrados. Al comunicarse por radiofrecuencia Sub-1GHz con el pequeño Hub H100 (que además hace de timbre o sirena de 90 dB), logra un alcance excelente en pisos con muros gruesos o chalets de dos plantas donde el Zigbee de 2,4 GHz sufre caídas. Su gran baza es el presupuesto: por lo que cuesta un único sensor Hue con su puente, puedes comprar el Hub H100 y tres sensores Tapo T100 para cubrir entrada, pasillo y despensa. A cambio, notarás una pequeña pausa de aproximadamente un segundo desde que entras en la estancia hasta que la bombilla Tapo Wi-Fi recibe la orden, y su gestión de luz ambiental es más sencilla que la curva en lux de Philips Hue.",
+      "queryES": "TP-Link Tapo T100 sensor movimiento Hub H100",
+      "queryUS": "TP-Link Tapo T100 Smart Motion Sensor Hub H100"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Velocidad de disparo real: por qué 0,5 segundos importan en pasillos",
+      "level": 2,
+      "paragraphs": [
+        "Un sensor PIR (infrarrojo pasivo) detecta cambios rápidos de radiación térmica cuando un cuerpo cruza sus zonas de Fresnel. Tanto el modelo de Philips Hue como el de TP-Link Tapo captan el movimiento al instante en el hardware, pero la diferencia está en la ruta de la señal hasta la bombilla.",
+        "En Philips Hue, el sensor habla por Zigbee con el Bridge y este envía la orden por Zigbee directo a la bombilla en la misma malla local, completando el encendido en unos 300–500 ms. En Tapo, el T100 envía la señal Sub-1GHz al Hub H100 y este ordena por Wi-Fi local (o vía nube según la regla y modelo de bombilla) el encendido, lo que suele situarse entre 0,8 y 1,5 segundos. En un trastero o garaje es irrelevante; en un baño sin ventana se nota."
+      ],
+      "bullets": [
+        "Si el Hub Tapo H100 y la bombilla Tapo L530E están en la misma red Wi-Fi con firmware actualizado, las acciones simples se ejecutan en local.",
+        "Evita orientar cualquier PIR frente a radiadores, salidas de aire acondicionado o ventanas con sol directo para impedir falsos encendidos."
+      ]
+    },
+    {
+      "heading": "Sensor de lux y franjas horarias: no encender luces a plena luz del día",
+      "level": 2,
+      "paragraphs": [
+        "El error más molesto al instalar un detector de movimiento es que encienda las bombillas del salón o del pasillo a las dos de la tarde cuando entra claridad suficiente por la ventana. Por eso el sensor crepuscular integrado es casi tan importante como el PIR.",
+        "Philips Hue incorpora un fotodiodo calibrado que mide los lux reales de la estancia justo antes de disparar y permite fijar ese umbral deslizando una barra en la app mientras compruebas en directo si está oscuro o claro. El Tapo T100 incluye detección de oscuridad básica en sus automatizaciones recientes, aunque muchos usuarios prefieren combinarlo con horarios fijos (por ejemplo, de puesta a salida de sol) para mayor previsibilidad."
+      ]
+    },
+    {
+      "heading": "Protocolos, paredes gruesas y compatibilidad con Matter y Home Assistant",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas europeas y latinoamericanas con tabiques de ladrillo o forjados de hormigón armado, la frecuencia de trabajo marca la cobertura. El Tapo T100 opera en Sub-1GHz (868 MHz en Europa / 922 MHz en América), una banda con mayor capacidad de penetración que atraviesa dos o tres muros sin repetidores.",
+        "El Hue Motion Sensor usa Zigbee en 2,4 GHz, que tiene menor alcance punto a punto pero crea una red en malla: cada bombilla Philips Hue conectada a la corriente actúa como repetidor. Además, el Hue Bridge actualizado expone sus sensores vía Matter, y el propio sensor puede emparejarse sin Bridge a un coordinador Zigbee en Home Assistant."
+      ],
+      "callout": {
+        "label": "Regla de compatibilidad",
+        "text": "Ten en cuenta la región al comprar Tapo T100: la versión europea (868 MHz) no empareja con un Hub H100 comprado en Estados Unidos o México (922 MHz)."
+      }
+    },
+    {
+      "heading": "Veredicto final: cuándo comprar Philips Hue y cuándo TP-Link Tapo T100",
+      "level": 2,
+      "paragraphs": [
+        "Compra el Philips Hue Motion Sensor si ya tienes bombillas o puente Philips Hue, si valoras el encendido casi instantáneo en baños o escaleras, o si quieres aprovechar su sensor de temperatura y precisión en lux dentro de Apple Home o Home Assistant.",
+        "Compra el TP-Link Tapo T100 (junto al Hub H100 si aún no lo tienes) si utilizas bombillas y enchufes Tapo, si necesitas cubrir varias habitaciones con presupuesto ajustado o si quieres llevar detección a un garaje o sótano alejado donde el Wi-Fi y el Zigbee 2,4 GHz apenas llegan."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo colocar cualquiera de los dos sensores para evitar fallos",
+    "paragraphs": [
+      "Instala el sensor a una altura de 1,80 a 2,10 metros en una esquina orientada perpendicularmente a la trayectoria de entrada, ya que los sensores PIR son mucho más sensibles al movimiento lateral que al desplazamiento frontal directo hacia la lente. Si tienes perros o gatos que no deben activar la luz de noche, inclina la rótula ligeramente hacia arriba o coloca el sensor a 1,5 metros apuntando en horizontal por encima de su altura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Philips Hue Motion Sensor funciona sin el Hue Bridge?",
+      "answer": "No con la aplicación oficial de Philips Hue. Necesitas obligatoriamente un Philips Hue Bridge, o bien un controlador Zigbee externo compatible como un Echo con hub Zigbee integrado o un coordinador USB en Home Assistant."
+    },
+    {
+      "question": "¿Puedo usar el TP-Link Tapo T100 para encender bombillas de otra marca?",
+      "answer": "Sí, si conectas el Hub Tapo H100 a Alexa, Google Home o mediante Matter a Apple Home/SmartThings, puedes usar el movimiento del T100 como disparador de rutinas para bombillas de otras marcas, aunque la latencia será ligeramente mayor que controlando bombillas Tapo nativas."
+    },
+    {
+      "question": "¿Sirven para exterior o para el cuarto de ducha?",
+      "answer": "El Philips Hue Motion Sensor de interior tiene certificación IP42, por lo que soporta sin problemas la condensación normal de un cuarto de baño (fuera de chorro directo de agua). El Tapo T100 es IP20 solo para interiores secos; para exteriores existe el Philips Hue Outdoor Sensor IP54."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "sensor-pir-vs-radar-microondas-hf-vs-presencia-mmwave",
+    "como-regular-sensor-movimiento-time-lux-sens"
+  ]
+}

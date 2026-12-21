@@ -1,0 +1,176 @@
+{
+  "id": 166,
+  "slug": "como-sustituir-halogenos-mr16-12v-por-led-gu10-230v",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Cómo Cambiar Focos Halógenos MR16 (12V) por LED GU10 (230V)",
+  "metaDescription": "Paso a paso seguro para retirar el transformador antiguo, conectar portalámparas cerámicos GU10 a 230V y eliminar zumbidos y consumo fantasma.",
+  "primaryKeyword": "cambiar halogenos mr16 12v a led gu10 230v",
+  "secondaryKeywords": [
+    "cambiar halogenos mr16 12v a led gu10 230v guia",
+    "cambiar halogenos mr16 12v a led gu10 230v calculo",
+    "cambiar halogenos mr16 12v a led gu10 230v consejos"
+  ],
+  "amazonBrandsModels": [
+    "Portalámparas Cerámico GU10 + Philips GU10"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Conversión MR16 (GU5.3 12V) → GU10 (230V)",
+    "lumensRange": "345 – 575 lm por foco",
+    "kelvinRange": "2700K / 3000K / 4000K",
+    "criOrIp": "CRI ≥ 90 recomendado · IP20/IP65 según techo",
+    "keyAlert": "Nunca conectes una bombilla MR16 de 12V directo a 230V ni dejes el transformador antiguo conectado a una GU10."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1438,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sustituir halógenos MR16 (12V) por LED GU10 (230V) debes cortar la corriente en el cuadro eléctrico, retirar cada foco y extraer por el hueco el transformador de 12V. Después desconectas los cables de 230V del primario del transformador, los unes mediante regleta aislada a un portalámparas cerámico GU10 y colocas la bombilla LED GU10 en el mismo aro empotrable.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre mantener 12V (MR16/GU5.3) y pasar a 230V directo (GU10)",
+    "headers": [
+      "Parámetro",
+      "Halógeno MR16 (12V)",
+      "LED MR16 (12V) con trafo antiguo",
+      "LED GU10 (230V) sin trafo"
+    ],
+    "rows": [
+      [
+        "Consumo por punto de luz",
+        "50W + 8W de trafo (58W)",
+        "5W + 3–6W de trafo / incompatibilidad",
+        "4,5W – 5,5W reales (0W de pérdidas)"
+      ],
+      [
+        "Zumbido eléctrico",
+        "Frecuente en trafos magnéticos",
+        "Muy probable o parpadeo por carga mínima",
+        "Nulo (conexión directa a red)"
+      ],
+      [
+        "Calor en el falso techo",
+        "Muy alto (>150 °C en trasera)",
+        "Moderado",
+        "Bajo (disipación limpia sin trafo)"
+      ],
+      [
+        "Ahorro anual (10 focos, 4 h/día)",
+        "Referencia (847 kWh/año)",
+        "~115 kWh/año (si el trafo funciona)",
+        "~73 kWh/año (91% menos consumo)"
+      ],
+      [
+        "Mantenimiento futuro",
+        "Sustitución frecuente (~2000 h)",
+        "Fallo prematuro del driver LED",
+        "Cambio en 10 segundos por giro GU10"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips LED CorePro / Master Value GU10 4.9W + Portalámparas Cerámico GU10",
+      "badge": "Kit Conversión Fiable",
+      "bestFor": "Sustitución masiva en pasillos, cocinas y salones de viviendas con antiguos halógenos de 50W",
+      "powerAndLumens": "4.9W · 355–575 lm (según variante)",
+      "kelvinAndCri": "2700K / 3000K / 4000K · CRI 80–90",
+      "protocolOrSocket": "Casquillo GU10 directo 220–240V AC (o 120V versión US)",
+      "priceRange": "18–26 € (pack 6 bombillas + 6 casquillos)",
+      "keySpecs": [
+        "Base cerámica aislante con caja de empalme con doble aislamiento",
+        "Óptica de 36° o 60° idéntica al haz halógeno clásico",
+        "Encendido instantáneo sin parpadeo perceptible",
+        "Compatible con aros empotrables estándar de 50 mm de diámetro"
+      ],
+      "pros": [
+        "Elimina para siempre averías y zumbidos de transformadores viejos",
+        "Ahorro superior al 90% respecto a dicroicas halógenas de 50W",
+        "Los casquillos cerámicos con cubierta plástica evitan contactos accidentales"
+      ],
+      "cons": [
+        "Requiere un destornillador y 5 minutos por foco para retirar el trafo",
+        "Algunos modelos básicos no son regulables (dimmable)"
+      ],
+      "analysis": "La combinación de portalámparas cerámicos GU10 con caja de conexión aislada y bombillas Philips GU10 de 4.9W (equivalentes a 50W halógenos) es la reforma eléctrica más rentable en viviendas construidas entre 1995 y 2015. Mientras las lámparas MR16 LED de 12V suelen sufrir parpadeos o quemarse rápido al trabajar sobre transformadores electrónicos diseñados para una carga mínima de 20W, pasar directamente a GU10 a 230V (o 120V en América del Norte) estabiliza la alimentación del driver interno. Además, el cuerpo de cerámica del portalámparas soporta temperaturas altas sin cristalizarse ni agrietarse con los años, garantizando un giro limpio en cada sustitución futura.",
+      "queryES": "Philips GU10 LED 3000K portalamparas ceramico",
+      "queryUS": "Philips GU10 LED Bulb 120V ceramic socket"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué no basta con poner una bombilla LED MR16 en el transformador viejo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios intentan ahorrar tiempo comprando bombillas LED MR16 de 12V (casquillo GU5.3 de dos pines finos) para enchufarlas directamente al portalámparas existente. Aunque físicamente encajan, el 70% de los transformadores electrónicos antiguos exigen una carga mínima de entre 20W y 35W para oscilar correctamente. Al conectar un solo LED de 5W, el transformador entra en modo de protección o genera picos de tensión de alta frecuencia.",
+        "El resultado práctico es un parpadeo rápido, un zumbido agudo en el falso techo o que la bombilla LED se queme en pocos meses. Además, los transformadores ferromagnéticos pesados siguen consumiendo entre 3W y 6W en vacío o por pérdidas térmicas incluso con LEDs instalados. Retirar el transformador y pasar a casquillo GU10 de red directa (220–240V en España/Cono Sur o 120V en México/Colombia/EE. UU.) resuelve el problema de raíz."
+      ],
+      "bullets": [
+        "Diferencia visual rápida: MR16/GU5.3 tiene dos pines rectos muy finos y funciona a 12V; GU10 tiene dos patillas gruesas con cabeza plana que giran un cuarto de vuelta y funciona a tensión de red.",
+        "Ambos formatos comparten el diámetro estándar de 50 mm, por lo que aprovechas exactamente el mismo aro empotrable del techo."
+      ]
+    },
+    {
+      "heading": "Paso a paso para hacer el cambio con seguridad eléctrica",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar un solo cable, baja el interruptor automático (magnetotérmico) de alumbrado en el cuadro general y verifica con un buscapolos o multímetro que no hay tensión en la línea. No confíes únicamente en apagar el interruptor de la pared, ya que en instalaciones antiguas puede estar cortando el neutro en lugar de la fase.",
+        "Retira la grapa metálica circular del aro empotrable, deja caer la bombilla halógena fría y tira con suavidad del cable hasta sacar el transformador por el agujero del techo (casi todos pasan por un hueco de 65–75 mm). Desconecta los dos cables de entrada de 230V (habitualmente azul y marrón o negro) de la borna marcada como PRI / 230V y retira el transformador por completo. A continuación, conecta esos mismos dos cables de red a la regleta del nuevo portalámparas cerámico GU10, cierra la tapa aislante protectora de la borna y vuelve a introducir el conjunto en el falso techo."
+      ],
+      "callout": {
+        "label": "Ojo con los transformadores compartidos",
+        "text": "En algunos pasillos o baños antiguos un solo transformador grande de 105W o 150W alimenta 2 o 3 focos en paralelo a 12V. Si ves cables de baja tensión que siguen hacia otro foco, localiza el trafo maestro y sustituye todo el tramo por cable manguera de 2x1,5 mm² a 230V."
+      }
+    },
+    {
+      "heading": "Qué portalámparas GU10 comprar y cómo elegir el ángulo de haz",
+      "level": 2,
+      "paragraphs": [
+        "No compres portalámparas GU10 de plástico barato sin caja de conexión: exige siempre modelos cerámicos con puente de empalme cerrado o funda termorretráctil en los cables. Si tu vivienda tiene falso techo de pladur con lana de roca encima, asegúrate de apartar ligeramente el aislante térmico unos centímetros alrededor del foco para que el driver de la bombilla LED disipe calor sin acortar su vida útil.",
+        "Respecto a la bombilla GU10, el dato que más cambia la estética de la habitación es el ángulo de apertura. Las halógenas clásicas suelen abrir a 36°, creando conos de luz marcados sobre cuadros o encimeras. Si buscas iluminación general homogénea en pasillos o dormitorios sin crear círculos muy duros en la pared, elige bombillas GU10 con óptica ancha de 60° o 100° y un CRI mínimo de 90 si iluminas cocina o vestidor."
+      ]
+    },
+    {
+      "heading": "Ahorro real en factura eléctrica al sustituir 10 focos",
+      "level": 2,
+      "paragraphs": [
+        "Diez halógenos de 50W con sus transformadores demandan unos 580W reales cada vez que enciendes el salón o la cocina. Al pasar a diez bombillas LED GU10 de 4.9W sin transformador, la potencia total cae a 49W. Con un uso medio de 4 horas al día durante todo el año, reduces el consumo de 847 kWh a 71,5 kWh anuales.",
+        "En España, con un coste medio de 0,16 €/kWh, pasas de pagar unos 135 € al año solo en esos focos a poco más de 11,40 €. La inversión en diez portalámparas cerámicos y diez bombillas LED de marca reconocida (alrededor de 40–50 € en total) se amortiza en menos de cinco meses de uso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compatibilidad antes de empezar la reforma",
+    "paragraphs": [
+      "Comprueba primero si tus focos actuales están regulados por un dimmer de pared antiguo. Los reguladores rotativos diseñados para halógenos de 12V tienen una carga mínima de 40–60W y suelen provocar parpadeos en bombillas LED GU10; si tienes regulador, deberás sustituirlo por un dimmer LED de corte de fase descendente (trailing edge) o por un interruptor convencional.",
+      "En baños y zonas húmedas (volumen 1 o 2 sobre la ducha), recuerda que el casquillo GU10 en sí va dentro del techo, pero el aro empotrable frontal debe ser estanco con cristal protector y grado mínimo IP44 o IP65. En esos casos existen aros IP65 específicos compatibles tanto con GU10 como con módulos LED integrados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Tienen polaridad los cables al conectar un portalámparas GU10?",
+      "answer": "No, las bombillas LED GU10 funcionan con corriente alterna (220–240V en Europa/Cono Sur o 120V en México/EE. UU.), por lo que es indiferente en cuál de los dos bornes del portalámparas conectes la fase (marrón/negro) y el neutro (azul). Lo importante es que cada conductor quede firme en su propio terminal sin hilos sueltos."
+    },
+    {
+      "question": "¿Cabrá una bombilla LED GU10 en mis antiguos aros de MR16?",
+      "answer": "En el 95% de los casos sí, porque ambos formatos tienen 50 mm de diámetro exterior. Solo debes vigilar la altura libre en el falso techo: una GU10 más su casquillo cerámico mide unos 75–85 mm de profundidad, mientras que una MR16 mide unos 55–65 mm."
+    },
+    {
+      "question": "¿Es obligatorio quitar el transformador si ya funciona bien?",
+      "answer": "Si cambias a GU10 (230V), es obligatorio al 100% retirar el transformador, porque una bombilla GU10 no encenderá con 12V. Si decides quedarte en 12V con LED MR16, en teoría puedes dejar un transformador compatible, pero en la práctica acabará zumbando o reduciendo la vida útil del LED."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

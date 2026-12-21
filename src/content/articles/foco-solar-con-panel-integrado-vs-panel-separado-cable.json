@@ -1,0 +1,165 @@
+{
+  "id": 194,
+  "slug": "foco-solar-con-panel-integrado-vs-panel-separado-cable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-solares-y-exterior-jardin",
+  "title": "Foco Solar con Panel Integrado vs Panel Separado con Cable de 5 Metros",
+  "metaDescription": "Cuándo es obligatorio elegir un foco solar con placa fotovoltaica independiente (porches techados, entradas a norte, pérgolas y cobertizos).",
+  "primaryKeyword": "foco solar panel integrado vs panel separado",
+  "secondaryKeywords": [
+    "foco solar panel integrado vs panel separado guia",
+    "foco solar panel integrado vs panel separado calculo",
+    "foco solar panel integrado vs panel separado consejos"
+  ],
+  "amazonBrandsModels": [
+    "T-SUN Foco Solar Panel Separado"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Foco LED Solar LiFePO4 / Li-ion",
+    "lumensRange": "400 – 1500 lm reales (según modo)",
+    "kelvinRange": "3000K (jardín) · 6000K (seguridad)",
+    "criOrIp": "IP65 / IP66 · Cable estanco 3–5 m",
+    "keyAlert": "Un foco solar con panel integrado bajo un porche o fachada orientada al norte apenas recarga un 15–20% de su batería en invierno."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1264,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes elegir un foco solar con panel separado (cable de 3 a 5 metros) siempre que la luz vaya instalada bajo techo, en un porche, pérgola, cobertizo interior o fachada orientada al norte en sombra. El panel integrado solo funciona bien en muros totalmente despejados con al menos 5 a 6 horas diarias de sol directo sobre el propio foco.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: foco solar de panel integrado frente a foco con panel separado",
+    "headers": [
+      "Criterio técnico",
+      "Panel integrado (todo en uno)",
+      "Panel separado con cable (5 m)"
+    ],
+    "rows": [
+      [
+        "Ubicación del foco",
+        "Solo fachadas soleadas sin aleros",
+        "Porches techados, interior de casetas, fachadas norte"
+      ],
+      [
+        "Orientación óptima de placa",
+        "Limitada por el ángulo del foco",
+        "Independiente (al sur en hemisferio norte, inclinación 30°–45°)"
+      ],
+      [
+        "Tamaño típico del panel",
+        "Pequeño (1W–2.5W)",
+        "Más grande (3W–6W), carga más rápida en días nublados"
+      ],
+      [
+        "Dificultad de montaje",
+        "Muy fácil (2 tacos en pared)",
+        "Media (fijar foco + fijar placa + recoger cable)"
+      ],
+      [
+        "Degradación por calor en verano",
+        "Mayor (batería pegada al panel al sol)",
+        "Menor (batería protegida a la sombra bajo techo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "T-SUN Foco Solar Exterior con Panel Separado (Cable 5 m)",
+      "badge": "Mejor solución bajo techo",
+      "bestFor": "Porches cubiertos, pérgolas, garajes sin luz eléctrica, trasteros de jardín y entradas sombrías",
+      "powerAndLumens": "Panel 5V / 3W–5W · 800 – 1200 lm con sensor PIR",
+      "kelvinAndCri": "3000K o 6000K según versión · CRI ≥ 75",
+      "protocolOrIp": "Autónomo con batería recargable · Cable estanco 5 m · IP65",
+      "priceRange": "28–42 € / $",
+      "keySpecs": [
+        "Cable de 5 metros con conector roscado estanco IP65",
+        "Cabezal orientable independiente de la placa solar monocristalina",
+        "Sensor de movimiento PIR integrado + mando a distancia en kits dobles",
+        "3 modos de funcionamiento (sensor al 100%, tenue continuo + sensor, continuo)"
+      ],
+      "pros": [
+        "Permite iluminar el interior de un cobertizo o porche techado llevando la placa al tejado",
+        "Panel fotovoltaico de mayor superficie que recarga antes en invierno",
+        "La batería del foco sufre menos estrés térmico al no estar expuesta a pleno sol"
+      ],
+      "cons": [
+        "Requiere taladrar dos puntos (foco y panel) y sujetar el cable de 5 metros",
+        "En modo encendido continuo toda la noche la autonomía baja respecto al modo sensor"
+      ],
+      "analysis": "Cuando necesitas luz en la puerta de entrada protegida por un alero de un metro o dentro de una caseta de herramientas sin acometida eléctrica, los focos solares todo-en-uno fracasan a la primera semana. El kit T-SUN con panel separado y cable de 5 metros resuelve el problema físico de raíz: fijas el foco LED bajo el techo o en la pared en sombra y subes la placa fotovoltaica al borde del tejado o a la parte alta de la pérgola orientada al sol directo. Al contar con un conector roscado estanco IP65 y un panel monocristalino más amplio que el de un aplique compacto, logra almacenar energía suficiente incluso en días parcialmente nublados para disparar sus 800–1200 lúmenes cada vez que detecta movimiento.",
+      "queryES": "T-SUN foco solar panel separado 5 metros",
+      "queryUS": "T-SUN solar flood light separate panel 16ft"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué un panel integrado falla en porches, aleros y fachadas norte",
+      "level": 2,
+      "paragraphs": [
+        "Un panel solar fotovoltaico necesita radiación solar directa (no simple claridad ambiental de sombra) para entregar su corriente nominal de carga. Bajo un porche techado, una pérgola de madera o un alero de tejado de apenas 60 centímetros, la irradiancia que alcanza la parte superior de un aplique integrado cae entre un 75% y un 90% respecto a un punto al aire libre. Con esa energía residual, la batería de litio nunca alcanza el 100% de carga.",
+        "El problema se agrava en invierno en el hemisferio norte (España, México, EE. UU.) o en verano austral en fachadas orientadas al polo opuesto: los días son más cortos y el sol circula más bajo. Un foco integrado colocado en una pared norte apenas recibe luz directa en todo el día, lo que provoca que se apague tras dos o tres activaciones del sensor y acabe degradando la batería por descargas profundas repetidas."
+      ],
+      "bullets": [
+        "Sombra parcial sobre solo el 20% del panel puede reducir la carga total a menos de la mitad.",
+        "La orientación fija del aplique impide inclinar el panel hacia el sol óptimo.",
+        "En paneles separados de 5 m puedes orientar la placa al sur (o al norte en Cono Sur) a 35°."
+      ],
+      "callout": {
+        "label": "Regla práctica de compra",
+        "text": "Si en el punto exacto donde vas a atornillar el foco no da el sol directo durante al menos 5 horas seguidas en invierno, descarta el panel integrado y compra uno con cable de 5 metros."
+      }
+    },
+    {
+      "heading": "La ventaja térmica oculta: por qué duran más las baterías en foco separado",
+      "level": 2,
+      "paragraphs": [
+        "Además de captar más sol, separar el panel del cuerpo del foco aporta un beneficio mecánico poco comentado: protege la batería. En los focos integrados baratos, la batería de litio 18650 o LiFePO4 está encerrada justo debajo del panel solar negro, a plena exposición del sol de agosto. En el interior de esa carcasa sellada se superan con facilidad los 60 °C, una temperatura que acelera la pérdida de capacidad de las celdas de litio en menos de dos veranos.",
+        "Cuando colocas el foco bajo la sombra del porche o dentro de un cobertizo y dejas únicamente la placa fotovoltaica en el tejado, la batería trabaja a temperatura ambiente mucho más fresca, alargando su vida útil real."
+      ]
+    },
+    {
+      "heading": "Pérdida de voltaje en el cable y cómo instalar bien los 5 metros",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de focos solares de panel separado trabajan con paneles de 5V o 6V DC y cables de 3 a 5 metros con conectores estancos. No conviene alargar ese cable cortándolo y empalmando otros 10 metros por tu cuenta, ya que en baja tensión continua una tirada larga con cable fino provoca caída de voltaje e impide cargar correctamente la batería.",
+        "Para una instalación duradera, fija primero la placa en la zona más alta y despejada (sin sombras de árboles ni chimeneas), pasa el cable grapado con grapas para exterior evitando bordes metálicos cortantes y deja una pequeña curva hacia abajo (bucle de goteo) justo antes de entrar al conector del foco para que el agua de lluvia no resbale hacia la junta."
+      ],
+      "bullets": [
+        "Limpia el polvo, polen o excrementos de aves del panel cada 3 meses para mantener el 100% de carga.",
+        "Usa modos con sensor de movimiento PIR en invierno para reservar batería toda la noche.",
+        "Revisa que el conector entre cable y foco lleve junta tórica de goma bien apretada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un foco solar con panel separado dentro de un trastero o caseta sin ventanas?",
+      "answer": "Sí, es uno de sus mejores usos. Puedes fijar el foco dentro de la caseta de madera o metal, pasar el cable por un pequeño orificio sellado con silicona y atornillar la placa solar en el exterior del tejado. Así tendrás luz potente sin tirar línea eléctrica."
+    },
+    {
+      "question": "¿Qué longitud de cable suelen traer los focos solares de panel separado?",
+      "answer": "El estándar habitual en Amazon es de 3 a 5 metros (10 a 16 pies). Cinco metros suelen bastar para subir desde un porche o pared en sombra hasta el borde del tejado o la parte superior de una pérgola."
+    },
+    {
+      "question": "¿Cuántos lúmenes reales necesito en un foco solar para entrada o jardín?",
+      "answer": "Para señalizar un escalón o puerta bastan 300 a 500 lúmenes. Para iluminar con claridad un porche, garaje o patio de 15–25 m² al activarse el sensor de movimiento, busca modelos de entre 800 y 1500 lúmenes reales con panel de al menos 3W–5W."
+    },
+    {
+      "question": "¿Se puede usar un foco solar con panel integrado si da el sol solo 2 horas al día?",
+      "answer": "Funcionará de forma muy irregular: cargará poco y se apagará pronto en cuanto haya un par de días nublados. Con menos de 4–5 horas de sol directo, es mucho más fiable reubicar la captación mediante un panel separado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-focos-solares-exterior-sensor-movimiento",
+    "mejores-guirnaldas-luces-exterior-ip65-terraza",
+    "mejores-proyectores-led-exterior-cableados-ip66",
+    "mejores-luces-solares-jardin-caminos-vallas"
+  ]
+}

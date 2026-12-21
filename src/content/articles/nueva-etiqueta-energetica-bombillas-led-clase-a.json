@@ -1,0 +1,195 @@
+{
+  "id": 118,
+  "slug": "nueva-etiqueta-energetica-bombillas-led-clase-a",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Nueva Etiqueta Energética en Bombillas LED: Por Qué Casi Ninguna es A",
+  "metaDescription": "Explicamos el reescalado europeo de eficiencia luminosa en lm/W: por qué una LED buena es clase D o E y qué tecnología logran las Clase A reales.",
+  "primaryKeyword": "nueva etiqueta energetica bombillas led",
+  "secondaryKeywords": [
+    "nueva etiqueta energetica bombillas led guia",
+    "nueva etiqueta energetica bombillas led calculo",
+    "nueva etiqueta energetica bombillas led consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips LED Ultra Efficient Clase A"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Reglamento UE 2019/2015 (Escala A – G)",
+    "lumensRange": "Clase A exige ≥ 210 lm/W reales",
+    "kelvinRange": "2700K – 4000K",
+    "criOrIp": "CRI ≥ 80 (factor de ajuste para CRI ≥ 90)",
+    "keyAlert": "Una bombilla LED actual con etiqueta E o D no es mala: equivale a las antiguas A++ y suele rendir entre 105 y 145 lm/W."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1517,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Casi ninguna bombilla LED lleva la letra A en la nueva etiqueta energética europea porque el Reglamento (UE) 2019/2015 eliminó las clases A+ y A++ y fijó el umbral de la Clase A en 210 lúmenes por vatio (lm/W). Una LED estándar de calidad rinde entre 100 y 135 lm/W, lo que hoy corresponde a las clases E, F o D.",
+  "comparisonTable": {
+    "caption": "Umbrales oficiales de eficacia luminosa (lm/W) en la nueva etiqueta energética A–G",
+    "headers": [
+      "Clase actual (A–G)",
+      "Eficacia mínima (lm/W)",
+      "Equivalencia aproximada antigua",
+      "Ejemplo real de potencia para 806 lm",
+      "Tipo de tecnología habitual"
+    ],
+    "rows": [
+      [
+        "Clase A",
+        "≥ 210 lm/W",
+        "Muy por encima de A++",
+        "3,8W – 4,0W",
+        "Filamento LED Ultra Efficient de alta tensión"
+      ],
+      [
+        "Clase B",
+        "185 – 209 lm/W",
+        "Superior a A++",
+        "4,2W – 4,4W",
+        "LED de muy alta eficacia y baja pérdida térmica"
+      ],
+      [
+        "Clase C",
+        "160 – 184 lm/W",
+        "A++ alta gama",
+        "4,5W – 5,0W",
+        "Filamentos LED eficientes y tubos T8 premium"
+      ],
+      [
+        "Clase D",
+        "135 – 159 lm/W",
+        "A++ estándar",
+        "5,2W – 6,0W",
+        "Bombillas LED modernas de marcas reconocidas"
+      ],
+      [
+        "Clase E",
+        "110 – 134 lm/W",
+        "A+ / A++",
+        "6,1W – 7,3W",
+        "Mayoría de bombillas LED E27/GU10 actuales"
+      ],
+      [
+        "Clase F / G",
+        "< 110 lm/W (F ≥ 85)",
+        "A / A+",
+        "7,5W – 10W",
+        "Bombillas inteligentes Wi-Fi, CRI ≥ 95 o vintage ámbar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips LED Ultra Efficient E27 4W 840 lm Clase A",
+      "badge": "Clase A real (210 lm/W)",
+      "bestFor": "Puntos de luz encendidos muchas horas al día (pasillos, salones, comercios o escaleras)",
+      "powerAndLumens": "4W · 840 lm (210 lm/W)",
+      "kelvinAndCri": "2700K Cálido / 4000K Neutro · CRI ≥ 80",
+      "protocolOrSocket": "E27 · 220–240V AC (No regulable)",
+      "priceRange": "9–13 € / $",
+      "keySpecs": [
+        "Eficacia certificada de 210 lúmenes por vatio (etiqueta energética Clase A)",
+        "Consumo de solo 4 kWh cada 1.000 horas de funcionamiento",
+        "Vida útil declarada de 50.000 horas (más del triple que una LED estándar)",
+        "Bulbo de vidrio transparente con filamentos LED de alta densidad"
+      ],
+      "pros": [
+        "Reduce el consumo eléctrico aproximadamente un 50–60% frente a una LED convencional de 8–9W",
+        "Arranque instantáneo y disipación térmica muy baja en luminarias cerradas",
+        "Amortización rápida en bombillas con más de 4 horas de uso diario"
+      ],
+      "cons": [
+        "Precio por unidad superior al de una LED estándar Clase E o F",
+        "Índice de reproducción cromática CRI 80 (correcto para hogar, pero no llega a CRI 90+)"
+      ],
+      "analysis": "La serie Philips Ultra Efficient demuestra qué hace falta a nivel de ingeniería para alcanzar la exigente Clase A actual: sustituye la placa PCB tradicional con chips SMD por filamentos LED de zafiro/vidrio alimentados a mayor voltaje interno con menor corriente, minimizando las pérdidas por calor en el driver. Mientras una bombilla convencional necesita 8W o 9W para entregar 806 lúmenes, este modelo logra 840 lúmenes consumiendo apenas 4W. En un pasillo o salón encendido 6 horas al día, el ahorro supera los 10 kWh anuales por bombilla, además de ofrecer una vida útil de 50.000 horas frente a las 15.000 habituales.",
+      "queryES": "Philips LED Ultra Efficient Clase A E27",
+      "queryUS": "Philips Ultra Efficient LED A19 4W"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué cambió exactamente con el Reglamento (UE) 2019/2015",
+      "level": 2,
+      "paragraphs": [
+        "Hasta septiembre de 2021, prácticamente todas las bombillas LED del mercado lucían una etiqueta verde A+ o A++. Esa escala había perdido utilidad para el consumidor porque los avances en diodos emisores de luz dejaron obsoletas las categorías B, C, D y E, impidiendo distinguir entre una bombilla mediocre de 90 lm/W y una muy eficiente de 150 lm/W.",
+        "Para devolver margen de mejora a los fabricantes, la Unión Europea reescaló la etiqueta de la A a la G sin símbolos '+'. Al mismo tiempo, endureció el cálculo matemático exigiendo 210 lm/W para obtener la nueva Clase A. De la noche a la mañana, la misma bombilla que el lunes era A++ pasó a mostrar una letra E o F en la caja, exactamente con el mismo consumo eléctrico y los mismos lúmenes."
+      ],
+      "bullets": [
+        "La escala ya no admite etiquetas A+, A++ ni A+++.",
+        "Incluye un código QR en la esquina superior derecha conectado a la base de datos pública europea EPREL.",
+        "El consumo se expresa ahora en kWh por cada 1.000 horas de uso (una bombilla de 8W marca 8 kWh/1000h)."
+      ]
+    },
+    {
+      "heading": "Por qué las bombillas inteligentes y las de alto CRI suelen ser Clase F o G",
+      "level": 2,
+      "paragraphs": [
+        "Al revisar la etiqueta de una bombilla inteligente Wi-Fi (como una Tapo o Wiz) o de un foco GU10 con reproducción cromática CRI ≥ 90, es normal encontrar clasificaciones F o G. Esto no significa que sean productos defectuosos ni ineficientes para su categoría, sino que integran componentes que penalizan el cálculo directo de lúmenes por vatio.",
+        "En una bombilla inteligente, el chip Wi-Fi o Zigbee permanece conectado escuchando órdenes y consume alrededor de 0,4W a 0,8W adicionales de forma constante, además de usar LEDs RGB cuya mezcla para producir colores o blancos variables tiene menor eficacia que un diodo monocromático blanco. En cuanto a las bombillas CRI ≥ 90 o 95, el fósforo rojo añadido para reproducir fielmente los tonos de piel y alimentos absorbe parte de la luz azul primaria del chip, reduciendo ligeramente la salida bruta en lm/W."
+      ],
+      "callout": {
+        "label": "Regla de oro al comprar",
+        "text": "Si buscas fidelidad de color (CRI ≥ 90) o control Wi-Fi/RGB, asume que la etiqueta será E, F o G. La Clase A o B solo tiene sentido en iluminación blanca funcional de uso intensivo."
+      }
+    },
+    {
+      "heading": "Cómo leer el código QR y los datos clave de la caja sin confusiones",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la letra grande de color verde o rojo, la etiqueta actual ofrece información objetiva si sabes interpretarla. El parámetro más importante para saber cuánta luz recibirás sigue siendo el flujo luminoso en lúmenes (lm), mientras que los vatios (W) indican únicamente el gasto eléctrico. Para sustituir una antigua incandescente de 60W necesitas unos 806 lm, independientemente de si la LED consume 4W (Clase A) o 7,5W (Clase E).",
+        "En mercados de Latinoamérica donde conviven normativas locales (como la NOM en México o el etiquetado IRAM/SEC en el Cono Sur) con importaciones europeas o estadounidenses Energy Star, la métrica universal que nunca engaña es dividir los lúmenes declarados entre los vatios consumidos. Cualquier bombilla blanca estándar por encima de 115 lm/W ofrece un rendimiento sólido y económico."
+      ],
+      "bullets": [
+        "Divide lúmenes ÷ vatios: 806 lm ÷ 7W = 115 lm/W (rendimiento estándar correcto).",
+        "Revisa el consumo cada 1.000 h: pasar de 9W a 4W ahorra 5 kWh cada 1.000 horas por punto de luz.",
+        "Escanea el QR EPREL si quieres verificar temperatura de color real, ángulo del haz, factor de potencia y parpadeo (PstLM)."
+      ]
+    },
+    {
+      "heading": "Cuándo compensa pagar más por una LED Clase A frente a una Clase D o E",
+      "level": 2,
+      "paragraphs": [
+        "Una bombilla LED Clase A de 4W cuesta alrededor de 10 €, mientras que una LED estándar Clase E de 7,5W cuesta unos 3 €. La diferencia de potencia es de 3,5W. Si la bombilla está en un trastero o baño de cortesía encendido 30 minutos al día (182 horas al año), el ahorro anual es de apenas 0,63 kWh (unos 0,12 € al año), por lo que tardarías décadas en amortizar la inversión.",
+        "Por el contrario, en un pasillo comunitario, una cocina, un estudio de trabajo o un escaparate encendido 10 horas diarias (3.650 horas al año), esa misma diferencia de 3,5W supone 12,7 kWh menos al año por cada bombilla. Con un precio eléctrico de 0,18 €/kWh ahorras unos 2,30 € anuales por unidad y, además, duplicas o triplicas el intervalo entre reemplazos gracias a sus 50.000 horas de vida útil."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué letra elegir según cada habitación de casa",
+    "paragraphs": [
+      "No te obsesiones con buscar la letra A para toda la vivienda. Reserva las bombillas Clase A o B para los puntos de luz que permanecen encendidos más de 4 o 5 horas al día, como el salón principal, la cocina, zonas de paso comunitarias o luminarias de trabajo continuo.",
+      "Para dormitorios, mesillas de noche, baños o trasteros, una bombilla Clase D o E de marca fiable con CRI ≥ 80 o CRI ≥ 90 te dará mejor calidad de luz, mayor variedad de formas y un coste inicial mucho más bajo con un impacto prácticamente nulo en la factura mensual."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi bombilla LED dice Clase F si antes era A+?",
+      "answer": "Porque la normativa europea reescaló todas las categorías en 2021 eliminando los signos '+' y subiendo el listón. Una bombilla de unos 95–105 lm/W que antes entraba en A+ ahora queda clasificada como F o E, aunque su consumo real en vatios no haya cambiado ni un milivatio."
+    },
+    {
+      "question": "¿Una bombilla Clase A ilumina más que una Clase E de 806 lúmenes?",
+      "answer": "No. Ambas emiten exactamente la misma cantidad de luz (806 lúmenes, equivalente a una antigua de 60W). La diferencia es que la Clase A logra esos 806 lúmenes consumiendo unos 3,8W–4W, mientras que la Clase E necesita entre 6,5W y 7,3W para producir el mismo brillo."
+    },
+    {
+      "question": "¿Existen bombillas regulables o inteligentes con etiqueta Clase A?",
+      "answer": "Prácticamente no en el mercado doméstico. Los circuitos de regulación por corte de fase (Triac) y los módulos Wi-Fi o Zigbee consumen energía adicional constante y añaden pérdidas electrónicas que impiden alcanzar el umbral mínimo de 210 lm/W exigido para la Clase A."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": 237,
+  "slug": "xiaomi-mi-bedside-lamp-2-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Xiaomi Mi Bedside Lamp 2: Análisis de la Lámpara de Mesita HomeKit",
+  "metaDescription": "Reseña de la lámpara cilíndrica de Xiaomi: brillo mínimo de 2 lúmenes para dormir, control táctil frontal, compatibilidad Siri/Alexa y rivales.",
+  "primaryKeyword": "xiaomi mi bedside lamp 2 opiniones analisis",
+  "secondaryKeywords": [
+    "xiaomi mi bedside lamp 2 opiniones analisis amazon",
+    "xiaomi mi bedside lamp 2 opiniones analisis opiniones",
+    "xiaomi mi bedside lamp 2 opiniones analisis especificaciones"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Lámpara de mesa LED integrada (12V DC)",
+    "lumensRange": "2 lm (mínimo nocturno) – 400 lm (máximo)",
+    "kelvinRange": "1700K – 6500K + RGB WRGB",
+    "criOrIp": "CRI 80 · IP20 · Wi-Fi 2.4 GHz + BLE",
+    "keyAlert": "Solo funciona en redes Wi-Fi de 2,4 GHz y su fuente externa es de 12V 1A; verifica el tipo de clavija EU/US según tu país."
+  },
+  "amazonBrandsModels": [
+    "Xiaomi Mi Bedside Lamp 2",
+    "Philips Hue Go V2",
+    "Govee Table Lamp 2"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1851,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Xiaomi Mi Bedside Lamp 2 sigue siendo una de las mejores lámparas inteligentes de mesita por relación calidad-precio gracias a su difusor de doble capa de 360°, su brillo mínimo real de 2 lúmenes para dormir sin deslumbramiento y su compatibilidad nativa con Apple HomeKit, Alexa y Google Home sin necesidad de puente externo.",
+  "comparisonTable": {
+    "caption": "Xiaomi Mi Bedside Lamp 2 frente a sus principales alternativas en Amazon",
+    "headers": [
+      "Modelo",
+      "Flujo luminoso",
+      "Rango Kelvin y color",
+      "Ecosistema y conexión",
+      "Alimentación y uso"
+    ],
+    "rows": [
+      [
+        "Xiaomi Mi Bedside Lamp 2",
+        "2 – 400 lm (9W)",
+        "1700K – 6500K + RGB",
+        "Wi-Fi 2.4 GHz · HomeKit, Alexa, Google",
+        "Cable 12V 1A (sobremesa fija)"
+      ],
+      [
+        "Philips Hue Go V2",
+        "Hasta 520 lm (6W)",
+        "2000K – 6500K + RGB",
+        "Bluetooth + Zigbee (Hue Bridge)",
+        "Batería interna (2,5–18 h) + cable"
+      ],
+      [
+        "Govee Table Lamp 2",
+        "Hasta 500 lm (12W)",
+        "2700K – 6500K + RGBIC",
+        "Wi-Fi 2.4 GHz + Matter (Alexa/HomeKit)",
+        "Cable 12V (efectos segmentados)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Mi Bedside Lamp 2",
+      "badge": "Protagonista · Mejor HomeKit Económica",
+      "bestFor": "Dormitorios que buscan luz nocturna ultratenue de 2 lm y control directo con Siri o Alexa",
+      "powerAndLumens": "9W · 2 a 400 lm (44 lm/W)",
+      "kelvinAndCri": "1700K–6500K + RGB · CRI 80",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth 4.2 · HomeKit nativo",
+      "priceRange": "39–49 € / $",
+      "keySpecs": [
+        "Difusor cilíndrico de doble capa con emisión uniforme 360°",
+        "Brillo mínimo certificado de 2 lúmenes (modo luz nocturna)",
+        "Barra táctil frontal capacitiva con botón de encendido y modo",
+        "Compatible con Apple HomeKit, Google Assistant, Alexa y Mi Home"
+      ],
+      "pros": [
+        "No requiere hub o bridge para funcionar con Apple HomeKit",
+        "Atenuación progresiva muy suave hasta 2 lm sin parpadeos",
+        "Control táctil intuitivo a oscuras sin tener que coger el móvil"
+      ],
+      "cons": [
+        "No tiene batería recargable; depende siempre del enchufe",
+        "Los 400 lm máximos se quedan cortos si buscas lectura intensiva de estudio"
+      ],
+      "analysis": "La Xiaomi Mi Bedside Lamp 2 (código de modelo MJCTD02YL) destaca por resolver dos problemas habituales de las lámparas de mesilla LED: el exceso de brillo mínimo por la noche y la dependencia de aplicaciones propietarias. Gracias a su diseño de moldeado por inyección de doble capa y una guía óptica interna, toda la superficie cilíndrica emite luz homogénea sin puntos calientes de LEDs visibles. En la práctica, sus 400 lúmenes al 100% iluminan con solvencia un dormitorio de hasta 15 m² para lectura relajada antes de dormir, mientras que al deslizar el dedo hacia la parte inferior de la barra táctil frontal cae hasta unos reales 2 lúmenes en tono ámbar de 1700K. Frente a la generación anterior de Yeelight, suma compatibilidad directa con Apple HomeKit mediante código QR en la base, lo que permite integrarla en automatizaciones de despertar gradual o apagado por geolocalización sin comprar ningún puente adicional. Su consumo en espera ronda apenas 0,5W, lo que supone menos de 0,60 € al año en standby.",
+      "queryES": "Xiaomi Mi Bedside Lamp 2 HomeKit",
+      "queryUS": "Xiaomi Mi Bedside Lamp 2 HomeKit"
+    },
+    {
+      "name": "Philips Hue Go V2 (Portátil)",
+      "badge": "Alternativa Portátil Zigbee",
+      "bestFor": "Quienes desean mover la lámpara de la mesita a la terraza o integrarla en un ecosistema Hue",
+      "powerAndLumens": "6W · hasta 520 lm a 4000K",
+      "kelvinAndCri": "2000K–6500K + 16M colores · CRI > 80",
+      "protocolOrSocket": "Bluetooth + Zigbee (compatible Hue Bridge)",
+      "priceRange": "75–89 € / $",
+      "keySpecs": [
+        "Batería integrada con hasta 18 horas en modo vela acogedora",
+        "520 lúmenes máximos, un 30% más brillante que la Xiaomi",
+        "Botón físico trasero para alternar 7 efectos dinámicos sin app",
+        "Resistencia básica a salpicaduras IP20 (uso interior/exterior puntual)"
+      ],
+      "pros": [
+        "Portabilidad real sin cables durante varias horas",
+        "Transiciones de color y sincronización Zigbee de máxima estabilidad",
+        "Mayor potencia luminosa para iluminar estancias medianas"
+      ],
+      "cons": [
+        "Cuesta casi el doble que la Xiaomi y exige Hue Bridge para HomeKit",
+        "La autonomía a brillo máximo blanco cálido baja a unas 2,5 horas"
+      ],
+      "analysis": "La Philips Hue Go V2 juega en otra liga en versatilidad física y estabilidad de red. Al incorporar batería interna de iones de litio y un diseño en cuenco orientable de policarbonato, puedes usarla como luz de mesita conectada a su base y llevártela al salón o al balcón cuando haga falta. Si ya tienes un Philips Hue Bridge en casa, la respuesta mediante Zigbee es instantánea y libera la red Wi-Fi, además de ofrecer 520 lúmenes reales en blanco frío. Sin embargo, para quien solo busca una lámpara fija de mesita con Siri, resulta bastante más cara que la Xiaomi.",
+      "queryES": "Philips Hue Go V2 lampara portatil",
+      "queryUS": "Philips Hue Go V2 portable smart light"
+    },
+    {
+      "name": "Govee Table Lamp 2 (Matter)",
+      "badge": "Alternativa RGBIC con Matter",
+      "bestFor": "Usuarios que prefieren efectos multicolor dinámicos, sincronización musical y protocolo Matter",
+      "powerAndLumens": "12W · 500 lm",
+      "kelvinAndCri": "2700K–6500K + RGBIC · CRI ≥ 80",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth + Matter",
+      "priceRange": "55–69 € / $",
+      "keySpecs": [
+        "Tecnología RGBIC: múltiples zonas de color simultáneas en el cilindro",
+        "Compatibilidad nativa con el estándar Matter sobre Wi-Fi",
+        "Más de 64 modos de escena y micrófono integrado para ritmo musical",
+        "Base superior táctil y flujo de 500 lúmenes"
+      ],
+      "pros": [
+        "Soporte Matter que unifica Apple Home, Alexa, Google y SmartThings",
+        "Efectos de gradiente multicolor mucho más vistosos que un RGB plano",
+        "100 lúmenes extra de techo luminoso frente a la Xiaomi"
+      ],
+      "cons": [
+        "Su brillo mínimo nocturno es más intenso que los 2 lm de Xiaomi",
+        "Estética más orientada a setup gaming o juvenil que a dormitorio clásico"
+      ],
+      "analysis": "La Govee Table Lamp 2 actualiza el concepto de lámpara cilíndrica añadiendo compatibilidad con Matter y LEDs direccionables RGBIC. Esto significa que puede mostrar varios tonos a la vez en vertical, creando degradados tipo puesta de sol o aurora boreal muy superiores al color único de la Xiaomi Mi Bedside Lamp 2. También sube hasta 500 lúmenes, lo que se agradece en dormitorios grandes. A cambio, su atenuación mínima no resulta tan discreta para dejarla encendida toda la noche junto a la almohada y su precio habitual es entre un 25% y un 40% superior.",
+      "queryES": "Govee Table Lamp 2 Matter",
+      "queryUS": "Govee Table Lamp 2 Matter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diseño, materiales y ergonomía nocturna de la Xiaomi Mi Bedside Lamp 2",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los modelos cilíndricos con base metálica de primera generación, la Mi Bedside Lamp 2 apuesta por un cuerpo monocasco de policarbonato blanco translúcido con unas dimensiones de 140 mm de diámetro por 200 mm de altura y un peso de 780 gramos. Al emitir luz por prácticamente el 90% de su superficie, elimina las sombras que proyectaban las bases opacas antiguas y reparte la claridad de manera uniforme sobre la mesita de noche.",
+        "El gran acierto ergonómico está en su panel táctil frontal vertical. En lugar de obligarte a buscar un botón diminuto en la base o a tantear la tapa superior, basta con pasar el dedo por el frontal: un toque en la parte baja enciende o apaga la lámpara, deslizar arriba o abajo regula el brillo de forma continua y pulsar el botón superior alterna entre blanco regulable, color sólido y modo fluido. Incluso a oscuras, un pequeño indicador LED guía la mano sin deslumbrar."
+      ],
+      "callout": {
+        "label": "Dato práctico de compra",
+        "text": "Si compras en España asegúrate de elegir la versión EU con clavija europea tipo C (220-240V en el adaptador), y si compras en México o EE. UU. verifica el adaptador US tipo A (aunque la fuente soporta 100-240V 50/60Hz, cambia el enchufe físico)."
+      }
+    },
+    {
+      "heading": "Fotometría real: por qué importan sus 2 lúmenes mínimos y los 1700K",
+      "level": 2,
+      "paragraphs": [
+        "Muchas bombillas y lámparas LED inteligentes anuncian un 1% de brillo que, en la práctica, sigue emitiendo entre 15 y 30 lúmenes, suficiente para iluminar media habitación y suprimir la producción de melatonina. En la Xiaomi Mi Bedside Lamp 2, el mínimo técnico de 2 lúmenes equivale aproximadamente a la claridad tenue de una vela lejana, perfecto como luz quitamiedos infantil o guía para levantarse de madrugada sin despertar a tu pareja.",
+        "Al máximo de potencia (9W de consumo eléctrico), entrega 400 lúmenes con un rango de temperatura de color que va desde 1700K (ámbar muy cálido tipo chimenea) hasta 6500K (blanco día). Con un CRI declarado de 80, no es una luminaria pensada para trabajos de precisión cromática ni para sustituir a un flexo de estudio de 800 lux, pero cumple con nota en lectura ocasional de mesita y en iluminación ambiental."
+      ]
+    },
+    {
+      "heading": "Conectividad Wi-Fi, Apple HomeKit y automatizaciones sin puente",
+      "level": 2,
+      "paragraphs": [
+        "La Xiaomi Mi Bedside Lamp 2 integra un módulo Wi-Fi IEEE 802.11 b/g/n de 2,4 GHz y Bluetooth 4.2 (usado únicamente para el emparejamiento inicial o como pasarela BLE en ciertos dispositivos Xiaomi). No es compatible con redes Wi-Fi de 5 GHz, por lo que durante la configuración inicial conviene desactivar temporalmente la banda de 5 GHz del router si usas el mismo SSID para ambas.",
+        "Su punto fuerte frente a lámparas económicas es el soporte nativo de Apple HomeKit: escaneando el código de 8 dígitos situado bajo la base desde la app Casa de iOS, queda vinculada al instante para controlarla con Siri y crear rutinas de encendido progresivo antes de que suene el despertador. También funciona de forma fluida con Amazon Alexa y Google Home vinculando la cuenta de Xiaomi Home (Mi Home)."
+      ]
+    },
+    {
+      "heading": "¿Para quién sí y para quién no conviene la Mi Bedside Lamp 2?",
+      "level": 2,
+      "paragraphs": [
+        "Conviene sin reservas a quienes buscan una lámpara de mesilla estética, silenciosa (cero zumbido eléctrico en reposo) y capaz de bajar a 2 lúmenes reales por menos de 50 euros o dólares, especialmente si utilizan iPhone/HomeKit y no quieren invertir en un puente Zigbee.",
+        "En cambio, debes descartarla si necesitas leer libros de letra pequeña durante horas —para eso es preferible un foco orientable o una lámpara de brazo articulado de al menos 600 lm y CRI 90— o si quieres una luz inalámbrica para mover por toda la casa, terreno donde la Philips Hue Go V2 con batería es superior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de instalar una lámpara inteligente de mesita",
+    "paragraphs": [
+      "Al colocar una lámpara Wi-Fi junto al cabecero, comprueba primero que la cobertura de 2,4 GHz llegue con al menos dos rayas de señal al dormitorio para evitar desconexiones en la nube. Si tu router está lejos, una lámpara Zigbee conectada a un puente cableado puede ofrecer mayor alcance en malla.",
+      "Por último, recuerda que cualquier lámpara táctil conectada consume alrededor de 0,5W en espera para mantener el chip Wi-Fi escuchando órdenes. Si la apagas desde un enchufe con interruptor de pared perderás el control por voz hasta volver a darle corriente, aunque la lámpara recordará su último estado si activas la opción de recuperación tras corte eléctrico en la app."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona la Xiaomi Mi Bedside Lamp 2 con Apple HomeKit sin comprar ningún hub?",
+      "answer": "Sí. Incluye certificación oficial de Apple HomeKit y un código de emparejamiento en la base. Solo necesitas conectarla a tu red Wi-Fi de 2,4 GHz desde la app Casa del iPhone para controlarla localmente con Siri."
+    },
+    {
+      "question": "¿Sirve para leer en la cama por la noche?",
+      "answer": "Sirve para lectura ligera de 20 a 30 minutos gracias a sus 400 lúmenes a 3000K–4000K si está colocada justo en la mesita junto al libro. Si lees durante horas todas las noches, un flexo direccional de 600–800 lm con CRI ≥ 90 fatiga menos la vista."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la versión Xiaomi y la Yeelight Bedside Lamp D2?",
+      "answer": "Ambas están fabricadas en el ecosistema Xiaomi/Yeelight, pero la Mi Bedside Lamp 2 tiene diseño cilíndrico alto (200 mm) con barra táctil frontal y alcanza 400 lm, mientras que la Yeelight D2 es más baja y redondeada (148 mm), se controla mediante toques en los laterales y ofrece 240 lm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "tabla-temperatura-color-kelvin-1800k-a-6500k"
+  ]
+}

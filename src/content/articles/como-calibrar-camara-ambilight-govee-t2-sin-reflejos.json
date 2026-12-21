@@ -1,0 +1,170 @@
+{
+  "id": 170,
+  "slug": "como-calibrar-camara-ambilight-govee-t2-sin-reflejos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiras-led-rgbic-y-ambilight-tv",
+  "title": "Cómo Calibrar un Sistema Ambilight con Cámara (Govee T2 / 3 Lite / 4D)",
+  "metaDescription": "Ajustes clave de saturación, balance de blancos, brillo relativo y colocación inferior vs superior para evitar falsos colores por reflejos de lámparas.",
+  "primaryKeyword": "como calibrar camara govee t2 ambilight",
+  "secondaryKeywords": [
+    "como calibrar camara govee t2 ambilight guia",
+    "como calibrar camara govee t2 ambilight calculo",
+    "como calibrar camara govee t2 ambilight consejos"
+  ],
+  "amazonBrandsModels": [
+    "Govee Envisual TV Backlight T2"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tira RGBIC + Cámara dual / ojo de pez",
+    "lumensRange": "450 – 900 lm de retroiluminación",
+    "kelvinRange": "Balance de blancos calibrado a 6500K",
+    "criOrIp": "60 LEDs/m (Govee T2) · IP20 interior",
+    "keyAlert": "Una lámpara de pie o ventana reflejada en el cristal del televisor hará que la tira trasera quede fija en blanco o amarillo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1459,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calibrar un sistema Ambilight con cámara (Govee T2, 3 Lite o Tapo/Nanoleaf 4D) sin falsos colores debes: apagar toda luz que se refleje en el panel durante el calibrado, meter los puntos de captura 2–3 cm hacia dentro del marco negro de la pantalla, bajar la saturación al 15–30% y ajustar el balance de blancos hasta que una escena oscura no tiña los LEDs de azul o rosa.",
+  "comparisonTable": {
+    "caption": "Valores de partida recomendados en la app según el sistema con cámara",
+    "headers": [
+      "Parámetro de calibración",
+      "Govee Envisual T2 (Doble lente)",
+      "Govee TV Backlight 3 Lite",
+      "Nanoleaf 4D"
+    ],
+    "rows": [
+      [
+        "Saturación recomendada",
+        "15% – 25% (evita rojos neón en pieles)",
+        "10% – 20%",
+        "Media / 50% (con compensación)"
+      ],
+      [
+        "Brillo relativo / Umbral negro",
+        "60% – 75% (apagado real en negros)",
+        "55% – 70%",
+        "Modo 4D Cinemático"
+      ],
+      [
+        "Posición óptima de la cámara",
+        "Superior centrada (contrapeso grueso)",
+        "Superior centrada (soporte gravitatorio)",
+        "Inferior sobre mueble o superior"
+      ],
+      [
+        "Margen interior de puntos",
+        "2–3 cm dentro del área activa",
+        "3–4 cm (por lente ojo de pez)",
+        "2–3 cm dentro de las esquinas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee Envisual TV Backlight T2 (H605C) para 55–65 pulgadas",
+      "badge": "Referencia Doble Cámara",
+      "bestFor": "Televisores de 55\" a 85\" que buscan la máxima precisión cromática y densidad de LEDs sin usar cajas HDMI",
+      "powerAndLumens": "24W (12V 2A) · 60 LEDs/m de alta densidad",
+      "kelvinAndCri": "RGBIC calibrable · Balance de blancos manual",
+      "protocolOrSocket": "Wi-Fi + Bluetooth · Enchufe EU (230V) o US (120V)",
+      "priceRange": "110–139 € / $",
+      "keySpecs": [
+        "Cámara dual con dos lentes independientes para mayor cobertura",
+        "Tira RGBIC de 60 LEDs/m (el doble que la T1 y 3 Lite)",
+        "Compatible con tecnología DreamView para sincronizar otras luces Govee",
+        "Soporte de contrapeso apto para paneles OLED ultrafinos"
+      ],
+      "pros": [
+        "Transiciones mucho más suaves y sin huecos gracias a los 60 LEDs/m",
+        "Funciona con apps nativas del Smart TV (Netflix, YouTube, TDT)",
+        "No limita señales HDMI 2.1 (4K 120Hz, VRR o Dolby Vision)"
+      ],
+      "cons": [
+        "El módulo de doble cámara es voluminoso sobre el marco superior",
+        "Exige 15 minutos de ajuste fino de balance de blancos al estrenarlo"
+      ],
+      "analysis": "La Govee Envisual T2 destaca frente a alternativas más baratas por dos factores físicos: su cámara dual divide el trabajo de lectura entre la mitad izquierda y derecha del panel para reducir la distorsión en esquinas, y su tira RGBIC duplica la densidad hasta alcanzar los 60 LEDs por metro. Eso permite que la luz proyectada sobre la pared trasera forme un halo continuo y preciso sin efecto 'dientes de sierra'. Al no depender de un puerto HDMI intermedio, resulta perfecta para televisores OLED o MiniLED conectados a consolas de nueva generación o reproductores integrados en el propio sistema del televisor.",
+      "queryES": "Govee Envisual TV Backlight T2 H605C",
+      "queryUS": "Govee Envisual TV Backlight T2 55-65"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Colocación de la cámara: arriba vs abajo y distancia al cristal",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de usuarios instala la cámara en el borde superior del televisor porque el contrapeso de modelos como el Govee T2 o el 3 Lite está diseñado para apoyarse en la parte trasera del panel. Sin embargo, si tienes una lámpara de techo, una ventana frontal o un flexo encendido en la sala, la cámara apuntando hacia abajo captará directamente el reflejo de esa lámpara sobre el cristal brillante del televisor.",
+        "Cuando el espacio bajo el televisor lo permite (por ejemplo, sobre un mueble bajo delante de la peana), montar la cámara mirando hacia arriba elimina casi todos los reflejos de lámparas de techo, aunque puede captar el brillo de una mesa clara o de la pantalla del móvil. En montajes superiores, inclina la lente ligeramente hacia el panel (unos 5 grados menos de lo que sugiere el tope) para que no capture la superficie del mueble ni alfombras claras frente al televisor."
+      ],
+      "bullets": [
+        "Limpia el polvo y las huellas de la lente con una microfibra antes de calibrar: una mínima mancha de grasa difumina la luz blanca sobre toda la imagen.",
+        "Si tu televisor es OLED ultrafino (menos de 5 mm de grosor en la zona superior), coloca un pequeño trozo de cinta de espuma entre el soporte y la trasera para que no bascule."
+      ]
+    },
+    {
+      "heading": "El truco de la pantalla de calibración y el recorte de esquinas",
+      "level": 2,
+      "paragraphs": [
+        "Durante el asistente de calibración en la app, el sistema te pide alinear 7 u 8 puntos sobre una fotografía en directo de tu televisor con los cuadrados naranjas de guía (o un vídeo de YouTube con bloques de colores en las esquinas). El error habitual es situar los puntos exactamente en el borde físico del marco negro del televisor.",
+        "Si dejas los puntos pegados al borde, cualquier película en formato panorámico 21:9 (con franjas negras arriba y abajo) o una ligera vibración hará que la cámara lea el bisel plástico negro o el reflejo de la pared. Arrastra los puntos superiores e inferiores entre 2 y 3 centímetros hacia el interior de la zona activa de imagen. De este modo, las tiras trasera superior e inferior seguirán reaccionando con viveza incluso en cine panorámico."
+      ],
+      "callout": {
+        "label": "Vídeo de calibración sin cuadrados físicos",
+        "text": "En lugar de pegar los bloques de espuma naranja en la pantalla, busca en YouTube el vídeo 'Govee Calibration Screen' a pantalla completa con la habitación totalmente a oscuras: es más rápido, preciso y no deja restos de adhesivo en el panel."
+      }
+    },
+    {
+      "heading": "Saturación, balance de blancos y brillo relativo sin falsos rojos",
+      "level": 2,
+      "paragraphs": [
+        "Por defecto, la cámara viene con la saturación alta y el balance de blancos neutro, lo que provoca dos fallos clásicos: las caras humanas o escenas en interiores cálidos disparan la tira trasera en rojo intenso o naranja neón, y las escenas nocturnas en gris oscuro se tiñen de azul eléctrico o violeta.",
+        "Para corregirlo, pon un vídeo de prueba con fondo gris neutro o nieve blanca y abre el deslizador de Balance de Blancos (White Balance) en la app. Desplázalo suavemente hacia el extremo azulado si los LEDs se ven rosados/rojizos, o hacia el extremo cálido si los negros se ven azulados. Después, baja la Saturación a un rango entre el 15% y el 25%. Este ajuste hace que los colores del cielo, la hierba y la piel coincidan con la tonalidad real de la película en lugar de parecer una discoteca."
+      ]
+    },
+    {
+      "heading": "Brillo relativo y modo 'Part' vs 'All' en escenas oscuras",
+      "level": 2,
+      "paragraphs": [
+        "Un problema molesto en televisores OLED es que, cuando la pantalla queda completamente en negro entre escenas, la tira LED sigue emitiendo un tenue resplandor azulado porque la cámara detecta luz residual de la habitación. Para evitarlo, ajusta el Brillo Relativo (Relative Brightness) alrededor del 65% y activa el umbral de apagado en negros si tu modelo (como la 3 Lite o la T2 con firmware actualizado) lo incluye.",
+        "Por último, selecciona siempre el modo de vídeo 'Part' (por segmentos) en lugar de 'All' (color promedio único para toda la tira) y elige 'Movie' (película) en lugar de 'Game' si notas parpadeos bruscos en planos de transición rápida. El modo Movie añade unos milisegundos de suavizado que hacen mucho más descansado el visionado nocturno."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene cambiar a un sistema HDMI Sync Box frente a cámara",
+    "paragraphs": [
+      "Los sistemas con cámara como Govee T2 o Nanoleaf 4D son la mejor opción si ves casi todo tu contenido mediante las aplicaciones integradas del Smart TV (Netflix, Prime Video, Disney+, TDT) o si tienes una sala sin reflejos directos sobre la pantalla. Su instalación lleva 20 minutos y cuesta menos de la mitad que una caja HDMI 2.1.",
+      "Sin embargo, si ves la televisión con las persianas abiertas de día o tienes una ventana justo enfrente del televisor, ninguna calibración por software podrá ignorar el reflejo del cielo en el cristal. En ese escenario concreto, y siempre que uses un reproductor externo (Apple TV, Nvidia Shield, consola PS5/Xbox), una caja HDMI Sync Box leerá la señal digital pura sin verse afectada por la luz de la habitación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mis LEDs se ponen azules cuando la pantalla está totalmente negra?",
+      "answer": "Ocurre porque el sensor de la cámara amplifica la ganancia ISO en oscuridad y capta luz residual del salón o el tono azulado natural del retroiluminado LCD del televisor. Baja el brillo relativo al 60–65% y ajusta ligeramente el balance de blancos hacia el lado cálido."
+    },
+    {
+      "question": "¿Es mejor el modo Movie o el modo Game en Govee T2?",
+      "answer": "El modo Movie aplica un filtro de suavizado temporal que evita destellos incómodos cuando hay cortes rápidos de cámara. Reserva el modo Game únicamente para videojuegos frenéticos de disparos o carreras donde quieras respuesta instantánea."
+    },
+    {
+      "question": "¿Puedo usar el Ambilight con una barra de sonido debajo del televisor?",
+      "answer": "Sí. Si instalas la cámara arriba, la barra de sonido no interfiere en absoluto. Si prefieres montaje inferior, la cámara debe colocarse por delante o encima de la barra de sonido para que la carcasa de la barra no tape el tercio inferior del televisor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiras-led-inteligentes-rgbic",
+    "mejores-tiras-led-cob-24v-sin-puntos",
+    "govee-envisual-t2-h605c-analisis-opiniones",
+    "mejores-sistemas-ambilight-tv-cualquier-televisor"
+  ]
+}

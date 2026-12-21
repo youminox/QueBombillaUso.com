@@ -1,0 +1,168 @@
+{
+  "id": 59,
+  "slug": "normativa-iluminacion-oficinas-comercios-talleres-lux",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Normativa de Iluminación en Oficinas, Locales y Talleres (Lux Mínimos)",
+  "metaDescription": "Resumen práctico de niveles mínimos obligatorios según UNE-EN 12464-1 (España/UE) y NOM-025-STPS (México/Latam) por puesto de trabajo.",
+  "primaryKeyword": "normativa iluminacion oficinas locales lux une 12464",
+  "secondaryKeywords": [
+    "normativa iluminacion oficinas locales lux une 12464 guia",
+    "normativa iluminacion oficinas locales lux une 12464 calculo",
+    "normativa iluminacion oficinas locales lux une 12464 consejos"
+  ],
+  "amazonBrandsModels": [
+    "UNI-T UT383BT Luxómetro Digital"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "UNE-EN 12464-1 · NOM-025-STPS",
+    "lumensRange": "100 – 1000 lux según tarea",
+    "kelvinRange": "3000K – 5000K (4000K estándar)",
+    "criOrIp": "CRI ≥ 80 · UGR ≤ 19–25",
+    "keyAlert": "Medir en lux con una app de móvil da errores de ±40 %; para inspecciones o proyectos usa un luxómetro calibrado."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1108,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La normativa vigente de iluminación en lugares de trabajo (UNE-EN 12464-1 en España/UE y NOM-025-STPS en México/Latinoamérica) establece un mínimo de 500 lux sobre el plano de trabajo en oficinas y aulas, 300 lux en áreas de venta comercial o talleres generales, 750 lux en dibujo técnico o inspección y 100–150 lux en pasillos y almacenes de tránsito.",
+  "comparisonTable": {
+    "caption": "Niveles mínimos de iluminancia (lux), UGR máximo y CRI exigidos por zona de actividad",
+    "headers": [
+      "Espacio / Puesto de trabajo",
+      "Iluminancia mantenida (Em)",
+      "UGR máx.",
+      "CRI mínimo (Ra)",
+      "Referencia normativa"
+    ],
+    "rows": [
+      [
+        "Oficinas, escritura, PC y CAD",
+        "500 lux (750 lux en CAD)",
+        "UGR ≤ 19",
+        "Ra ≥ 80",
+        "UNE-EN 12464-1 / NOM-025"
+      ],
+      [
+        "Comercios y zona de cajas",
+        "300 lux (500 lux en caja)",
+        "UGR ≤ 22 (19 caja)",
+        "Ra ≥ 80 (90 moda)",
+        "UNE-EN 12464-1"
+      ],
+      [
+        "Talleres mecánicos / carpintería",
+        "300 – 500 lux",
+        "UGR ≤ 22",
+        "Ra ≥ 80",
+        "UNE-EN 12464-1 / RD 486/97"
+      ],
+      [
+        "Electrónica de precisión / laboratorio",
+        "750 – 1000 lux",
+        "UGR ≤ 16–19",
+        "Ra ≥ 80–90",
+        "UNE-EN 12464-1 / NOM-025"
+      ],
+      [
+        "Pasillos, escaleras y almacenes",
+        "100 – 150 lux",
+        "UGR ≤ 25",
+        "Ra ≥ 40–80",
+        "RD 486/97 / NOM-025-STPS"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UNI-T UT383BT Luxómetro Digital Bluetooth",
+      "badge": "Herramienta Esencial de Medición",
+      "bestFor": "Instaladores eléctricos, técnicos de prevención, responsables de mantenimiento y oficinas que verifican lux reales",
+      "powerAndLumens": "Rango 0 a 199.900 lux (0 a 18.500 Fc)",
+      "kelvinAndCri": "Sensor fotodiodo de silicio con filtro espectral",
+      "protocolOrSocket": "Pilas 3×AAA · Bluetooth 4.0 (app iENV)",
+      "priceRange": "25–38 € / $",
+      "keySpecs": [
+        "Precisión de ±4 % hasta 10.000 lux con muestreo rápido cada 0,5 segundos",
+        "Conectividad Bluetooth para registrar lecturas en cuadrícula desde el móvil",
+        "Pantalla LCD retroiluminada con retención de datos (HOLD) y valores MAX/MIN",
+        "Conversión instantánea entre lux (lx) y foot-candles (Fc)"
+      ],
+      "pros": [
+        "Mucho más fiable que las aplicaciones de cámara de teléfono móvil",
+        "Precio muy asequible para auditorías previas a inspecciones de trabajo",
+        "Compacto y ligero para llevar en el maletín de herramientas"
+      ],
+      "cons": [
+        "No incluye certificado de calibración ENAC de laboratorio (es uso de campo)",
+        "El sensor fijo en el cuerpo exige mantener la mano fuera de la sombra al medir"
+      ],
+      "analysis": "Calcular lúmenes sobre el papel con software como DIALux está muy bien, pero la suciedad de las luminarias, el color oscuro de una estantería o la sombra de un tabique pueden dejar un puesto de oficina en 340 lux cuando la ley exige 500 lux. El UNI-T UT383BT es el luxómetro de bolsillo más práctico de Amazon para comprobar en diez minutos si tu local, taller u oficina cumple con la normativa antes de pasar una inspección. Su fotocélula responde con rapidez en iluminación LED de 2700K a 6500K y la conexión Bluetooth permite guardar mediciones por zonas sin ir anotando cifras en papel.",
+      "queryES": "UNI-T UT383BT luxometro digital",
+      "queryUS": "UNI-T UT383BT digital lux meter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencias entre el RD 486/1997, la UNE-EN 12464-1 y la NOM-025-STPS",
+      "level": 2,
+      "paragraphs": [
+        "En España, el marco legal obligatorio mínimo parte del Real Decreto 486/1997 sobre lugares de trabajo, que fija exigencias básicas (100 lux para exigencias visuales bajas, 200 lux moderadas, 500 lux altas y 1000 lux muy altas). Para concretar cada actividad moderna, los técnicos de prevención aplican la norma europea UNE-EN 12464-1 (actualizada en 2021), que además de lux exige uniformidad, límite de deslumbramiento UGR y reproducción cromática mínima Ra.",
+        "En México y gran parte de Latinoamérica se aplica la norma oficial NOM-025-STPS-2008 (junto a reglamentos equivalentes como el RETILAP en Colombia). Aunque las nomenclaturas cambian ligeramente, los valores prácticos coinciden casi al milímetro: 300 lux para tareas visuales moderadas o comercio, 500 lux para oficinas con cómputo y 750–1000 lux para inspección fina."
+      ],
+      "bullets": [
+        "Iluminancia mantenida (Em): es el nivel mínimo por debajo del cual nunca debe caer la instalación tras años de uso y polvo.",
+        "Factor de uniformidad (Uo): en oficinas debe ser ≥ 0,60 para evitar zonas muy brillantes junto a rincones oscuros.",
+        "Zona circundante inmediata: una franja de 0,5 m alrededor de la mesa puede bajar un escalón (p. ej. 300 lux si la mesa tiene 500 lux)."
+      ],
+      "callout": {
+        "label": "Cómo medir correctamente en una inspección",
+        "text": "Coloca el luxómetro apoyado en horizontal sobre la superficie real de la mesa o banco de trabajo (a unos 75–85 cm del suelo), sin hacer sombra con tu cuerpo y con las persianas bajadas si evalúas la instalación nocturna."
+      }
+    },
+    {
+      "heading": "Cómo calcular cuántos paneles o luminarias LED necesitas para cumplir los lux",
+      "level": 2,
+      "paragraphs": [
+        "Una aproximación rápida y fiable para locales con techo estándar de 2,7 a 3 metros de altura y paredes claras consiste en calcular los lúmenes totales brutos necesarios multiplicando los metros cuadrados por los lux objetivo y dividiendo por un factor de utilización y mantenimiento combinado (habitualmente entre 0,55 y 0,65).",
+        "Por ejemplo, para una oficina de 40 m² que debe alcanzar 500 lux mantenidos: 40 m² × 500 lux = 20.000 lúmenes útiles en plano de trabajo. Dividiendo entre 0,60 obtenemos 33.333 lúmenes totales emitidos por las luminarias. Si instalas paneles Philips 60×60 de 3600 lm cada uno, necesitarás 33.333 ÷ 3.600 ≈ 9,25, es decir, 9 o 10 paneles repartidos en cuadrícula simétrica."
+      ]
+    },
+    {
+      "heading": "Iluminación de emergencia y eficiencia energética (CTE DB-HE3)",
+      "level": 2,
+      "paragraphs": [
+        "Además de los lux de trabajo, cualquier local comercial, oficina o taller abierto al público debe cumplir con el alumbrado de emergencia de evacuación: mínimo 1 lux a nivel del suelo en las rutas de salida y al menos 5 lux en los cuadros eléctricos y equipos contra incendios (extintores y pulsadores de alarma), con autonomía mínima de 1 hora tras corte de red.",
+        "En España también aplica el Documento Básico HE3 del Código Técnico de la Edificación, que limita la potencia eléctrica máxima instalada por metro cuadrado (VEEI) y exige aprovechamiento de luz natural mediante sensores crepusculares o regulación en las filas de luminarias cercanas a ventanas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos lux son obligatorios en una oficina con ordenadores?",
+      "answer": "Tanto la norma europea UNE-EN 12464-1 como los criterios técnicos habituales en Latinoamérica establecen 500 lux mantenidos sobre el plano de trabajo de la mesa, acompañados de un límite de deslumbramiento UGR ≤ 19 y un índice de reproducción cromática CRI ≥ 80."
+    },
+    {
+      "question": "¿Sirve una aplicación del móvil para medir si mi taller cumple la normativa?",
+      "answer": "Solo sirve como orientación muy aproximada. Los sensores de luz ambiental de los teléfonos móviles no tienen corrector de coseno ni calibración espectral para LEDs, por lo que pueden arrojar desviaciones del 30 % al 50 %. Para verificar un local o taller es imprescindible un luxómetro digital dedicado."
+    },
+    {
+      "question": "¿Qué temperatura de color exige la normativa en oficinas y comercios?",
+      "answer": "La normativa no impone un único grado Kelvin obligatorio, pero recomienda blanco neutro (4000K) en oficinas, laboratorios y talleres por su equilibrio entre alerta y naturalidad, mientras que en comercios de moda o hostelería suele emplearse 3000K con CRI ≥ 90 para realzar tejidos y productos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "mejores-lamparas-led-cultivo-plantas-interior",
+    "mejores-luces-streaming-elgato-key-light-logitech-litra",
+    "mejores-paneles-led-cultivo-sansi-spider-farmer-mars-hydro"
+  ]
+}

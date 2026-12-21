@@ -1,0 +1,255 @@
+{
+  "id": 125,
+  "slug": "mejores-bombillas-led-g9-regulables-sin-parpadeo",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Mejores Bombillas LED G9 Compactas Sin Parpadeo y Regulables",
+  "metaDescription": "Qué bombillas LED G9 de base cerámica caben en tulipas estrechas sin sobrecalentarse ni parpadear: análisis de modelos de 3W a 7W en Amazon.",
+  "primaryKeyword": "mejores bombillas led g9 sin parpadeo",
+  "secondaryKeywords": [
+    "mejores bombillas led g9 sin parpadeo amazon",
+    "mejores bombillas led g9 sin parpadeo opiniones",
+    "mejores bombillas led g9 sin parpadeo especificaciones"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Casquillo Bipín G9 (separación 9 mm · 220-240V / 110-127V)",
+    "lumensRange": "320 – 650 lm (equiv. halógena 30W–60W)",
+    "kelvinRange": "2700K – 3000K / 4000K",
+    "criOrIp": "CRI ≥ 80–90 · Base cerámica disipadora",
+    "keyAlert": "Mide el diámetro y largo de tu tulipa antes de comprar: muchas LED G9 miden 16–18 mm de ancho y 50–55 mm de largo frente a los 13 × 42 mm de una halógena."
+  },
+  "amazonBrandsModels": [
+    "Garza Bombilla LED G9 4W Cerámica",
+    "OSRAM LED Pin G9 3.8W",
+    "Paulmann LED G9 Regulable 2700K",
+    "V-TAC G9 LED CRI 80+"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "10 min de lectura",
+  "wordCount": 1917,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores bombillas LED G9 sin parpadeo combinan cuerpo de cerámica blanca (mejor disipación térmica que la silicona blanda) con un driver IC de corriente constante. Para tulipas estrechas destacan la OSRAM LED Pin G9 3.8W (470 lm, compacta) y la Garza G9 4W Cerámica (400 lm); si buscas regulación suave sin zumbidos con dimmer LED, la Paulmann LED G9 Regulable 2700K es la opción más estable del catálogo de Amazon.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de las mejores bombillas LED G9 en Amazon",
+    "headers": [
+      "Modelo",
+      "Potencia y flujo",
+      "Medidas (Ø × L)",
+      "Regulable",
+      "Cuerpo / CRI"
+    ],
+    "rows": [
+      [
+        "OSRAM LED Pin G9 3.8W",
+        "3.8W · 470 lm (124 lm/W)",
+        "18 × 52 mm",
+        "No (versión estándar)",
+        "Vidrio / CRI ≥ 80"
+      ],
+      [
+        "Garza LED G9 4W Cerámica",
+        "4W · 400 lm (100 lm/W)",
+        "16 × 50 mm",
+        "No",
+        "Cerámica + PC / CRI ≥ 80"
+      ],
+      [
+        "Paulmann LED G9 Regulable",
+        "4.8W · 470 lm (98 lm/W)",
+        "18 × 58 mm",
+        "Sí (Triac RC)",
+        "Cerámica + vidrio / CRI ≥ 80"
+      ],
+      [
+        "V-TAC G9 LED 4.5W Cerámica",
+        "4.5W · 470 lm (104 lm/W)",
+        "15.5 × 51 mm",
+        "No (hay versión dimmable)",
+        "Cerámica / CRI ≥ 80"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OSRAM LED Pin G9 3.8W",
+      "badge": "Mejor Eficiencia y Fiabilidad",
+      "bestFor": "Lámparas de salón, apliques de pared y sustituir halógenas de 40W sin regulador",
+      "powerAndLumens": "3.8W · 470 lm (124 lm/W)",
+      "kelvinAndCri": "2700K · CRI ≥ 80",
+      "protocolOrSocket": "G9 · 220–240V AC (versión 120V en América)",
+      "priceRange": "12–18 € / $ (pack de 2–3 uds)",
+      "keySpecs": [
+        "Eficacia real de 124 lm/W (clase energética E nueva etiqueta)",
+        "Ángulo de apertura omnidireccional de 300°",
+        "Encendido instantáneo (< 0,2 s) sin parpadeo visible",
+        "Vida útil nominal de 15.000 horas y 100.000 ciclos"
+      ],
+      "pros": [
+        "Reparto de luz muy uniforme en 300° gracias a su cápsula de vidrio",
+        "Calor muy contenido para 470 lúmenes reales",
+        "Excelente consistencia de tono 2700K entre unidades del mismo pack"
+      ],
+      "cons": [
+        "No es regulable en esta variante de 3.8W",
+        "Sus 18 mm de diámetro pueden ir justos en tulipas de vidrio muy estrechas"
+      ],
+      "analysis": "La OSRAM LED Pin G9 3.8W (comercializada también bajo marca Ledvance en Europa) resuelve el problema habitual de las G9 económicas: la caída prematura de flujo luminoso y el tinte verdoso. Entrega 470 lúmenes reales —equivalentes a una halógena de 40W— consumiendo apenas 3.8W, lo que supone un ahorro eléctrico superior al 90% y menos de 0,15 € al mes con 4 horas de uso diario. Su cápsula transparente permite que el haz de 300° ilumine por completo tulipas esféricas o pantallas textiles sin proyectar sombras oscuras en la base, manteniendo un driver estable libre de parpadeo perceptible en cámara.",
+      "queryES": "OSRAM LED Pin G9 3.8W 470 lm",
+      "queryUS": "OSRAM LED Pin G9 2700K"
+    },
+    {
+      "name": "Garza Bombilla LED G9 4W Cerámica",
+      "badge": "Mejor Calidad-Precio en Base Cerámica",
+      "bestFor": "Plafones múltiples de 4 a 8 luces y apliques cerrados con poca ventilación",
+      "powerAndLumens": "4W · 400 lm (100 lm/W)",
+      "kelvinAndCri": "3000K / 4000K · CRI ≥ 80",
+      "protocolOrSocket": "G9 · 220–240V AC",
+      "priceRange": "14–19 € (pack de 5 o 6 uds)",
+      "keySpecs": [
+        "Base cerámica de alta conductividad térmica",
+        "Diámetro compacto de 16 mm y longitud de 50 mm",
+        "Difusor de policarbonato resistente a golpes",
+        "Disponible en blanco cálido 3000K y neutro 4000K"
+      ],
+      "pros": [
+        "La cerámica disipa mucho mejor el calor del driver en tulipas cerradas",
+        "Diámetro de 16 mm compatible con la mayoría de lámparas de araña",
+        "Precio por unidad muy competitivo en multipacks"
+      ],
+      "cons": [
+        "Modelo no compatible con reguladores de intensidad",
+        "La base cerámica opaca bloquea ligeramente la luz hacia el casquillo"
+      ],
+      "analysis": "En luminarias con seis u ocho casquillos G9 juntos, el calor acumulado dentro de las tulipas es el enemigo número uno de la electrónica LED. La Garza G9 4W apuesta por un cuerpo inferior de cerámica sinterizada que actúa como disipador pasivo hacia el aire circundante, protegiendo el condensador interno y alargando su vida útil frente a los modelos recubiertos íntegramente de silicona blanda. Con 16 mm de diámetro entra sin forzar en la mayoría de casquillos metálicos estrechos y ofrece 400 lúmenes limpios sin zumbidos ni parpadeos molestos.",
+      "queryES": "Garza Bombilla LED G9 4W Ceramica",
+      "queryUS": "G9 LED bulb 4W ceramic base flicker free"
+    },
+    {
+      "name": "Paulmann LED G9 Regulable 2700K",
+      "badge": "Mejor Opción Regulable (Dimmable)",
+      "bestFor": "Lámparas de comedor o dormitorio con regulador de pared LED (Triac RC)",
+      "powerAndLumens": "4.8W · 470 lm (98 lm/W)",
+      "kelvinAndCri": "2700K · CRI ≥ 80",
+      "protocolOrSocket": "G9 · 230V AC · Regulable corte de fase descendente",
+      "priceRange": "11–15 € / $ (unidad)",
+      "keySpecs": [
+        "Electrónica específica para regulación sin flicker del 10% al 100%",
+        "Base cerámica combinada con cápsula protectora",
+        "Luz cálida 2700K homogénea en todo el rango de regulación",
+        "Certificación alemana de compatibilidad con dimmers estándar"
+      ],
+      "pros": [
+        "Regulación progresiva sin saltos ni parpadeo al bajar intensidad",
+        "No emite zumbido eléctrico (coil whine) en dimmers de calidad",
+        "Acabado robusto diseñado para uso prolongado"
+      ],
+      "cons": [
+        "Longitud de 58 mm: verifica holgura en tulipas cortas",
+        "Precio por unidad superior al de modelos no regulables"
+      ],
+      "analysis": "Conseguir una bombilla G9 regulable que no parpadee ni zumbe al bajar del 40% de intensidad es un reto técnico porque el diminuto casquillo apenas deja espacio para un driver dimmable filtrado. Paulmann resuelve este cuello de botella en su G9 de 4.8W integrando un circuito optimizado para reguladores de corte de fase descendente (RC / trailing-edge), logrando transiciones suaves hasta aproximadamente el 10% de flujo sin destellos estroboscópicos. Su único peaje es una longitud de 58 mm —16 mm más larga que una halógena clásica—, por lo que conviene medir la profundidad de la tulipa antes de pedir varias unidades.",
+      "queryES": "Paulmann LED G9 regulable 2700K",
+      "queryUS": "Paulmann LED G9 dimmable 2700K"
+    },
+    {
+      "name": "V-TAC G9 LED CRI 80+ 4.5W Cerámica",
+      "badge": "Más Compacta para Tulipas Estrechas",
+      "bestFor": "Apliques pequeños, campanas y luminarias con cuello de 16 mm",
+      "powerAndLumens": "4.5W · 470 lm (104 lm/W)",
+      "kelvinAndCri": "3000K / 4000K / 6400K · CRI ≥ 80",
+      "protocolOrSocket": "G9 · 220–240V AC",
+      "priceRange": "12–16 € (pack de 5 uds)",
+      "keySpecs": [
+        "Diámetro ultra estrecho de 15,5 mm",
+        "Chips SMD2835 sobre soporte cerámico de 360°",
+        "Factor de potencia > 0,5 y encendido instantáneo",
+        "Amplia variedad de temperaturas de color disponibles"
+      ],
+      "pros": [
+        "Su perfil de 15,5 mm cabe donde las cápsulas de 18 mm tocan el vidrio",
+        "Buena relación lúmenes/precio en multipacks",
+        "Disipación cerámica sin amarilleamiento de silicona"
+      ],
+      "cons": [
+        "La versión estándar de 4.5W no admite dimmer",
+        "El CRI 80+ es correcto para pasillos y salones, aunque justo para tocadores"
+      ],
+      "analysis": "Cuando una tulipa de cristal opal tiene la boca estrecha, dos milímetros marcan la diferencia entre instalar la bombilla o tener que devolver el pedido. La V-TAC G9 de 4.5W en formato cerámico recorta su diámetro a apenas 15,5 mm manteniendo 470 lúmenes de salida en 360°. Al sustituir el encapsulado de gel de silicona —que tiende a volverse opaco y marrón tras un año de calor— por cerámica y cubierta rígida, conserva el flujo luminoso estable y evita el parpadeo típico de las G9 baratas sin condensador de filtrado.",
+      "queryES": "V-TAC G9 LED 4.5W ceramica",
+      "queryUS": "V-TAC G9 LED ceramic 4.5W"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las bombillas G9 baratas parpadean y se queman rápido",
+      "level": 2,
+      "paragraphs": [
+        "El casquillo G9 nació para lámparas halógenas de 230V (o 120V en América) de tamaño minúsculo, apenas 13 × 42 mm. Al miniaturizar un driver LED dentro de ese volumen tan reducido, los fabricantes económicos suelen eliminar el condensador electrolítico de filtrado y usan un simple puente rectificador con resistencia limitadora. El resultado es un parpadeo invisible a simple vista al 100% de modulación a 100 Hz (en redes de 50 Hz) o 120 Hz (en redes de 60 Hz) que provoca fatiga ocular, dolores de cabeza y rayas negras al grabar vídeo con el móvil.",
+        "Además del flicker, la disipación térmica es crítica. Una bombilla encapsulada en silicona transparente retiene el calor en torno a los diodos SMD y la placa de circuito, superando con facilidad los 95 °C dentro de una tulipa cerrada. Los modelos con base cerámica y driver IC de corriente constante evacuan mucho mejor esa energía térmica, reduciendo el estrés eléctrico y evitando que la bombilla empiece a titilar a los tres meses."
+      ],
+      "bullets": [
+        "Prueba rápida del móvil: apunta la cámara en modo vídeo a 60 fps hacia la bombilla encendida; si ves bandas oscuras desplazándose, tiene alto parpadeo.",
+        "Huye de modelos sin marca que prometen 7W o 9W en tamaño miniatura: suelen sobrecalentarse y perder el 40% de luz en pocos meses."
+      ]
+    },
+    {
+      "heading": "Cómo medir tu tulipa y el regulador antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al pasar de halógena G9 a LED G9 es asumir que todas tienen el mismo tamaño. Una halógena clásica mide unos 13 mm de ancho por 42 mm de largo, mientras que la mayoría de LED G9 fiables oscilan entre 15,5 y 18,5 mm de diámetro y entre 48 y 58 mm de longitud. Antes de comprar, introduce un metro o pie de rey en la boca de la tulipa: si el diámetro interior libre es menor de 19 mm, descarta cualquier cápsula de 18 mm y ve directo a formatos de 15,5–16 mm.",
+        "Si tu lámpara está controlada por un regulador de pared antiguo pensado para halógenas (carga mínima de 40W o 60W), recuerda que cuatro bombillas LED G9 de 4W suman solo 16W. Ese consumo inferior al umbral mínimo del dimmer provoca parpadeos continuos o que las bombillas queden tenuemente encendidas al apagarlas; en ese caso necesitarás sustituir el mecanismo por un regulador LED de corte de fase descendente (RC) con carga mínima de 3–5W."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si una sola bombilla G9 de un plafón parpadea estando el interruptor apagado, tienes retorno de corriente o piloto luminoso en el interruptor; instalar un condensador antiparpadeo en paralelo resuelve el problema."
+      }
+    },
+    {
+      "heading": "Diferencias entre G9 de 220–240V (España/Cono Sur) y 110–127V (México/EE. UU.)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la distancia entre los dos lazos o pines metálicos es siempre de 9 mm en todo el mundo, la tensión de alimentación no es universal en las bombillas G9 porque carecen de espacio para fuentes conmutadas multivoltaje complejas. Una G9 comprada en Amazon.es (220–240V 50Hz) alumbrará muy tenue o ni siquiera encenderá en una red de 120V en México, Colombia o Estados Unidos.",
+        "A la inversa, conectar una G9 de 120V comprada en Amazon.com en una instalación europea o argentina de 230V quemará el driver al instante. Revisa siempre la serigrafía del cuerpo cerámico antes de instalarlas si has importado la lámpara."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu bombilla LED G9 sin equivocarte",
+    "paragraphs": [
+      "Define primero la potencia real necesaria: entre 3.5W y 5W (400–470 lm) sustituyen con exactitud a una halógena G9 de 40W, que es la más habitual en salones, dormitorios y baños. Si tu lámpara lleva seis o más bombillas, prioriza modelos de 3.8W–4W en 2700K o 3000K para no saturar la estancia ni generar calor excesivo.",
+      "Elige base cerámica frente a silicona blanda siempre que vayas a encerrar la bombilla en una tulipa de cristal o alabastro, y reserva la versión regulable (como la Paulmann 4.8W) únicamente si ya dispones de un dimmer compatible con carga LED."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una bombilla LED G9 de 5W donde había una halógena de 40W?",
+      "answer": "Sí, sin ningún problema. La etiqueta de máximo 40W en el portalámparas se refiere al límite térmico y eléctrico del casquillo. Una LED G9 de 4W o 5W consume ocho veces menos corriente y genera una fracción mínima del calor de la halógena."
+    },
+    {
+      "question": "¿Por qué mis bombillas LED G9 se quedan ligeramente encendidas al apagar la luz?",
+      "answer": "Suele ocurrir por tensión inducida en cables paralelos largos o porque el interruptor de pared tiene un piloto LED indicador que deja pasar una microcorriente. Cambiar a bombillas con mejor driver o añadir una pequeña carga resistiva/capacitiva antiparpadeo en el plafón lo soluciona."
+    },
+    {
+      "question": "¿Qué es mejor para G9: cubierta de silicona o base cerámica?",
+      "answer": "La base cerámica con cubierta de policarbonato o vidrio es muy superior. La silicona blanda actúa como aislante térmico, retiene el calor sobre los chips LED y acaba amarilleando y agrietándose en pocos meses."
+    },
+    {
+      "question": "¿Cuántos lúmenes equivalen a una halógena G9 de 40W?",
+      "answer": "Una halógena G9 de 40W entrega entre 450 y 500 lúmenes. Por tanto, cualquier LED G9 de 400 a 480 lm (habitualmente entre 3.8W y 5W) te dará prácticamente la misma cantidad de luz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "cuantos-lumenes-por-metro-cuadrado-necesita-cada-habitacion"
+  ]
+}

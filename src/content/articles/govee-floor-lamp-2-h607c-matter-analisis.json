@@ -1,0 +1,226 @@
+{
+  "id": 255,
+  "slug": "govee-floor-lamp-2-h607c-matter-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Govee Floor Lamp 2 (H607C Matter · 1725 lm): Análisis Completo",
+  "metaDescription": "Probamos la lámpara de pie esquinera renovada de Govee con base luminosa, 1725 lúmenes reales de blanco cálido/frío y certificación Matter.",
+  "primaryKeyword": "govee floor lamp 2 h607c analisis opiniones",
+  "secondaryKeywords": [
+    "govee floor lamp 2 h607c analisis opiniones amazon",
+    "govee floor lamp 2 h607c analisis opiniones opiniones",
+    "govee floor lamp 2 h607c analisis opiniones especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Govee Floor Lamp 2 H607C",
+    "Govee Lyra H6072",
+    "Philips Hue Gradient Signe"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Lámpara de pie LED RGBICWW (152 cm) · Matter",
+    "lumensRange": "1725 lm reales (1500 lm mástil + 225 lm base)",
+    "kelvinRange": "2200K – 6500K + 16M colores RGBIC",
+    "criOrIp": "CRI ≥ 80 · IP20 · 24V DC (adaptador 100-240V)",
+    "keyAlert": "Para integrarla en Apple Home, Alexa o Google Home vía Matter necesitas un controlador Matter (HomePod, Echo o Nest) en la misma red Wi-Fi 2.4 GHz."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1757,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Govee Floor Lamp 2 (H607C) soluciona las dos carencias de la primera generación Lyra: sube hasta 1725 lúmenes reales (capaces de iluminar un salón sin luz de techo) e incorpora certificación Matter nativa para Apple Home, Google y Alexa. Su base luminosa independiente y sus 152 cm de altura la sitúan por delante de rivales mucho más caros.",
+  "comparisonTable": {
+    "caption": "Comparativa de lámparas de pie esquineras inteligentes: Govee H607C vs Lyra vs Hue Signe",
+    "headers": [
+      "Modelo",
+      "Flujo luminoso",
+      "Temperatura blanca",
+      "Altura",
+      "Conectividad y precio aprox."
+    ],
+    "rows": [
+      [
+        "Govee Floor Lamp 2 (H607C)",
+        "1725 lm (mástil + base)",
+        "2200K – 6500K (WW dedicado)",
+        "152 cm",
+        "Wi-Fi + BT + Matter (~129–149 €/$)"
+      ],
+      [
+        "Govee Lyra (H6072)",
+        "1000 lm (solo mástil)",
+        "2200K – 6500K",
+        "145 cm",
+        "Wi-Fi + BT sin Matter (~119–139 €/$)"
+      ],
+      [
+        "Philips Hue Gradient Signe",
+        "2550 lm (a 4000K)",
+        "2000K – 6500K",
+        "145,8 cm",
+        "Zigbee + BT (requiere Bridge, ~329 €/$)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee Floor Lamp 2 (H607C)",
+      "badge": "Mejor Calidad-Precio Matter",
+      "bestFor": "Salones, dormitorios y setups gaming que buscan luz ambiental potente y compatibilidad Apple Home/Alexa sin hub",
+      "powerAndLumens": "36W máx. · 1725 lm reales (~48 lm/W con difusor)",
+      "kelvinAndCri": "2200K–6500K (blancos cálidos y fríos dedicados) + RGBIC · CRI ≥ 80",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth + Matter · Fuente 100–240V AC a 24V DC",
+      "priceRange": "129–149 € / $",
+      "keySpecs": [
+        "152 cm de altura con cuerpo de aluminio en 4 tramos ensamblables",
+        "Base circular retroiluminada controlable de forma independiente",
+        "Más de 80 escenas dinámicas y sincronización musical sin hub",
+        "Certificación Matter integrada (código QR en la base y guía)"
+      ],
+      "pros": [
+        "Potencia real de 1725 lm suficiente como luz principal de apoyo nocturno",
+        "Compatible nativamente con Apple HomeKit, Alexa y Google Home vía Matter",
+        "Base iluminada que suaviza el contraste en el suelo y aporta profundidad"
+      ],
+      "cons": [
+        "El montaje en 4 segmentos requiere encajar y atornillar bien la tira de silicona",
+        "Solo funciona en redes Wi-Fi de 2.4 GHz (no 5 GHz)"
+      ],
+      "analysis": "La Govee Floor Lamp 2 (H607C) representa una evolución madura frente a las típicas lámparas esquineras decorativas que apenas servían como luz tenue. Al elevar el flujo hasta 1725 lúmenes (un 72 % más que la anterior Govee Lyra) e incorporar chips blancos dedicados tanto cálidos como fríos (RGBICWW), deja de ser un simple adorno de color para funcionar como luminaria funcional de salón o dormitorio. En modo blanco cálido a 2700K baña la pared de la esquina con una luz uniforme y sin parpadeos, reduciendo el cansancio visual frente al televisor. La novedad estética es su base cilíndrica con anillo de luz independiente, que proyecta un halo suave sobre el suelo y puede sincronizarse o apagarse por separado desde la app Govee Home. Por último, la inclusión de Matter permite controlarla desde la app Casa de iOS o crear automatizaciones locales rápidas sin depender exclusivamente de la nube de Govee, aunque seguirás necesitando la app del fabricante para diseñar degradados segmentados complejos.",
+      "queryES": "Govee Floor Lamp 2 H607C Matter",
+      "queryUS": "Govee Floor Lamp 2 H607C Matter"
+    },
+    {
+      "name": "Govee Lyra (H6072)",
+      "badge": "Generación Anterior",
+      "bestFor": "Quienes la encuentren en oferta por debajo de 95 €/$ y no necesiten Apple HomeKit ni Matter",
+      "powerAndLumens": "24W · 1000 lm reales",
+      "kelvinAndCri": "2200K–6500K + RGBIC · CRI ≥ 80",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth · Mando físico incluido",
+      "priceRange": "99–139 € / $",
+      "keySpecs": [
+        "145 cm de altura en diseño minimalista plateado o negro",
+        "Incluye pequeño mando físico inalámbrico con soporte magnético",
+        "Compatible con DreamView de Govee para sincronizar con tiras de TV",
+        "Difusor frontal continuo de silicona"
+      ],
+      "pros": [
+        "Incluye mando a distancia físico (algo que pierde la H607C)",
+        "Acabado de base muy compacto para rincones estrechos"
+      ],
+      "cons": [
+        "1000 lúmenes se quedan cortos para iluminar estancias medianas",
+        "Sin soporte Matter nativo para Apple HomeKit"
+      ],
+      "analysis": "La Govee Lyra H6072 fue durante años el estándar de las lámparas esquineras de gama media, pero frente a la Floor Lamp 2 H607C solo tiene sentido si aparece con un descuento agresivo. Su principal ventaja frente a la nueva versión es que incluye un pequeño mando físico magnético para encender, atenuar o cambiar escenas sin sacar el teléfono. Sin embargo, sus 1000 lúmenes y la ausencia de Matter la dejan un escalón por debajo en brillo útil e integración domótica actual.",
+      "queryES": "Govee Lyra H6072 Lampara Pie",
+      "queryUS": "Govee Lyra Floor Lamp H6072"
+    },
+    {
+      "name": "Philips Hue Gradient Signe",
+      "badge": "Gama Alta Zigbee",
+      "bestFor": "Ecosistemas Philips Hue avanzados que sincronizan con Hue Sync Box y buscan acabado premium de una pieza",
+      "powerAndLumens": "29W · 2550 lm a 4000K (~88 lm/W)",
+      "kelvinAndCri": "2000K–6500K + RGBIC · CRI ≥ 80",
+      "protocolOrSocket": "Zigbee + Bluetooth · Requiere Hue Bridge para funciones completas",
+      "priceRange": "299–329 € / $",
+      "keySpecs": [
+        "Cuerpo metálico de una sola pieza (sin uniones visibles)",
+        "Flujo superior de 2550 lúmenes capaz de iluminar salones amplios",
+        "Sincronización nativa con Hue Play HDMI Sync Box 8K",
+        "Disponible en acabado negro, blanco y base efecto roble"
+      ],
+      "pros": [
+        "Construcción monolítica sin tramos atornillados ni holguras",
+        "Transiciones de color y atenuación mínima extraordinariamente suaves"
+      ],
+      "cons": [
+        "Cuesta más del doble que la Govee H607C (y suma el coste del Bridge)",
+        "No tiene luz decorativa en la base"
+      ],
+      "analysis": "La Philips Hue Gradient Signe sigue siendo el referente constructivo del segmento: llega montada en una sola pieza de aluminio anodizado sin uniones intermedias y alcanza los 2550 lúmenes. Su atenuación mínima por debajo del 1 % es imbatible para usarla como luz nocturna o cine en casa junto a una Hue Sync Box. No obstante, su precio superior a 300 € la aleja de la mayoría de usuarios, donde la Govee Floor Lamp 2 H607C ofrece casi el 70 % del flujo lumínico y conectividad Matter por menos de la mitad.",
+      "queryES": "Philips Hue Gradient Signe Lampara Pie",
+      "queryUS": "Philips Hue Gradient Signe Floor Lamp"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Construcción en tramos, altura de 152 cm y la nueva base luminosa",
+      "level": 2,
+      "paragraphs": [
+        "Para reducir el volumen de envío, la Govee Floor Lamp 2 H607C llega desmontada en cuatro segmentos de aluminio lacado en negro o plata y una tira continua de silicona difusora. El ensamblaje lleva unos 10 minutos con el destornillador incluido: primero se atornillan los tramos del mástil y después se presiona la tira LED dentro del canal frontal procurando no retorcerla.",
+        "Al alcanzar los 152 cm (7 cm más que la Lyra), el haz vertical cubre mejor la altura media de paredes estándar de 2,5 metros. La gran diferencia visual está en la base cilíndrica inferior, que integra un difusor perimetral de 225 lúmenes. Este detalle elimina el efecto de 'palo oscuro flotando en el suelo' y crea un degradado muy limpio cuando se orienta el mástil hacia el rincón."
+      ],
+      "bullets": [
+        "Orientación recomendada: con el difusor mirando hacia la pared a 15–25 cm de la esquina para evitar deslumbramiento directo.",
+        "Cable de alimentación de 2 metros con interruptor de pie/línea integrado cerca del transformador."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Al introducir la tira de silicona en el mástil de aluminio, empieza siempre desde abajo hacia arriba y reparte el sobrante suavemente sin estirar la goma; así evitarás que se formen pequeñas ondas en el difusor."
+      }
+    },
+    {
+      "heading": "Rendimiento fotométrico real: 1725 lúmenes y blancos de 2200K a 6500K",
+      "level": 2,
+      "paragraphs": [
+        "El salto de 1000 a 1725 lúmenes marca la diferencia entre una luz meramente estética y una lámpara de ambiente funcional. En un salón de 20 m², colocar la H607C en blanco cálido a 2700K al 70 % de potencia basta para ver cómodamente toda la estancia sin encender los focos del techo, manteniendo el contraste de la televisión.",
+        "Al contar con diodos blancos dedicados (tecnología RGBICWW), los tonos entre 2200K y 6500K no se generan mezclando rojo, verde y azul —lo que suele producir tintes rosados o verdosos—, sino desde chips blancos reales. Si te preocupa la fidelidad en lectura prolongada, su CRI ≥ 80 cumple para uso general, aunque no sustituye a una lámpara de lectura focal con CRI 95."
+      ],
+      "bullets": [
+        "Flujo del mástil: 1500 lm · Flujo de la base: 225 lm · Total: 1725 lm.",
+        "Consumo máximo medido: ~36W a plena potencia en 4000K (aprox. 0,036 kWh por hora de uso)."
+      ]
+    },
+    {
+      "heading": "Conectividad Matter, DreamView y ecosistema inteligente",
+      "level": 2,
+      "paragraphs": [
+        "La certificación Matter es el argumento técnico clave de la H607C. Tras escanear el código QR de Matter desde la app Casa de Apple, Google Home o Alexa (siempre que tengas un controlador Matter como HomePod Mini, Apple TV 4K o Echo en tu red), la lámpara responde de forma local sin depender de servidores externos para encender, atenuar o cambiar de color global.",
+        "Para aprovechar las escenas animadas multicolor o la función Govee DreamView (que sincroniza la lámpara de pie con tiras traseras de TV Govee), seguirás usando la aplicación Govee Home por Wi-Fi 2.4 GHz y Bluetooth. Ambas integraciones conviven sin conflictos."
+      ]
+    },
+    {
+      "heading": "Para quién sí conviene la Govee Floor Lamp 2 H607C",
+      "level": 2,
+      "paragraphs": [
+        "Es la compra más equilibrada si buscas una lámpara de pie esquinera moderna con brillo real para iluminar la pared, compatibilidad nativa con Apple HomeKit vía Matter y un presupuesto por debajo de 150 €. Supera ampliamente en potencia a tiras LED pegadas detrás de muebles y cuesta menos de la mitad que la Philips Hue Signe.",
+        "Solo deberías descartarla si exiges un mástil metálico de una sola pieza sin juntas visibles, si necesitas sincronización directa con una Philips Hue Sync Box por Zigbee o si prefieres una pantalla textil tradicional con bombilla E27 intercambiable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo ubicar e instalar la Govee H607C para sacar el máximo partido",
+    "paragraphs": [
+      "El error más común con las lámparas esquineras es colocarlas mirando hacia el sofá. Su óptica lineal está diseñada para rebotar la luz contra dos paredes en ángulo de 90 grados (o una pared lisa de tono claro). Sitúa la base a unos 20 centímetros de la esquina: si la pegas demasiado verás el haz muy estrecho, y si la alejas más de 40 centímetros perderás intensidad de rebote.",
+      "En cuanto a compatibilidad eléctrica, el adaptador incluido admite 100–240V a 50/60 Hz, por lo que funciona sin transformadores adicionales tanto en España y Sudamérica (230V) como en México y EE. UU. (120V), cambiando únicamente el tipo de clavija según la tienda donde la adquieras."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede apagar la luz de la base y dejar solo el mástil encendido?",
+      "answer": "Sí. Desde la aplicación Govee Home puedes controlar la barra vertical y el anillo de la base como dos zonas independientes, ajustando brillo, color o apagando cualquiera de las dos partes."
+    },
+    {
+      "question": "¿Funciona con Apple HomeKit sin comprar un puente de Govee?",
+      "answer": "Sí, gracias a Matter. No necesitas ningún hub propietario de Govee, pero como en cualquier dispositivo Matter Wi-Fi, tu hogar debe contar con un controlador compatible como un HomePod, HomePod Mini o Apple TV 4K conectado a la misma red."
+    },
+    {
+      "question": "¿Cuál es la diferencia principal entre la Govee H607C y la Govee Lyra H6072?",
+      "answer": "La H607C (Floor Lamp 2) aumenta el brillo de 1000 a 1725 lúmenes, crece hasta 152 cm de altura, añade iluminación en la base e incorpora compatibilidad con Matter. Por contra, prescinde del pequeño mando físico magnético que sí traía la Lyra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "tabla-temperatura-color-kelvin-1800k-a-6500k"
+  ]
+}

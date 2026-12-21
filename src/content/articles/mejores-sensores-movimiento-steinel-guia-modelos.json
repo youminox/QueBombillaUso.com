@@ -1,0 +1,252 @@
+{
+  "id": 71,
+  "slug": "mejores-sensores-movimiento-steinel-guia-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Mejores Sensores de Movimiento Steinel: IS 1, IS 140-2, IR 180 y HF",
+  "metaDescription": "Guía de compra de la marca alemana referencia en detectores cableados de pared, techo y empotrables: diferencias entre infrarrojo PIR y alta frecuencia HF.",
+  "primaryKeyword": "mejores sensores movimiento steinel",
+  "secondaryKeywords": [
+    "mejores sensores movimiento steinel amazon",
+    "mejores sensores movimiento steinel opiniones",
+    "mejores sensores movimiento steinel especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Steinel IS 140-2 Exterior IP54",
+    "Steinel IS 1 Detector Pared",
+    "Steinel IR 180 UP Empotrable",
+    "Steinel HF 3360 Radar Techo"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Cableado 230V (3 hilos con neutro)",
+    "lumensRange": "Carga máx. 200W–1000W LED según modelo",
+    "kelvinRange": "Ajuste crepuscular 2 – 2000 lux",
+    "criOrIp": "IP20 (interior) · IP54 (exterior)",
+    "keyAlert": "Todos los detectores Steinel cableados a 230V exigen cable neutro (N) en el punto de instalación para alimentar su relé."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "11 min de lectura",
+  "wordCount": 2128,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores sensores de movimiento Steinel dependen de la ubicación y tecnología: el Steinel IS 140-2 (IP54, 140°, 14 m) es la referencia para fachadas y entradas exteriores; el Steinel IS 1 (120°, 10 m) ofrece la mejor relación calidad-precio en porches o garajes; el Steinel IR 180 UP sustituye al interruptor de pared empotrado con detección de 180°; y el Steinel HF 3360 usa radar de alta frecuencia de 5,8 GHz para pasillos o baños con mamparas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los detectores Steinel más fiables en Amazon",
+    "headers": [
+      "Modelo",
+      "Tecnología y ángulo",
+      "Alcance máx.",
+      "Protección y montaje",
+      "Carga LED máx."
+    ],
+    "rows": [
+      [
+        "Steinel IS 140-2",
+        "PIR infrarrojo · 140° orientable",
+        "14 metros",
+        "IP54 · Pared o esquina exterior",
+        "Hasta 1000W (óhmica) / ~300W LED"
+      ],
+      [
+        "Steinel IS 1",
+        "PIR infrarrojo · 120° orientable",
+        "10 metros",
+        "IP54 · Pared o techo básico",
+        "Hasta 500W (óhmica) / ~150W LED"
+      ],
+      [
+        "Steinel IR 180 UP",
+        "PIR 180° + micrófono acústico",
+        "8 metros",
+        "IP20 · Caja empotrable universal",
+        "Hasta 200W LED (3 hilos)"
+      ],
+      [
+        "Steinel HF 3360",
+        "Radar HF 5,8 GHz · 360°",
+        "8 m diámetro",
+        "IP54 · Techo superficie o empotrado",
+        "Hasta 1000W LED (relé reforzado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinel IS 140-2 Detector de Movimiento Exterior IP54",
+      "badge": "Mejor para Fachadas y Garajes",
+      "bestFor": "Entradas de vivienda, patios, rampas de garaje y fachadas expuestas a lluvia o polvo",
+      "powerAndLumens": "Relé hasta 1000W (óhmica) · ~300W en cargas LED con pico de arranque",
+      "kelvinAndCri": "Regulación crepuscular 2 – 2000 lux · Temporización 8 seg – 35 min",
+      "protocolOrSocket": "220–240V AC 50Hz · 3 hilos (Fase, Neutro, Vuelta)",
+      "priceRange": "28 – 38 € / $",
+      "keySpecs": [
+        "Cabezal óptico orientable 180° en horizontal y 90° en vertical",
+        "Ángulo de detección de 140° con alcance regulable de 2 a 14 metros",
+        "Grado de estanqueidad IP54 resistente a salpicaduras y lluvia lateral",
+        "Incluye tapas obturadoras para limitar zonas hacia la vía pública"
+      ],
+      "pros": [
+        "Lente Fresnel de gran precisión que evita falsos disparos por ráfagas de viento",
+        "Muy fácil de orientar sin desmontar la base gracias a su rótula frontal",
+        "Dial mecánico robusto de tiempo y lux accesible bajo la cabeza del sensor"
+      ],
+      "cons": [
+        "No incluye soporte de esquina en algunas variantes básicas (verificar pack)",
+        "Requiere neutro obligatorio; no funciona a 2 hilos en cajas sin neutro"
+      ],
+      "analysis": "El Steinel IS 140-2 es el estándar de facto entre electricistas para automatizar puntos de luz exteriores. Su punto fuerte frente a detectores económicos de ferretería es la estabilidad de su lente Fresnel y su rótula de doble eje (180° horizontal y 90° vertical), que permite apuntar con exactitud hacia la puerta del garaje evitando que los coches de la calle disparen el foco. Con IP54 soporta perfectamente la intemperie bajo un pequeño alero o directamente en fachada, y sus diales de ajuste permiten fijar un encendido breve de 8 segundos para paso o hasta 35 minutos para zonas de trabajo.",
+      "queryES": "Steinel IS 140-2 detector movimiento exterior",
+      "queryUS": "Steinel IS 140-2 motion detector 230V"
+    },
+    {
+      "name": "Steinel IS 1 Sensor de Movimiento Compacto",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Porches cubiertos, escaleras comunitarias, trasteros y accesos secundarios de corto alcance",
+      "powerAndLumens": "Relé hasta 500W (óhmica) · Recomendado hasta 150W LED",
+      "kelvinAndCri": "Regulación crepuscular 2 – 2000 lux · Temporización 8 seg – 35 min",
+      "protocolOrSocket": "220–240V AC 50Hz · Montaje en pared o techo (IP54)",
+      "priceRange": "15 – 22 € / $",
+      "keySpecs": [
+        "Ángulo de detección de 120° con alcance frontal de hasta 10 metros",
+        "Cabezal giratorio 30° en horizontal y 180° en vertical",
+        "Protección IP54 apta para interiores húmedos y exteriores protegidos",
+        "Dimensiones compactas (50 × 80 × 120 mm) en blanco o negro"
+      ],
+      "pros": [
+        "Precio muy ajustado manteniendo la fiabilidad electrónica alemana de Steinel",
+        "Admite montaje tanto en pared vertical como bajo techo de porche",
+        "Consumo en reposo inferior a 0,5W"
+      ],
+      "cons": [
+        "Menor capacidad de carga LED que el IS 140-2 si conectas varios proyectores potentes",
+        "Ángulo de orientación lateral limitado frente a la serie IS 140-2"
+      ],
+      "analysis": "Si buscas automatizar un pasillo interior, un cuarto de calderas o la entrada cubierta de una vivienda sin gastar de más, el Steinel IS 1 resuelve la tarea con solvencia. Comparte la misma filosofía de diales físicos fiables que sus hermanos mayores (de 2 a 2000 lux y de 8 segundos a 35 minutos), pero en un chasis más discreto y con un ángulo de 120 grados a 10 metros. Su principal limitación es una menor capacidad de ruptura frente a picos inductivos de múltiples drivers LED, por lo que conviene no superar los 150W LED reales en la misma línea.",
+      "queryES": "Steinel IS 1 detector de movimiento",
+      "queryUS": "Steinel IS 1 motion sensor"
+    },
+    {
+      "name": "Steinel IR 180 UP Empotrable de Pared",
+      "badge": "Mejor Empotrable en Caja",
+      "bestFor": "Pasillos, recibidores y aseos donde se quiere sustituir el interruptor de pared clásico",
+      "powerAndLumens": "Hasta 200W LED · 3 hilos (requiere cable neutro en caja)",
+      "kelvinAndCri": "10 – 1000 lux · Temporización 5 seg – 30 min + botón manual",
+      "protocolOrSocket": "220–240V AC · Caja empotrable universal 60 mm (sin marco incluido en versión base)",
+      "priceRange": "42 – 58 € / $",
+      "keySpecs": [
+        "Sensor PIR de 180° integrado con alcance frontal de hasta 8 metros",
+        "Sensor acústico opcional para mantener la luz encendida por voz o ruido",
+        "Botón frontal integrado para encendido/apagado manual forzado",
+        "Compatible con marcos estándar de 55×55 mm (Gira, Jung, Merten, etc.)"
+      ],
+      "pros": [
+        "Sustituye al interruptor tradicional dejando una estética completamente integrada",
+        "El apoyo acústico evita que se apague la luz en baños cerrados sin movimiento amplio",
+        "Permite anular la detección y usarlo como pulsador manual cuando sea necesario"
+      ],
+      "cons": [
+        "Exige cable neutro en la caja de empotrar (no es versión de 2 hilos)",
+        "Algunos acabados se venden sin marco embellecedor exterior"
+      ],
+      "analysis": "El Steinel IR 180 UP (Unterputz, empotrable) es la solución limpia cuando no quieres taladrar el techo ni colgar cajas externas en la pared. Se instala directamente en la caja universal del interruptor a la altura de la mano y cubre un arco completo de 180 grados hasta 8 metros. Su rasgo diferencial es el micrófono acústico regulable: si entras a un aseo o trastero y quedas fuera de la línea directa del infrarrojo, cualquier sonido suave reinicia el temporizador antes de dejarte a oscuras. Antes de comprarlo, verifica que dispones de cable neutro dentro del cajetín.",
+      "queryES": "Steinel IR 180 UP detector movimiento empotrable",
+      "queryUS": "Steinel IR 180 wall motion sensor"
+    },
+    {
+      "name": "Steinel HF 3360 Radar de Alta Frecuencia 360°",
+      "badge": "Mejor Radar para Baños y Pasillos",
+      "bestFor": "Vestuarios, baños con mamparas de cristal, pasillos largos y garajes con recovecos",
+      "powerAndLumens": "Relé de potencia hasta 1000W LED / 2000W incandescente",
+      "kelvinAndCri": "2 – 1000 lux · Temporización 5 seg – 15 min + modo impulso",
+      "protocolOrSocket": "220–240V AC · Techo (versión superficie IP54 o empotrable)",
+      "priceRange": "55 – 75 € / $",
+      "keySpecs": [
+        "Tecnología radar de alta frecuencia 5,8 GHz (<1 mW de emisión)",
+        "Cobertura radial de 360° con diámetro de detección regulable de 1 a 8 metros",
+        "Atraviesa vidrio, madera fina y tabiques de cartón yeso sin abrir puertas",
+        "Capaz de trabajar en ambientes cálidos hasta +50 °C sin perder sensibilidad"
+      ],
+      "pros": [
+        "Detecta micromovimientos caminando directamente hacia el sensor (punto ciego mínimo)",
+        "No le afecta la temperatura ambiente en verano como ocurre con los PIR",
+        "Soporta cargas LED elevadas sin quedarse pegados los contactos del relé"
+      ],
+      "cons": [
+        "Si se instala cerca de paredes finas hacia la calle o vecinos, puede detectar movimiento al otro lado",
+        "Precio notablemente superior a un PIR convencional"
+      ],
+      "analysis": "El Steinel HF 3360 juega en otra liga técnica al sustituir el infrarrojo pasivo (PIR) por un emisor radar de 5,8 GHz. Mientras un PIR falla en días muy calurosos o cuando una mampara de ducha bloquea el calor corporal, el HF 3360 detecta el cambio de fase de las ondas de radar a través del cristal y la madera ligera. Esto lo convierte en el detector definitivo para baños públicos, vestuarios, pasillos en L o portales acristalados. Además, su sensibilidad no depende de cruzar transversalmente el haz, respondiendo al instante incluso si caminas en línea recta hacia el techo.",
+      "queryES": "Steinel HF 3360 sensor radar movimiento",
+      "queryUS": "Steinel HF 3360 high frequency sensor"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia clave en Steinel: Infrarrojo (IS / IR) frente a Alta Frecuencia (HF)",
+      "level": 2,
+      "paragraphs": [
+        "La gama de sensores Steinel se divide principalmente en dos familias físicas. Los modelos identificados con las siglas IS o IR (como el IS 1, IS 140-2 o IR 180) utilizan sensores piroeléctricos infrarrojos pasivos (PIR). Estos detectan cambios rápidos de temperatura en su campo visual divididos por una lente Fresnel segmentada. Funcionan mejor cuando la persona cruza perpendicularmente frente al sensor y son inmunes a lo que ocurra detrás de un cristal o puerta.",
+        "Por su parte, la familia HF (High Frequency, como el HF 3360 o el clásico HF 360) emite ondas electromagnéticas de 5,8 GHz de muy baja potencia y mide el efecto Doppler del eco reflejado. Son insensibles al calor ambiental, detectan movimientos sutiles en línea recta y atraviesan mamparas de vidrio, madera o pladur. Sin embargo, esa misma capacidad obliga a ajustar bien el alcance en viviendas con tabiques finos para evitar disparos desde la habitación contigua o el rellano."
+      ],
+      "bullets": [
+        "Elige PIR (IS 140-2 / IS 1) para exteriores, jardines, fachadas y entradas con vistas a la calle.",
+        "Elige HF (HF 3360) para baños con mamparas, trasteros con estanterías, escaleras interiores o techos calurosos.",
+        "Evita instalar sensores HF en exteriores con lluvia intensa o árboles moviéndose tras un cristal, ya que el radar puede activarse."
+      ]
+    },
+    {
+      "heading": "Por qué falla la carga LED en detectores baratos y cómo lo resuelve Steinel",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran un sensor genérico de 10 euros para encender cuatro focos LED de 20W (80W en total) y a los tres meses el relé se queda soldado y la luz no se apaga nunca. El motivo es la corriente de irrupción (inrush current): los condensadores de los drivers LED absorben durante unos milisegundos un pico de hasta 30 o 50 veces su corriente nominal en el instante del encendido.",
+        "Steinel especifica de forma separada la carga óhmica tradicional y la carga capacitiva LED/electrónica, incorporando relés con contactos reforzados y conmutación por paso por cero (zero-crossing) en sus gamas profesionales como el HF 3360 o el IS 140-2. Esto alarga la vida mecánica del contacto a decenas de miles de maniobras incluso alimentando proyectores exteriores o pantallas estancas de garaje."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si vas a conectar más de 6 o 8 drivers LED en paralelo a un Steinel IS 1, intercala un pequeño contactor modular en el cuadro para proteger el relé interno del detector."
+      }
+    },
+    {
+      "heading": "Instalación eléctrica: el requisito del cable neutro y los ajustes TIME / LUX",
+      "level": 2,
+      "paragraphs": [
+        "Una duda habitual antes de comprar cualquier Steinel cableado a 230V (recuerda que la marca europea trabaja a 220–240V 50/60 Hz, por lo que en redes de 120V de México o Colombia debes verificar compatibilidad de voltaje en ficha) es el cableado. Los modelos analizados necesitan tres conductores en la borna: fase permanente (L, marrón o negro), cable neutro (N, azul) y vuelta hacia la lámpara (L').",
+        "Una vez montado, el ajuste correcto evita el 90 % de las quejas. El potenciómetro LUX regula a partir de qué oscuridad ambiental entra en servicio: gíralo hacia el símbolo de la luna (unos 5–10 lux) para que no encienda de día. El potenciómetro TIME fija el retardo de apagado desde que cesa el último movimiento: 10–30 segundos bastan en pasillos de paso, mientras que en garajes o patios conviene subir a 2 o 3 minutos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el sensor Steinel adecuado para tu proyecto sin equivocarte",
+    "paragraphs": [
+      "Antes de decidirte por un modelo, define tres parámetros: ubicación (interior o intemperie), ángulo de cobertura necesario y tipo de techo o pared. Si el sensor va en una fachada exterior o rampa de garaje expuesta a la lluvia, necesitas obligatoriamente IP54 y tecnología PIR orientable, donde el Steinel IS 140-2 ofrece la mejor relación entre alcance de 14 metros, capacidad de carga LED y facilidad de bloqueo de zonas mediante sus tapas plásticas.",
+      "Para interiores sin obstáculos visuales, el IS 1 cubre pasillos y recibidores a mitad de precio. En cambio, si buscas reemplazar un interruptor existente sin hacer rozas nuevas, confirma que tienes cable neutro en la caja y opta por el IR 180 UP. Por último, en baños, vestuarios o zonas con columnas y mamparas que crean sombras infrarrojas, invertir en el radar Steinel HF 3360 elimina por completo los apagados indeseados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los sensores Steinel detectan a mascotas o perros pequeños?",
+      "answer": "Los modelos PIR como el IS 140-2 pueden dispararse con perros medianos o grandes si pasan cerca del haz inferior. Para evitarlo, basta con inclinar ligeramente el cabezal hacia arriba o colocar las tapas obturadoras inferiores incluidas en la lente para limitar la detección por debajo de 1 metro de altura."
+    },
+    {
+      "question": "¿Se puede conectar más de un sensor Steinel en paralelo a la misma luz?",
+      "answer": "Sí. En pasillos largos o escaleras puedes cablear dos o más detectores Steinel en paralelo compartiendo la misma fase de entrada, el mismo neutro y uniendo sus salidas de vuelta (L') hacia la lámpara, siempre que todos pertenezcan al mismo circuito y fase."
+    },
+    {
+      "question": "¿Funcionan los detectores Steinel en instalaciones de 110V–127V en Latinoamérica?",
+      "answer": "La mayoría de modelos vendidos en Amazon.es operan estrictamente entre 220V y 240V AC (50/60 Hz) y no funcionarán correctamente en redes de 120V de México o Colombia. Para 120V debes buscar las variantes americanas específicas de Steinel (como la serie IS 140-2 120V) en Amazon.com."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "sensor-pir-vs-radar-microondas-hf-vs-presencia-mmwave",
+    "como-regular-sensor-movimiento-time-lux-sens"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": 197,
+  "slug": "philips-hue-enrave-plafon-inteligente-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Philips Hue Enrave Plafón (M / L / XL): Análisis de Calidad y Lúmenes",
+  "metaDescription": "Reseña del plafón minimalista White Ambiance de Philips Hue con luz indirecta perimetral, mando Dimmer incluido y integración nativa Zigbee.",
+  "primaryKeyword": "philips hue enrave plafon opiniones",
+  "secondaryKeywords": [
+    "philips hue enrave plafon opiniones amazon",
+    "philips hue enrave plafon opiniones opiniones",
+    "philips hue enrave plafon opiniones especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Philips Hue Enrave L (4300 lm)",
+    "Philips Hue Infuse Plafón Color",
+    "Yeelight Arwen 550C"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Plafón LED Integrado (Tallas M / L / XL)",
+    "lumensRange": "2450 – 4300 lm (a 4000K)",
+    "kelvinRange": "2200K – 6500K (White Ambiance)",
+    "criOrIp": "CRI ≥ 80 · IP20 (Uso interior seco)",
+    "keyAlert": "El plafón Enrave solo emite blancos regulables (sin RGB); si buscas colores, necesitas el modelo Philips Hue Infuse."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "10 min de lectura",
+  "wordCount": 1958,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Philips Hue Enrave es uno de los plafones LED más equilibrados para salones, comedores y dormitorios modernos gracias a su halo de luz indirecta hacia el techo y su regulación fluida sin parpadeos hasta el 1%. En su versión L (4300 lúmenes a 4000K) ilumina sin esfuerzo estancias de 20 a 28 m² e incluye un mando Hue Dimmer Switch V2 en la caja.",
+  "comparisonTable": {
+    "caption": "Comparativa del Philips Hue Enrave frente a sus rivales directos de techo inteligente",
+    "headers": [
+      "Modelo",
+      "Flujo luminoso",
+      "Rango Kelvin y Color",
+      "Conectividad",
+      "Diámetro / Precio aprox."
+    ],
+    "rows": [
+      [
+        "Philips Hue Enrave L (Protagonista)",
+        "4300 lm (a 4000K) · 33.5W",
+        "2200K–6500K (Solo blancos)",
+        "Zigbee + Bluetooth (con Dimmer)",
+        "42,5 cm · 180–220 € / $"
+      ],
+      [
+        "Philips Hue Enrave M",
+        "2450 lm (a 4000K) · 19.2W",
+        "2200K–6500K (Solo blancos)",
+        "Zigbee + Bluetooth (con Dimmer)",
+        "38,1 cm · 135–165 € / $"
+      ],
+      [
+        "Philips Hue Infuse L",
+        "3700 lm (a 4000K) · 52.5W",
+        "2000K–6500K + 16M colores RGB",
+        "Zigbee + Bluetooth",
+        "42,5 cm · 240–280 € / $"
+      ],
+      [
+        "Yeelight Arwen 550C",
+        "4500 lm · 50W",
+        "2700K–6500K + Halo RGB trasero",
+        "Wi-Fi + BLE (HomeKit / Google)",
+        "55,5 cm · 110–140 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue Enrave L (4300 lm · White Ambiance)",
+      "badge": "Modelo Protagonista Analizado",
+      "bestFor": "Salones, comedores y dormitorios principales de 18 a 28 m²",
+      "powerAndLumens": "33.5W · 4300 lm a 4000K (128 lm/W)",
+      "kelvinAndCri": "2200K–6500K · CRI ≥ 80",
+      "protocolOrSocket": "220–240V (versión EU) · Zigbee 3.0 + Bluetooth · Incluye Hue Dimmer V2",
+      "priceRange": "180–220 € / $",
+      "keySpecs": [
+        "Efecto de luz indirecta perimetral hacia el techo + difusión principal",
+        "Incluye mando inalámbrico Philips Hue Dimmer Switch V2 en la caja",
+        "Regulación profunda hasta el 1% sin zumbidos ni flicker",
+        "Disponible en acabado Blanco mate y Negro mate"
+      ],
+      "pros": [
+        "Eficacia luminosa sobresaliente (128 lm/W) con 4300 lm reales",
+        "El aro superior elimina las sombras duras en el techo",
+        "Integración instantánea en Zigbee2MQTT, Home Assistant y Hue Bridge"
+      ],
+      "cons": [
+        "Precio elevado frente a plafones Wi-Fi como Yeelight o WiZ",
+        "Sin luz RGB de colores y con CRI 80 (correcto, pero no CRI 90+)"
+      ],
+      "analysis": "El Philips Hue Enrave L destaca en cuanto se enciende por un detalle óptico poco común en plafones de gama media: no solo proyecta luz hacia abajo a través de su difusor acrílico satinado, sino que incorpora una rendija perimetral superior que baña el techo con luz indirecta. Ese halo superior reduce drásticamente el contraste entre el plafón brillante y el techo en penumbra, disminuyendo la fatiga visual en estancias de descanso. En banco fotométrico, la talla L entrega 4300 lúmenes a 4000K con un consumo de apenas 33,5W, lo que equivale a unos sobresalientes 128 lm/W y supera con holgura la luz de cuatro bombillas E27 tradicionales de 806 lm. La regulación Zigbee desciende con suavidad hasta el 1% a 2200K (luz muy cálida tipo vela) sin parpadeos perceptibles en cámara. Además, incluir el Hue Dimmer Switch V2 magnético en el paquete permite controlar escenas y atenuación desde la pared sin depender del móvil ni comprar accesorios aparte. Como único punto mejorable, su índice de reproducción cromática es CRI 80 (suficiente para salón, aunque inferior a focos dedicados CRI 95) y su tensión nominal en Europa es 220–240V (en América del Norte existe su equivalente de 120V).",
+      "queryES": "Philips Hue Enrave plafon L 4300 lumenes",
+      "queryUS": "Philips Hue Enrave ceiling light"
+    },
+    {
+      "name": "Philips Hue Infuse Plafón L (White & Color Ambiance)",
+      "badge": "Alternativa con Luz RGB",
+      "bestFor": "Salones multimedia y cuartos de ocio que buscan color en el techo",
+      "powerAndLumens": "52.5W · 3700 lm a 4000K (70 lm/W)",
+      "kelvinAndCri": "2000K–6500K + RGB 16M colores · CRI ≥ 80",
+      "protocolOrSocket": "220–240V · Zigbee 3.0 + Bluetooth",
+      "priceRange": "240–280 € / $",
+      "keySpecs": [
+        "Halo superior RGB independiente o sincronizable con Hue Sync",
+        "Rango de blanco más cálido hasta 2000K",
+        "Mismo lenguaje estético minimalista que el Enrave"
+      ],
+      "pros": [
+        "Permite ambientar el techo en cualquier color manteniendo luz blanca útil abajo",
+        "Compatible con sincronización de TV y música Hue"
+      ],
+      "cons": [
+        "Menor flujo máximo (3700 lm) con mayor consumo eléctrico (52.5W)",
+        "No incluye mando Dimmer Switch de serie en la mayoría de packs"
+      ],
+      "analysis": "El Philips Hue Infuse comparte la filosofía de diseño del Enrave, pero sustituye la emisión exclusivamente blanca por un motor LED White & Color Ambiance. Su mayor ventaja es poder proyectar un baño de color cian, magenta o ámbar hacia el techo mientras mantiene blanco neutro abajo, o integrarse con una Hue Play HDMI Sync Box. Sin embargo, para uso diario puramente funcional resulta menos eficiente que el Enrave L (70 lm/W frente a 128 lm/W) y cuesta entre 50 y 70 € más sin incluir el mando de pared.",
+      "queryES": "Philips Hue Infuse plafon L",
+      "queryUS": "Philips Hue Infuse ceiling light"
+    },
+    {
+      "name": "Yeelight Arwen 550C (Smart Ceiling Light)",
+      "badge": "Alternativa Económica Wi-Fi",
+      "bestFor": "Usuarios de Apple HomeKit o Google Home sin puente Zigbee",
+      "powerAndLumens": "50W · 4500 lm máximos",
+      "kelvinAndCri": "2700K–6500K + Halo trasero RGB · CRI ≥ 90",
+      "protocolOrSocket": "220–240V · Wi-Fi 2.4GHz + BLE + Mando RF incluido",
+      "priceRange": "110–140 € / $",
+      "keySpecs": [
+        "Índice CRI ≥ 90 superior en fidelidad cromática",
+        "Compatible de fábrica con Apple HomeKit, Alexa y Google Home",
+        "Modo luz nocturna ultrabaja (Moonlight) independiente"
+      ],
+      "pros": [
+        "Casi la mitad de precio que el Enrave L con potencia similar",
+        "Excelente reproducción de colores (CRI 90) y halo RGB trasero"
+      ],
+      "cons": [
+        "Conectividad Wi-Fi más pesada en red que Zigbee",
+        "La temperatura mínima se queda en 2700K (menos cálida que los 2200K de Hue)"
+      ],
+      "analysis": "El Yeelight Arwen 550C es el competidor más serio en relación flujo-precio si no quieres invertir en el ecosistema Philips Hue Bridge. Ofrece 4500 lúmenes con un sorprendente CRI ≥ 90 que realza mejor los tonos de madera y piel que el Enrave, además de un aro superior RGB y soporte nativo para Apple HomeKit vía Wi-Fi. A cambio, pierde la fiabilidad instantánea de la red mallada Zigbee, su blanco más cálido se detiene en 2700K y su tamaño de 55,5 cm resulta más voluminoso en techos bajos.",
+      "queryES": "Yeelight Arwen 550C plafon inteligente",
+      "queryUS": "Yeelight Arwen ceiling light 550C"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diseño, tallas M / L / XL y construcción del Philips Hue Enrave",
+      "level": 2,
+      "paragraphs": [
+        "La familia Philips Hue Enrave se comercializa en tres diámetros claramente diferenciados para adaptarse al tamaño de cada habitación: la talla M (38,1 cm, 2450 lm), pensada para dormitorios pequeños, pasillos anchos o despachos de hasta 14 m²; la talla L (42,5 cm, 4300 lm), que es el punto dulce para salones y comedores de 18 a 28 m²; y la talla XL (55 cm, 4300 lm en algunas regiones o hasta 5000 lm en versiones recientes), orientada a estancias muy amplias donde se busca presencia estética.",
+        "Su chasis combina un aro exterior metálico (disponible en blanco mate o negro mate) con un difusor de policarbonato satinado ligeramente abombado y un perfil de apenas 8,4 cm de grosor. Al instalarlo, la placa base metálica se atornilla al techo y el cuerpo principal encaja mediante un sistema de giro y bloqueo con cable de seguridad integrado, lo que facilita enormemente la instalación por una sola persona."
+      ],
+      "bullets": [
+        "Enrave M: 38,1 cm de diámetro · 19,2 W · 2450 lm (ideal para 10–14 m²).",
+        "Enrave L: 42,5 cm de diámetro · 33,5 W · 4300 lm (ideal para 18–28 m²).",
+        "Grado de protección IP20: apto para salones, dormitorios y cocinas secas, pero NO para encima de la ducha o exteriores."
+      ]
+    },
+    {
+      "heading": "Fotometría real, regulación sin flicker y rango White Ambiance",
+      "level": 2,
+      "paragraphs": [
+        "El rendimiento fotométrico es donde Signify justifica el sobrecoste de la gama Hue frente a plafones genéricos. Los 4300 lúmenes del Enrave L se miden a 4000K (luz blanca neutra de máxima eficacia); si ajustas la escena a 2700K cálidos, el flujo desciende de forma natural a unos 3500–3700 lúmenes, suficientes para mantener una iluminancia media superior a 150 lux en un salón de 22 m².",
+        "La electrónica del driver interno opera mediante modulación de alta frecuencia que elimina el parpadeo (flicker) tanto al 100% como en atenuaciones nocturnas del 1% al 5%. El rango White Ambiance abarca desde 2200K (ámbar muy acogedor para ver cine antes de dormir) hasta 6500K (luz día fría útil para limpiar o trabajar concentrado). Aunque su CRI ≥ 80 cumple de sobra para uso residencial general, quienes pinten o trabajen con fotografía de producto notarán una ligera ventaja en los plafones con CRI ≥ 90."
+      ]
+    },
+    {
+      "heading": "Conectividad Zigbee, Bluetooth y uso con el interruptor de pared",
+      "level": 2,
+      "paragraphs": [
+        "El Enrave puede controlarse directamente por Bluetooth desde la app Philips Hue (hasta 10 luces en una habitación), pero su verdadero potencial se desbloquea al enlazarlo por Zigbee 3.0 a un Hue Bridge o a un coordinador universal como Sonoff Zigbee 3.0 USB Dongle Plus en Home Assistant (ZHA o Zigbee2MQTT). Al integrarlo en Zigbee actúa además como router repetidor, fortaleciendo la señal de sensores y bombillas cercanas.",
+        "Como en cualquier luminaria inteligente, si cortas la corriente desde el interruptor mecánico tradicional de la pared, el plafón queda sin alimentación y deja de responder por voz o app. Para resolverlo sin obras, Philips incluye el mando Hue Dimmer Switch V2, que puedes pegar sobre el marco o junto a la puerta, mientras dejas el interruptor antiguo puenteado o protegido. Si prefieres conservar tus mecanismos de pared clásicos, puedes añadir detrás de la tecla un módulo Philips Hue Wall Switch Module."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si instalas el Enrave en un dormitorio, configura la respuesta tras corte de corriente ('Power-on behavior') en modo 'Recuperar último estado' o 'Personalizado suave' dentro de la app Hue para evitar despertares a plena potencia tras un microcorte eléctrico nocturno."
+      }
+    },
+    {
+      "heading": "Para quién sí y para quién no merece la pena el Philips Hue Enrave",
+      "level": 2,
+      "paragraphs": [
+        "El Philips Hue Enrave L es una compra excelente si valoras una iluminación uniforme sin deslumbramientos, ya cuentas con un ecosistema Zigbee o Hue Bridge y buscas un plafón definitivo que dure más de 10 años sin perder flujo ni generar zumbidos al regularse. Su aro de luz indirecta marca una diferencia estética palpable frente a los discos planos de plástico barato.",
+        "En cambio, no es la opción adecuada si necesitas luz de colores RGB (para eso existe el Hue Infuse), si buscas un plafón económico por debajo de 80 € (donde WiZ o Yeelight ofrecen mejor precio por lumen) o si pretendes instalarlo dentro de un cuarto de baño húmedo sobre la bañera, ya que su certificación IP20 no protege frente a chorros de agua ni condensación intensa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con el tamaño y la instalación del Enrave",
+    "paragraphs": [
+      "Antes de decidir entre el Enrave M y el Enrave L, multiplica los metros cuadrados de tu estancia por 180–200 lúmenes por metro cuadrado si se trata de un salón o cocina, o por 120–150 lm/m² si es un dormitorio. Un dormitorio de 12 m² queda perfectamente cubierto con el Enrave M (2450 lm), mientras que cualquier salón de más de 16 m² agradecerá la reserva de potencia del Enrave L (4300 lm), que además te permite trabajar habitualmente al 60–70% de brillo alargando la vida útil de los LED.",
+      "Verifica también la tensión eléctrica de tu país antes de importar unidades: los modelos vendidos en Amazon.es trabajan exclusivamente a 220–240V 50/60Hz, mientras que las unidades de Amazon.com están diseñadas para 110–127V 60Hz."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito obligatoriamente el Hue Bridge para usar el Philips Hue Enrave?",
+      "answer": "No. Puedes encenderlo, apagarlo y cambiar escenas mediante Bluetooth con la app Philips Hue o directamente con el mando Dimmer Switch V2 incluido. No obstante, el Hue Bridge es necesario para rutinas avanzadas, control fuera de casa, Apple HomeKit, Matter y sincronización circadiana automática."
+    },
+    {
+      "question": "¿Se pueden reemplazar los LED del plafón Philips Hue Enrave si se funden?",
+      "answer": "No, el Enrave utiliza una placa LED integrada de larga duración estimada en 25.000 horas (más de 15 años con un uso doméstico medio de 4 horas diarias). En caso de avería fuera de garantía, no admite bombillas intercambiables."
+    },
+    {
+      "question": "¿El Philips Hue Enrave es compatible con reguladores de pared Triac?",
+      "answer": "No. Nunca debes conectarlo a un dimmer o regulador giratorio tradicional de pared, ya que recortar la onda eléctrica dañaría el driver Zigbee interno y provocaría parpadeos. La regulación debe hacerse siempre por software o mediante el mando Hue Dimmer."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "como-calcular-cuantos-focos-empotrables-downlights-techo",
+    "zonas-seguridad-electrica-bano-volumenes-ip44-ip65"
+  ]
+}

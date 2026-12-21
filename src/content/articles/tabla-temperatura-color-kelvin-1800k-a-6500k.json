@@ -1,0 +1,175 @@
+{
+  "id": 37,
+  "slug": "tabla-temperatura-color-kelvin-1800k-a-6500k",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Tabla de Temperatura de Color en Kelvin (1800K a 6500K): Guía Completa",
+  "metaDescription": "Comprende cada tramo de grados Kelvin con ejemplos de estancias reales para elegir sin fallar entre luz ámbar, cálida, neutra y luz día fría.",
+  "primaryKeyword": "tabla temperatura de color kelvin iluminacion",
+  "secondaryKeywords": [
+    "tabla temperatura de color kelvin iluminacion guia",
+    "tabla temperatura de color kelvin iluminacion calculo",
+    "tabla temperatura de color kelvin iluminacion consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips Hue White Ambiance E27"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Escala Correlacionada CCT (K)",
+    "lumensRange": "Independiente del flujo (lm)",
+    "kelvinRange": "1800K (Ámbar) – 6500K (Luz Día)",
+    "criOrIp": "CRI ≥ 80–95 recomendado",
+    "keyAlert": "Más grados Kelvin NO significan más luz (lúmenes); solo indican un tono más blanco o azulado."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1101,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La temperatura de color medida en grados Kelvin (K) define el tono cromático de una luz blanca: entre 1800K y 2700K ofrece una luz cálida ámbar ideal para dormitorios y salones; 3000K aporta un blanco cálido limpio para pasillos y cocinas modernas; 4000K es el blanco neutro de referencia para baños, cocinas y oficinas; y 5000K–6500K imita la luz fría del mediodía para garajes o talleres.",
+  "comparisonTable": {
+    "caption": "Tabla completa de temperatura de color en grados Kelvin (1800K a 6500K) y uso por estancia",
+    "headers": [
+      "Tramo Kelvin",
+      "Denominación",
+      "Referencia natural",
+      "Sensación visual",
+      "Estancias recomendadas"
+    ],
+    "rows": [
+      [
+        "1800K – 2200K",
+        "Blanco muy cálido / Ámbar",
+        "Llama de vela o chimenea",
+        "Íntima, relajante, sin azul",
+        "Mesillas noche, filamento decorativo"
+      ],
+      [
+        "2700K",
+        "Blanco cálido clásico",
+        "Bombilla incandescente 60W",
+        "Acogedora, resalta maderas",
+        "Salón, comedor, dormitorios"
+      ],
+      [
+        "3000K",
+        "Blanco cálido limpio",
+        "Lámpara halógena",
+        "Cálida pero más nítida",
+        "Pasillos, baños cálidos, cocina abierta"
+      ],
+      [
+        "4000K",
+        "Blanco neutro",
+        "Luz solar de media mañana",
+        "Natural, fiel, equilibrada",
+        "Cocina, baño, estudio, oficina"
+      ],
+      [
+        "5000K – 5500K",
+        "Blanco frío / Neutro alto",
+        "Luz solar de mediodía",
+        "Muy nítida y estimulante",
+        "Estudio fotográfico, clínica, taller"
+      ],
+      [
+        "6000K – 6500K",
+        "Luz día fría",
+        "Cielo nublado brillante",
+        "Azulada, máxima alerta",
+        "Garajes, trasteros, industria"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue White Ambiance E27 (1100 lm)",
+      "badge": "Mejor Bombilla Multi-Kelvin",
+      "bestFor": "Salones polivalentes, despachos en casa y dormitorios donde la misma lámpara sirve para trabajar de día y descansar de noche",
+      "powerAndLumens": "9,5 W · 1100 lm (equiv. 75W)",
+      "kelvinAndCri": "2200K – 6500K sintonizable · CRI > 80",
+      "protocolOrSocket": "E27 (220–240V) · Zigbee + Bluetooth",
+      "priceRange": "28–38 € / $",
+      "keySpecs": [
+        "Rango completo CCT desde 2200K (ámbar nocturno) hasta 6500K (luz fría de concentración)",
+        "4 escenas preprogramadas (Energía, Concentración, Lectura y Relax)",
+        "Regulación ultra profunda sin parpadeos hasta el 1 % de brillo",
+        "Control directo por Bluetooth o automatización circadiana con Hue Bridge"
+      ],
+      "pros": [
+        "Elimina la duda de qué Kelvin fijo comprar: se adapta a cada hora del día",
+        "Transición muy natural en tonos cálidos de 2200K a 2700K",
+        "Flujo potente de 1100 lm ideal como punto de luz principal"
+      ],
+      "cons": [
+        "Precio notablemente superior al de una bombilla LED de Kelvin fijo",
+        "Para automatizar el cambio horario automático requiere Hue Bridge o hub Matter"
+      ],
+      "analysis": "Si dudas entre comprar una bombilla de 2700K o de 4000K para un despacho que también hace de habitación de invitados, o para un salón donde teletrabajas por las mañanas y ves series por la noche, una bombilla White Ambiance como la Philips Hue E27 de 1100 lm resuelve el dilema técnico. Su matriz dual de diodos cálidos y fríos permite recorrer toda la tabla Kelvin desde un acogedor 2200K antes de dormir hasta un enérgico 5000K–6500K a mediodía, manteniendo un caudal luminoso elevado sin pagar de más por LEDs de colores RGB que quizá nunca utilices.",
+      "queryES": "Philips Hue White Ambiance E27 1100 lm",
+      "queryUS": "Philips Hue White Ambiance A19 1100 lm"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué miden exactamente los grados Kelvin y la confusión con los lúmenes",
+      "level": 2,
+      "paragraphs": [
+        "La escala Kelvin (K) procede de la física del cuerpo negro: imagina un bloque de hierro que se calienta progresivamente. Primero brilla en rojo anaranjado (1800K–2000K), luego pasa a amarillo cálido (2700K–3000K), alcanza un blanco neutro puro (4000K) y a temperaturas más altas adquiere un matiz blanco azulado (6500K). Curiosamente, en iluminación doméstica llamamos 'luz cálida' a los números bajos y 'luz fría' a los números altos por pura asociación psicológica con el fuego y el hielo.",
+        "El error más repetido al comprar bombillas LED es creer que una bombilla de 6500K 'alumbra más' que una de 2700K. La cantidad de luz se mide exclusivamente en lúmenes (lm). Dos bombillas de 806 lúmenes —una de 2700K y otra de 6500K— emiten exactamente la misma cantidad de flujo luminoso; la diferencia es que la de 6500K estimula más los conos sensibles al azul del ojo humano y da sensación visual de mayor crudeza."
+      ],
+      "bullets": [
+        "Lúmenes (lm): cuánta luz emite la bombilla.",
+        "Kelvin (K): qué color de blanco tiene esa luz.",
+        "CRI (Ra): con qué fidelidad reproduce los colores reales de los objetos bajo esa luz."
+      ],
+      "callout": {
+        "label": "Regla de mezcla en una misma estancia",
+        "text": "Evita mezclar bombillas de 2700K y 4000K encendidas a la vez en el mismo salón o baño: el ojo percibe la diferencia al instante y la habitación parece sucia o mal planificada. Mantén un mismo Kelvin por zona o usa bombillas sintonizables."
+      }
+    },
+    {
+      "heading": "Cómo afecta cada temperatura Kelvin al ritmo circadiano y al descanso",
+      "level": 2,
+      "paragraphs": [
+        "Nuestra retina contiene células ganglionares fotosensibles que responden especialmente a la banda azul-cian del espectro (alrededor de 460–480 nm), muy presente en luces de 5000K a 6500K. Durante la mañana, esa luz fría frena la melatonina y mejora la concentración y el estado de ánimo.",
+        "Sin embargo, exponerse a luz de 5000K o 6500K en el salón o el baño a las diez de la noche envía al cerebro la señal errónea de que sigue siendo mediodía, retrasando el inicio del sueño profundo. Por eso los especialistas en luminotecnia recomiendan bajar a 2700K o 2200K durante las dos horas previas a acostarse."
+      ]
+    },
+    {
+      "heading": "Qué temperatura elegir si tienes paredes de color, madera o azulejos grises",
+      "level": 2,
+      "paragraphs": [
+        "El color de la pintura y los materiales de la vivienda interactúan directamente con los grados Kelvin. Una pared gris cemento o un baño con azulejo mármol blanco lucen limpios y arquitectónicos bajo 4000K, mientras que bajo 2700K pueden adquirir un tono amarillento apagado.",
+        "A la inversa, suelos de roble, muebles de nogal, ladrillo visto o paredes beige cobran vida con 2700K o 3000K, mientras que una luz de 6000K sobre madera cálida la vuelve grisácea y sin contraste. En caso de duda en reformas modernas con tonos mixtos, 3000K es el comodín más equilibrado para zonas de paso y salones actuales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor temperatura de color para una cocina: 3000K o 4000K?",
+      "answer": "Para cocinas cerradas y zonas de encimera donde se corta y cocina, 4000K (blanco neutro) es la mejor opción porque ofrece gran nitidez y muestra los colores reales de los alimentos. Si tu cocina está abierta al salón con muebles de madera, 3000K mantiene la armonía visual con la zona de estar."
+    },
+    {
+      "question": "¿Por qué en España y Latinoamérica se usa tanto 6500K en casas si cansa la vista?",
+      "answer": "Durante décadas los tubos fluorescentes económicos de cocina y garaje tenían un tono muy frío (6000K–6500K) que mucha gente asoció erróneamente con 'máxima potencia'. Hoy con la tecnología LED puedes tener 1055 o 1521 lúmenes de altísima intensidad en 2700K o 4000K mucho más agradables para la vista."
+    },
+    {
+      "question": "¿Qué significan 2700K–6500K en una bombilla inteligente o barra de monitor?",
+      "answer": "Indican que la luminaria es sintonizable (CCT / White Ambiance) y permite ajustar gradualmente el color del blanco desde 2700K (cálido relajante) hasta 6500K (frío de concentración) mediante app, mando o asistente de voz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "mejores-lamparas-mesita-noche-tactiles-inteligentes"
+  ]
+}

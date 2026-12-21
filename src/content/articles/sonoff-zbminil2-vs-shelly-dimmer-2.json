@@ -1,0 +1,208 @@
+{
+  "id": 300,
+  "slug": "sonoff-zbminil2-vs-shelly-dimmer-2",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Sonoff ZBMINIL2 vs Shelly Dimmer 2: Qué Relé Oculto Elegir",
+  "metaDescription": "Duelo técnico entre el relé Zigbee sin neutro de Sonoff y el atenuador Wi-Fi de Shelly: espacio en caja de mecanismo, dimming y control local.",
+  "primaryKeyword": "sonoff zbminil2 vs shelly dimmer 2",
+  "secondaryKeywords": [
+    "sonoff zbminil2 vs shelly dimmer 2 amazon",
+    "sonoff zbminil2 vs shelly dimmer 2 opiniones",
+    "sonoff zbminil2 vs shelly dimmer 2 especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Sonoff ZBMINIL2 Extreme",
+    "Shelly Dimmer 2"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Micro módulos empotrables en caja sin neutro (110-240V AC)",
+    "lumensRange": "On/Off 3W–1440W (Sonoff) vs Dimmer 10W–200W (Shelly)",
+    "kelvinRange": "Depende de la bombilla instalada (regulable en Shelly)",
+    "criOrIp": "IP20 (caja mecanismo) · Sin neutro obligatorio",
+    "keyAlert": "Sonoff ZBMINIL2 solo enciende y apaga (no regula brillo); Shelly Dimmer 2 sí regula brillo, pero sin neutro exige mínimo 10 W o un Shelly Bypass."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1739,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Sonoff ZBMINIL2 Extreme y el Shelly Dimmer 2 resuelven instalaciones sin cable neutro, pero tienen funciones distintas: el Sonoff ZBMINIL2 es un interruptor On/Off Zigbee 3.0 diminuto (18,4 mm) que funciona desde 3 W sin bypass. El Shelly Dimmer 2 es un regulador de intensidad (dimmer) por Wi-Fi más grande (42 × 36 mm) que requiere bombillas LED regulables (dimmable) y bypass si la carga baja de 10 W.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Sonoff ZBMINIL2 Extreme frente a Shelly Dimmer 2",
+    "headers": [
+      "Parámetro técnico",
+      "Sonoff ZBMINIL2 Extreme",
+      "Shelly Dimmer 2"
+    ],
+    "rows": [
+      [
+        "Función principal",
+        "Interruptor On/Off (no regula brillo)",
+        "Regulador de intensidad (Dimmer 1 % – 100 %)"
+      ],
+      [
+        "Protocolo inalámbrico",
+        "Zigbee 3.0 (requiere Hub / Coordinador)",
+        "Wi-Fi 2,4 GHz directo (sin Hub)"
+      ],
+      [
+        "Dimensiones (mm)",
+        "39,5 × 32 × 18,4 mm (ultracompacto)",
+        "42 × 36 × 14 mm (más ancho)"
+      ],
+      [
+        "Funcionamiento sin neutro",
+        "Sí, desde 3 W sin bypass",
+        "Sí, pero exige ≥ 10 W (o Shelly Bypass < 10 W)"
+      ],
+      [
+        "Tipo de bombillas",
+        "Cualquier LED estándar, halógena o fluorescente",
+        "Solo LED regulables (dimmable) o halógenas"
+      ],
+      [
+        "Medición de consumo",
+        "No",
+        "Sí (medición de potencia en W y kWh)"
+      ],
+      [
+        "Precio aproximado",
+        "13 – 18 € / $",
+        "28 – 35 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sonoff ZBMINIL2 Extreme (Zigbee 3.0 Sin Neutro)",
+      "badge": "Mejor para Cajas Estrechas y On/Off",
+      "bestFor": "Cajas de mecanismos pequeñas sin neutro donde solo necesitas encender y apagar bombillas LED normales",
+      "powerAndLumens": "100-240V AC · Máx. 6 A · Mín. 3 W sin bypass",
+      "kelvinAndCri": "Control On/Off · Compatible con cualquier LED estándar",
+      "protocolOrSocket": "Zigbee 3.0 · eWeLink, Home Assistant, Echo Zigbee",
+      "priceRange": "13–18 € / $",
+      "keySpecs": [
+        "Tamaño ultracompacto de 39,5 × 32 × 18,4 mm ideal para cajas estándar",
+        "No necesita condensador bypass con cargas LED desde 3 W",
+        "Compatible con interruptores basculantes y pulsadores en conmutada",
+        "Consumo en reposo muy bajo gracias a Zigbee 3.0"
+      ],
+      "pros": [
+        "Cabe en cajas de mecanismo donde el Shelly Dimmer 2 entra muy justo",
+        "Cuesta la mitad y funciona con bombillas LED baratas no regulables",
+        "No obliga a instalar un bypass en el techo para cargas de 4 a 9 W"
+      ],
+      "cons": [
+        "No permite regular el brillo de la luz",
+        "Requiere un coordinador o puente Zigbee externo y no mide vatios"
+      ],
+      "analysis": "El Sonoff ZBMINIL2 Extreme está diseñado para quienes quieren automatizar la iluminación de casa sin complicarse con la compatibilidad de las bombillas ni sufrir para cerrar el mecanismo en la pared. Su formato de 39,5 × 32 mm entra con holgura en la mayoría de cajas redondas o cuadradas de 40 mm de profundidad, y su electrónica sin neutro soporta desde una sola bombilla LED de 3 W sin necesidad de añadir ningún bypass en el plafón. Al funcionar por Zigbee 3.0, ofrece una respuesta rapidísima en Home Assistant (ZHA/Zigbee2MQTT) o Alexa (con Echo Zigbee) y un consumo en espera mínimo. Su límite está claro: es un relé puro de encendido y apagado (hasta 6 A); no regula la intensidad lumínica ni mide el consumo eléctrico.",
+      "queryES": "Sonoff ZBMINIL2 Extreme Zigbee sin neutro",
+      "queryUS": "SONOFF ZBMINIL2 Extreme Zigbee No Neutral"
+    },
+    {
+      "name": "Shelly Dimmer 2 (Wi-Fi con o sin Neutro)",
+      "badge": "Mejor para Regular Brillo y Medir Consumo",
+      "bestFor": "Salones y dormitorios con pulsadores que buscan atenuación de brillo (dimming) sin hub Zigbee",
+      "powerAndLumens": "110-230V AC · 10–200 W LED regulables (bypass si < 10 W sin neutro)",
+      "kelvinAndCri": "Regulación Trailing-Edge / Leading-Edge (1–100 %)",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz · App Shelly, Home Assistant, MQTT, Alexa, Google",
+      "priceRange": "28–35 € / $",
+      "keySpecs": [
+        "Atenuación precisa de 1 % a 100 % compatible con pulsadores simples o dobles",
+        "Modo Noche programable (enciende automáticamente a brillo mínimo de madrugada)",
+        "Medición de consumo energético en tiempo real y protección térmica integrada",
+        "Control 100 % local por Wi-Fi mediante API REST, MQTT o Home Assistant sin nube"
+      ],
+      "pros": [
+        "Permite regular la intensidad de tus focos o lámparas existentes desde la pared o el móvil",
+        "No requiere ningún puente Zigbee ni hub externo",
+        "Software local muy potente con calibración automática del tipo de carga"
+      ],
+      "cons": [
+        "Sin neutro exige un Shelly Bypass si la bombilla consume menos de 10 W",
+        "Más ancho (42 × 36 mm) y obliga a usar bombillas LED etiquetadas como regulables (Dimmable)"
+      ],
+      "analysis": "El Shelly Dimmer 2 juega en otra categoría funcional: no es un simple interruptor, sino un regulador de intensidad electrónico (dimmer) capaz de operar tanto con cable neutro como sin él. Si lo instalas detrás de un pulsador de pared en el salón, una pulsación corta enciende o apaga y una pulsación larga sube o baja el brillo de tus focos LED empotrados o lámpara de techo. Su firmware local es una referencia en domótica avanzada: permite fijar un brillo máximo nocturno (por ejemplo, que al pulsar el interruptor del baño a las 3 de la mañana la luz solo suba al 15 %), medir el consumo exacto en vatios e integrarse localmente en Home Assistant vía Wi-Fi sin depender de la nube. Eso sí, requiere bombillas LED explícitamente regulables (dimmable) y, en instalaciones sin neutro con una sola bombilla de 7 W u 8 W, te obligará a instalar un Shelly Bypass en la lámpara para evitar parpadeos.",
+      "queryES": "Shelly Dimmer 2 WiFi",
+      "queryUS": "Shelly Dimmer 2 WiFi Smart Dimmer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "On/Off frente a Dimming: el primer filtro técnico de compra",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos módulos se comparan a menudo porque caben detrás de un interruptor tradicional sin cable neutro, resuelven problemas distintos. El Sonoff ZBMINIL2 Extreme abre y cierra un relé físico interno: o pasa el 100 % de la corriente hacia la bombilla, o no pasa nada. Esto te permite mantener cualquier bombilla LED estándar (no regulable), tubos LED o plafones integrados de bajo coste.",
+        "El Shelly Dimmer 2 recorta la onda senoidal (mediante corte de fase Trailing-Edge para LED) para variar la potencia que llega a la luminaria. Si intentas conectar una bombilla LED normal no regulable al Shelly Dimmer 2, el driver de la bombilla zumbará, parpadeará o acabará dañándose. Por tanto, antes de elegir Shelly, revisa que tus bombillas lleven el icono o texto \"Dimmable / Regulable\"."
+      ]
+    },
+    {
+      "heading": "Espacio en caja de mecanismo y necesidad real de Bypass sin neutro",
+      "level": 2,
+      "paragraphs": [
+        "En una caja de mecanismo europea estándar (de unos 60 mm de diámetro y 40–45 mm de fondo), la diferencia de tamaño entre ambos módulos se nota al cerrar el bastidor. Aunque el Shelly Dimmer 2 es muy fino (14 mm frente a 18,4 mm del Sonoff), su planta es más ancha (42 × 36 mm frente a 39,5 × 32 mm), lo que puede chocar con las garras laterales o tornillos de ciertos mecanismos antiguos.",
+        "Además, está el requisito de potencia mínima cuando trabajas sin cable neutro. El Sonoff ZBMINIL2 Extreme funciona estable desde apenas 3 W sin añadir nada en la lámpara del techo. El Shelly Dimmer 2 requiere al menos 10 W de carga resistiva/LED continua cuando se conecta sin neutro; si solo controla un foco LED de 6 W u 8 W, tendrás que comprar e instalar un Shelly Bypass (unos 5-6 €) en paralelo en el portalámparas del techo para que el módulo no se reinicie ni haga parpadear la luz apagada."
+      ],
+      "bullets": [
+        "Si tu lámpara tiene 3 focos LED regulables de 5 W (15 W en total), el Shelly Dimmer 2 funcionará sin bypass.",
+        "Si controla una única bombilla de 7 W sin neutro, el Sonoff ZBMINIL2 te ahorra tener que abrir el plafón del techo para poner un bypass."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Para aprovechar de verdad el Shelly Dimmer 2 desde la pared, sustituye el interruptor basculante clásico por un pulsador (muelle de retorno) de la misma serie de tu mecanismo: así podrás regular el brillo manteniendo pulsado el botón de la pared como en un dimmer profesional."
+      }
+    },
+    {
+      "heading": "Zigbee con Hub frente a Wi-Fi local directo",
+      "level": 2,
+      "paragraphs": [
+        "El Sonoff ZBMINIL2 Extreme requiere un coordinador Zigbee 3.0 (como un Sonoff ZBBridge-P, un Echo 4.ª gen o un dongle USB en Home Assistant). A cambio, no satura tu red Wi-Fi y consume muy poca energía en espera (~0,3 W). Eso sí, recuerda que el ZBMINIL2 no actúa como repetidor Zigbee.",
+        "El Shelly Dimmer 2 se conecta directamente a tu router Wi-Fi de 2,4 GHz sin necesidad de comprar ningún hub adicional. Su interfaz web interna es extremadamente completa: permite configurar horarios, calibrar el brillo mínimo para evitar parpadeos al 1 % y trabajar 100 % en local por MQTT o Home Assistant."
+      ]
+    },
+    {
+      "heading": "Veredicto: cuándo elegir Sonoff ZBMINIL2 y cuándo Shelly Dimmer 2",
+      "level": 2,
+      "paragraphs": [
+        "Elige el Sonoff ZBMINIL2 Extreme si ya tienes un hub Zigbee en casa, tus cajas de mecanismos son justas, quieres gastar la mitad por punto de luz y te basta con encender y apagar tus bombillas LED actuales sin cambiarlas por modelos regulables.",
+        "Elige el Shelly Dimmer 2 si buscas regular la intensidad de la luz desde el interruptor de pared y el móvil (especialmente en salones o dormitorios), prefieres conexión Wi-Fi directa sin comprar un puente Zigbee, necesitas medir el consumo eléctrico o quieres funciones avanzadas como el modo nocturno automático de Shelly."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápida antes de instalar relés ocultos sin neutro",
+    "paragraphs": [
+      "Antes de comprar cualquiera de estos dos módulos, abre con el magnetotérmico bajado la caja del interruptor donde lo vas a alojar y mide la profundidad libre detrás del mecanismo. Asegúrate de que no haya empalmes voluminosos que impidan cerrar la tapa sin presionar los cables contra los bornes del relé.",
+      "Comprueba también la tensión de tu red eléctrica: tanto el Sonoff ZBMINIL2 Extreme (100-240V AC) como el Shelly Dimmer 2 (110-230V AC) son compatibles con redes europeas y latinoamericanas (220-240V y 110-127V), pero recuerda que en circuitos de 120V la potencia máxima admisible en vatios se reduce a la mitad para un mismo límite de amperaje."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar el Shelly Dimmer 2 con bombillas inteligentes Philips Hue o Tapo?",
+      "answer": "No es recomendable. Las bombillas inteligentes requieren recibir siempre el 100 % de tensión fija y se atenúan por software interno. Si recortas la fase con un Shelly Dimmer 2, su electrónica interna fallará o parpadeará. Para bombillas inteligentes usa un relé On/Off en modo desacoplado, no un dimmer."
+    },
+    {
+      "question": "¿El Sonoff ZBMINIL2 Extreme mide el consumo eléctrico en vatios?",
+      "answer": "No. Por su diseño sin cable neutro y su tamaño ultracompacto, el Sonoff ZBMINIL2 Extreme no incluye chip de medición de potencia. Si necesitas monitorizar vatios y kWh desde el interruptor, el Shelly Dimmer 2 sí incluye medición de consumo."
+    },
+    {
+      "question": "¿Cuál es más fácil de instalar para alguien sin experiencia previa?",
+      "answer": "A nivel de cableado en la caja de mecanismo, el Sonoff ZBMINIL2 Extreme resulta más sencillo porque es más pequeño, no exige configurar el tipo de corte de fase ni calibrar bombillas regulables y rara vez obliga a subir al techo a instalar un condensador bypass."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

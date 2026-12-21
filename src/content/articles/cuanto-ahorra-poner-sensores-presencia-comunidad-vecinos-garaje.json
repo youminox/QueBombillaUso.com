@@ -1,0 +1,154 @@
+{
+  "id": 208,
+  "slug": "cuanto-ahorra-poner-sensores-presencia-comunidad-vecinos-garaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Cuánto Ahorra Instalar Sensores y Plafones LED en Portales y Garajes",
+  "metaDescription": "Cálculo real de amortización en comunidades de vecinos frente a pulsadores minutero antiguos y fluorescentes encendidos 24 horas.",
+  "primaryKeyword": "ahorro sensores movimiento garaje comunidad vecinos",
+  "secondaryKeywords": [
+    "ahorro sensores movimiento garaje comunidad vecinos guia",
+    "ahorro sensores movimiento garaje comunidad vecinos calculo",
+    "ahorro sensores movimiento garaje comunidad vecinos consejos"
+  ],
+  "amazonBrandsModels": [
+    "Ledvance Surface Circular Sensor 18W"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Plafón LED con Sensor HF / Radar 5.8 GHz",
+    "lumensRange": "1.400 – 1.900 lm por punto",
+    "kelvinRange": "4000K (Blanco neutro)",
+    "criOrIp": "CRI ≥ 80 · IP44 / IP65 (Garaje)",
+    "keyAlert": "En garajes y rellanos usa sensores de microondas (HF) o plafones con modo cortesía (10–20 %) en lugar de PIR baratos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1177,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sustituir fluorescentes encendidos 24 horas o luminarias con minutero general por plafones LED con sensor de presencia reduce el consumo eléctrico de portales y garajes entre un 70 % y un 85 %. En una comunidad de 20 vecinos con 10 puntos de luz en rellanos y 12 tubos en garaje, el ahorro anual supera los 1.400–2.000 kWh (unos 250–400 € al año), amortizando la inversión completa en menos de 14 meses.",
+  "comparisonTable": {
+    "caption": "Comparativa de consumo anual (10 puntos en portal/rellanos + 12 pantallas en garaje)",
+    "headers": [
+      "Sistema instalado",
+      "Potencia total (W)",
+      "Horas reales al día",
+      "Consumo anual (kWh)",
+      "Coste anual aprox. (0,18 €/kWh)"
+    ],
+    "rows": [
+      [
+        "Fluorescentes 36W (+reactancia 42W) 24h en garaje + 10 bombillas 60W con minutero",
+        "1.104 W",
+        "24h garaje / 3h portal",
+        "4.950 kWh",
+        "891 € / año"
+      ],
+      [
+        "Tubos LED 18W 24h en garaje + LED 10W con minutero general en portal",
+        "316 W",
+        "24h garaje / 3h portal",
+        "1.980 kWh",
+        "356 € / año"
+      ],
+      [
+        "Pantallas/Plafones LED 18W con sensor HF independiente por zona",
+        "396 W (pico)",
+        "2,5h/día reales por unidad",
+        "361 kWh",
+        "65 € / año"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ledvance Surface Circular Sensor 18W (4000K)",
+      "badge": "Estándar para Comunidades",
+      "bestFor": "Rellanos, escaleras de vecinos y zonas de paso semicubiertas que buscan encendido automático sin cablear sensores aparte",
+      "powerAndLumens": "18W · 1.440 lm (80 lm/W)",
+      "kelvinAndCri": "4000K Blanco Neutro · CRI ≥ 80",
+      "protocolOrSocket": "Sensor de microondas HF integrado · 220–240V AC",
+      "priceRange": "28–36 €",
+      "keySpecs": [
+        "Sensor de alta frecuencia (HF 5.8 GHz) oculto bajo el difusor",
+        "Protección IP44 frente a polvo y salpicaduras + resistencia IK03",
+        "Ajustes mediante microinterruptores: tiempo, sensibilidad y umbral crepuscular",
+        "Vida útil de 30.000 horas soportando más de 100.000 ciclos de encendido"
+      ],
+      "pros": [
+        "No requiere instalar detectores externos en el techo: se conecta a fase y neutro",
+        "Detecta movimiento incluso a través de puertas de cristal o al doblar la esquina de la escalera",
+        "Evita que se enciendan las 5 plantas a la vez cuando solo sube un vecino al primero"
+      ],
+      "cons": [
+        "El sensor HF puede detectar movimiento tras tabiques muy finos si se deja la sensibilidad al 100 %",
+        "No dispone de luz de cortesía al 10 % en este modelo básico (pasa de 0 % a 100 %)"
+      ],
+      "analysis": "El Ledvance Surface Circular Sensor de 18W es una de las soluciones más rentables para modernizar portales y rellanos comunitarios. A diferencia de los antiguos pulsadores minuteros que activan todas las plantas simultáneamente durante 2 o 3 minutos, cada plafón incorpora un radar de microondas de 5,8 GHz que únicamente enciende la planta donde hay presencia real. Su difusor IP44 de policarbonato resiste golpes accidentales al subir bultos y soporta decenas de miles de conmutaciones diarias sin degradarse.",
+      "queryES": "Ledvance Surface Circular Sensor 18W",
+      "queryUS": "Ledvance LED Ceiling Light Motion Sensor 18W"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El doble desperdicio del minutero antiguo y las luces fijas",
+      "level": 2,
+      "paragraphs": [
+        "En muchas comunidades de vecinos todavía conviven dos sistemas altamente ineficientes. Por un lado, las escaleras con pulsadores minuteros electromecánicos: cuando un vecino entra al portal y pulsa la luz, se encienden de golpe las luminarias de las 5 o 6 plantas durante tres minutos completos, aunque esa persona solo vaya al ascensor o viva en el primer piso. Si la comunidad tiene 20 viviendas, esos encendidos innecesarios multiplican el consumo por cinco.",
+        "Por otro lado, los garajes comunitarios mantienen a menudo tubos fluorescentes de 36W (que con reactancia ferromagnética consumen unos 42W reales cada uno) encendidos las 24 horas del día, los 365 días del año. Doce tubos funcionando sin descanso suman 4.415 kWh anuales por sí solos, casi 800 € al año en electricidad más el reemplazo continuo de cebadores y tubos agotados."
+      ]
+    },
+    {
+      "heading": "Cálculo paso a paso del ahorro real y plazo de amortización",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular el ahorro real en tu comunidad, basta con multiplicar la potencia instalada por las horas reales de uso. Al pasar de un sistema mixto (fluorescentes 24h en garaje + bombillas con minutero en portal) a plafones y pantallas LED de 18W con sensor independiente, el tiempo efectivo de encendido por luminaria cae de 24 horas a una media de 2 a 3 horas diarias sumando entradas de coches y paso peatonal.",
+        "En nuestro ejemplo de 22 puntos de luz, el consumo anual pasa de 4.950 kWh a 361 kWh, un recorte de 4.589 kWh al año (más del 90 % respecto a fluorescentes 24h, o un 81 % respecto a tubos LED fijos). Con un coste de material de unos 32 € por plafón (704 € en total) más mano de obra de electricista (aprox. 350 €), la inversión total de 1.054 € queda amortizada en 15 meses. A partir del segundo año, la comunidad ahorra unos 825 € netos cada ejercicio."
+      ],
+      "callout": {
+        "label": "Dato clave para juntas de vecinos",
+        "text": "En garajes grandes, exige pantallas LED con función 'corredor' o modo cortesía (10–20 % de brillo en reposo y 100 % al detectar movimiento) en lugar de apagado total; así cumples la seguridad visual sin perder el 75 % del ahorro."
+      }
+    },
+    {
+      "heading": "Sensor infrarrojo (PIR) vs microondas (HF): cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al comprar sensores por internet es elegir detectores infrarrojos pasivos (PIR) para escaleras cerradas o garajes con columnas. Los sensores PIR necesitan visión directa del calor corporal; si abres la puerta del ascensor o sales de detrás de una columna, tardan en verte y provocan zonas oscuras incómodas. Además, en garajes muy fríos o muy calurosos su sensibilidad disminuye.",
+        "Los plafones con sensor de microondas (HF a 5,8 GHz) emiten ondas de baja potencia que rebotan en las paredes y detectan el movimiento antes incluso de que dobles el rellano. Eso sí, es fundamental ajustar los potenciómetros de sensibilidad (al 50 % o 75 % en pasillos estrechos) y el sensor crepuscular (lux) para que los plafones del portal no se enciendan a pleno mediodía cuando entra luz natural por la puerta de la calle."
+      ],
+      "bullets": [
+        "Ajusta el temporizador entre 30 y 60 segundos en rellanos (suficiente para abrir la puerta con llaves).",
+        "En garajes, configura un retardo de 90 a 120 segundos para dar tiempo a aparcar y bajar del vehículo.",
+        "Puentea o retira el minutero del cuadro eléctrico para dejar la línea de rellanos con alimentación directa hacia los plafones con sensor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se estropean los LED por encenderse y apagarse tantas veces al día?",
+      "answer": "Los LED de calidad diseñados para uso profesional (como Ledvance, Philips o Osram) soportan entre 50.000 y 100.000 ciclos de encendido sin sufrir desgaste prematuro, a diferencia de los antiguos tubos fluorescentes o bombillas de bajo consumo CFL que se fundían rápido con los arranques frecuentes."
+    },
+    {
+      "question": "¿Cuánto consume un sensor de presencia en reposo (standby)?",
+      "answer": "Un sensor de microondas HF o infrarrojo PIR moderno consume entre 0,4W y 0,9W en modo vigilancia. En un año completo (8.760 horas), ese consumo residual es de apenas 4 a 7 kWh por plafón (alrededor de 1 € al año), totalmente insignificante frente a los cientos de euros que ahorra."
+    },
+    {
+      "question": "¿Es obligatorio dejar alumbrado de emergencia aparte aunque pongamos sensores?",
+      "answer": "Sí. La normativa de edificación y seguridad contra incendios exige luminarias de emergencia autónomas con batería en rutas de evacuación, escaleras y garajes. Los plafones con sensor sustituyen al alumbrado normal, nunca al alumbrado de emergencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "mejores-luces-nocturnas-sensor-movimiento-pasillos-armarios",
+    "mejores-sensores-presencia-humana-mmwave-domotica"
+  ]
+}

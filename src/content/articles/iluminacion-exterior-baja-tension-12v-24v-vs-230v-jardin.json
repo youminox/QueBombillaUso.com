@@ -1,0 +1,177 @@
+{
+  "id": 82,
+  "slug": "iluminacion-exterior-baja-tension-12v-24v-vs-230v-jardin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-solares-y-exterior-jardin",
+  "title": "Iluminación de Jardín a 12V/24V vs 230V Enterrado: Seguridad y Coste",
+  "metaDescription": "Ventajas del paisajismo a baja tensión seguro con mascotas, niños y riego automático frente a canalizaciones entubadas a 230V.",
+  "primaryKeyword": "iluminacion jardin 12v 24v vs 230v seguridad",
+  "secondaryKeywords": [
+    "iluminacion jardin 12v 24v vs 230v seguridad guia",
+    "iluminacion jardin 12v 24v vs 230v seguridad calculo",
+    "iluminacion jardin 12v 24v vs 230v seguridad consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Baja Tensión 12V/24V DC vs Red 230V/120V AC",
+    "lumensRange": "300 – 1500 lm por punto de paisaje",
+    "kelvinRange": "2700K – 3000K (o RGBW)",
+    "criOrIp": "IP65 / IP67 (enterrado/riego) · Transformador IP65",
+    "keyAlert": "La baja tensión (12V/24V) elimina el riesgo de electrocución si una mascota muerde el cable o lo corta un cortacésped; 230V exige zanja profunda y tubo corrugado reforzado."
+  },
+  "amazonBrandsModels": [
+    "Philips Hue Lily 24V Exterior"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1403,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para jardines residenciales con césped, riego automático, niños o mascotas, la iluminación a baja tensión (12V o 24V DC mediante transformador exterior) es mucho más segura, rápida de instalar y fácil de ampliar que una línea a 230V/120V. La red directa de 230V solo compensa en tiradas muy largas de más de 40–50 metros, farolas de alta potencia o instalaciones enterradas bajo hormigón con tubo protector.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica y normativa entre iluminación de jardín a 12V/24V y 230V",
+    "headers": [
+      "Criterio técnico",
+      "Baja tensión 12V / 24V",
+      "Red directa 230V (o 120V)",
+      "Impacto en instalación"
+    ],
+    "rows": [
+      [
+        "Seguridad física (niños/mascotas)",
+        "Muy alta (tensión de seguridad SELV)",
+        "Riesgo grave ante corte o humedad",
+        "12V/24V evita descargas mortales"
+      ],
+      [
+        "Profundidad de enterrado",
+        "Superficial (5–10 cm bajo césped/grava)",
+        "Zanja de 40–60 cm con tubo y cinta",
+        "Ahorra días de excavación y obra"
+      ],
+      [
+        "Distancia máxima sin caída",
+        "15–25 m (12V) / 30–40 m (24V)",
+        "Más de 100 metros sin pérdida",
+        "En fincas enormes gana 230V"
+      ],
+      [
+        "Modificación o ampliación",
+        "Conectores estancos Plug & Play",
+        "Requiere electricista y cajas estancas",
+        "24V permite mover focos según crecen árboles"
+      ],
+      [
+        "Coste inicial por proyecto",
+        "Transformador + focos + cable grueso",
+        "Focos baratos + obra civil cara",
+        "En jardines medios (<300 m²) es más barato 24V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue Lily 24V Exterior",
+      "badge": "Referencia Paisajismo 24V",
+      "bestFor": "Iluminar árboles, setos, fachadas y caminos con seguridad de baja tensión y control inteligente",
+      "powerAndLumens": "8W por foco · 590 – 640 lm (versión estándar) / 1050 lm (Lily XL)",
+      "kelvinAndCri": "2000K–6500K + 16M colores · CRI ≥ 80",
+      "protocolOrSocket": "24V DC Baja Tensión · IP65 · Zigbee (requiere Hue Bridge)",
+      "priceRange": "85 – 110 € (unidad) / 240–290 € (Kit 3 focos + fuente)",
+      "keySpecs": [
+        "Sistema de baja tensión 24V seguro para instalar sin electricista ni zanjas",
+        "Protección IP65 resistente a lluvia intensa y aspersores de riego",
+        "Incluye piqueta de jardín y soporte de atornillado en pared o madera",
+        "Conectores en T roscados IP67 que permiten encadenar hasta 5 focos por fuente de 40W"
+      ],
+      "pros": [
+        "Instalación en menos de una hora ocultando el cable bajo corteza de pino o césped",
+        "24V reduce a la mitad la caída de tensión frente a sistemas antiguos de 12V",
+        "Permite automatizar el encendido al anochecer sin sensores crepusculares imprecisos"
+      ],
+      "cons": [
+        "Precio elevado frente a focos 12V no inteligentes",
+        "Necesita el Philips Hue Bridge en el interior de la casa para control completo"
+      ],
+      "analysis": "El sistema Philips Hue Lily 24V ejemplifica por qué la baja tensión de 24V ha desplazado al cableado enterrado de 230V en jardines domésticos. Cada foco consume apenas 8W y entrega unos 600 lúmenes reales (o 1050 lm en el modelo Lily XL para árboles altos), alimentados por una fuente exterior estanca de 40W o 100W que se enchufa en una toma Schuko protegida del porche. Al trabajar a 24V en corriente continua, si un perro muerde el cable o golpeas una línea con la desbrozadora no hay peligro de electrocución ni saltará el diferencial general de la vivienda. Además, sus conectores roscados permiten reubicar los focos en minutos conforme crecen los arbustos.",
+      "queryES": "Philips Hue Lily foco exterior 24V kit",
+      "queryUS": "Philips Hue Lily outdoor spot light 24V"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué 24V supera a 12V en jardines modernos",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la iluminación de baja tensión conviven sistemas de 12V (tradicionales para halógenos MR16) y sistemas modernos de 24V DC. Aunque ambos entran dentro de la categoría de muy baja tensión de seguridad (MBTS / SELV) y resultan inofensivos al tacto incluso con el suelo mojado, la diferencia eléctrica entre 12V y 24V es enorme cuando tiras cable por el jardín.",
+        "Para entregar la misma potencia (por ejemplo, 48W repartidos en 6 focos de 8W), un circuito de 12V necesita el doble de amperaje (4 amperios) que uno de 24V (2 amperios). Como la caída de voltaje en un cable es proporcional a la corriente, en tiradas de más de 15 o 20 metros los últimos focos de un sistema de 12V suelen brillar menos o parpadear si no usas cable muy grueso de 2.5 mm² o 4 mm². Trabajar a 24V duplica el alcance útil y reduce las pérdidas."
+      ],
+      "bullets": [
+        "12V: recomendado solo para zonas compactas de menos de 15 metros desde el transformador.",
+        "24V: ideal para jardines de 15 a 40 metros, con cables más manejables y brillo uniforme.",
+        "Evita sobrecargar el transformador: deja siempre un margen de seguridad del 20 % (ej. máximo 48W de luces en una fuente de 60W)."
+      ]
+    },
+    {
+      "heading": "Qué exige la normativa para enterrar cables a 230V (o 120V)",
+      "level": 2,
+      "paragraphs": [
+        "Si decides instalar iluminación exterior directamente a tensión de red (230V en España/Cono Sur o 120V en México/EE. UU.), el Reglamento Electrotécnico de Baja Tensión (REBT) prohíbe terminantemente enterrar cables estándar directamente en la tierra o dejar empalmes con cinta aislante bajo el césped.",
+        "Una línea de 230V enterrada requiere excavar zanjas de al menos 40 a 60 centímetros de profundidad, proteger el cable (tipo RV-K 0.6/1 kV) dentro de tubo corrugado de doble pared resistente al aplastamiento, colocar cinta de señalización eléctrica encima antes de tapar y proteger el circuito en el cuadro eléctrico con un interruptor diferencial de alta sensibilidad (30 mA) exclusivo para exterior. El coste de mano de obra y albañilería suele multiplicar por tres el presupuesto frente a un sistema 24V."
+      ],
+      "callout": {
+        "label": "Peligro oculto del riego y el diferencial",
+        "text": "Una pequeña filtración de agua en un empalme de 230V en el jardín puede hacer saltar el diferencial general de tu casa por la noche, dejándote sin luz ni nevera aunque el foco siga funcionando."
+      }
+    },
+    {
+      "heading": "Cálculo real de presupuesto: jardín de 120 m² con 6 focos",
+      "level": 2,
+      "paragraphs": [
+        "Comparemos el coste real de iluminar un jardín residencial medio con seis puntos de luz. En un sistema de baja tensión a 24V, necesitas seis focos LED IP65 (entre 25 y 90 € según sean estándar o inteligentes), una fuente exterior de 60W–100W (~35–60 €) y unos 30 metros de manguera exterior de 2x1.5 mm² (~30 €). Puedes instalarlo tú mismo en una tarde sin abrir zanjas.",
+        "En una instalación equivalente a 230V, aunque cada foco estanco pueda costar algo menos (~20–35 €), deberás sumar tubo corrugado enterrable, cajas de derivación estancas con gel aislante IP68 (~15 € cada una), un diferencial dedicado en el cuadro y la excavación o mano de obra de un instalador autorizado, disparando el coste total muy por encima de la opción de baja tensión."
+      ]
+    },
+    {
+      "heading": "Consejos clave de estanqueidad y montaje en exterior",
+      "level": 2,
+      "paragraphs": [
+        "Independientemente de si eliges 12V, 24V o 230V, la durabilidad en el jardín depende del grado IP y de cómo gestiones las conexiones. Para focos clavados en el césped donde actúan aspersores automáticos, exige como mínimo IP65 (chorros de agua), y si van empotrados a ras de suelo donde pueda formarse un charco, sube obligatoriamente a IP67 o IP68.",
+        "Nunca dejes los empalmes apoyados en hondonadas donde se acumule agua de lluvia; elévalos ligeramente dentro de arquetas con drenaje de grava o utiliza conectores rellenos de gel dieléctrico. Por último, sitúa el transformador de 12V/24V en vertical sobre una pared ventilada bajo alero a al menos 30 cm del suelo para evitar que la humedad ascendente oxide sus bornes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir baja tensión y cuándo mantener 230V",
+    "paragraphs": [
+      "Elige siempre 24V (o 12V en terrazas pequeñas) para iluminación paisajística decorativa: bañar árboles, marcar senderos de grava, iluminar pérgolas o destacar muros de piedra en casas con niños, perros y cortacésped.",
+      "Reserva el cableado a 230V/120V únicamente para puntos fijos en fachada (apliques de entrada), proyectores de seguridad de alta potencia (> 30W–50W) en altura o farolas principales situadas a más de 40 metros de la vivienda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los focos de jardín de 12V/24V alumbran menos que los de 230V?",
+      "answer": "No necesariamente. Un LED de 8W entrega los mismos 600–800 lúmenes tanto si se alimenta a 24V DC como a 230V AC; lo que cambia es el nivel de tensión en el cable, no el rendimiento del diodo emisor."
+    },
+    {
+      "question": "¿Puedo conectar focos de 12V directamente a un transformador antiguo de halógenos?",
+      "answer": "Conviene tener cuidado. Muchos transformadores antiguos de halógenos entregan 12V en corriente alterna (AC) y exigen una carga mínima de 20W a 50W para arrancar. Si conectas pocos vatios LED, parpadearán o quemarán su driver. Usa siempre una fuente conmutada LED de 12V/24V DC estable."
+    },
+    {
+      "question": "¿Es mejor luz solar o baja tensión cableada a 24V para el jardín?",
+      "answer": "La luz solar es más rápida porque no lleva cables, pero su brillo cae drásticamente en invierno y días nublados. La baja tensión cableada a 24V ofrece potencia constante todo el año, mayor vida útil (no depende de baterías expuestas al sol) y mantiene la seguridad total frente a descargas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-focos-solares-exterior-sensor-movimiento",
+    "mejores-guirnaldas-luces-exterior-ip65-terraza",
+    "mejores-proyectores-led-exterior-cableados-ip66",
+    "mejores-luces-solares-jardin-caminos-vallas"
+  ]
+}

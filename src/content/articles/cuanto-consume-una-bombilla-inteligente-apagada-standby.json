@@ -1,0 +1,167 @@
+{
+  "id": 104,
+  "slug": "cuanto-consume-una-bombilla-inteligente-apagada-standby",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Cuánto Consume una Bombilla Inteligente Apagada en Standby al Año",
+  "metaDescription": "Cálculo real en kWh y euros/dólares del consumo en espera (0,3W–0,5W) al tener 10, 20 o 30 bombillas Wi-Fi o Zigbee instaladas en toda la vivienda.",
+  "primaryKeyword": "cuanto consume bombilla inteligente apagada",
+  "secondaryKeywords": [
+    "cuanto consume bombilla inteligente apagada guia",
+    "cuanto consume bombilla inteligente apagada calculo",
+    "cuanto consume bombilla inteligente apagada consejos"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo L535E con Medidor Consumo"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / E26 / GU10 Wi-Fi, Matter o Zigbee",
+    "lumensRange": "806 – 1.055 lm",
+    "kelvinRange": "2500K – 6500K + RGB",
+    "criOrIp": "Standby 0,25W – 0,55W según protocolo",
+    "keyAlert": "Una bombilla inteligente apagada desde la app sigue alimentando su radio Wi-Fi o Zigbee las 24 horas; solo consume 0W si cortas el interruptor de pared."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1240,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una bombilla inteligente apagada desde la aplicación o por voz consume entre 0,25W y 0,55W en standby las 24 horas. Eso equivale a entre 2,2 y 4,8 kWh al año por unidad (aproximadamente 0,35 € – 0,80 € anuales en España o 0,26 – 0,58 USD en Latinoamérica). Con 20 bombillas instaladas, el gasto fantasma anual ronda entre 7 € y 15 €.",
+  "comparisonTable": {
+    "caption": "Consumo en standby anual y coste estimado por número de bombillas inteligentes (apagadas 20 h/día)",
+    "headers": [
+      "Protocolo / Escenario",
+      "Potencia Standby",
+      "1 Bombilla / Año",
+      "10 Bombillas / Año",
+      "25 Bombillas / Año (Coste 0,16 €/kWh)"
+    ],
+    "rows": [
+      [
+        "Zigbee / Thread (ej. Hue, Aqara)",
+        "0,25 – 0,35 W",
+        "2,2 – 2,6 kWh",
+        "22 – 26 kWh",
+        "55 – 65 kWh (8,80 – 10,40 €)"
+      ],
+      [
+        "Wi-Fi / Matter moderno (ej. Tapo L535E)",
+        "0,35 – 0,45 W",
+        "2,9 – 3,3 kWh",
+        "29 – 33 kWh",
+        "73 – 82 kWh (11,68 – 13,12 €)"
+      ],
+      [
+        "Wi-Fi económico antiguo",
+        "0,50 – 0,70 W",
+        "3,7 – 5,1 kWh",
+        "37 – 51 kWh",
+        "92 – 128 kWh (14,72 – 20,48 €)"
+      ],
+      [
+        "Bombilla LED normal + Interruptor smart",
+        "0,40 – 0,60 W (total circuito)",
+        "3,5 – 5,2 kWh",
+        "3,5 – 5,2 kWh (1 circuito)",
+        "~15 – 25 kWh (varios circuitos)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo L535E Bombilla Inteligente Matter 1055 lm",
+      "badge": "Con Monitorización de Energía",
+      "bestFor": "Controlar el consumo real en kWh y evitar routers sobrecargados con Matter sobre Wi-Fi",
+      "powerAndLumens": "8,6W · 1.055 lm (122 lm/W) · Standby ~0,4W",
+      "kelvinAndCri": "2500K – 6500K + RGB · CRI ≥ 80",
+      "protocolOrSocket": "E27 (220-240V) · Wi-Fi 2,4 GHz + Matter",
+      "priceRange": "12–16 € / $",
+      "keySpecs": [
+        "Medición de consumo energético integrada en la app Tapo",
+        "Certificación Matter compatible con Apple Home, Alexa y Google Home",
+        "Brillo de 1.055 lm equivalente a 75W incandescentes",
+        "Consumo en espera contenido por debajo de 0,45W"
+      ],
+      "pros": [
+        "Permite ver el historial diario y mensual de kWh consumidos sin enchufes medidores",
+        "No necesita hub adicional gracias a Matter sobre Wi-Fi",
+        "Excelente relación lúmenes por vatio frente a generaciones anteriores de 800 lm"
+      ],
+      "cons": [
+        "Si la vivienda supera las 25–30 bombillas Wi-Fi, es recomendable usar un router dedicado o pasar a Zigbee",
+        "Requiere dejar el interruptor físico encendido para responder a comandos"
+      ],
+      "analysis": "La TP-Link Tapo L535E mejora tanto la eficiencia lumínica (1.055 lúmenes con solo 8,6W) como la gestión del consumo gracias a su medidor interno integrado en la app. Aunque su consumo en espera ronda los 0,4W —unos 3 kWh al año por bombilla si permanece apagada por software unas 20 horas diarias—, ofrece una ventaja práctica inmediata: permite comprobar en tiempo real cuántos vatios gasta cada escena nocturna o atenuación al 20 %. Su compatibilidad nativa con Matter simplifica la integración local sin depender exclusivamente de la nube, manteniendo un standby muy contenido dentro de la categoría Wi-Fi.",
+      "queryES": "TP-Link Tapo L535E bombilla inteligente Matter 1055 lm",
+      "queryUS": "TP-Link Tapo L535E smart light bulb Matter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué una bombilla inteligente sigue gastando cuando está apagada",
+      "level": 2,
+      "paragraphs": [
+        "Cuando apagas una bombilla inteligente desde Alexa, Google Home o el móvil, los diodos LED dejan de emitir luz, pero el circuito interno no se desconecta de la red eléctrica. Dentro del casquillo hay una pequeña fuente de alimentación conmutada que mantiene encendida la placa con el microcontrolador y el transceptor de radio (Wi-Fi, Bluetooth, Zigbee o Thread) escuchando continuamente para recibir la próxima orden de encendido.",
+        "Ese consumo en espera oscila en modelos actuales entre 0,25W y 0,55W. En una sola lámpara de mesita es prácticamente imperceptible: unos 0,35W durante 20 horas al día suman apenas 2,55 kWh al año, menos de cincuenta céntimos en la factura. El impacto empieza a notarse únicamente cuando se domotizan viviendas completas con 20 o 30 focos GU10 o bombillas E27."
+      ],
+      "bullets": [
+        "Si accionas el interruptor tradicional de la pared, cortas la fase y el consumo pasa a ser 0,00W, pero la bombilla queda desconectada y no responderá por voz.",
+        "Atenuar una bombilla inteligente al 10 % sí reduce drásticamente el consumo activo (de 9W a unos 1,5W–2W), aunque el chip de radio sigue gastando su base fija."
+      ],
+      "callout": {
+        "label": "Nota técnica sobre hubs",
+        "text": "Si usas bombillas Zigbee (como Philips Hue o IKEA Tradfri), debes sumar también el consumo continuo del puente o hub conectado al router, que suele situarse entre 1,5W y 2,5W constantes (unos 13–22 kWh al año)."
+      }
+    },
+    {
+      "heading": "Wi-Fi vs Zigbee vs Thread: qué protocolo consume menos en standby",
+      "level": 2,
+      "paragraphs": [
+        "No todas las radios consumen igual mientras esperan órdenes. Las bombillas Zigbee y Thread trabajan con paquetes de datos ligeros en mallas de baja potencia, por lo que su consumo en reposo suele estabilizarse entre 0,25W y 0,35W. Por su parte, las bombillas Wi-Fi mantienen una conexión TCP/IP constante con el router inalámbrico, elevando ligeramente el gasto en espera hasta los 0,35W–0,55W (e incluso 0,7W en modelos antiguos de bajo coste).",
+        "Sin embargo, al comparar el sistema completo en un piso pequeño con solo 4 o 5 bombillas, el sistema Wi-Fi directo puede gastar menos electricidad global que un sistema Zigbee, ya que no necesita mantener encendido un puente adicional las 24 horas. El punto de equilibrio se sitúa alrededor de las 10–12 bombillas: a partir de esa cifra, la menor demanda por unidad de Zigbee compensa el consumo del hub."
+      ]
+    },
+    {
+      "heading": "Cuándo compensa usar un interruptor inteligente en lugar de 6 bombillas",
+      "level": 2,
+      "paragraphs": [
+        "En lámparas de techo, pasillos o falsos techos con múltiples focos GU10 controlados por un mismo punto de luz, instalar 6 u 8 bombillas inteligentes individuales multiplica por seis tanto el coste de compra como el consumo en standby. Seis bombillas Wi-Fi apagadas consumen entre 2,4W y 3W permanentes (unos 22–26 kWh anuales) solo por esperar órdenes.",
+        "La alternativa más eficiente en esos casos es instalar bombillas LED convencionales de alta eficiencia (por ejemplo, de 4W o 5W) y sustituir el mecanismo de la pared por un único interruptor o módulo relé inteligente (Shelly, Sonoff, Aqara). Así tendrás control por voz, automatizaciones y horarios con un único chip en standby de 0,5W para toda la estancia, evitando además que nadie corte la corriente por error al pulsar el interruptor."
+      ]
+    },
+    {
+      "heading": "Cómo medir el consumo en espera real de tus bombillas en casa",
+      "level": 2,
+      "paragraphs": [
+        "Muchos medidores de enchufe baratos no leen con precisión potencias inferiores a 1W o muestran 0W debido al bajo factor de potencia de la fuente capacitiva en standby. Para medir correctamente el consumo en espera de una bombilla inteligente, enrosca 4 o 5 unidades iguales en una regleta con casquillos o en una lámpara múltiple conectada a un enchufe medidor de calidad (como TP-Link Tapo P110 o Shelly Plug S), apágalas todas desde la app y divide la lectura total entre el número de bombillas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto gasta al año tener 15 bombillas inteligentes apagadas?",
+      "answer": "Con un consumo medio de 0,4W en standby durante 20 horas al día, 15 bombillas consumen 6W continuos, lo que suma unos 43,8 kWh al año. A 0,16 €/kWh supone alrededor de 7 € anuales en España (o unos 5,25 USD al año en tarifas de 0,12 USD/kWh)."
+    },
+    {
+      "question": "¿Gasta más una bombilla inteligente en color rojo/azul que en blanco cálido?",
+      "answer": "En standby gastan exactamente lo mismo porque todos los diodos están apagados. Encendidas, los colores puros (rojo, verde o azul) suelen consumir menos vatios que el blanco al 100 % porque solo activan un canal RGB, aunque también emiten muchos menos lúmenes."
+    },
+    {
+      "question": "¿Se calientan las bombillas inteligentes cuando están en standby?",
+      "answer": "Apenas: disipar 0,3W o 0,4W genera un incremento térmico mínimo de 1 °C a 3 °C en la base del casquillo, imperceptible al tacto y totalmente seguro para cualquier lámpara doméstica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": 163,
+  "slug": "mejores-lamparas-mesa-inalambricas-recargables-usb",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "lamparas-escritorio-lectura-y-dormitorio",
+  "title": "Mejores Lámparas de Mesa Inalámbricas Recargables USB-C (Interior/Terraza)",
+  "metaDescription": "Lleva luz cálida regulable a mesas sin enchufe, comedores y terrazas: autonomía real en horas, grado IP54 y materiales en aluminio o cristal.",
+  "primaryKeyword": "mejores lamparas de mesa inalambricas recargables",
+  "secondaryKeywords": [
+    "mejores lamparas de mesa inalambricas recargables amazon",
+    "mejores lamparas de mesa inalambricas recargables opiniones",
+    "mejores lamparas de mesa inalambricas recargables especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Philips Hue Go V2 Portátil",
+    "Kakanuo Lámpara Mesa Inalámbrica IP54",
+    "Humble One Lámpara Recargable",
+    "Umage / Zafferano Poldina Pro"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Lámpara portátil batería Li-Ion · USB-C / Base",
+    "lumensRange": "150 – 520 lm regulables",
+    "kelvinRange": "2200K – 3000K (o RGB en Hue Go)",
+    "criOrIp": "IP20 (interior) · IP54/IP65 (terraza)",
+    "keyAlert": "Para cenas en terraza al aire libre exige al menos IP54 y cuerpo metálico con peso suficiente para no volcar con el viento."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "10 min de lectura",
+  "wordCount": 1903,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores lámparas de mesa inalámbricas recargables son la Zafferano Poldina Pro (aluminio IP65, base de carga por contacto y hasta 12 horas al 100 %) para terrazas y hostelería, y la Kakanuo Lámpara Inalámbrica IP54 (USB-C, 5000 mAh) como opción calidad-precio. Si buscas integración domótica y escenas de color para el salón o dormitorio, la Philips Hue Go V2 Portátil (hasta 520 lm) es la más versátil.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores lámparas de mesa inalámbricas recargables",
+    "headers": [
+      "Modelo",
+      "Flujo y Kelvin",
+      "Batería y Autonomía",
+      "Grado IP y Material",
+      "Sistema de carga"
+    ],
+    "rows": [
+      [
+        "Zafferano Poldina Pro",
+        "185–256 lm · 2200K–3000K",
+        "4400 mAh · 9–12 h al 100 %",
+        "IP65 · Aluminio fundido",
+        "Base de carga por contacto"
+      ],
+      [
+        "Kakanuo Lámpara Mesa IP54",
+        "150–250 lm · 2700K–4500K",
+        "5000 mAh · 8–24 h según nivel",
+        "IP54 · Aleación de aluminio",
+        "USB-C directo en base"
+      ],
+      [
+        "Philips Hue Go V2 Portátil",
+        "520 lm máx. · 2000K–6500K + RGB",
+        "2.5–18 h según escena",
+        "IP20 · Policarbonato difusor",
+        "Adaptador propietario (cable)"
+      ],
+      [
+        "Humble One Lámpara Recargable",
+        "~180 lm · 2200K filamento",
+        "2400 mAh · hasta 140 h al mínimo",
+        "IP65 · Aluminio + cristal",
+        "USB-C y carga inalámbrica Qi"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zafferano Poldina Pro",
+      "badge": "Referencia en Terraza y Diseño",
+      "bestFor": "Mesas de comedor exterior, restaurantes, balcones y salones que buscan acabado arquitectónico",
+      "powerAndLumens": "2.2W · 185–256 lm",
+      "kelvinAndCri": "2200K / 2700K / 3000K seleccionable · CRI > 80",
+      "protocolOrSocket": "Batería Li-Ion reemplazable · Base de contacto",
+      "priceRange": "110 – 135 € / $",
+      "keySpecs": [
+        "Cuerpo de aluminio fundido a presión con difusor de policarbonato satinado",
+        "Grado de protección IP65 apto para lluvia moderada y rocío nocturno",
+        "Control táctil capacitivo en la parte superior con memoria de brillo",
+        "Base de carga por contacto: basta apoyarla sin enchufar cables cada día"
+      ],
+      "pros": [
+        "Construcción muy sólida y estable frente a ráfagas de viento en terraza",
+        "La base de contacto hace comodísima la recarga diaria",
+        "Batería reemplazable como repuesto oficial para alargar su vida útil años"
+      ],
+      "cons": [
+        "Precio elevado frente a copias genéricas",
+        "Carga mediante su base específica (no tiene puerto USB-C directo en el pie)"
+      ],
+      "analysis": "La Zafferano Poldina Pro se ha convertido en el estándar de facto en terrazas y comedores de diseño por una razón práctica: combina un peso equilibrado en aluminio fundido con protección IP65 real y una base de carga por contacto que evita el desgaste de puertos USB. A diferencia de las lámparas baratas que solo entregan un blanco frío molesto o caen de intensidad a la hora de uso, la Poldina Pro mantiene un flujo constante durante 9 a 12 horas al máximo brillo y permite elegir entre 2200K, 2700K y 3000K mediante pulsación prolongada.",
+      "queryES": "Zafferano Poldina Pro lampara recargable",
+      "queryUS": "Zafferano Poldina Pro rechargeable table lamp"
+    },
+    {
+      "name": "Kakanuo Lámpara Mesa Inalámbrica IP54",
+      "badge": "Mejor Calidad-Precio USB-C",
+      "bestFor": "Mesas auxiliares sin enchufe, cenas en terraza, mesitas de noche y estanterías",
+      "powerAndLumens": "3W · ~200 lm regulables",
+      "kelvinAndCri": "2700K – 4500K (3 tonos o continuo) · CRI ≥ 80",
+      "protocolOrSocket": "Batería 5000 mAh · Puerto USB-C",
+      "priceRange": "28 – 38 € / $",
+      "keySpecs": [
+        "Batería de 5000 mAh con carga universal mediante cable USB-C incluido",
+        "Resistencia al agua IP54 para uso seguro en exteriores cubiertos y terrazas",
+        "Base antideslizante de silicona y cuerpo metálico mate",
+        "Regulación táctil continua manteniendo pulsada la parte superior"
+      ],
+      "pros": [
+        "Excelente autonomía real de toda una noche (8–10 horas al máximo, > 24 h al mínimo)",
+        "Puerto USB-C estándar compatible con cualquier cargador de móvil o powerbank",
+        "Precio muy accesible manteniendo estética metálica minimalista"
+      ],
+      "cons": [
+        "Si olvidas cerrar el tapón de goma del puerto USB-C pierde su protección IP54",
+        "Acabado de pintura algo más sensible a rayaduras que el anodizado de gama alta"
+      ],
+      "analysis": "Para quienes buscan la estética limpia tipo seta o cilindro metálico sin pagar más de cien euros, la Kakanuo IP54 destaca por montar una batería generosa de 5.000 mAh y puerto USB-C real. En una mesa de jardín o en una consola de recibidor donde no hay toma de corriente, ofrece luz cálida de 2700K–3000K libre de deslumbramiento gracias a su pantalla cerrada que dirige el haz hacia el mantel. Es una compra muy equilibrada para comprar en pareja y repartir en mesas largas.",
+      "queryES": "Kakanuo lampara mesa inalambrica IP54 USB-C",
+      "queryUS": "Kakanuo cordless table lamp rechargeable IP54 USB-C"
+    },
+    {
+      "name": "Philips Hue Go V2 Portátil",
+      "badge": "Mejor Lámpara Portátil Inteligente",
+      "bestFor": "Usuarios de Philips Hue, iluminación ambiental de salones, dormitorios infantiles y cine en casa",
+      "powerAndLumens": "6W · hasta 520 lm (en 4000K)",
+      "kelvinAndCri": "2000K – 6500K + 16M colores · CRI ≥ 80",
+      "protocolOrSocket": "Zigbee + Bluetooth · Batería interna",
+      "priceRange": "75 – 90 € / $",
+      "keySpecs": [
+        "Flujo muy superior a la media (520 lm) cuando funciona enchufada",
+        "Controlable por app Hue (Bluetooth o Bridge), Alexa, Google Home y Apple Home",
+        "Botón físico trasero con 7 escenas dinámicas integradas (vela, café, bosque)",
+        "Forma semiesférica inclinable para proyectar luz hacia la pared o techo"
+      ],
+      "pros": [
+        "Única en su categoría con integración domótica completa y sincronización con TV/música",
+        "Muy potente para bañar paredes o servir de luz de lectura ocasional",
+        "Efecto vela cálida a 2000K muy conseguido"
+      ],
+      "cons": [
+        "Grado IP20: uso exclusivo en interior (no dejar bajo lluvia ni rocío)",
+        "Autonomía limitada (2,5 horas a brillo máximo; hasta 18 horas en modo vela tenue) y cargador redondo propietario"
+      ],
+      "analysis": "La Philips Hue Go V2 juega en una liga distinta a las lámparas de sobremesa de terraza: es una luminaria ambiental inteligente pensada para moverla por toda la casa. Puedes usarla enchufada como luz de sesgo en una estantería a 520 lúmenes durante el día y llevártela desenchufada a la mesita de noche o al jardín seco por la noche activando el efecto vela. Si ya tienes ecosistema Hue, se integra automáticamente en tus rutinas nocturnas y de despertar sin cables de por medio.",
+      "queryES": "Philips Hue Go V2 lampara portatil",
+      "queryUS": "Philips Hue Go V2 portable smart light"
+    },
+    {
+      "name": "Humble One Lámpara Recargable",
+      "badge": "Mejor Estética Filamento + Carga Qi",
+      "bestFor": "Mesas de comedor románticas, rincones de lectura ambiental y usuarios que valoran carga inalámbrica Qi",
+      "powerAndLumens": "1.2W · ~180 lm",
+      "kelvinAndCri": "2200K (filamento LED cálido) · CRI > 90",
+      "protocolOrSocket": "Batería 2400 mAh · USB-C + Base Qi inalámbrica",
+      "priceRange": "95 – 120 € / $",
+      "keySpecs": [
+        "Bombilla de filamento LED reemplazable a bajo voltaje (segura al tacto)",
+        "Compatible con cualquier cargador inalámbrico Qi de móvil además de puerto USB-C",
+        "Resistencia IP65 en versiones outdoor para uso sin preocupaciones en terraza",
+        "Autonomía extraordinaria de hasta 140 horas en nivel vela (1 %–10 %)"
+      ],
+      "pros": [
+        "Estética de bombilla vintage auténtica sin cables visibles",
+        "Reproducción cromática cálida CRI > 90 muy favorecedora en cenas",
+        "Comodidad total al poder cargarla sobre un pad Qi estándar"
+      ],
+      "cons": [
+        "Flujo máximo moderado (~180 lm): pensada para ambiente, no para leer letra pequeña",
+        "Precio de gama diseño"
+      ],
+      "analysis": "La Humble One demuestra que una lámpara inalámbrica no tiene por qué parecer una linterna o un flexo técnico. Integra una bombilla de filamento LED de 2200K protegida por cristal con una electrónica de consumo ultrabajo: en su modo más tenue alcanza hasta 140 horas de autonomía con una sola carga. Su mayor acierto práctico es la compatibilidad doble con USB-C y carga inalámbrica Qi estándar, permitiéndote recargarla en la misma base que usas para el teléfono.",
+      "queryES": "Humble One lampara recargable",
+      "queryUS": "Humble One rechargeable table lamp"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Autonomía real en horas: cómo no dejarte engañar por el marketing",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual ver lámparas recargables económicas que prometen 'hasta 48 o 72 horas de batería' en el título del producto. Esa cifra suele medirse en el nivel mínimo de brillo (apenas 5 o 10 lúmenes, útil solo como piloto nocturno en un dormitorio), mientras que al 100 % de potencia la batería se agota en apenas 2 o 3 horas, dejándote a oscuras a mitad de la cena.",
+        "Para calcular la autonomía real útil, fíjate en la capacidad de la batería en mAh (o Wh) y en el consumo de los LED. Una lámpara de 2W a 2,5W con batería de 4.400–5.000 mAh (unos 16–18 Wh) ofrece de forma realista entre 7 y 9 horas al 100 % de brillo, y entre 15 y 20 horas al 50 % (que suele ser el punto óptimo para una mesa de comedor). Desconfía de modelos con baterías de 1.200 o 1.800 mAh si piensas usarlos fuera de casa sin cargador."
+      ],
+      "bullets": [
+        "Exige al menos 4000–5000 mAh si buscas cubrir varias noches seguidas al 50–70 % de intensidad.",
+        "Verifica que pueda funcionar mientras está conectada por USB-C en caso de olvidarte de cargarla."
+      ],
+      "callout": {
+        "label": "Cuidado con las baterías Li-Ion al sol",
+        "text": "Nunca dejes una lámpara inalámbrica expuesta al sol directo del mediodía en verano sobre una mesa de terraza: superar los 50–60 °C degrada rápidamente las celdas de litio y acorta su vida útil."
+      }
+    },
+    {
+      "heading": "Interior vs. Terraza: por qué el grado IP54/IP65 y el peso importan",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a usar la lámpara únicamente en una estantería del salón o en una mesita de noche, un grado IP20 es suficiente. En cambio, en terrazas, balcones y jardines, la humedad del rocío nocturno, los riegos cercanos y los chubascos imprevistos oxidan en pocas semanas las placas táctiles de lámparas sin sellar.",
+        "Para exterior necesitas mínimo IP54 (protegida contra polvo y salpicaduras desde cualquier dirección) o idealmente IP65 como la Zafferano Poldina Pro o la Humble One. Igualmente importante es el material del chasis: las lámparas de plástico hueco pesan menos de 250 gramos y vuelcan al primer golpe de viento tirando copas de la mesa; busca cuerpos de aluminio fundido o bases lastradas de al menos 600–900 gramos."
+      ]
+    },
+    {
+      "heading": "Temperatura de color (Kelvin) y óptica antideslumbramiento en la mesa",
+      "level": 2,
+      "paragraphs": [
+        "En una mesa de comedor o terraza, la lámpara queda situada exactamente a la altura de los ojos de los comensales sentados. Si el difusor deja ver los puntos LED directamente o emite una luz fría de 5000K–6000K, resulta molesta y arruina el ambiente de la velada.",
+        "El rango ideal para sobremesa ambiental es 2200K a 2700K (luz cálida dorada), con pantalla opaca superior y lateral que proyecte la luz hacia abajo sobre los platos y copas. Si además vas a usar la lámpara ocasionalmente en un rincón para leer o trabajar con el portátil, elige un modelo regulable en tres temperaturas (2700K / 3000K / 4000K) como la Kakanuo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu lámpara de mesa inalámbrica sin equivocarte",
+    "paragraphs": [
+      "Define primero el escenario principal de uso. Para cenas frecuentes en terraza o jardín, prioriza cuerpo metálico pesado, grado IP54 o IP65 y batería de 4.400 a 5.000 mAh (Zafferano Poldina Pro si quieres diseño premium con base de contacto, o Kakanuo IP54 si prefieres carga USB-C económica). Asegúrate de mantener cerrado el tapón de silicona del puerto USB-C siempre que la saques al exterior.",
+      "Si tu prioridad es mover la lámpara dentro de casa para crear ambientes de color, bañar paredes detrás del sofá o integrarla con Alexa/Google Home, la Philips Hue Go V2 es la ganadora por sus 520 lúmenes y control inteligente. Por último, si buscas una pieza decorativa de filamento visto para mesas auxiliares o estanterías y valoras cargarla sin cables sobre una base Qi, apuesta por la Humble One."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura la batería de una lámpara recargable de mesa en uso real?",
+      "answer": "En modelos con batería de 4.400 a 5.000 mAh, la duración real al 100 % de brillo es de unas 8 a 12 horas continuas. Al 50 % de intensidad (más que suficiente para cenar en terraza) suelen superar las 16 a 24 horas entre recargas."
+    },
+    {
+      "question": "¿Puedo dejar una lámpara IP54 bajo la lluvia toda la noche?",
+      "answer": "El grado IP54 protege frente a salpicaduras y lluvia ligera ocasional, pero no ante lluvia intensa prolongada ni charcos en la base. Si la lámpara va a quedar a la intemperie de forma habitual, elige modelos IP65 como la Zafferano Poldina Pro o guárdala bajo techo tras usarla."
+    },
+    {
+      "question": "¿Se puede usar la lámpara mientras se está cargando por USB-C?",
+      "answer": "Sí, la gran mayoría de modelos USB-C (como Kakanuo o Humble One) y de base de contacto permiten funcionar encendidas mientras cargan, aunque hacerlo habitualmente a máxima potencia genera algo más de calor en la batería."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-barras-luz-monitor-screenbar",
+    "mejores-lamparas-escritorio-led-estudio-teletrabajo",
+    "xiaomi-monitor-light-bar-vs-benq-screenbar-halo",
+    "tabla-temperatura-color-kelvin-1800k-a-6500k"
+  ]
+}

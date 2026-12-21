@@ -1,0 +1,189 @@
+{
+  "id": 116,
+  "slug": "como-calcular-pantallas-estancas-o-campanas-ufo-garaje-nave",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Cómo Calcular Pantallas Estancas o Campanas UFO para un Garaje o Nave",
+  "metaDescription": "Cálculo de puntos de luz según altura libre (2,5 m vs 6–10 m), separación óptima y comparación entre pantallas 120 cm IP65 y High Bay 150W.",
+  "primaryKeyword": "cuantas pantallas estancas o campanas ufo necesita un garaje nave",
+  "secondaryKeywords": [
+    "cuantas pantallas estancas o campanas ufo necesita un garaje nave guia",
+    "cuantas pantallas estancas o campanas ufo necesita un garaje nave calculo",
+    "cuantas pantallas estancas o campanas ufo necesita un garaje nave consejos"
+  ],
+  "amazonBrandsModels": [
+    "Ledvance Damp Proof IP65 120cm"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Pantalla IP65 120/150 cm · Campana UFO High Bay",
+    "lumensRange": "4.000 – 24.000 lm por luminaria",
+    "kelvinRange": "4000K (garaje) – 5000K/6500K (nave)",
+    "criOrIp": "CRI ≥ 80 · IP65 / IK08",
+    "keyAlert": "Por debajo de 4 metros de altura libre, una campana UFO concentra demasiado haz y provoca deslumbramiento severo; usa pantallas estancas lineales."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "9 min de lectura",
+  "wordCount": 1808,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular cuántas pantallas estancas o campanas UFO necesitas, multiplica los metros cuadrados del espacio por los lux objetivo (150–200 lx en garaje residencial, 300 lx en taller y 200–500 lx en nave) y divide entre los lúmenes útiles por luminaria aplicando un factor de aprovechamiento de 0,70–0,75. Si el techo mide menos de 4 metros, instala pantallas estancas de 120°; a partir de 5–6 metros, cambia a campanas UFO High Bay.",
+  "comparisonTable": {
+    "caption": "Criterio de selección entre pantalla estanca lineal y campana LED UFO según altura y uso",
+    "headers": [
+      "Altura libre de techo",
+      "Luminaria recomendada",
+      "Nivel objetivo (Lux)",
+      "Flujo típico por unidad",
+      "Separación orientativa"
+    ],
+    "rows": [
+      [
+        "2,2 m – 3,5 m (Garaje / Trastero)",
+        "Pantalla estanca LED 120 cm (120°)",
+        "150 – 200 lx",
+        "4.000 – 4.800 lm (36–40W)",
+        "2,8 m – 3,5 m entre ejes"
+      ],
+      [
+        "3,5 m – 4,5 m (Taller mecánico / Box)",
+        "Pantalla estanca LED 150 cm (120°)",
+        "300 – 500 lx",
+        "6.000 – 7.500 lm (50–58W)",
+        "2,5 m – 3,0 m entre ejes"
+      ],
+      [
+        "5,0 m – 7,5 m (Almacén / Nave media)",
+        "Campana UFO 100W – 150W (110°/90°)",
+        "200 – 300 lx",
+        "14.000 – 22.500 lm",
+        "4,5 m – 6,0 m entre campanas"
+      ],
+      [
+        "8,0 m – 12,0 m (Nave logística / Industria)",
+        "Campana UFO 200W – 240W (60°/90°)",
+        "300 – 500 lx",
+        "28.000 – 36.000 lm",
+        "5,5 m – 7,5 m entre campanas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ledvance Damp Proof LED IP65 120cm 4000K",
+      "badge": "Estándar profesional IP65",
+      "bestFor": "Garajes comunitarios, cocheras particulares y talleres con techo de hasta 4 metros",
+      "powerAndLumens": "36W · 4.400 lm (122 lm/W)",
+      "kelvinAndCri": "4000K Blanco Neutro · CRI ≥ 80",
+      "protocolOrSocket": "Conexión directa 220–240V AC · Cableado pasante (through-wiring)",
+      "priceRange": "28–38 € / $",
+      "keySpecs": [
+        "Protección IP65 contra polvo y chorros de agua",
+        "Resistencia mecánica IK08 en difusor de policarbonato",
+        "Ángulo de apertura de 120° para baño uniforme sin sombras duras",
+        "Vida útil L70 de 50.000 horas con clips de montaje en acero inoxidable"
+      ],
+      "pros": [
+        "Permite interconectar varias pantallas en línea gracias a su cableado pasante interno",
+        "No requiere cebadores ni tubos fluorescentes de repuesto (diseño integrado sellado)",
+        "Arranque instantáneo sin parpadeo apreciable en cámaras o maquinaria rotativa"
+      ],
+      "cons": [
+        "Al ser luminaria integrada, si falla el driver tras muchos años se sustituye la pantalla completa",
+        "El tono 4000K no es regulable (on/off estándar)"
+      ],
+      "analysis": "La Ledvance Damp Proof IP65 de 120 cm y 4.400 lúmenes resuelve el error más habitual al iluminar un garaje o taller doméstico: quedarse corto de flujo o sufrir condensación en luminarias abiertas. Con una eficacia real de 122 lm/W y un cuerpo de policarbonato con resistencia IK08, soporta golpes accidentales con herramientas o aperturas de portones sin fisurarse. Su principal ventaja de instalación frente a las regletas económicas sin cableado pasante es que permite entrar con la línea eléctrica por un extremo y continuar hacia la siguiente pantalla por el opuesto sin cajas de derivación adicionales en el techo, ahorrando tubo corrugado y mano de obra.",
+      "queryES": "Ledvance Damp Proof IP65 120cm 4000K",
+      "queryUS": "LED vapor tight light fixture 4ft IP65 4000K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La regla de la altura libre: por qué 4 metros dividen ambos sistemas",
+      "level": 2,
+      "paragraphs": [
+        "La altura útil del techo determina el tipo de óptica que necesitas mucho antes que los metros cuadrados del local. Las pantallas estancas lineales de 120 cm o 150 cm emiten con un ángulo de apertura amplio de 115° a 120° y una densidad de flujo moderada repartida a lo largo de más de un metro de difusor. En techos de 2,3 a 3,8 metros, esa superficie emisora evita sombras marcadas junto a los vehículos y reduce el deslumbramiento cuando levantas la vista.",
+        "En cambio, una campana LED UFO concentra entre 15.000 y 32.000 lúmenes en un disco de apenas 28 a 36 centímetros de diámetro. Si la cuelgas a 3 metros de altura, debajo de la campana tendrás un pico de más de 1.000 lux que deslumbra al mirar hacia arriba, mientras que a dos metros de distancia lateral caerá bruscamente la luz. Por ello, las campanas High Bay solo trabajan de forma eficiente a partir de los 4,5 o 5 metros de altura libre, donde su haz de 90° o 110° tiene recorrido suficiente para solaparse con la campana vecina."
+      ],
+      "bullets": [
+        "Techos de 2,2 a 4,0 m: usa pantallas estancas IP65 (4000K en garaje, 4000K–5000K en taller).",
+        "Techos de 4,5 a 7,5 m: campanas UFO de 100W a 150W con óptica estándar de 90° o 110°.",
+        "Techos de 8,0 a 12,0 m: campanas UFO de 200W a 240W con óptica concentradora de 60° o 90° para que la luz llegue al suelo sin perderse en las paredes altas."
+      ],
+      "callout": {
+        "label": "Dato fotométrico clave",
+        "text": "Al duplicar la altura de montaje de una luminaria, la iluminancia en el suelo (lux) se divide entre cuatro por la ley del inverso del cuadrado, salvo que cierres el ángulo del haz con lentes."
+      }
+    },
+    {
+      "heading": "Fórmula paso a paso para calcular cuántas luminarias necesitas",
+      "level": 2,
+      "paragraphs": [
+        "Para dimensionar un garaje o una nave sin recurrir a software complejo como DIALux en proyectos pequeños o medianos, el método de los lúmenes ofrece una precisión más que suficiente. Solo necesitas conocer la superficie útil (largo × ancho en metros), el nivel de iluminancia recomendado según la tarea y el factor de mantenimiento y utilización (CU × MF), que en garajes con paredes de hormigón o ladrillo visto suele situarse entre 0,65 y 0,75.",
+        "La fórmula práctica es: Número de luminarias = (Superficie en m² × Lux objetivo) / (Lúmenes por luminaria × 0,70). El divisor 0,70 compensa las pérdidas por absorción de paredes oscuras, polvo acumulado sobre el difusor y el propio envejecimiento del LED a lo largo de los años. Si las paredes y el techo están pintados de blanco mate, puedes usar 0,75; si el local tiene estanterías altas oscuras o suelo de asfalto negro, baja a 0,65."
+      ],
+      "bullets": [
+        "Garaje doméstico (paso y estacionamiento): calcula sobre 150 a 200 lux.",
+        "Zona de bricolaje o taller mecánico: sube el objetivo a 300 – 450 lux sobre la bancada.",
+        "Almacén con carretillas o pasillos de estanterías: 200 lux en zonas de tránsito y 300 lux en zonas de picking."
+      ]
+    },
+    {
+      "heading": "Dos ejemplos numéricos reales: garaje de 40 m² y nave de 300 m²",
+      "level": 2,
+      "paragraphs": [
+        "Ejemplo 1 — Garaje particular de 8 × 5 metros (40 m²) y 2,6 m de altura: si buscas 200 lux homogéneos para aparcar y hacer pequeñas reparaciones, necesitas 40 × 200 = 8.000 lúmenes útiles. Aplicando el factor 0,70 (8.000 / 0,70), el flujo bruto requerido es de 11.428 lúmenes. Si eliges pantallas estancas de 120 cm y 4.400 lm (36W), divides 11.428 / 4.400 = 2,60, lo que se redondea a 3 o 4 pantallas. Por simetría en un rectángulo de 8 × 5 m, colocar 4 pantallas en dos filas paralelas de 2 unidades garantiza cero sombras junto a las puertas del coche, con un consumo total de apenas 144W.",
+        "Ejemplo 2 — Nave taller de 20 × 15 metros (300 m²) y 6,5 m de altura: el objetivo de trabajo mecánico o industrial ligero es de 300 lux. Multiplicamos 300 m² × 300 lx = 90.000 lúmenes útiles. Dividiendo entre 0,70 obtenemos 128.571 lúmenes brutos. Con campanas UFO de 150W que entregan 21.000 lúmenes reales (140 lm/W), el cálculo da 128.571 / 21.000 = 6,12 unidades. La distribución geométrica óptima en una planta de 20 × 15 m será una cuadrícula de 3 × 2 = 6 campanas (o 4 × 2 = 8 campanas de 100W–120W para mejorar la uniformidad entre filas), separadas unos 6 metros entre centros."
+      ]
+    },
+    {
+      "heading": "Distribución en planta, cableado y errores de instalación frecuentes",
+      "level": 2,
+      "paragraphs": [
+        "Una regla geométrica que evita rincones en penumbra consiste en mantener la distancia desde la pared hasta la primera fila de luminarias igual a la mitad de la separación entre luminarias centrales. Es decir, si las campanas o pantallas están separadas 4 metros entre sí, la fila perimetral debe quedar a 2 metros de la pared. Además, en garajes con puerta basculante o seccional, comprueba antes de taladrar que las guías superiores del portón abierto no tapen ni golpeen las pantallas.",
+        "En naves con red trifásica o líneas largas de pantallas estancas, reparte las luminarias en al menos dos circuitos o fases alternas cuando utilices sensores de movimiento o interruptores independientes. De ese modo evitas encender toda la nave cuando solo necesitas iluminar el pasillo central, y reduces el riesgo de disparo del magnetotérmico por la corriente de arranque capacitiva de múltiples drivers LED simultáneos."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "En garajes y naves con techo de chapa sándwich o viguetas metálicas, separa siempre la pantalla estanca unos milímetros con los clips metálicos suministrados o usa cadenas de suspensión en campanas UFO para disipar el calor del driver."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de comprobación antes de comprar las luminarias",
+    "paragraphs": [
+      "Verifica siempre el flujo luminoso real en lúmenes y no te fíes únicamente de los vatios: una campana UFO moderna de buena calidad entrega entre 135 y 160 lm/W, mientras que modelos antiguos o muy económicos apenas superan los 95 lm/W. En pantallas estancas, exige como mínimo grado IP65 si hay humedad, lavado con agua o polvo fino de obra o madera, y resistencia IK08 para que el difusor no amarillee ni rompa con facilidad.",
+      "Por último, elige temperatura de color de 4000K en garajes residenciales y 5000K en talleres industriales o almacenes de precisión. Evita temperaturas de 6500K en espacios cerrados de techo bajo porque aumentan la fatiga visual y distorsionan la percepción de contraste sobre metales y plásticos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor poner 4 pantallas de 120 cm o 2 pantallas de 150 cm en un garaje doble?",
+      "answer": "Es mejor instalar 4 pantallas de 120 cm repartidas en dos filas paralelas sobre los laterales de los coches que 2 pantallas grandes en el centro. Cuando colocas solo luminarias centrales, el propio techo del vehículo proyecta sombra sobre el suelo y sobre la zona de puertas o maletero, dificultando ver al bajar o cargar bultos."
+    },
+    {
+      "question": "¿Puedo colgar una campana UFO de 150W en un techo de 3,5 metros si la regulo al 50%?",
+      "answer": "Aunque la regules con un driver 0-10V para bajar los lúmenes, la óptica puntual seguirá creando un foco muy intenso justo debajo y dejará las esquinas oscuras a menos que instales muchas unidades juntas. Por debajo de 4 metros resulta mucho más uniforme y económico usar pantallas lineales estancas."
+    },
+    {
+      "question": "¿Qué grado de protección IP e IK necesito en un taller o lavadero?",
+      "answer": "Como mínimo IP65 para impedir la entrada de polvo en suspensión y chorros de agua a baja presión, junto con IK08 contra impactos mecánicos. Si se utiliza hidrolimpiadora directa cerca de las luminarias, conviene subir a pantallas tubulares IP66 o IP69K."
+    },
+    {
+      "question": "¿Cuánto consume al mes iluminar un garaje de 40 m² con 4 pantallas LED?",
+      "answer": "Cuatro pantallas de 36W suman 144W (0,144 kW). Si permanecen encendidas 2 horas diarias (60 horas al mes), consumen 8,64 kWh mensuales. Con un precio medio de 0,18 €/kWh en España o tarifas equivalentes en Latinoamérica, el gasto mensual ronda 1,55 €."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "mejores-lamparas-led-cultivo-plantas-interior",
+    "mejores-luces-streaming-elgato-key-light-logitech-litra",
+    "mejores-paneles-led-cultivo-sansi-spider-farmer-mars-hydro"
+  ]
+}

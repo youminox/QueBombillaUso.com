@@ -1,0 +1,217 @@
+{
+  "id": 267,
+  "slug": "tp-link-tapo-s505d-dimmer-matter-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "TP-Link Tapo S505D (Dimmer Matter): Análisis e Instalación",
+  "metaDescription": "Evaluamos el interruptor atenuador inteligente Tapo S505D compatible con Matter: requisitos de cable neutro, compatibilidad LED y alternativas.",
+  "primaryKeyword": "tp-link tapo s505d dimmer opiniones",
+  "secondaryKeywords": [
+    "tp-link tapo s505d dimmer opiniones amazon",
+    "tp-link tapo s505d dimmer opiniones opiniones",
+    "tp-link tapo s505d dimmer opiniones especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo S505D Matter",
+    "Shelly Dimmer 2",
+    "Kasa Smart HS220 Dimmer"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Interruptor Dimmer Empotrado · Wi-Fi + Matter",
+    "lumensRange": "Controla hasta 150W LED / 300W incandescente",
+    "kelvinRange": "Depende de las bombillas regulables conectadas",
+    "criOrIp": "Requiere cable Neutro · Unipolar (1 vía)",
+    "keyAlert": "Formato norteamericano (120V AC / caja rectangular US) y REQUIERE cable neutro en la caja de pared; no sirve en cajas redondas europeas de 230V."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1582,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TP-Link Tapo S505D es uno de los interruptores atenuadores inteligentes más económicos con certificación Matter nativa, ideal para regular bombillas LED convencionales del 1 % al 100 % desde Apple Home, Alexa o Google Home. Su punto crítico antes de comprar es eléctrico y físico: exige cable neutro en la caja de pared y está diseñado para redes de 120V CA y cajetines rectangulares tipo americano (México, Colombia, USA).",
+  "comparisonTable": {
+    "caption": "TP-Link Tapo S505D Matter frente a Shelly Dimmer 2 y Kasa Smart HS220",
+    "headers": [
+      "Modelo",
+      "Protocolo Smart",
+      "Voltaje / Formato Caja",
+      "¿Requiere Cable Neutro?",
+      "Carga LED Máxima"
+    ],
+    "rows": [
+      [
+        "TP-Link Tapo S505D",
+        "Wi-Fi 2,4 GHz + Matter",
+        "100–120V CA · Caja rectangular US",
+        "Sí (obligatorio)",
+        "150W LED (300W incand.)"
+      ],
+      [
+        "Shelly Dimmer 2",
+        "Wi-Fi (integrable sin nube)",
+        "110–240V CA · Pastilla universal EU/US",
+        "No (funciona con o sin neutro)",
+        "200W LED (con neutro)"
+      ],
+      [
+        "Kasa Smart HS220",
+        "Wi-Fi 2,4 GHz (sin Matter)",
+        "120V CA · Caja rectangular US",
+        "Sí (obligatorio)",
+        "150W LED (300W incand.)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo S505D (Dimmer Inteligente Matter)",
+      "badge": "Modelo Analizado · Mejor Relación Precio-Matter",
+      "bestFor": "Instalaciones de 120V con cable neutro que buscan regulación física y compatibilidad universal Matter",
+      "powerAndLumens": "150W máx. en LED regulable / 300W halógeno (120V ~ 60Hz)",
+      "kelvinAndCri": "Compatible con bombillas dimmables y Warm-Dim",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz · Matter (Apple Home, Alexa, Google, SmartThings)",
+      "priceRange": "20–28 $ / €",
+      "keySpecs": [
+        "Certificación Matter oficial mediante código QR",
+        "Calibración de brillo mínimo desde la app Tapo para evitar parpadeos",
+        "Botones físicos basculante + subir/bajar brillo con LED indicador",
+        "Efecto Fade On/Off suave programable"
+      ],
+      "pros": [
+        "Integración local y multiplataforma gracias a Matter sin depender de una sola app",
+        "Calibración de umbral mínimo muy precisa para adaptar distintos modelos de LED",
+        "Precio muy contenido frente a dimmers Lutron Caseta"
+      ],
+      "cons": [
+        "Solo unipolar (no sirve para circuitos conmutados de 3 vías / pasillos)",
+        "Exige cable neutro y está limitado a 120V CA (no apto para España/Europa 230V)"
+      ],
+      "analysis": "El TP-Link Tapo S505D traslada el hardware probado del popular Kasa HS220 a la nueva plataforma unificada Tapo con certificación Matter. Su diseño de placa frontal tipo Decora encaja en cajetines estándar de Norteamérica, México y buena parte de Latinoamérica, ofreciendo una pulsación limpia y dos pequeños botones dedicados para subir o bajar la intensidad sin tener que sacar el móvil. Su función más valiosa a nivel luminotécnico es el calibrado de atenuación: durante la puesta en marcha en la app Tapo puedes fijar exactamente el porcentaje mínimo (por ejemplo, 8 % o 12 %) al que tus bombillas LED empiezan a brillar sin parpadear ni apagarse. Una vez calibrado, responde a la perfección tanto desde Siri (Apple Home vía hub Matter) como desde Alexa o Google Home con transiciones suaves de encendido y apagado.",
+      "queryES": "TP-Link Tapo S505D dimmer Matter",
+      "queryUS": "TP-Link Tapo S505D Smart Dimmer Switch Matter"
+    },
+    {
+      "name": "Shelly Dimmer 2",
+      "badge": "Alternativa Universal 230V / Sin Neutro (España y Latam)",
+      "bestFor": "Viviendas europeas de 230V o cajas antiguas sin cable neutro que conservan el mecanismo original",
+      "powerAndLumens": "200W máx. en LED (110–240V AC)",
+      "kelvinAndCri": "Regulación Leading y Trailing Edge configurable",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz · MQTT, Home Assistant, Alexa, Google",
+      "priceRange": "28–36 € / $",
+      "keySpecs": [
+        "Funciona tanto CON cable neutro como SIN cable neutro (mín. 10W o bypass)",
+        "Cabe detrás del interruptor de pared clásico (42 × 36 × 14 mm)",
+        "Soporta circuitos conmutados de dos o más puntos",
+        "Medición de consumo eléctrico integrada"
+      ],
+      "pros": [
+        "Compatible con redes de 230V en España/Cono Sur y 120V en América",
+        "No cambia la estética de tus marcos e interruptores de pared",
+        "Permite elegir corte de fase descendente (trailing edge), ideal para LEDs"
+      ],
+      "cons": [
+        "Requiere instalación más técnica dentro del cajetín tras el pulsador",
+        "No incluye Matter nativo de fábrica (a diferencia de modelos Shelly Gen3 recientes)"
+      ],
+      "analysis": "Si lees este análisis desde España, Argentina, Chile o Perú (220–240V) o si tu caja de empotrar no tiene cable neutro, el Tapo S505D no te sirve. En ese escenario el Shelly Dimmer 2 es la solución de referencia: es una pastilla diminuta que se oculta detrás de tu interruptor o pulsador de siempre, admite hasta 240V y puede trabajar sin cable neutro (usando un Shelly Bypass si la carga LED es inferior a 10W). Además, permite configurar regulación por corte de fase descendente (trailing edge), que elimina zumbidos en drivers LED exigentes.",
+      "queryES": "Shelly Dimmer 2 WiFi regulador",
+      "queryUS": "Shelly Dimmer 2 WiFi Smart Dimmer"
+    },
+    {
+      "name": "Kasa Smart HS220 Dimmer",
+      "badge": "Alternativa Clásica Sin Matter",
+      "bestFor": "Quienes ya usan el ecosistema Kasa y solo necesitan Alexa o Google Home",
+      "powerAndLumens": "150W LED / 300W incandescente (120V)",
+      "kelvinAndCri": "Compatible con bombillas regulables estándar",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz · Alexa / Google / Kasa",
+      "priceRange": "17–24 $ / €",
+      "keySpecs": [
+        "Misma base eléctrica y formato Decora que el Tapo S505D",
+        "Indicador LED de nivel de brillo en el frontal",
+        "Modos de atenuación suave y temporizador nocturno",
+        "Muy probado en el mercado norteamericano"
+      ],
+      "pros": [
+        "Suele encontrarse ligeramente más barato en packs de 2 o 3 unidades",
+        "Funcionamiento muy estable en redes Wi-Fi de 2,4 GHz",
+        "Fácil instalación con bornes etiquetados"
+      ],
+      "cons": [
+        "Sin compatibilidad Matter ni Apple HomeKit nativo",
+        "Solo 120V y requiere cable neutro"
+      ],
+      "analysis": "El Kasa HS220 (también fabricado por TP-Link) es el predecesor directo del Tapo S505D. Comparte límites de carga, estética y necesidad de neutro, pero carece de soporte Matter. Si no utilizas Apple Home ni te preocupa la unificación futura bajo Matter, puede ahorrarte unos dólares en packs múltiples; de lo contrario, el S505D es claramente la compra más preparada a futuro.",
+      "queryES": "Kasa Smart HS220 Dimmer",
+      "queryUS": "Kasa Smart HS220 Dimmer Switch"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Requisitos eléctricos críticos: voltaje, neutro y caja de pared",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir el TP-Link Tapo S505D al carrito conviene revisar tres puntos físicos de tu vivienda para evitar devoluciones. Primero, el voltaje y formato: el S505D está homologado para 100–120V CA a 50/60 Hz y tiene chasis rectangular estándar americano (UL/FCC). Esto lo hace compatible con México, Estados Unidos, Canadá, Colombia o Centroamérica, pero incompatible con las cajas redondas europeas de 230V en España o el Cono Sur.",
+        "Segundo, el cable neutro: este regulador alimenta su módulo Wi-Fi de forma continua necesitando un cable neutro (generalmente blanco) dentro de la caja del interruptor, además del cable de fase (línea) y el retorno hacia la lámpara (carga). En casas antiguas donde al interruptor solo llegan dos cables (fase y vuelta), no funcionará. Tercero, es un interruptor unipolar (single-pole), por lo que no puede instalarse en pasillos con dos interruptores que controlan la misma luz."
+      ],
+      "bullets": [
+        "Verifica antes de comprar: abre la caja con el magnetotérmico bajado y busca un mazo de cables blancos unidos con capuchón.",
+        "Necesitas un controlador Matter (Apple HomePod/Apple TV, Echo compatible o Nest Hub) si quieres controlarlo por Matter fuera de la app Tapo.",
+        "No lo conectes a ventiladores de techo ni a tomas de corriente: está diseñado solo para cargas de iluminación."
+      ],
+      "callout": {
+        "label": "Advertencia de seguridad",
+        "text": "Desconecta siempre el disyuntor general en el cuadro eléctrico antes de tocar cables y verifica ausencia de tensión con un buscapolos o multímetro. Nunca conectes bombillas inteligentes (Wi-Fi/Zigbee) a un dimmer de pared: cortar la onda senoidal dañará la electrónica de la bombilla."
+      }
+    },
+    {
+      "heading": "Compatibilidad con bombillas LED y calibración del brillo mínimo",
+      "level": 2,
+      "paragraphs": [
+        "Un dimmer inteligente de pared no convierte en regulable una bombilla LED normal. Todas las bombillas conectadas al circuito del Tapo S505D deben indicar expresamente en su embalaje «Regulable» o «Dimmable» (ya sean filamento LED, focos PAR30/BR30 o empotrables con driver dimmable). Si instalas bombillas no regulables, parpadearán violentamente al bajar del 80 % y acortarás su vida útil.",
+        "Incluso entre bombillas regulables existen diferencias de umbral de encendido. La app Tapo incluye un asistente de calibración donde bajas el deslizador hasta el punto exacto donde la luz permanece estable sin parpadeo ni zumbido (habitualmente entre el 5 % y el 15 %), fijando ese punto como el nuevo 1 % del interruptor."
+      ]
+    },
+    {
+      "heading": "Ventajas de Matter frente a un dimmer Wi-Fi tradicional",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja del Tapo S505D frente al Kasa HS220 es su soporte nativo de Matter sobre Wi-Fi. Esto te permite emparejar el interruptor directamente en Apple Home, Google Home, Amazon Alexa o Home Assistant en red local sin depender exclusivamente de la nube de TP-Link para cada encendido.",
+        "Además, si en tu salón tienes seis focos empotrables controlados por un solo interruptor, un único S505D de unos 24 dólares regula los seis focos a la vez manteniendo la estética y el tacto tradicional en la pared, evitando tener que comprar seis bombillas inteligentes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: cuándo elegir el Tapo S505D",
+    "paragraphs": [
+      "El TP-Link Tapo S505D es una compra sobresaliente si vives en una zona de 120V (México, Colombia, Estados Unidos), tienes cable neutro en tus interruptores unipolares y quieres automatizar focos empotrables o lámparas de techo con bombillas LED regulables bajo el estándar Matter. Su relación precio-prestaciones supera con claridad a los sistemas propietarios con puente.",
+      "En cambio, si tu instalación es de 220–240V en España o el Cono Sur, o si tu vivienda carece de cable neutro en los cajetines, descarta el S505D y opta por un módulo empotrable universal como el Shelly Dimmer 2 o por un interruptor inteligente específico para caja europea."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona el TP-Link Tapo S505D en España a 230V?",
+      "answer": "No. El Tapo S505D está fabricado para redes de 100–120V CA y cajetines rectangulares tipo americano. Para instalaciones europeas de 230V necesitas un regulador homologado para 230V como el Shelly Dimmer 2 o interruptores inteligentes de formato europeo."
+    },
+    {
+      "question": "¿Puedo usar el Tapo S505D si ya tengo bombillas inteligentes Philips Hue o Tapo L530E?",
+      "answer": "No es recomendable. Las bombillas inteligentes regulan su intensidad internamente y necesitan recibir siempre el 100 % de la onda eléctrica. Si las conectas a un dimmer de pared que recorta la tensión, parpadearán, perderán la conexión Wi-Fi/Zigbee y pueden averiarse."
+    },
+    {
+      "question": "¿Qué ocurre si mi router Wi-Fi se cae, sigue funcionando el interruptor?",
+      "answer": "Sí. El botón físico basculante y los botones de atenuación del frontal siguen funcionando de forma manual como un dimmer tradicional aunque se caiga internet o el router."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

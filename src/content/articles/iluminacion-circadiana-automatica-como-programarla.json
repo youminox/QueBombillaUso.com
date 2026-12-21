@@ -1,0 +1,177 @@
+{
+  "id": 200,
+  "slug": "iluminacion-circadiana-automatica-como-programarla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Iluminación Circadiana (HCL): Cómo Programar tus Luces Según el Sol",
+  "metaDescription": "Configura transiciones automáticas de 4000K por la mañana a 2200K al anochecer con Apple Adaptive Lighting, Hue Natural Light y WiZ Circadian.",
+  "primaryKeyword": "como programar iluminacion circadiana casa",
+  "secondaryKeywords": [
+    "como programar iluminacion circadiana casa guia",
+    "como programar iluminacion circadiana casa calculo",
+    "como programar iluminacion circadiana casa consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips Hue White Ambiance / WiZ"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Bombillas / Plafones Tunable White (CCT)",
+    "lumensRange": "806 – 1600 lm según estancia",
+    "kelvinRange": "2200K – 6500K (Curva dinámica diaria)",
+    "criOrIp": "CRI ≥ 80 (Recomendado ≥ 90) · Zigbee / Matter / Wi-Fi",
+    "keyAlert": "Una bombilla RGB estándar o fija de 2700K no sirve para HCL: necesitas luminarias 'White Ambiance' o 'Tunable White' con LEDs cálidos y fríos independientes."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1329,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Programar iluminación circadiana (Human Centric Lighting) consiste en ajustar automáticamente la temperatura de color e intensidad de tus luces a lo largo del día: entre 4000K y 5000K al 80–100% durante la mañana para suprimir melatonina y activar la concentración, descendiendo progresivamente a 2700K por la tarde y 2000K–2200K al 20–30% tras la puesta de sol para facilitar el descanso.",
+  "comparisonTable": {
+    "caption": "Curva horaria recomendada para programación circadiana doméstica (HCL)",
+    "headers": [
+      "Tramo horario",
+      "Temperatura de color (K)",
+      "Brillo recomendado (%)",
+      "Efecto fisiológico",
+      "Estancias prioritarias"
+    ],
+    "rows": [
+      [
+        "07:00 – 10:00 (Despertar)",
+        "3500K → 4500K",
+        "40% → 90% progresivo",
+        "Inhibe melatonina y eleva cortisol natural",
+        "Dormitorio, baño y cocina"
+      ],
+      [
+        "10:00 – 17:00 (Actividad)",
+        "4000K – 5000K",
+        "85% – 100%",
+        "Máxima agudeza visual y concentración",
+        "Despacho, estudio y zonas interiores"
+      ],
+      [
+        "17:00 – 20:30 (Atardecer)",
+        "3500K → 2700K",
+        "60% – 75%",
+        "Transición suave hacia el relax vespertino",
+        "Salón, comedor y pasillos"
+      ],
+      [
+        "20:30 – 23:30 (Pre-sueño)",
+        "2200K – 2400K",
+        "15% – 35%",
+        "Reduce luz azul (480 nm) y prepara el sueño",
+        "Salón, mesillas de noche y baño"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue White Ambiance E27 1100 lm (Pack 2 unidades)",
+      "badge": "Referencia en Transición Circadiana",
+      "bestFor": "Salones, despachos y dormitorios con Apple HomeKit, Hue Bridge o Home Assistant",
+      "powerAndLumens": "8W · 1100 lm a 4000K (137 lm/W)",
+      "kelvinAndCri": "2200K–6500K · CRI ≥ 80",
+      "protocolOrSocket": "E27 (220–240V EU) / E26 (110–127V US) · Zigbee 3.0 + Bluetooth + Matter vía Bridge",
+      "priceRange": "42–55 € / $ (pack 2)",
+      "keySpecs": [
+        "Escena nativa 'Luz Natural' (Natural Light) programable por tramos solares",
+        "Certificación nativa para Apple HomeKit Adaptive Lighting",
+        "Regulación fluida sin saltos bruscos de Kelvin ni parpadeos",
+        "Memoria configurable tras corte eléctrico"
+      ],
+      "pros": [
+        "Transición cromática extraordinariamente suave entre 2200K y 6500K",
+        "1100 lúmenes reales que equivalen a una incandescente de 75W",
+        "Compatible con Hue Bridge, Adaptive Lighting y Adaptive Lighting en Home Assistant"
+      ],
+      "cons": [
+        "Requiere Hue Bridge para automatizar la curva solar completa sin tocar el móvil",
+        "Precio superior al de bombillas Wi-Fi equivalentes como WiZ o Tapo"
+      ],
+      "analysis": "La bombilla Philips Hue White Ambiance de 1100 lm es la pieza más sólida para construir una iluminación circadiana real sin complicaciones técnicas. A diferencia de bombillas RGB baratas que simulan el blanco cálido mezclando rojo, verde y azul con pobre fidelidad, la serie White Ambiance emplea diodos blancos cálidos y fríos dedicados que cubren desde 2200K hasta 6500K manteniendo una curva Planckiana limpia. Su flujo de 1100 lúmenes permite alcanzar niveles energizantes durante las mañanas nubladas en un despacho o cocina, mientras que por la noche desciende por debajo del 5% de brillo a 2200K sin zumbidos ni saltos de color.",
+      "queryES": "Philips Hue White Ambiance E27 1100 lumenes",
+      "queryUS": "Philips Hue White Ambiance A19 75W"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es la iluminación circadiana (HCL) y por qué importa la banda de 480 nm",
+      "level": 2,
+      "paragraphs": [
+        "El reloj biológico humano se sincroniza principalmente mediante unas células fotorreceptoras de la retina llamadas ipRGC, sensibles a la longitud de onda azul-cian alrededor de los 480 nanómetros. Cuando recibimos luz rica en espectro azul (4000K–6500K) con suficiente intensidad por la mañana, el cerebro frena la secreción de melatonina y activa el estado de alerta.",
+        "El problema de la iluminación doméstica convencional aparece por la noche: si cenas o trabajas a las 22:00 bajo focos de 4000K o 5000K a plena potencia, esas células interpretan que sigue siendo mediodía y retrasan la conciliación del sueño profundo. La iluminación circadiana automatiza tanto la temperatura de color (Kelvin) como el flujo (lúmenes) para imitar el ciclo solar sin que tengas que cambiar escenas manualmente."
+      ],
+      "bullets": [
+        "Hardware imprescindible: bombillas o plafones 'Tunable White' / 'White Ambiance' / 'CCT' (rango mínimo 2200K–6000K).",
+        "No sirve una bombilla fija de 2700K (no puede energizar de mañana) ni una fija de 4000K (bloquea el descanso nocturno).",
+        "Mayor eficacia en estancias donde pasas más de 2 horas seguidas: despacho, salón, cocina y dormitorio."
+      ]
+    },
+    {
+      "heading": "Opción 1: Philips Hue 'Luz Natural' (Natural Light) sin conocimientos técnicos",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas el ecosistema Philips Hue con su Bridge, la solución más rápida está integrada en la propia app oficial bajo la escena 'Luz Natural' (Natural Light). Al asignarla a una habitación, la app divide las 24 horas en varios bloques horarios vinculados a tu ubicación geográfica.",
+        "Durante las horas centrales ofrece escenas 'Energizar' o 'Concentración' (alrededor de 4300K–6500K); al caer la tarde cambia suavemente a 'Lectura' (2900K) y termina la noche en 'Relax' o 'Luz nocturna' (2200K a brillo bajo). Incluso si enciendes la luz desde un interruptor Hue Dimmer Switch o un sensor de movimiento a las 23:00, la bombilla arranca directamente en el tono cálido que corresponde a esa hora."
+      ]
+    },
+    {
+      "heading": "Opción 2: Apple HomeKit Adaptive Lighting y WiZ Ritmo Circadiano",
+      "level": 2,
+      "paragraphs": [
+        "Los usuarios de iPhone, iPad o Apple TV disponen de 'Iluminación Adaptativa' (Adaptive Lighting) dentro de la app Casa de Apple. Esta función ajusta automáticamente la temperatura de color de cualquier bombilla compatible (Philips Hue, Nanoleaf Essentials Thread/Matter, Aqara) en función de la hora del día y la posición solar, reduciendo el componente azul conforme cae la tarde y variando la temperatura incluso cuando regulas el brillo manualmente.",
+        "Para quienes prefieren no comprar ningún puente Zigbee ni depender de Apple, las bombillas Wi-Fi de WiZ (segunda marca económica de Signify) incluyen de serie el modo 'Ritmo Circadiano' en su app gratuita. Solo debes activar el interruptor de ritmo circadiano en la habitación elegida y la bombilla transiciona por Wi-Fi entre luz fría matutina y blanco cálido nocturno, manteniendo un precio de entre 10 y 14 € por bombilla."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Evita que las bombillas inteligentes pierdan la corriente desde el interruptor mecánico de pared; si las apagas cortando la luz, al volver a encenderlas pueden tardar unos segundos en reconectar y aplicar la temperatura circadiana correcta."
+      }
+    },
+    {
+      "heading": "Opción 3: Automatización avanzada con Home Assistant (Adaptive Lighting)",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas Home Assistant como cerebro domótico, la integración comunitaria 'Adaptive Lighting' (disponible vía HACS) supera a cualquier sistema comercial en precisión astronómica. Calcula en tiempo real la elevación exacta del sol sobre el horizonte según tus coordenadas de latitud y longitud, generando una curva senoidal continua sin saltos visibles.",
+        "Permite además configurar límites independientes de Kelvin mínimos y máximos por habitación (por ejemplo, mantener el despacho en 4500K hasta las 19:00 pero bajar el salón a 2400K desde las 18:30), activar un 'modo sueño' nocturno al 1% en 2000K para ir al baño sin desvelarse, y pausar automáticamente la adaptación si ajustas manualmente el color para ver una película."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes al configurar luces circadianas en casa",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno es dejar el brillo al 100% durante la noche aunque la temperatura haya bajado a 2200K. Aunque la luz cálida contiene menos espectro azul, una lámpara de 1500 lúmenes a máxima potencia sigue estimulando la vigilia si incide directamente en los ojos; la atenuación del flujo por debajo del 30% es igual de importante que el cambio de Kelvin.",
+        "El segundo fallo habitual es programar transiciones de 6500K en el salón a las 8:00 de la mañana en días festivos cuando prefieres un ambiente acogedor. Reservar los tonos más fríos (4500K–5500K) exclusivamente para despachos, cocinas y baños, y limitar el salón a un máximo de 3500K–4000K diurnos, produce una sensación visual mucho más natural."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito bombillas RGB de colores para tener iluminación circadiana?",
+      "answer": "No. De hecho, las bombillas 'Tunable White' o 'White Ambiance' (solo blancos de 2200K a 6500K) suelen ser más baratas y ofrecen mejor calidad de luz blanca y mayor eficacia luminosa que muchas bombillas RGB económicas."
+    },
+    {
+      "question": "¿Consume más electricidad una bombilla programada en modo circadiano?",
+      "answer": "No, al contrario. Como durante las horas de tarde y noche la programación reduce progresivamente el brillo al 20–50%, el consumo medio diario en kWh suele ser entre un 25% y un 40% inferior al de tener las luces siempre al 100%."
+    },
+    {
+      "question": "¿Funciona la iluminación circadiana con Google Home o Alexa?",
+      "answer": "Google Home y Alexa no tienen un ajuste solar continuo tan refinado como Apple Adaptive Lighting o Home Assistant, pero permiten crear rutinas horarias (por ejemplo, cambiar a 4000K a las 09:00 y a 2200K a las 21:00) o delegar la curva en la app nativa de Hue o WiZ."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

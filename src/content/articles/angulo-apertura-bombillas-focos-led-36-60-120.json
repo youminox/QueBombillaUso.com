@@ -1,0 +1,170 @@
+{
+  "id": 134,
+  "slug": "angulo-apertura-bombillas-focos-led-36-60-120",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Ángulo de Apertura en Focos LED (24°, 36°, 60°, 120°): Cuál Elegir",
+  "metaDescription": "Cómo afecta el ángulo de haz a las sombras del techo y al efecto foco de museo: tabla práctica según altura de techo y separación entre ojos de buey.",
+  "primaryKeyword": "angulo de apertura bombillas focos led",
+  "secondaryKeywords": [
+    "angulo de apertura bombillas focos led guia",
+    "angulo de apertura bombillas focos led calculo",
+    "angulo de apertura bombillas focos led consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips Master LEDspot GU10"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "GU10 / MR16 / PAR / Downlight",
+    "lumensRange": "350 – 1200 lm",
+    "kelvinRange": "2700K – 4000K",
+    "criOrIp": "Ángulos 24° · 36° · 60° · 120°",
+    "keyAlert": "Un foco de 36° tiene la misma cantidad de lúmenes que uno de 120°, pero concentra mucha más intensidad (candelas) en un círculo pequeño."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1419,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "El ángulo de apertura determina si un foco LED concentra la luz como un proyector o la reparte de forma uniforme. Elige 24° para destacar cuadros, estanterías o techos muy altos (>3,2 m); 36° para acentuar mesas, barras o lograr un efecto arquitectónico limpio; 60° para iluminación general equilibrada con ojos de buey separados a 1,3–1,5 m; y 120° para downlights planos, cocinas y pasillos amplios.",
+  "comparisonTable": {
+    "caption": "Diámetro del cono de luz proyectado en el suelo según ángulo de apertura y altura del techo",
+    "headers": [
+      "Ángulo de Apertura",
+      "Tipo de Haz",
+      "Diámetro a 2,5 m de techo",
+      "Diámetro a 3,0 m de techo",
+      "Separación recomendada entre focos"
+    ],
+    "rows": [
+      [
+        "15° – 24°",
+        "Puntual / Spot estrecho",
+        "0,80 m – 1,05 m",
+        "1,00 m – 1,28 m",
+        "Solo uso puntual o techos >3,5 m"
+      ],
+      [
+        "36° – 40°",
+        "Focal / Acento medio",
+        "1,60 m – 1,80 m",
+        "1,95 m – 2,18 m",
+        "1,0 m – 1,3 m entre centros"
+      ],
+      [
+        "60°",
+        "Flood / General equilibrado",
+        "2,88 m",
+        "3,46 m",
+        "1,4 m – 1,8 m entre centros"
+      ],
+      [
+        "100° – 120°",
+        "Gran angular / Downlight",
+        "6,00 m – 8,60 m",
+        "7,20 m – 10,3 m",
+        "1,8 m – 2,4 m entre centros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Master LEDspot ExpertColor GU10 (36° o 60°)",
+      "badge": "Referencia Óptica Profesional",
+      "bestFor": "Salones, cocinas y vitrinas que buscan corte de haz limpio y reproducción cromática CRI 97",
+      "powerAndLumens": "5.5W · 375 – 410 lm (hasta 800 cd en versión 36°)",
+      "kelvinAndCri": "2700K / 3000K / 4000K · CRI 97",
+      "protocolOrSocket": "Casquillo GU10 · 220–240V (compatible dimmer)",
+      "priceRange": "10–14 € / $ (unidad)",
+      "keySpecs": [
+        "Lente óptica de policarbonato de precisión sin anillos amarillentos en el borde",
+        "Disponible en haces exactos de 25°, 36° y 60° para combinar en la misma sala",
+        "Índice CRI 97 (R9 > 90) que reproduce rojos y tonos de piel con fidelidad de galería",
+        "Regulable sin parpadeos en instalaciones domésticas estándar"
+      ],
+      "pros": [
+        "Permite diseñar escenas mixtas: 36° sobre la mesa y 60° en zonas de paso",
+        "Candelas centrales elevadas que compensan la menor cantidad de lúmenes",
+        "Estabilidad térmica y vida útil de hasta 40.000 horas"
+      ],
+      "cons": [
+        "Cuesta más del doble que una GU10 básica de 120° sin lente colimadora",
+        "En techos bajos con poca densidad de focos, la versión de 36° deja sombras marcadas"
+      ],
+      "analysis": "Muchos compradores sustituyen antiguas bombillas halógenas dicróicas GU10 por bombillas LED genéricas de 120 grados y se decepcionan al ver que el salón pierde contraste y parece plano, casi como una oficina. Esto sucede porque las halógenas clásicas trabajaban a 36 grados, creando puntos de interés y sombras suaves. La familia Philips Master LEDspot ExpertColor recupera esa óptica de precisión mediante una lente colimadora real, permitiendo elegir exactamente entre 25°, 36° o 60°. Al concentrar 375 lúmenes en 36°, entrega alrededor de 800 candelas en el eje central, iluminando una mesa de comedor o una encimera con mucha más fuerza percibida que un foco abierto de 500 lúmenes a 120°.",
+      "queryES": "Philips Master LEDspot GU10 36",
+      "queryUS": "Philips Master LEDspot GU10"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se define el ángulo de apertura (FWHM) y su relación con lúmenes y candelas",
+      "level": 2,
+      "paragraphs": [
+        "En luminotecnia, el ángulo de apertura de una bombilla o foco LED corresponde al cono dentro del cual la intensidad luminosa es igual o superior al 50 % de la intensidad máxima en el centro del haz (criterio FWHM, Full Width at Half Maximum). Este dato viene impreso en la caja junto a un icono de cono, normalmente en valores estandarizados como 24°, 36°, 60°, 110° o 120°.",
+        "Es fundamental no confundir lúmenes (flujo luminoso total que emite la bombilla en todas direcciones) con candelas o lux (intensidad concentrada en una dirección). Dos bombillas GU10 de exactamente 400 lúmenes iluminan de forma opuesta: la de 36° concentra casi toda la energía hacia abajo alcanzando unos 750–850 cd en el centro, mientras que la de 120° dispersa los mismos 400 lúmenes en un área cuatro veces mayor, reduciendo la intensidad central a unos 140 cd."
+      ],
+      "bullets": [
+        "A igualdad de lúmenes, cerrar el ángulo a la mitad multiplica aproximadamente por cuatro la iluminancia (lux) en el centro del círculo.",
+        "Las bombillas estándar E27/E26 de globo u ópalo suelen tener ángulos de 200° a 300° para bañar paredes y techos.",
+        "Un foco con lente óptica real (36°/60°) aprovecha mejor la luz en techos altos que un LED SMD plano cubierto solo por un plástico traslúcido."
+      ]
+    },
+    {
+      "heading": "Cuándo usar 24°, 36°, 60° o 120° en cada estancia de la casa",
+      "level": 2,
+      "paragraphs": [
+        "El ángulo de 24° (estrecho o spot) es una herramienta de acento, casi de museo o escaparate. Se utiliza para bañar cuadros, esculturas, plantas de interior o mesas auxiliares desde techos altos sin derramar luz sobre los muebles colindantes. También resulta imprescindible en techos de doble altura (3,5 a 5 metros), donde un foco de 120° perdería casi toda su intensidad antes de llegar al suelo.",
+        "El ángulo de 36° es el estándar clásico de las dicróicas y el favorito de los interioristas para crear dinamismo visual en salones y dormitorios. Permite iluminar con fuerza zonas concretas —como la mesa del comedor, una barra americana o los cabeceros— dejando el resto de la habitación en una penumbra agradable. Por su parte, el ángulo de 60° representa el punto dulce para iluminación general con ojos de buey: abre lo suficiente para que los círculos de luz se solapen a media altura sin generar el deslumbramiento lateral propio de los 120°. Finalmente, los 100°–120° están pensados para downlights planos en cocinas, garajes, pasillos y cuartos de lavado donde se busca máxima uniformidad con el menor número posible de puntos de luz."
+      ],
+      "callout": {
+        "label": "Fórmula rápida de cálculo",
+        "text": "Para saber qué diámetro de luz proyectará un foco en el suelo, multiplica la altura del techo (h) por el factor del ángulo: 0,43 para 24°; 0,65 para 36°; 1,15 para 60°; y 3,46 para 120°."
+      }
+    },
+    {
+      "heading": "El error de las 'ojos de buey' demasiado separados o pegados a la pared",
+      "level": 2,
+      "paragraphs": [
+        "Cuando instalas focos empotrables con ángulo cerrado (24° o 36°) demasiado pegados a una pared lisa, el borde del haz dibuja unos arcos muy marcados conocidos como festoneado (scalloping). Si ese efecto es intencionado sobre una pared de piedra o ladrillo resulta muy decorativo, pero si ocurre de forma irregular sobre una pared pintada de blanco con imperfecciones, resalta cada defecto del yeso.",
+        "Otro fallo frecuente ocurre al cambiar focos halógenos antiguos por LED baratos de 120° en el mismo techo: aunque en teoría tienen más lúmenes, la habitación parece perder contraste y los ojos perciben el techo más brillante que el suelo. Para evitar zonas oscuras entre focos cuando uses bombillas de 36°, asegúrate de que los conos de luz se crucen aproximadamente a la altura de la cintura (a 1 metro del suelo), lo que equivale a separar los focos entre 1,0 y 1,3 metros en techos estándar de 2,50 metros."
+      ],
+      "bullets": [
+        "Separación recomendada a 2,5 m de altura: 1,0–1,2 m para 36°, y 1,5–1,8 m para 60°.",
+        "Distancia mínima a la pared: 50–60 cm para evitar sombras duras si no buscas bañar el muro.",
+        "En cocinas con muebles altos, coloca los focos a 65–75 cm de la pared de fondo para que la luz caiga delante de las puertas y no proyecte tu propia sombra sobre la encimera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor ángulo de apertura para focos LED de cocina?",
+      "answer": "Para la iluminación general de una cocina, lo ideal es usar ángulos de 60° o 100°–120° con buena uniformidad (4000K o 3000K) para no dejar rincones en sombra. Si colocas focos sobre una isla o barra de desayuno, puedes combinarlos con puntos de 36°."
+    },
+    {
+      "question": "¿Por qué un foco de 36° parece iluminar más fuerte que uno de 120° con los mismos lúmenes?",
+      "answer": "Porque los lúmenes miden la luz total emitida, pero el foco de 36° concentra esa misma cantidad de energía en un círculo mucho más pequeño. Al concentrar los fotones en un área menor, la densidad de luz (lux) sobre la mesa o el suelo es varias veces superior."
+    },
+    {
+      "question": "¿Qué ángulo de apertura tenían las antiguas bombillas halógenas GU10?",
+      "answer": "La gran mayoría de las bombillas halógenas dicróicas GU10 y MR16 domésticas tenían un ángulo de apertura estándar de 36° o 38°. Por eso, si quieres replicar el mismo efecto elegante al pasar a LED, debes buscar bombillas GU10 con lente óptica de 36°."
+    },
+    {
+      "question": "¿Puedo mezclar focos de 36° y 60° en el mismo salón?",
+      "answer": "Sí, de hecho es una práctica habitual en diseño de iluminación. Se utilizan focos de 60° para las zonas de tránsito y estar general, y focos de 36° (o 24°) sobre la mesa de centro, cuadros o estanterías para crear profundidad visual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

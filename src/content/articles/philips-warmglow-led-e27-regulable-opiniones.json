@@ -1,0 +1,226 @@
+{
+  "id": 257,
+  "slug": "philips-warmglow-led-e27-regulable-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Philips WarmGlow LED E27 Regulable (2700K a 2200K): Análisis",
+  "metaDescription": "Cómo funciona el efecto Dim-to-Warm de Philips WarmGlow al bajar el dimmer: compatibilidad con reguladores de pared, pros, contras y alternativas.",
+  "primaryKeyword": "philips warmglow e27 opiniones",
+  "secondaryKeywords": [
+    "philips warmglow e27 opiniones amazon",
+    "philips warmglow e27 opiniones opiniones",
+    "philips warmglow e27 opiniones especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Philips WarmGlow LED E27 806 lm",
+    "OSRAM Glowdim E27 Regulable",
+    "Philips Hue White Ambiance E27"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 (220–240V) / E26 en versión 120V · Dim-to-Warm",
+    "lumensRange": "806 lm (60W eq.) · Disponible también en 1055 / 1521 lm",
+    "kelvinRange": "2700K al 100 % → 2200K al mínimo",
+    "criOrIp": "CRI ≥ 90 (EyeComfort) · IP20 · Vida útil 15.000 h",
+    "keyAlert": "Necesita obligatoriamente un regulador de pared LED compatible (corte de fase Triac / ELV); con un interruptor normal siempre lucirá a 2700K."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1828,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Philips WarmGlow LED E27 es la mejor bombilla tradicional para quienes echan de menos la calidez progresiva de las antiguas bombillas incandescentes: al bajar el regulador de pared no solo reduce los lúmenes, sino que desliza su tono de 2700K hasta unos acogedores 2200K con CRI 90. No necesita Wi-Fi ni apps, pero exige un dimmer LED compatible.",
+  "comparisonTable": {
+    "caption": "Philips WarmGlow LED E27 frente a sus rivales directos de luz cálida regulable",
+    "headers": [
+      "Modelo",
+      "Tecnología de atenuación",
+      "Rango Kelvin",
+      "Flujo y CRI",
+      "Control requerido"
+    ],
+    "rows": [
+      [
+        "Philips WarmGlow LED E27 806 lm",
+        "Dim-to-Warm analógico",
+        "2700K → 2200K",
+        "806 lm · CRI 90",
+        "Regulador de pared LED (Triac)"
+      ],
+      [
+        "OSRAM Glowdim E27 Regulable",
+        "Dim-to-Warm analógico",
+        "2700K → 2000K",
+        "806 lm · CRI 80",
+        "Regulador de pared LED"
+      ],
+      [
+        "Philips Hue White Ambiance E27",
+        "Regulación digital Zigbee",
+        "2200K – 6500K independiente",
+        "806 / 1100 lm · CRI 80+",
+        "App / Voz / Mando Hue (sin dimmer pared)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips WarmGlow LED E27 806 lm",
+      "badge": "Referencia Dim-to-Warm",
+      "bestFor": "Salones, comedores y dormitorios con regulador giratorio o pulsador de pared que buscan calidez tipo incandescente",
+      "powerAndLumens": "7W a 8W (según lote) · 806 lm (~100–115 lm/W)",
+      "kelvinAndCri": "2700K (100 %) a 2200K (10 %) · CRI ≥ 90 EyeComfort",
+      "protocolOrSocket": "Casquillo E27 · 220–240V AC (versión E26 120V en Amazon.com) · Regulable",
+      "priceRange": "7–11 € / $ por unidad",
+      "keySpecs": [
+        "Curva térmica progresiva de 2700K a 2200K vinculada al dimmer",
+        "Índice de reproducción cromática CRI 90 (colores naturales y piel fiel)",
+        "Disponible en versión bulbo opal A60 y filamento transparente/ámbar",
+        "Certificación EyeComfort sin parpadeo perceptible ni zumbido"
+      ],
+      "pros": [
+        "Imita con gran fidelidad el efecto acogedor de las bombillas halógenas e incandescentes",
+        "CRI 90 muy superior al CRI 80 de la mayoría de bombillas regulables económicas",
+        "Cero dependencia de Wi-Fi, servidores o actualizaciones de firmware"
+      ],
+      "cons": [
+        "Los reguladores antiguos de halógenos (carga mínima alta) pueden provocar parpadeo",
+        "No permite separar brillo y color: al 100 % siempre es 2700K"
+      ],
+      "analysis": "Una bombilla LED regulable convencional tiene un defecto evidente cuando la bajas al 15 % por la noche: su luz se vuelve tenue, pero mantiene un blanco de 2700K o 3000K que se percibe apagado y grisáceo. La Philips WarmGlow LED E27 resuelve este problema mediante un circuito interno que combina dos conjuntos de diodos (2700K y 2200K ultra cálido) gobernados por el recorte de onda del regulador de pared. A máxima potencia entrega 806 lúmenes nítidos a 2700K con un CRI ≥ 90 excelente para leer o cenar; conforme giras el potenciómetro hacia abajo, la electrónica desvía la proporción hacia los chips de 2200K, bañando la estancia con un tono ámbar íntimo parecido al de una vela o una bombilla de filamento tradicional. Su versión estándar opal A60 difumina perfectamente el haz en lámparas de pantalla textil o apliques abiertos, mientras que el consumo de apenas 7–8W supone un ahorro superior al 85 % frente a una incandescente de 60W. El único requisito crítico es emparejarla con un regulador moderno apto para LED de borde descendente (RC/ELV) para bajar hasta el 5–10 % sin vibraciones.",
+      "queryES": "Philips WarmGlow LED E27 regulable 806 lm",
+      "queryUS": "Philips Warm Glow E26 Dimmable LED 800 lm"
+    },
+    {
+      "name": "OSRAM Glowdim E27 Regulable",
+      "badge": "Alternativa Más Ámbar",
+      "bestFor": "Lámparas decorativas vistas donde se busca bajar hasta 2000K con estética de filamento",
+      "powerAndLumens": "7W · 806 lm (115 lm/W)",
+      "kelvinAndCri": "2700K a 2000K · CRI ≥ 80",
+      "protocolOrSocket": "E27 · 220–240V AC · Regulable corte de fase",
+      "priceRange": "8–12 € / $",
+      "keySpecs": [
+        "Desciende hasta 2000K (tono más anaranjado que los 2200K de Philips)",
+        "Disponible en formatos clásicos A60, vela y globo G95",
+        "Encendido instantáneo sin tiempo de calentamiento",
+        "Hasta 15.000 horas de vida útil nominal"
+      ],
+      "pros": [
+        "Tono mínimo de 2000K aún más íntimo para restaurantes o mesillas de noche",
+        "Buena compatibilidad con reguladores estándar europeos (Jung, Simon, Schneider)"
+      ],
+      "cons": [
+        "CRI 80 frente al CRI 90 de la Philips WarmGlow",
+        "En algunos reguladores el salto de 2700K a 2000K es menos lineal"
+      ],
+      "analysis": "La OSRAM Glowdim E27 (comercializada bajo Ledvance) es la competidora directa de la tecnología WarmGlow. Su principal rasgo diferencial es que lleva el extremo inferior de la curva hasta los 2000K, generando una luz ligeramente más anaranjada al mínimo que resulta ideal en lámparas colgantes sin pantalla o ambientes de hostelería. Sin embargo, en pruebas domésticas sobre salones y dormitorios, la Philips WarmGlow ofrece una transición más suave en el tramo intermedio del regulador y una reproducción cromática superior (CRI 90 frente a CRI 80) que favorece el tono de la piel y los tejidos.",
+      "queryES": "OSRAM Glowdim E27 LED regulable",
+      "queryUS": "OSRAM Sylvania Warm Dimming E26 LED"
+    },
+    {
+      "name": "Philips Hue White Ambiance E27",
+      "badge": "Alternativa Inteligente",
+      "bestFor": "Quienes no tienen regulador en la pared o quieren blanco frío de día (4000K–6500K) y cálido de noche (2200K)",
+      "powerAndLumens": "8W · 806 lm (también versión 1100 lm / 1600 lm)",
+      "kelvinAndCri": "2200K – 6500K independiente del brillo · CRI ≥ 80",
+      "protocolOrSocket": "E27 · Zigbee + Bluetooth · No usar con dimmer de pared",
+      "priceRange": "22–29 € / $",
+      "keySpecs": [
+        "Control independiente de brillo (1%–100%) y temperatura (2200K–6500K)",
+        "Atenuación mínima real por debajo del 1 % sin parpadeos",
+        "Control por Bluetooth directo o automatizaciones con Hue Bridge",
+        "Recetas de luz predefinidas: Concentración, Lectura, Relax y Energía"
+      ],
+      "pros": [
+        "No requiere cambiar el interruptor de pared ni hacer obra eléctrica",
+        "Permite tener 2200K al 100 % de brillo o 4000K al 20 %, imposible en WarmGlow"
+      ],
+      "cons": [
+        "Cuesta casi el triple que una WarmGlow estándar",
+        "Incompatible con reguladores de pared antiguos (debe ir en interruptor normal)"
+      ],
+      "analysis": "La Philips Hue White Ambiance E27 es la alternativa lógica si tu vivienda no cuenta con regulador en la pared y no quieres llamar a un electricista para instalar un dimmer LED. Al ser una bombilla inteligente con doble canal Zigbee/Bluetooth, desvincula por completo el brillo de la temperatura de color: puedes trabajar de día con 4000K al 100 % y bajar por la noche a 2200K al 5 %. Su punto débil frente a la WarmGlow es el precio (casi tres veces superior) y el hecho de depender de un mando Hue Dimmer Switch o del móvil si alguien apaga el interruptor de la pared.",
+      "queryES": "Philips Hue White Ambiance E27 806 lm",
+      "queryUS": "Philips Hue White Ambiance E26"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona exactamente la tecnología Dim-to-Warm de Philips WarmGlow",
+      "level": 2,
+      "paragraphs": [
+        "En una bombilla incandescente clásica, al reducir el voltaje mediante un regulador, el filamento de tungsteno se enfriaba y emitía menos luz con un espectro cada vez más rojo-ámbar. Cuando llegaron los primeros LED regulables, mantuvieron su temperatura de color fija al bajar la intensidad, creando una luz mortecina poco agradable para cenar o ver cine.",
+        "Philips WarmGlow replica esa física mediante electrónica interna. Dentro del casquillo combina diodos de 2700K con un segundo grupo optimizado en 2200K y un driver que interpreta el ángulo de recorte de fase del dimmer de pared. Al 100 % de potencia domina el flujo de 2700K (806 lm); al bajar al 40 % la luz ronda los 2450K; y al mínimo (5–10 %) predomina el canal de 2200K, aportando una atmósfera cálida sin sensación de penumbra fría."
+      ],
+      "bullets": [
+        "Rango útil: 2700K (100 %) → 2500K (~50 %) → 2200K (~10 %).",
+        "Consumo: 7–8W a plena carga (~0,008 kWh/h), bajando proporcionalmente al regular."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si vas a sustituir una bombilla halógena por una WarmGlow en un regulador antiguo de rueda, comprueba la carga mínima del dimmer: muchos reguladores viejos exigen al menos 40W o 60W y harán parpadear una sola bombilla LED de 7W."
+      }
+    },
+    {
+      "heading": "Compatibilidad real con reguladores de pared y versiones E27 / E26",
+      "level": 2,
+      "paragraphs": [
+        "El 90 % de las reseñas negativas sobre bombillas regulables LED no se deben a la bombilla, sino a un regulador incompatible. Las Philips WarmGlow funcionan con suavidad junto a reguladores LED modernos de tipo RC (borde descendente / trailing edge) de marcas habituales como Simon, Schneider, Niessen, Jung o Lutron.",
+        "También es importante verificar la versión geográfica: en España, Argentina, Chile o Perú (220–240V AC) se utiliza el casquillo E27 estándar de Philips WarmGlow, mientras que en México, Colombia o Estados Unidos (110–127V AC) debes adquirir la variante E26 de 120V. No mezcles bombillas de 230V en redes de 120V porque la electrónica de regulación no arrancará correctamente."
+      ],
+      "bullets": [
+        "Regulador ideal: dimmer LED universal R,C (borde descendente) con rango mínimo desde 3W o 5W.",
+        "No usar con interruptores con piloto luminoso de neón si provocan destellos leves en apagado."
+      ]
+    },
+    {
+      "heading": "Calidad de luz: CRI 90 y gama disponible (A60, Vela, Filamento)",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos fuertes menos publicitados de la serie Philips WarmGlow EyeComfort es su índice de reproducción cromática CRI ≥ 90. En comedores y salones, ese salto desde el habitual CRI 80 se nota de inmediato en los tonos madera, la comida sobre la mesa y el aspecto natural de la piel, evitando ese tinte verdoso sutil de los LED baratos.",
+        "Philips comercializa el efecto WarmGlow en varios formatos: el clásico bulbo opal A60 de 806 lm (equivalente a 60W) y 1055 lm (75W) para lámparas con pantalla, bombillas de filamento transparente para luminarias vistas e incluso versiones vela E14 y focos GU10 de 345 lm para empotrables de techo."
+      ]
+    },
+    {
+      "heading": "Para quién sí conviene (y para quién no) Philips WarmGlow",
+      "level": 2,
+      "paragraphs": [
+        "Es la bombilla perfecta si ya tienes un regulador compatible instalado en la pared del salón o dormitorio y quieres la máxima sencillez de uso: giras la rueda o mantienes pulsado el botón y la estancia pasa de luz de lectura a luz de ambiente cálida sin depender del móvil ni de contraseñas Wi-Fi.",
+        "Por el contrario, no te servirá si tu casa solo tiene interruptores normales de encendido/apagado (si no piensas cambiar el mecanismo por un dimmer, la bombilla lucirá fija a 2700K) o si necesitas luz blanca neutra de 4000K para trabajar de día."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con el regulador y el formato WarmGlow",
+    "paragraphs": [
+      "Antes de comprar un pack de Philips WarmGlow, retira el embellecedor de tu regulador actual y lee la referencia impresa en el mecanismo. Si indica 'R,L' o '40–400W' (típico de reguladores antiguos para incandescentes o transformadores ferromagnéticos), es muy probable que necesites cambiarlo por un dimmer LED de 3–100W para evitar zumbidos o cortes bruscos al bajar del 30 %.",
+      "Para una lámpara de techo principal en salón de 15–20 m² con un único casquillo E27, elige la versión de 1055 lm o 1521 lm; si la lámpara tiene tres brazos o es una mesilla de lectura, la versión de 806 lm (7–8W) resulta más equilibrada y no satura al encender al 100 %."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Philips WarmGlow cambia de color con un interruptor normal de encendido/apagado?",
+      "answer": "No. Con un interruptor convencional sin regulador, la bombilla encenderá siempre al 100 % de brillo y a 2700K. Para activar el descenso progresivo hacia 2200K es obligatorio conectarla a un regulador (dimmer) compatible."
+    },
+    {
+      "question": "¿Por qué parpadea mi bombilla WarmGlow cuando bajo el regulador al mínimo?",
+      "answer": "Casi siempre ocurre porque el regulador de pared es un modelo antiguo para bombillas halógenas con una carga mínima de 20W–40W, o porque el potenciómetro de ajuste mínimo del dimmer está mal calibrado. Cambiar el mecanismo a un dimmer LED de borde descendente elimina el parpadeo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Philips WarmGlow y Philips SceneSwitch?",
+      "answer": "WarmGlow varía brillo y temperatura de forma continua (2700K a 2200K) usando un regulador de pared. SceneSwitch funciona con un interruptor normal y cambia entre 3 niveles fijos de brillo (100 %, 40 %, 10 %) mediante pulsaciones rápidas de apagado y encendido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "cuantos-lumenes-por-metro-cuadrado-necesita-cada-habitacion"
+  ]
+}

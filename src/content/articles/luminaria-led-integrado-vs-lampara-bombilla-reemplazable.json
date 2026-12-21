@@ -1,0 +1,181 @@
+{
+  "id": 94,
+  "slug": "luminaria-led-integrado-vs-lampara-bombilla-reemplazable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Plafón con LED Integrado vs Lámpara con Bombillas: Pros y Qué Hacer si Falla",
+  "metaDescription": "Cuándo compensa el diseño ultrafino integrado, cómo diagnosticar si falló solo el driver externo y cuándo conviene mantener casquillos E27/GU10.",
+  "primaryKeyword": "plafon led integrado vs bombilla reemplazable",
+  "secondaryKeywords": [
+    "plafon led integrado vs bombilla reemplazable guia",
+    "plafon led integrado vs bombilla reemplazable calculo",
+    "plafon led integrado vs bombilla reemplazable consejos"
+  ],
+  "amazonBrandsModels": [
+    "Yeelight Arwen 450S / Philips Mauve"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "LED Integrado (PCB) vs E27 / GU10",
+    "lumensRange": "800 – 4500 lm",
+    "kelvinRange": "2700K – 6500K",
+    "criOrIp": "CRI ≥ 80–90 · IP20 / IP44",
+    "keyAlert": "Cuando un plafón de LED integrado parpadea o no enciende, el 80 % de las veces el fallo está en el driver externo reemplazable y no en los diodos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El plafón con LED integrado compensa en techos bajos, baños IP44 y luminarias inteligentes regulables gracias a su perfil ultrafino (2,5–6 cm) y reparto uniforme sin sombras; la lámpara con bombillas E27 o GU10 es superior en mantenibilidad a largo plazo, flexibilidad de lúmenes y facilidad de reparación sin cambiar el cuerpo completo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: luminaria LED integrada frente a lámpara con casquillo reemplazable",
+    "headers": [
+      "Criterio técnico",
+      "Plafón LED integrado",
+      "Lámpara con bombillas (E27/E26/GU10)",
+      "Ventaja práctica"
+    ],
+    "rows": [
+      [
+        "Altura / Perfil en techo",
+        "2,5 a 8 cm (extraplano)",
+        "12 a 30+ cm (según cuerpo)",
+        "LED integrado en techos bajos"
+      ],
+      [
+        "Uniformidad de luz",
+        "Muy alta (placa PCB amplia)",
+        "Media (puntos focales internos)",
+        "LED integrado"
+      ],
+      [
+        "Coste de reparación tras avería",
+        "Cambio de driver (8–15 €) o luminaria completa",
+        "Cambio de bombilla (3–10 €) en 1 minuto",
+        "Bombilla reemplazable"
+      ],
+      [
+        "Modificación de flujo o Kelvin",
+        "Fijo (salvo modelos CCT/Smart)",
+        "Total: cambias W y K cuando quieras",
+        "Bombilla reemplazable"
+      ],
+      [
+        "Disipación térmica",
+        "Chasis metálico amplio del plafón",
+        "Limitada al cuerpo pequeño de la bombilla",
+        "LED integrado bien diseñado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Lighting Mauve Plafón LED Integrado 16W",
+      "badge": "Referencia en Plafón Integrado Fiable",
+      "bestFor": "Pasillos, cocinas y dormitorios con techo bajo que buscan luz uniforme sin mantenimiento",
+      "powerAndLumens": "16W · 1700 lm (106 lm/W)",
+      "kelvinAndCri": "2700K o 4000K · CRI ≥ 80",
+      "protocolOrSocket": "LED integrado · Conexión directa 220–240V",
+      "priceRange": "28–38 € / $",
+      "keySpecs": [
+        "Difusor sintético EyeComfort sin parpadeo ni deslumbramiento",
+        "Perfil estilizado de 7,5 cm que evita sombras oscuras en el techo",
+        "Vida útil nominal de 20.000 horas (equivalente a ~20 años a 2,7 h/día)",
+        "Instalación rápida en dos pasos con base trasera atornillable"
+      ],
+      "pros": [
+        "Iluminación homogénea en todo el diámetro sin puntos oscuros",
+        "Electrónica interna de marca con baja tasa de fallo prematuro",
+        "Limpieza sencilla al ser un bloque sellado libre de insectos en su interior"
+      ],
+      "cons": [
+        "No permite ajustar temperatura de color ni intensidad desde app",
+        "Si falla fuera de garantía exige abrir o sustituir la unidad completa"
+      ],
+      "analysis": "El Philips Mauve de 16W ejemplifica por qué el LED integrado sigue ganando terreno frente a los plafones antiguos de cristal con dos casquillos E27: sus 1.700 lúmenes equivalen prácticamente a dos bombillas de 806 lm, pero distribuidos en una placa amplia que ilumina el difusor de borde a borde sin zonas muertas ni siluetas de casquillos. Además, su diseño sellado impide que entren mosquitos en el interior del difusor, un problema habitual en luminarias abiertas con bombillas. Es una opción muy fiable para estancias de paso o techos de 2,40 m donde se busca fiabilidad óptica sin complicaciones.",
+      "queryES": "Philips Mauve plafón LED techo",
+      "queryUS": "Philips LED ceiling light Mauve"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Ventajas reales del plafón con LED integrado",
+      "level": 2,
+      "paragraphs": [
+        "La principal ventaja física de una luminaria integrada es la libertad geométrica. Al soldar los diodos SMD directamente sobre una placa de aluminio (MCPCB) que cubre toda la base metálica del plafón, la superficie de disipación térmica es hasta diez veces mayor que la de una bombilla E27. Esto permite construir plafones extraplanos de apenas 3 a 6 cm de grosor capaces de entregar entre 2.500 y 4.500 lúmenes reales sin sobrecalentar el circuito.",
+        "Además, en cuartos de baño y terrazas cubiertas, el formato integrado facilita alcanzar certificaciones IP44 o IP54 reales mediante juntas perimetrales continuas. En modelos inteligentes como los de Yeelight o Philips Hue, también permite integrar anillos de luz ambiental trasera y regulación CCT continua sin tener que sincronizar varias bombillas."
+      ],
+      "bullets": [
+        "Imbatible en techos bajos (< 2,45 m) o zonas de apertura de puertas de armario.",
+        "Estética limpia sin puntos brillantes marcados gracias a la distancia homogénea entre placa LED y difusor opal."
+      ]
+    },
+    {
+      "heading": "Cuándo sigue ganando la lámpara con bombillas reemplazables",
+      "level": 2,
+      "paragraphs": [
+        "A pesar del auge del LED integrado, la luminaria con casquillos E27, E26 o GU10 sigue siendo la compra más racional en tres escenarios concretos: viviendas de alquiler, lámparas decorativas de diseño costoso y estancias donde preveas cambiar de ecosistema domótico en el futuro. Si inviertes 250 € en una lámpara colgante de diseño con LED integrado propietario y la placa falla a los 6 años fuera de catálogo, la luminaria queda inservible.",
+        "Con casquillos estándar, cualquier avería se resuelve desenroscando una bombilla. Incluso si hoy instalas una bombilla LED sencilla de 4000K y dentro de dos años decides pasar a bombillas inteligentes Matter o a tonos más cálidos de 2700K con CRI 95, puedes hacerlo sin tocar ni un cable del techo."
+      ],
+      "callout": {
+        "label": "Criterio de inversión",
+        "text": "Si una lámpara decorativa supera los 80–100 € y planeas conservarla más de 10 años, prioriza siempre modelos con casquillos estándar E27, E14 o GU10."
+      }
+    },
+    {
+      "heading": "Qué hacer si falla un plafón LED integrado: diagnóstico del driver",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tirar un plafón o downlight integrado porque ha empezado a parpadear (efecto estroboscópico) o se ha quedado completamente apagado, conviene comprobar el driver. Los diodos LED rara vez mueren todos a la vez; en aproximadamente cuatro de cada cinco averías el culpable es un condensador electrolítico seco dentro de la fuente de alimentación externa o interna.",
+        "Corta primero el interruptor automático general en el cuadro eléctrico y desmonta el plafón o extrae el downlight del falso techo. Si ves una cajita blanca conectada entre la red eléctrica (230V o 120V) y la placa LED mediante un conector rápido DC, estás ante un driver externo reemplazable."
+      ],
+      "bullets": [
+        "Paso 1: Lee en la etiqueta del driver la corriente constante de salida en miliamperios (ej. 300 mA, 600 mA) y el rango de voltaje DC (ej. 24–42V).",
+        "Paso 2: No compres por vatios aproximados; el nuevo driver debe coincidir exactamente en los miliamperios (mA) de salida y abarcar el rango de voltaje de la placa.",
+        "Paso 3: Si al probar con el nuevo driver algún segmento de la placa sigue apagado o ves puntos negros quemados en los diodos SMD, entonces sí ha fallado la placa LED y toca sustituir la luminaria."
+      ]
+    },
+    {
+      "heading": "Normativa de reparación y recambio de módulos LED",
+      "level": 2,
+      "paragraphs": [
+        "Desde la entrada en vigor del reglamento europeo de ecodiseño para fuentes luminosas, los fabricantes están obligados a declarar si la fuente de luz o el mecanismo de control son reemplazables por el usuario final o por personal cualificado, aunque en gama económica sigue siendo frecuente encontrar luminarias selladas con silicona o remaches.",
+        "Al comprar un plafón integrado nuevo, revisa el embalaje o la ficha técnica: los modelos que incorporan driver desmontable con conector rápido tipo jack o regleta interna ofrecen una segunda vida sencilla por menos de 12 € frente a los bloques termosellados de un solo uso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de decisión para cada estancia de la casa",
+    "paragraphs": [
+      "Usa plafones con LED integrado en pasillos, baños (mínimo IP44), lavaderos, vestidores con techo bajo y cocinas donde busques un perfil limpio y fácil de limpiar. Su flujo uniforme evita sombras molestas y suele ofrecer mejor estanqueidad frente a humedad y polvo.",
+      "Mantén lámparas con bombillas reemplazables E27/E26 o focos GU10 en el salón, comedor, mesitas de noche y luminarias decorativas protagonistas. Así proteges la inversión estética de la lámpara y conservas libertad total para ajustar lúmenes, temperatura Kelvin o conectividad inteligente en el futuro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos años dura realmente un plafón con LED integrado?",
+      "answer": "Un plafón integrado de marca fiable suele declarar entre 20.000 y 30.000 horas de vida útil, lo que equivale a unos 15 a 20 años con un uso medio de 3 a 4 horas diarias. En la práctica, el elemento que más sufre es el driver electrónico si hay picos de tensión o mala ventilación."
+    },
+    {
+      "question": "¿Se puede cambiar solo la placa LED de un plafón si se funde?",
+      "answer": "Sí, existen placas circulares LED magnéticas universales (con su propio driver incluido) de 12W a 24W que se fijan con imanes a la base metálica de cualquier plafón antiguo y se conectan a los cables de red en pocos minutos."
+    },
+    {
+      "question": "¿Por qué un plafón LED integrado se queda tenuemente encendido al apagar el interruptor?",
+      "answer": "Ese brillo residual ocurre cuando el interruptor corta el cable neutro en lugar de la fase, cuando tiene un piloto luminoso neón/LED integrado en la tecla o por corriente inducida en cables paralelos. Se soluciona cambiando el interruptor a corte de fase o añadiendo un condensador antiparpadeo en paralelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

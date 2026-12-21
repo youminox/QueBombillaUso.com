@@ -1,0 +1,183 @@
+{
+  "id": 68,
+  "slug": "como-iluminar-tienda-ropa-joyeria-panaderia-cri-kelvin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-comercial-estudio-y-cultivo",
+  "title": "Cómo Iluminar una Tienda de Ropa, Panadería, Frutería o Joyería para Vender Más",
+  "metaDescription": "Temperaturas Kelvin y espectros CRI 90+ específicos que realzan panes dorados, carnes frescas, diamantes y tejidos sin distorsión cromática.",
+  "primaryKeyword": "como iluminar tienda ropa panaderia joyeria",
+  "secondaryKeywords": [
+    "como iluminar tienda ropa panaderia joyeria guia",
+    "como iluminar tienda ropa panaderia joyeria calculo",
+    "como iluminar tienda ropa panaderia joyeria consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Carril trifásico / Downlight UGR<19",
+    "lumensRange": "500 – 1500 lux sobre producto",
+    "kelvinRange": "2700K a 5500K según sector",
+    "criOrIp": "CRI ≥ 90–95 (R9 > 50)",
+    "keyAlert": "Usar focos estándar CRI 80 en moda o alimentación apaga los rojos, vuelve grisácea la carne y distorsiona los colores reales en probadores."
+  },
+  "amazonBrandsModels": [
+    "Ledvance Tracklight Spot CRI 90+"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1457,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminar un comercio y aumentar la conversión, combina iluminación general uniforme (300–500 lux) con focos de acento en carril (800–1500 lux) con índice CRI ≥ 90: usa 2700K en panaderías para dorar cortezas, 3000K en tiendas de ropa y oro amarillo, 4000K en fruterías y 5000K–5500K en joyerías de diamantes y plata.",
+  "comparisonTable": {
+    "caption": "Parámetros fotométricos óptimos por tipo de comercio (CRI, Kelvin, lux y ángulo de haz)",
+    "headers": [
+      "Tipo de comercio / Sección",
+      "Temperatura (Kelvin)",
+      "CRI / Ra mínimo",
+      "Iluminancia objetivo",
+      "Ángulo de haz recomendado"
+    ],
+    "rows": [
+      [
+        "Panadería y pastelería",
+        "2700K (con pico cálido)",
+        "CRI ≥ 90",
+        "500 – 750 lux en vitrina",
+        "24° – 36° sobre bandejas"
+      ],
+      [
+        "Tienda de ropa y probadores",
+        "3000K (o 3000K + 4000K)",
+        "CRI ≥ 95 (R9 > 70)",
+        "500 lux sala · 700 lux probador",
+        "24° – 36° acento · 60° general"
+      ],
+      [
+        "Joyería (diamantes y plata)",
+        "5000K – 5500K",
+        "CRI ≥ 90",
+        "1000 – 1800 lux en mostrador",
+        "15° – 24° concentrado (sparkle)"
+      ],
+      [
+        "Joyería (oro amarillo)",
+        "3000K",
+        "CRI ≥ 90",
+        "1000 – 1500 lux en vitrina",
+        "15° – 24° puntual"
+      ],
+      [
+        "Frutería y verdulería",
+        "3000K – 4000K (espectro fresco)",
+        "CRI ≥ 90",
+        "750 – 1000 lux sobre cajas",
+        "36° – 45° baño uniforme"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ledvance Tracklight Spot Compact 25W CRI 90+ (Carril Trifásico)",
+      "badge": "Estándar Comercial",
+      "bestFor": "Boutiques, panaderías, escaparates y vitrinas que requieren orientación flexible y fidelidad cromática real",
+      "powerAndLumens": "25 W · 2200 – 2500 lm (90–100 lm/W)",
+      "kelvinAndCri": "3000K o 4000K · CRI > 90 · UGR < 19",
+      "protocolOrSocket": "Carril trifásico universal (220–240 V) · Giro 350° / Basculación 90°",
+      "priceRange": "42–58 € / $",
+      "keySpecs": [
+        "Índice de reproducción cromática CRI > 90 con bajo deslumbramiento",
+        "Óptica de haz medio (24° o 36°) para acentuar producto sin dispersión",
+        "Vida útil L70 de 50 000 horas apta para jornadas de 10–12 horas diarias",
+        "Carcasa de aluminio inyectado para disipación pasiva silenciosa"
+      ],
+      "pros": [
+        "Permite reorientar los focos en segundos al cambiar maniquíes o estanterías",
+        "Compatible con carriles trifásicos estándar (Eutrac, Global, Stucchi)",
+        "Elimina el parpadeo (flicker < 3 %) en grabaciones con móvil en tienda"
+      ],
+      "cons": [
+        "Requiere instalación previa de carril electrificado en techo",
+        "No incluye regulación DALI en la versión básica On/Off"
+      ],
+      "analysis": "El proyector de carril Ledvance Tracklight Spot es una herramienta muy rentable para comercios que buscan abandonar las pantallas fluorescentes planas y pasar a una iluminación de acento profesional. Con 25 W reales entrega en torno a 2300 lúmenes concentrados en un haz de 24° o 36°, lo que permite alcanzar fácilmente los 800 a 1200 lux sobre una mesa de prendas o un mostrador de panadería desde un techo de 3 metros de altura. Su punto fuerte frente a proyectores genéricos de almacén es la estabilidad cromática (SDCM < 3) y un CRI superior a 90, evitando que dos focos contiguos proyecten tonos distintos sobre la misma pared. Su giro de 350° facilita adaptar la escena cada temporada sin llamar al electricista.",
+      "queryES": "Ledvance Tracklight Spot foco carril 25W CRI 90",
+      "queryUS": "Ledvance track lighting spotlight CRI 90"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El papel crítico del CRI 90+ y el valor R9 en la decisión de compra",
+      "level": 2,
+      "paragraphs": [
+        "Muchos propietarios eligen luminarias fijándose únicamente en los vatios y los lúmenes, ignorando que el Índice de Reproducción Cromática (CRI o Ra) define si un producto resulta apetecible o artificial. Una bombilla doméstica estándar de CRI 80 promedia bien los colores pastel, pero suele tener un valor R9 (rojo saturado) cercano a cero. Como resultado, las fresas parecen apagadas, los abrigos burdeos viran al marrón y la piel humana adquiere un matiz verdoso poco favorecedor en el espejo.",
+        "En comercio minorista la regla es innegociable: exige luminarias con CRI ≥ 90 y, en moda o alimentación fresca, busca fichas técnicas que certifiquen R9 > 50. Aunque un LED de CRI 92–95 ofrece alrededor de un 10 % menos de eficacia por vatio que uno de CRI 80, la mejora visual en texturas, brillos y saturación compensa con creces ese mínimo consumo adicional."
+      ],
+      "bullets": [
+        "CRI 80: aceptable solo en almacenes, trastiendas o cuartos de limpieza.",
+        "CRI 90–95: obligatorio en escaparates, probadores, fruterías y vitrinas de repostería.",
+        "Consistencia cromática SDCM ≤ 3 (MacAdam): garantiza que todos los focos de la tienda tengan exactamente el mismo tono blanco."
+      ]
+    },
+    {
+      "heading": "Tienda de ropa y probadores: contraste de acento y luz sin sombras",
+      "level": 2,
+      "paragraphs": [
+        "Una tienda de moda plana, iluminada de esquina a esquina con paneles de 60x60 cm a 4000K, parece una oficina y no invita a entrar. La estrategia comercial ganadora utiliza iluminación por capas: una luz general suave de unos 300–400 lux para orientarse y focos de carril de haz estrecho (24°) que eleven a 1000–1200 lux las mesas centrales, maniquíes y percheros perimetrales. Ese contraste de 3:1 dirige la mirada del cliente automáticamente hacia las novedades de temporada.",
+        "En los probadores se produce el 70 % de las decisiones finales de compra, pero es la zona peor iluminada de la mayoría de tiendas. Nunca coloques un único downlight justo encima de la cabeza del cliente, ya que proyecta ojeras y acentúa imperfecciones. Instala dos tiras LED verticales (CRI 95, 3000K–3500K) a ambos lados del espejo integradas en un perfil difusor: eliminan las sombras faciales y muestran la caída real del tejido."
+      ],
+      "callout": {
+        "label": "Regla del escaparate frente al sol",
+        "text": "Durante el día, el reflejo del sol en el cristal actúa como un espejo que impide ver el interior. Para vencer el reflejo exterior necesitas entre 2000 y 3000 lux concentrados en los maniquíes mediante proyectores de 15°–24°."
+      }
+    },
+    {
+      "heading": "Panaderías, fruterías y carnicerías: espectros específicos",
+      "level": 2,
+      "paragraphs": [
+        "En alimentación fresca, la temperatura de color equivocada puede hacer que un producto recién hecho parezca del día anterior. En panaderías y cafeterías se emplea luz muy cálida de 2700K (o módulos LED especiales 'Bakery' en torno a 2500K–2700K) porque potencia los tonos dorados, tostados y chocolates de la bollería. Evita por completo los 4000K o 5000K sobre el pan, ya que le dan un aspecto pálido y seco.",
+        "En fruterías funciona muy bien el rango de 3000K a 4000K con CRI > 90 para equilibrar el verde intenso de las hortalizas con el naranja y rojo de la fruta. En carnicerías y charcuterías, en cambio, se utilizan módulos LED especiales con espectro rosado o picos controlados en rojo profundo (sin pasarse a luces rosas artificiales de los años 90) que conservan el aspecto fresco del corte."
+      ]
+    },
+    {
+      "heading": "Joyerías: cómo lograr destellos en diamantes y brillo en oro",
+      "level": 2,
+      "paragraphs": [
+        "La joyería requiere la mayor densidad lumínica del sector retail, alcanzando entre 1000 y 1800 lux dentro de las vitrinas. El secreto del 'sparkle' o centelleo de los diamantes no es poner un panel difuso grande, sino usar múltiples fuentes puntuales pequeñas de haz concentrado (15°–24°) a 5000K–5500K: cada diodo puntual crea un reflejo nítido diferente en las facetas de la piedra.",
+        "Si la vitrina exhibe oro amarillo o relojería clásica con correas de piel, mezcla o cambia el sector a 3000K–3500K; la luz excesivamente fría vuelve verdoso o apagado el oro de 18 quilates. Además, en joyería es imprescindible usar vidrio antirreflejos y luminarias con UGR < 16 para que los focos no deslumbren al cliente al inclinarse sobre el mostrador."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Planificación rápida de potencia y consumo eléctrico comercial",
+    "paragraphs": [
+      "Para un local de 60 m² abierto 10 horas al día (26 días al mes), una instalación moderna con 12 proyectores de carril de 25 W (300 W) y 6 downlights generales de 15 W (90 W) suma 390 W totales. Esto supone un consumo de 101,4 kWh mensuales, menos de la mitad de lo que gastaban los antiguos halogenuros metálicos de 70 W que además disparaban el aire acondicionado.",
+      "Combina siempre el encendido en dos o tres circuitos independientes: uno para el escaparate con reloj astronómico o temporizador, otro para la luz general y otro para los focos de acento, optimizando la factura sin perder atractivo visual."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor usar luz cálida (3000K) o neutra (4000K) en una tienda de ropa?",
+      "answer": "Depende del posicionamiento de la marca. Las boutiques de moda elegante, sastrería, lencería y marcas premium usan 2700K–3000K para crear un ambiente acogedor que invite a quedarse. Las tiendas deportivas, urbanas, juveniles o de gran volumen suelen preferir 3500K–4000K por transmitir mayor dinamismo y claridad."
+    },
+    {
+      "question": "¿Cuántos proyectores de carril necesito por metro lineal de escaparate?",
+      "answer": "Como regla práctica, instala entre 2 y 3 proyectores de 20 W a 30 W por cada metro lineal de escaparate, orientados en ángulos cruzados hacia los maniquíes o expositores. Así evitas sombras duras debajo de las prendas y compensas el brillo exterior del día."
+    },
+    {
+      "question": "¿Pueden las luminarias LED decolorar la ropa o resecar el pan?",
+      "answer": "Los LED comerciales de calidad no emiten radiación ultravioleta (UV) ni proyectan calor infrarrojo directo hacia el producto, a diferencia de los antiguos focos halógenos o dicroicos. Aun así, en alimentos frescos conviene mantener al menos 40–50 cm de distancia entre las tiras de la vitrina y el género para evitar convección térmica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-estancas-led-ip65-garaje-taller",
+    "mejores-lamparas-led-cultivo-plantas-interior",
+    "mejores-luces-streaming-elgato-key-light-logitech-litra",
+    "mejores-paneles-led-cultivo-sansi-spider-farmer-mars-hydro"
+  ]
+}

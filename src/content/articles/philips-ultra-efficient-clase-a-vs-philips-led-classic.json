@@ -1,0 +1,211 @@
+{
+  "id": 281,
+  "slug": "philips-ultra-efficient-clase-a-vs-philips-led-classic",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Philips Ultra Efficient Clase A vs LED Classic: ¿Compensa el Precio?",
+  "metaDescription": "Calculamos cuántos meses tarda en amortizarse la Philips Ultra Efficient (4W) frente a la Philips LED Classic (7W) según las horas diarias de encendido.",
+  "primaryKeyword": "philips ultra efficient vs philips led classic",
+  "secondaryKeywords": [
+    "philips ultra efficient vs philips led classic amazon",
+    "philips ultra efficient vs philips led classic opiniones",
+    "philips ultra efficient vs philips led classic especificaciones"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 (220–240V) · Filamento COG",
+    "lumensRange": "840 lm (4W) vs 806 lm (7W)",
+    "kelvinRange": "2700K / 4000K",
+    "criOrIp": "CRI ≥ 80 · EyeComfort · IP20",
+    "keyAlert": "La Clase A cuesta casi el triple al comprarla: solo compensa en lámparas encendidas > 4 horas al día."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "8 min de lectura",
+  "wordCount": 1640,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "amazonBrandsModels": [
+    "Philips LED Ultra Efficient E27 4W Clase A",
+    "Philips LED Classic E27 7W 806 lm"
+  ],
+  "directAnswer": "La Philips LED Ultra Efficient E27 (4W, 840 lm, Clase A) reduce el consumo eléctrico un 43 % respecto a la Philips LED Classic (7W, 806 lm, Clase E) y triplica su vida útil hasta 50.000 horas. Sin embargo, al costar unos 9–12 € frente a los 3–4 € de la Classic, tarda entre 22 y 30 meses en amortizarse con 4 horas de uso diario: compensa en cocinas, salones y oficinas, pero no en trasteros o pasillos.",
+  "comparisonTable": {
+    "caption": "Philips Ultra Efficient Clase A (4W) vs Philips LED Classic (7W): datos reales y amortización",
+    "headers": [
+      "Parámetro",
+      "Philips Ultra Efficient E27 4W",
+      "Philips LED Classic E27 7W",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "Etiqueta energética UE",
+        "Clase A (210 lm/W)",
+        "Clase E (115 lm/W)",
+        "Casi el doble de eficacia por vatio"
+      ],
+      [
+        "Potencia y Flujo",
+        "4W · 840 lúmenes (eq. 60W)",
+        "7W · 806 lúmenes (eq. 60W)",
+        "Misma luz útil gastando 3W menos"
+      ],
+      [
+        "Vida útil nominal",
+        "50.000 horas (~50 años a 2,7 h/día)",
+        "15.000 horas (~15 años)",
+        "3,3x más duración estimada"
+      ],
+      [
+        "Consumo anual (4 h/día)",
+        "5,84 kWh / año (~1,05 €)",
+        "10,22 kWh / año (~1,84 €)",
+        "Ahorro de 0,79 € al año a 0,18 €/kWh"
+      ],
+      [
+        "Precio medio unidad",
+        "9–12 € / $",
+        "3–4 € / $ (en packs)",
+        "Sobrecoste inicial de ~7 €"
+      ],
+      [
+        "Tecnología interna",
+        "Filamento COG múltiple baja corriente",
+        "Filamento COG estándar o SMD",
+        "Menor temperatura de trabajo en Clase A"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips LED Ultra Efficient E27 4W (840 lm · Clase A)",
+      "badge": "Máximo Ahorro a Largo Plazo",
+      "bestFor": "Salones, cocinas, teletrabajo y locales con > 4 horas diarias de luz",
+      "powerAndLumens": "4W · 840 lm (210 lm/W)",
+      "kelvinAndCri": "2700K o 4000K · CRI ≥ 80",
+      "protocolOrSocket": "E27 (220–240V) · No regulable",
+      "priceRange": "9–12 € / $",
+      "keySpecs": [
+        "Eficacia récord de 210 lúmenes por vatio (Etiqueta A real)",
+        "Vida útil de 50.000 horas y 50.000 ciclos de conmutación",
+        "Certificación EyeComfort libre de parpadeo visible (flicker-free)",
+        "Disponible en ampolla transparente o mate (esmerilada)"
+      ],
+      "pros": [
+        "Consumo mínimo de 4W para entregar más de 800 lúmenes reales",
+        "Funciona mucho más fría que un LED convencional, alargando la electrónica",
+        "Evita tener que reemplazar bombillas en techos altos durante décadas"
+      ],
+      "cons": [
+        "Precio por unidad elevado frente a bombillas LED estándar de marca",
+        "No es regulable (no usar con dimmers de pared)"
+      ],
+      "analysis": "La Philips LED Ultra Efficient E27 de 4W marcó un hito técnico al ser de las primeras bombillas domésticas en alcanzar la exigente Clase A de la nueva etiqueta energética europea (que exige superar los 210 lm/W). Para conseguir 840 lúmenes con solo 4 vatios, Signify reparte la corriente eléctrica entre más tiras de filamento COG de alta eficiencia y utiliza un driver optimizado de pérdidas mínimas. Al trabajar a menor densidad de corriente, los diodos se calientan menos y la degradación del fósforo se frena drásticamente, lo que justifica sus 50.000 horas de vida útil nominal. En la mano, la versión esmerilada (mate) es la más recomendable para evitar el deslumbramiento de sus finos filamentos en lámparas abiertas. Es una bombilla de 220–240V con casquillo E27 para Europa y Cono Sur; en redes de 120V (EE. UU. o México) conviene verificar la versión E26 equivalente.",
+      "queryES": "Philips LED Ultra Efficient E27 4W Clase A",
+      "queryUS": "Philips Ultra Efficient LED E26 bulb"
+    },
+    {
+      "name": "Philips LED Classic E27 7W (806 lm · Equiv. 60W)",
+      "badge": "Mejor Compra para Uso Ocasional",
+      "bestFor": "Dormitorios, pasillos, baños, trasteros y segunda residencia",
+      "powerAndLumens": "7W · 806 lm (115 lm/W)",
+      "kelvinAndCri": "2700K (Blanco cálido) · CRI ≥ 80",
+      "protocolOrSocket": "E27 (220–240V) · Disponible en packs",
+      "priceRange": "3–4 € / $ por unidad",
+      "keySpecs": [
+        "Flujo estándar de 806 lúmenes equivalente a una incandescente de 60W",
+        "Vida útil de 15.000 horas (hasta 15 años con uso medio residencial)",
+        "Tecnología EyeComfort para confort visual diario",
+        "Formato A60 estándar compatible con cualquier tulipa o flexo"
+      ],
+      "pros": [
+        "Precio muy económico, especialmente en packs de 2, 4 o 6 unidades",
+        "Excelente fiabilidad de encendido y tono cálido agradable (2700K)",
+        "Inversión inicial mínima al equipar una vivienda entera desde cero"
+      ],
+      "cons": [
+        "Consume un 75 % más de electricidad que la Ultra Efficient (7W vs 4W)",
+        "Menor vida útil nominal (15.000 h frente a 50.000 h)"
+      ],
+      "analysis": "La Philips LED Classic E27 de 7W es el estándar de batalla fiable dentro del catálogo de la marca. Con 806 lúmenes (la cifra exacta que sustituye a las clásicas bombillas de 60W) y 115 lm/W, ya ofrece un ahorro energético del 88 % respecto a una halógena o incandescente antigua. Aunque sobre el papel su etiqueta energética europea aparezca como Clase E o F bajo el estricto baremo actual, sigue siendo una bombilla muy eficiente para el día a día. Donde brilla especialmente es en la economía doméstica inmediata: equipar seis lámparas de dormitorio, pasillo y baño con packs de Philips LED Classic cuesta alrededor de 20 €, mientras que hacerlo con modelos Ultra Efficient supera los 60 €. Si esas luces apenas se encienden 30 o 60 minutos al día, la Classic es la compra más inteligente.",
+      "queryES": "Philips LED Classic E27 7W 806 lm",
+      "queryUS": "Philips LED Classic E26 60W equivalent"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cálculo real de amortización: kWh ahorrados según horas de uso",
+      "level": 2,
+      "paragraphs": [
+        "Para saber si merece la pena pagar 10 € por la Philips Ultra Efficient frente a 3,50 € por la LED Classic, hagamos las cuentas con precisión. La diferencia de potencia entre ambas es de exactamente 3 vatios (0,003 kW). A un precio medio de la electricidad de 0,18 €/kWh en España (o tarifa equivalente en Latinoamérica), ahorrar 3W supone reducir la factura en 0,00054 € por cada hora que la bombilla permanece encendida.",
+        "Con un uso ligero de 1 hora al día (típico de un dormitorio o un baño), el ahorro anual es de apenas 0,20 €: tardarías más de 32 años en recuperar los 6,50 € de diferencia en el precio de compra. En cambio, en una cocina, un salón principal o una oficina donde la luz trabaja 8 horas diarias, ahorras 1,58 € al año por bombilla y amortizas la inversión en unos 4 años, disfrutando después de más de una década de vida útil restante."
+      ],
+      "bullets": [
+        "Uso 1 h/día (trastero/dormitorio): ahorro de 1,09 kWh/año (~0,20 €). Compra la LED Classic.",
+        "Uso 4 h/día (salón): ahorro de 4,38 kWh/año (~0,79 €). Empate técnico a medio plazo.",
+        "Uso 10 h/día (despacho/comercio): ahorro de 10,95 kWh/año (~1,97 €) y 13 años de vida útil vs 4 años. Compra la Ultra Efficient."
+      ]
+    },
+    {
+      "heading": "Diferencia en calidad de luz, CRI y confort visual (EyeComfort)",
+      "level": 2,
+      "paragraphs": [
+        "En términos puramente cromáticos, ambas bombillas declaran un índice de reproducción cromática CRI ≥ 80 y cumplen el estándar EyeComfort de Philips contra el parpadeo estroboscópico. No obstante, la óptica difiere ligeramente según el modelo elegido: la Ultra Efficient utiliza ampollas de vidrio (transparentes o esmeriladas) con emisión omnidireccional de 300°, mientras que muchas LED Classic económicas usan cúpula opal de policarbonato con un ángulo de 180° a 200°.",
+        "Si la bombilla va dentro de una lámpara de tela o una tulipa abierta hacia arriba, la Ultra Efficient de cristal esmerilado reparte mejor la luz hacia el techo sin proyectar el típico cono de sombra en la base del casquillo."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si compras la Ultra Efficient transparente, evita colocarla en lámparas sin pantalla a la altura de los ojos; el filamento de alta eficacia tiene una luminancia puntual intensa. Elige la versión mate (frosted)."
+      }
+    },
+    {
+      "heading": "Vida útil de 50.000 horas: el factor oculto del mantenimiento",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del ahorro directo en kilovatios-hora, la principal ventaja de la gama Ultra Efficient es su durabilidad de 50.000 horas frente a las 15.000 horas de la gama Classic. En una lámpara de cocina encendida 6 horas al día, la Classic alcanzará el final de su vida útil hacia los 6,8 años; la Ultra Efficient superará teóricamente los 22 años.",
+        "Este factor cobra especial valor en huecos de escalera de doble altura, techos abuhardillados donde cambiar una bombilla exige sacar una escalera larga, o comunidades de vecinos donde la mano de obra de sustitución cuesta más que la propia bombilla."
+      ]
+    },
+    {
+      "heading": "Veredicto final: dónde instalar cada modelo en tu casa",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas llenar toda la vivienda con el mismo modelo. La estrategia más rentable es híbrida: instala Philips Ultra Efficient Clase A de 4W en los puntos de luz que acumulan más horas diarias (lámpara central del salón, cocina, zona de teletrabajo o pasillo encendido toda la noche).",
+        "Reserva los packs económicos de Philips LED Classic de 7W para dormitorios secundarios, cuartos de baño, vestidores, garajes y segundas residencias. De este modo maximizas el retorno de tu inversión eléctrica sin disparar el presupuesto inicial."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar en la caja antes de comprar bombillas Philips E27",
+    "paragraphs": [
+      "Fíjate siempre en el tono Kelvin impreso en el lateral de la caja: 2700K ofrece un blanco cálido acogedor ideal para salones y dormitorios, mientras que 4000K entrega un blanco neutro más estimulante recomendado para cocinas, baños y escritorios. La gama Ultra Efficient está disponible en ambas temperaturas, pero algunas ofertas online solo listan una de ellas.",
+      "Comprueba también que ninguna de estas dos versiones estándar es regulable (dimmable). Si tienes un regulador giratorio o pulsador en la pared, deberás buscar específicamente la variante 'Dimmable' o 'WarmGlow', ya que conectar una bombilla LED estándar a un dimmer antiguo provoca zumbidos, parpadeos y avería prematura del driver."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué una bombilla de 4W ilumina lo mismo que una de 7W?",
+      "answer": "Los vatios (W) miden energía consumida, no luz emitida. La Philips Ultra Efficient logra 210 lúmenes por cada vatio gracias a semiconductores de mayor pureza y más filamentos trabajando a baja corriente, generando 840 lm con solo 4W frente a los 806 lm de los 7W de la serie Classic."
+    },
+    {
+      "question": "¿La Philips Ultra Efficient sirve para lámparas cerradas o exteriores?",
+      "answer": "Tiene grado de protección IP20 para interior. Puede montarse en apliques exteriores estancos con grado IP44/IP65, pero nunca debe quedar expuesta a la lluvia directa ni en luminarias herméticas sin disipación si superan la temperatura ambiente máxima indicada."
+    },
+    {
+      "question": "¿Hay mucha diferencia de tamaño entre la 4W Ultra Efficient y la 7W Classic?",
+      "answer": "No. Ambas respetan el formato estándar A60 (aproximadamente 60 mm de diámetro y 105–110 mm de alto) con casquillo grueso E27, por lo que encajan en las mismas pantallas y tulipas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "cuantos-lumenes-por-metro-cuadrado-necesita-cada-habitacion"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": 174,
+  "slug": "ventilador-techo-con-luz-led-como-elegir-diametro-y-efecto-estroboscopico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Ventilador de Techo con Luz LED: Cómo Elegir Diámetro y Evitar Parpadeo de Aspas",
+  "metaDescription": "Tabla de diámetro de aspas por m², ventaja del motor DC con modo invierno y cómo evitar el molesto efecto estroboscópico si tienes focos empotrados cerca.",
+  "primaryKeyword": "como elegir ventilador de techo con luz led",
+  "secondaryKeywords": [
+    "como elegir ventilador de techo con luz led guia",
+    "como elegir ventilador de techo con luz led calculo",
+    "como elegir ventilador de techo con luz led consejos"
+  ],
+  "amazonBrandsModels": [
+    "Create WindCalm DC Light"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Motor DC + Placa LED CCT integrada",
+    "lumensRange": "1500 – 2400 lm regulables",
+    "kelvinRange": "2700K / 4000K / 6000K (CCT)",
+    "criOrIp": "CRI ≥ 80 · < 28 dB(A) en baja",
+    "keyAlert": "Nunca coloques focos empotrados dentro del radio de giro de las aspas o crearás un efecto estroboscópico constante en la habitación."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1632,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige el diámetro del ventilador según la superficie: hasta 13 m² usa 90–107 cm; entre 13 y 20 m² usa 107–132 cm; y para más de 20 m² sube a 132–152 cm. Prioriza siempre motor DC silencioso con función inversa invierno-verano y mantén cualquier foco empotrado del techo al menos a 40 cm por fuera del círculo exterior de las aspas para evitar el efecto estroboscópico.",
+  "comparisonTable": {
+    "caption": "Guía de diámetro de aspas, caudal y flujo luminoso por superficie",
+    "headers": [
+      "Superficie de la estancia",
+      "Diámetro recomendado",
+      "Potencia motor DC",
+      "Flujo LED mínimo",
+      "Distancia mínima a focos"
+    ],
+    "rows": [
+      [
+        "Menos de 13 m² (dormitorio pequeño)",
+        "90 – 107 cm (36\" – 42\")",
+        "15W – 25W (6 velocidades)",
+        "1200 – 1500 lm",
+        "≥ 40 cm desde punta de aspa"
+      ],
+      [
+        "13 a 20 m² (habitación doble / despacho)",
+        "107 – 132 cm (42\" – 52\")",
+        "25W – 35W (6 velocidades)",
+        "1500 – 2000 lm",
+        "≥ 45 cm desde punta de aspa"
+      ],
+      [
+        "20 a 30 m² (salón estándar)",
+        "132 – 142 cm (52\" – 56\")",
+        "35W – 40W (6 velocidades)",
+        "2000 – 2600 lm",
+        "≥ 50 cm desde punta de aspa"
+      ],
+      [
+        "Más de 30 m² (salón-comedor abierto)",
+        "142 – 152 cm+ (56\" – 60\")",
+        "40W – 50W (o 2 unidades)",
+        "Apoyo con focos perimetrales",
+        "≥ 50 cm desde punta de aspa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Create WindCalm DC Light 132 cm",
+      "badge": "Equilibrio Silencio y Flujo LED",
+      "bestFor": "Dormitorios principales y salones de 15 a 28 m² que exigen silencio nocturno",
+      "powerAndLumens": "Motor DC 40W + Placa LED 15W (1500 lm reales)",
+      "kelvinAndCri": "3000K / 4000K / 6000K · CRI ≥ 80",
+      "protocolOrSocket": "220–240V AC · Mando RF + Wi-Fi opcional (según versión)",
+      "priceRange": "115–155 €",
+      "keySpecs": [
+        "Diámetro de 132 cm con 3 aspas ultraligeras en ABS equilibrado",
+        "6 velocidades DC con nivel sonoro inferior a 30 dB en marchas 1–3",
+        "Función verano/invierno reversible desde el mando a distancia",
+        "Memoria de encendido independiente para luz y motor"
+      ],
+      "pros": [
+        "Consumo mínimo en velocidad nocturna (apenas 4W–7W reales)",
+        "Luz LED central con difusor opal amplio que evita sombras de las aspas",
+        "Incluye dos tijas de altura (15 cm y 25 cm) para adaptar al techo"
+      ],
+      "cons": [
+        "Los 1500 lm se quedan justos si es la única fuente de luz en salones de más de 25 m²",
+        "La placa LED integrada requiere recambio específico del fabricante tras agotar su vida útil"
+      ],
+      "analysis": "El Create WindCalm DC Light se ha convertido en un estándar en viviendas de España por combinar un motor de corriente continua muy silencioso con una luminaria central bien resuelta. Al integrar la placa LED en el eje inferior por debajo del plano de giro de las aspas, la luz del propio ventilador no sufre interferencia mecánica. Su regulación en tres temperaturas de color permite usar 3000K cálido por la noche y 4000K neutro durante el día, aunque conviene asegurarse de adquirir la versión con memoria de último estado si se va a controlar desde el interruptor de pared.",
+      "queryES": "Create WindCalm DC ventilador techo luz LED 132 cm",
+      "queryUS": "52 inch DC ceiling fan with LED light quiet modern"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se produce el efecto estroboscópico y cómo evitarlo en el techo",
+      "level": 2,
+      "paragraphs": [
+        "El efecto estroboscópico o «efecto discoteca» aparece cuando instalas un ventilador de techo cerca de downlights empotrados, focos de carril o lámparas colgantes situadas por encima del plano de las aspas. Cada vez que una pala opaca cruza el cono de luz proyectado por el foco hacia el suelo, interrumpe el haz durante fracciones de segundo. A 180 revoluciones por minuto con tres aspas, la luz en la habitación parpadea 9 veces por segundo (9 Hz), una frecuencia crítica que provoca fatiga visual severa, dolor de cabeza y mareo en personas sensibles.",
+        "Para erradicar este fenómeno antes de perforar el techo, dibuja el círculo completo del diámetro del ventilador (por ejemplo, 132 cm de diámetro son 66 cm de radio desde el punto de luz central). Ningún ojo de buey o downlight empotrado debería quedar dentro de ese radio ni dentro de una banda de seguridad adicional de 40 a 50 cm por fuera de la punta de las aspas, dado que los downlights suelen tener un ángulo de apertura de 100° a 120°."
+      ],
+      "bullets": [
+        "Si los focos ya están instalados cerca: sustitúyelos por focos orientables de haz cerrado (24°–36°) apuntando hacia las paredes, o desconecta el foco más próximo cuando enciendas el ventilador.",
+        "Evita ventiladores con placa LED sin difusor o drivers baratos de bajo factor de potencia: si el driver LED sufre flicker a 100 Hz y se suma al paso de las aspas, el parpadeo percibido se multiplica."
+      ],
+      "callout": {
+        "label": "Regla de instalación segura",
+        "text": "Mantén siempre la punta de las aspas a una distancia mínima de 40–50 cm de cualquier pared, viga o foco empotrado para evitar tanto sombras intermitentes como turbulencias acústicas."
+      }
+    },
+    {
+      "heading": "Motor DC frente a motor AC: silencio, consumo y modo invierno",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre un ventilador con motor de corriente alterna (AC) tradicional y uno con motor de corriente continua (DC) transforma por completo la experiencia en dormitorios. Un motor AC suele ofrecer solo 3 velocidades, arranca con una velocidad mínima ya audible y consume entre 50W y 75W a máxima potencia, generando un zumbido electromagnético de 50/60 Hz que se amplifica si el falso techo actúa como caja de resonancia.",
+        "Un motor DC incorpora un rectificador interno y control electrónico de 6 velocidades. En sus marchas 1 y 2 apenas consume entre 4W y 9W, mueve el aire con una brisa suave por debajo de 25–28 dB (casi inaudible) y reduce el consumo eléctrico hasta un 70% anual. Además, permite invertir el sentido de giro con un solo botón para activar el modo invierno: las aspas giran despacio en sentido horario empujando el aire caliente acumulado junto al techo hacia las paredes para homogeneizar la calefacción."
+      ],
+      "bullets": [
+        "Consumo en uso nocturno (8 horas/día en verano): un motor DC a velocidad 2 (6W) gasta 0,048 kWh por noche; un motor AC en velocidad mínima (28W) gasta 0,224 kWh, casi cinco veces más.",
+        "Frenado y peso: los motores DC son más ligeros y compactos, facilitando la fijación segura en techos de pladur mediante tacos basculantes metálicos o anclaje directo a forjado."
+      ]
+    },
+    {
+      "heading": "Altura mínima del techo y distancia óptima de la tija",
+      "level": 2,
+      "paragraphs": [
+        "Por normativa de seguridad doméstica y comodidad de paso, la parte inferior de las aspas debe quedar como mínimo a 2,10 metros del suelo (idealmente entre 2,25 y 2,40 m). Si tu vivienda tiene una altura libre estándar de 2,50 m, deberás escoger un modelo compacto con tija corta de 10–15 cm o un ventilador de montaje raso (tipo plafón o de aspas retráctiles de perfil bajo).",
+        "Por el contrario, en techos altos de más de 2,90 o 3,20 metros —frecuentes en pisos antiguos o buhardillas—, montar el ventilador pegado al techo destruye su rendimiento aerodinámico porque las aspas no tienen espacio superior para succionar aire. En esos casos es obligatorio instalar una tija prolongadora de 30 a 60 cm para situar el plano de giro a unos 2,40–2,60 m del pavimento."
+      ],
+      "callout": {
+        "label": "Precaución en techos inclinados",
+        "text": "Si instalas el ventilador en una buhardilla, comprueba que el florón de techo admite inclinación (habitualmente hasta 15°–20°) y usa una tija lo bastante larga para que la punta del aspa no golpee la pendiente."
+      }
+    },
+    {
+      "heading": "Qué exigir en la luminaria LED integrada (lúmenes, Kelvin y repuestos)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos ventiladores económicos anuncian 18W o 24W LED pero montan un difusor de plástico opaco muy grueso que absorbe parte del flujo, entregando apenas 1000 lúmenes útiles. Para sustituir la lámpara principal de un dormitorio de 12–15 m², busca al menos 1500 lúmenes reales; en un salón de 20–25 m², exige 2200 a 2600 lúmenes regulables en intensidad (dimmable) o complementa con iluminación perimetral.",
+        "Otro detalle práctico es el control mediante el interruptor de pared existente. Los mejores kits incluyen memoria de último estado (si apagas la luz desde el interruptor de la puerta con el modo 3000K al 70%, al volver a pulsar el interruptor se enciende exactamente igual sin pitar ni saltar a 6500K frío). Verifica también si el fabricante vende la placa LED magnética de repuesto para sustituirla fácilmente pasados 8 o 10 años."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para acertar en tu compra",
+    "paragraphs": [
+      "Mide primero los metros cuadrados exactos de la estancia y la distancia hasta el foco empotrado más próximo. Si el diámetro recomendado es 132 cm, asegúrate de tener un radio libre de al menos 1,10 metros desde el centro hasta cualquier luminaria de techo.",
+      "Elige siempre motor DC con 6 velocidades, memoria de luz sin pitido molesto al encender desde la pared (o posibilidad de silenciar el buzzer) y flujo LED mínimo de 1500 lm con cambio CCT 3000K/4000K y regulación de intensidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los ventiladores de aspas retráctiles dan menos aire o iluminan peor?",
+      "answer": "Los modelos de aspas retráctiles suelen tener un diámetro desplegado de unos 106–108 cm, por lo que rinden bien en habitaciones de hasta 15–18 m². Al llevar el anillo LED alrededor del cuerpo central, suelen ofrecer buena luz (2000–3000 lm), pero en salones grandes mueven menos caudal que un modelo fijo de 132 cm."
+    },
+    {
+      "question": "¿Se puede instalar un ventilador de techo de 7 kg en un falso techo de pladur?",
+      "answer": "Sí, pero nunca con tacos de plástico estándar. Si la viga o bovedilla del forjado está cerca, usa varilla roscada hasta el techo de hormigón. Si solo puedes fijar al pladur, emplea al menos dos o cuatro tacos metálicos basculantes tipo paraguas (fijación por gravedad) o instala un listón de refuerzo por encima de la placa."
+    },
+    {
+      "question": "¿Por qué mi ventilador pita o cambia de color de luz cada vez que le doy al interruptor?",
+      "answer": "Muchos drivers económicos interpretan el corte y reposición rápida de corriente como una orden para ciclar entre 3000K, 4000K y 6000K. Si ocurre en tu modelo, espera al menos 10–15 segundos entre apagado y encendido para que actúe la memoria, o busca modelos con función Memory Lock."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

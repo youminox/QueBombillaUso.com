@@ -1,0 +1,179 @@
+{
+  "id": 128,
+  "slug": "que-carga-led-soporta-sensor-movimiento-pico-arranque",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Por Qué los Sensores de 1.000W Solo Soportan 200W en LED (Pico de Arranque)",
+  "metaDescription": "El peligro de la corriente inrush capacitiva de los drivers LED que suelda el relé interno del detector y cómo dimensionar con margen de seguridad.",
+  "primaryKeyword": "carga maxima led sensor de movimiento",
+  "secondaryKeywords": [
+    "carga maxima led sensor de movimiento guia",
+    "carga maxima led sensor de movimiento calculo",
+    "carga maxima led sensor de movimiento consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Detector PIR / Microondas (Relé vs Triac)",
+    "lumensRange": "Carga típica: 100W – 300W LED máx. (vs 1000W–2000W incand.)",
+    "kelvinRange": "N/A (Control de potencia)",
+    "criOrIp": "Pico Inrush 20A–80A · Margen recomendado: ≤ 60% carga LED",
+    "keyAlert": "Nunca sumes solo los vatios nominales de los focos LED: cada driver genera un pico capacitivo inicial (inrush) de 15 a 50 veces su corriente nominal."
+  },
+  "amazonBrandsModels": [
+    "Steinel IS 140-2 (Compatible LED)"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1451,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un sensor de movimiento de 1.000W o 2.000W (carga resistiva) suele soportar solo entre 100W y 250W en iluminación LED debido a la corriente de irrupción o pico de arranque (inrush current) de los condensadores de los drivers LED. Al cerrar el circuito, ese pico alcanza entre 20A y 80A durante unos milisegundos, generando un arco eléctrico que suelda los contactos del relé interno del detector si no se respeta el límite específico para LED.",
+  "comparisonTable": {
+    "caption": "Comparativa de carga máxima real según tecnología de lámpara en un sensor estándar de 1.200W",
+    "headers": [
+      "Tipo de carga",
+      "Potencia máxima típica",
+      "Comportamiento al encendido",
+      "Riesgo para el relé",
+      "Regla de dimensionamiento"
+    ],
+    "rows": [
+      [
+        "Incandescente / Halógena 230V",
+        "1.000W – 1.200W",
+        "Carga resistiva pura (cos φ = 1)",
+        "Muy bajo",
+        "Hasta 85% de carga nominal"
+      ],
+      [
+        "Fluorescente / Bajo consumo",
+        "300W – 500W",
+        "Carga inductiva con cebador",
+        "Medio (pico al corte)",
+        "Máximo 50% de carga nominal"
+      ],
+      [
+        "Focos / Bombillas LED (con driver)",
+        "100W – 250W",
+        "Carga capacitiva (pico 20A–80A)",
+        "Alto (suelda contactos)",
+        "No superar el límite LED del fabricante"
+      ],
+      [
+        "Proyectores LED exterior (> 50W)",
+        "100W – 200W (máx. 2–3 uds)",
+        "Drivers MeanWell/estándar alto inrush",
+        "Muy alto",
+        "Usar contactor auxiliar si hay > 3 focos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinel IS 140-2 Detector de Movimiento PIR",
+      "badge": "Referencia Profesional para Cargas LED",
+      "bestFor": "Fachadas, garajes, portales y pasillos con múltiples focos o proyectores LED",
+      "powerAndLumens": "Soporta hasta 1.000W óhmicos / 250W LED (máx. 6 focos LED)",
+      "kelvinAndCri": "Ajuste crepuscular 2 – 2.000 lux · Temporizador 8 s – 35 min",
+      "protocolOrSocket": "3 hilos (requiere Neutro) · 220–240V AC · IP54",
+      "priceRange": "28–38 € / $",
+      "keySpecs": [
+        "Relé con conmutación en paso por cero (Zero-Cross Switching)",
+        "Ángulo de detección de 140° con alcance hasta 14 metros",
+        "Cabezal óptico orientable 180° horizontal y 90° vertical",
+        "Protección IP54 apta para exterior bajo alero o intemperie"
+      ],
+      "pros": [
+        "La conmutación por paso por cero reduce drásticamente el arco eléctrico en los drivers LED",
+        "Especifica claramente en ficha técnica tanto vatios LED como capacitancia máxima (52 µF)",
+        "Detección PIR muy precisa con lente Fresnel multizona sin falsos disparos"
+      ],
+      "cons": [
+        "Requiere cable neutro en la caja de conexión (instalación a 3 hilos)",
+        "No admite regulación de intensidad (solo encendido/apagado)"
+      ],
+      "analysis": "El Steinel IS 140-2 es uno de los pocos sensores de movimiento domésticos y semiprofesionales que incorpora electrónica de conmutación en paso por cero (Zero-Cross). En lugar de cerrar el relé en un instante aleatorio de la onda senoidal —que puede coincidir con los 325V de pico en Europa o 170V en América—, el microcontrolador espera al instante exacto en que la tensión cruza por 0V. Esto reduce la corriente de irrupción de los drivers LED a una fracción mínima, evitando que el relé quede pegado para siempre con las luces encendidas.",
+      "queryES": "Steinel IS 140-2 detector movimiento",
+      "queryUS": "Steinel IS 140-2 motion detector"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es la corriente inrush y por qué funde o suelda el relé",
+      "level": 2,
+      "paragraphs": [
+        "Cada bombilla LED, downlight o proyector exterior contiene en su interior un driver con un puente rectificador y uno o varios condensadores electrolíticos de entrada. En el preciso instante en que el sensor de movimiento cierra su relé, esos condensadores están completamente descargados y se comportan durante 1 a 3 milisegundos como un cortocircuito casi puro.",
+        "Aunque un foco LED consuma solo 10W en régimen continuo (apenas 0,043 A a 230V o 0,083 A a 120V), su pico de arranque puede alcanzar entre 2A y 15A por unidad. Si conectas diez focos LED en paralelo a un mismo detector económico, el relé interno recibe un latigazo simultáneo de 50A a 100A. Ese chispazo microscópico funde la aleación de plata de los contactos del relé y los deja soldados mecánicamente: la luz se queda encendida las 24 horas y el sensor ya no responde."
+      ],
+      "bullets": [
+        "Un relé estándar de 10A está pensado para cargas resistivas continuas, no para picos capacitivos repetidos 50 veces al día.",
+        "En sensores de 2 hilos (sin neutro) con Triac en lugar de relé, el problema se manifiesta como parpadeos continuos o que los LEDs nunca se apagan del todo."
+      ]
+    },
+    {
+      "heading": "Cómo calcular el límite real: vatios, factor de potencia y microfaradios (µF)",
+      "level": 2,
+      "paragraphs": [
+        "Para dimensionar un sensor de movimiento con seguridad no basta con mirar la potencia activa en vatios (W). La normativa europea y los fabricantes serios especifican dos datos clave en la ficha técnica del detector: la potencia máxima en carga LED (por ejemplo, 150W o 250W) y, en modelos técnicos, la capacitancia máxima admisible medida en microfaradios (µF), habitualmente entre 28 µF y 140 µF.",
+        "Si el fabricante de tu sensor solo indica '1.000W máx.' sin mencionar iluminación LED ni capacitancia, aplica la regla conservadora del 15%–20%: no superes los 150W–200W de carga LED total y no conectes más de 6 a 8 drivers independientes en el mismo circuito. Si vas a controlar tiras LED con fuentes de alimentación industriales (como Mean Well de 100W o 150W), ten en cuenta que una sola fuente conmutada puede tener un pico inrush de 60A, suficiente para dañar un sensor doméstico."
+      ],
+      "callout": {
+        "label": "Fórmula rápida de seguridad",
+        "text": "Si el sensor no indica límite LED específico, divide su potencia máxima resistiva entre 6 (ej. 1.200W ÷ 6 = 200W LED máx.) y limita el circuito a un máximo de 6 drivers."
+      }
+    },
+    {
+      "heading": "Soluciones profesionales: relé paso por cero, limitador inrush o contactor",
+      "level": 2,
+      "paragraphs": [
+        "Cuando necesitas controlar un garaje comunitario con 20 tubos LED o una nave con cuatro proyectores de 100W cada uno, ningún sensor de movimiento convencional soportará el arranque directo durante más de unos meses. Existen tres soluciones limpias que garantizan años de funcionamiento sin averías.",
+        "La primera opción para cargas medias (hasta 250W–400W LED) es instalar sensores con tecnología Zero-Cross (cruce por cero), como la gama Steinel o Finder. La segunda consiste en intercalar un limitador de corriente de arranque (termistor NTC en módulo DIN) en la línea de salida del sensor. La tercera y más robusta para grandes instalaciones consiste en hacer que el sensor de movimiento únicamente alimente la bobina de un contactor modular en el cuadro eléctrico (que consume apenas 3W), dejando que el contactor de 25A categoría AC-3 soporte todo el pico de los focos LED."
+      ],
+      "bullets": [
+        "Contactor auxiliar: ideal si ya tienes un sensor instalado y quieres ampliar el número de focos sin quemarlo.",
+        "Limitador inrush DIN (ej. Finder o Mean Well ICL-16R): amortigua el pico capacitivo de fuentes de tiras LED de gran potencia."
+      ]
+    },
+    {
+      "heading": "Sensores de 2 hilos vs 3 hilos: otro motivo de fallo en cargas LED bajas",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas antiguas donde a la caja del interruptor solo llegan dos cables (fase y vuelta de lámpara, sin cable neutro), se suelen instalar sensores de 2 hilos. Estos dispositivos se alimentan dejando pasar una pequeña corriente residual a través de las bombillas incluso cuando están apagadas.",
+        "Con bombillas incandescentes esa microcorriente no calentaba el filamento, pero con LEDs de bajo consumo carga el condensador del driver hasta hacerlo destellar cada pocos segundos (efecto flash) o mantener un brillo fantasma nocturno. Siempre que sea posible pasar un cable neutro hasta el punto del detector, elige un sensor de 3 hilos con relé físico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de instalar un sensor de movimiento con luces LED",
+    "paragraphs": [
+      "Verifica siempre tres datos en la caja del detector: si requiere neutro (3 hilos, muy recomendable), cuál es su potencia máxima específica para LED (no la de halógenas) y si cuenta con conmutación en paso por cero. Para cargas superiores a 200W LED o más de 8 luminarias con driver propio, añade un contactor en el cuadro eléctrico.",
+      "Antes de sustituir un sensor averiado cuya luz se quedó fija encendida, desconecta el magnetotérmico y comprueba la suma de drivers conectados: si sobrepasaste su límite capacitivo, un sensor nuevo idéntico volverá a soldarse en pocas semanas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué se queda la luz fija encendida en mi sensor de movimiento?",
+      "answer": "En el 90% de los casos con iluminación LED se debe a que el pico de corriente de arranque (inrush) ha soldado los contactos metálicos del relé interno del detector. Al quedar pegados, el sensor deja pasar corriente continua aunque ya no detecte movimiento."
+    },
+    {
+      "question": "¿Cuántos focos LED de 10W puedo conectar a un sensor de 1.000W?",
+      "answer": "Aunque 10W parezcan pocos, la regla segura en un sensor de 1.000W no específico para LED es no superar los 150W–200W totales ni más de 6 a 8 drivers independientes. Si cada foco lleva su propio driver, lo más seguro es limitar el circuito a unos 6–8 focos o usar un sensor certificado para LED con paso por cero."
+    },
+    {
+      "question": "¿Un sensor de movimiento de 2 hilos funciona con bombillas LED?",
+      "answer": "Solo si el fabricante indica compatibilidad explícita con carga LED mínima baja (por ejemplo, desde 5W) o si añades un condensador de carga en paralelo con la lámpara. Sin ello, las bombillas LED suelen parpadear o quedarse tenuemente encendidas al apagarse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "mejores-luces-nocturnas-sensor-movimiento-pasillos-armarios",
+    "mejores-sensores-presencia-humana-mmwave-domotica"
+  ]
+}

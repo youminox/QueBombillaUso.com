@@ -1,0 +1,255 @@
+{
+  "id": 93,
+  "slug": "mejores-bombillas-led-garza-paulmann-vtac",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Bombillas LED Garza, Paulmann y V-TAC: Comparativa de Marcas",
+  "metaDescription": "Comparamos tres marcas superventas en Amazon en casquillos especiales, packs ahorro y chips Samsung para saber qué línea conviene en cada estancia.",
+  "primaryKeyword": "mejores bombillas garza paulmann v-tac",
+  "secondaryKeywords": [
+    "mejores bombillas garza paulmann v-tac amazon",
+    "mejores bombillas garza paulmann v-tac opiniones",
+    "mejores bombillas garza paulmann v-tac especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Garza Pack LED E27/G9",
+    "Paulmann LED Regulable CRI 90",
+    "V-TAC Samsung Chip LED",
+    "Aigostar LED Multipack"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 / E14 / GU10 / G9",
+    "lumensRange": "400 – 1521 lm",
+    "kelvinRange": "2700K / 4000K / 6400K",
+    "criOrIp": "CRI 80 a CRI ≥ 90 · IP20",
+    "keyAlert": "Comprueba siempre si tu casquillo G9 o GU10 admite la longitud y diámetro exactos del cuerpo LED frente al halógeno antiguo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "10 min de lectura",
+  "wordCount": 1898,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "V-TAC (línea PRO con chip Samsung) ofrece la mejor relación durabilidad-eficiencia para iluminación general diaria; Paulmann destaca en fidelidad cromática (CRI ≥ 90) y regulación suave sin parpadeo para salones y cocinas; mientras que Garza y Aigostar dominan en packs ahorro para renovar múltiples casquillos E27, E14 o G9 con presupuesto ajustado.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de las gamas superventas de Garza, Paulmann, V-TAC y Aigostar",
+    "headers": [
+      "Marca / Línea",
+      "Casquillos fuertes",
+      "Eficacia típica",
+      "CRI / Regulación",
+      "Garantía y enfoque"
+    ],
+    "rows": [
+      [
+        "V-TAC PRO (Samsung Chip)",
+        "E27, GU10, E14, Tubos T8",
+        "100–135 lm/W",
+        "CRI ≥ 80 · Modelos dimmables",
+        "5 años en serie PRO · Uso intensivo"
+      ],
+      [
+        "Paulmann LED CRI 90+",
+        "GU10, E27 Filamento, G9",
+        "90–115 lm/W",
+        "CRI ≥ 90 · Regulación 3 pasos/TRIAC",
+        "5 años · Alta calidad óptica"
+      ],
+      [
+        "Garza Iluminación",
+        "E27, E14, G9, Smart Wi-Fi",
+        "90–105 lm/W",
+        "CRI ≥ 80 · Packs multipropósito",
+        "3 años · Reposición doméstica"
+      ],
+      [
+        "Aigostar LED Multipack",
+        "E27, E14 Vela, GU10",
+        "90–110 lm/W",
+        "CRI ≥ 80 · No regulable estándar",
+        "2–3 años · Coste mínimo por unidad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "V-TAC PRO Bombilla LED E27 11W Chip Samsung",
+      "badge": "Mejor Durabilidad y Eficiencia",
+      "bestFor": "Estancias de muchas horas de encendido diario (salón, cocina, pasillos, oficinas)",
+      "powerAndLumens": "11W · 1055 lm (96 lm/W) / modelos hasta 1521 lm",
+      "kelvinAndCri": "2700K / 4000K / 6400K · CRI ≥ 80",
+      "protocolOrSocket": "E27 (220–240V AC 50Hz) · Encendido instantáneo",
+      "priceRange": "12–18 € (pack 4–6 uds)",
+      "keySpecs": [
+        "Diodos SMD fabricados por Samsung con baja degradación lumínica",
+        "Ángulo de apertura amplio de 200° en bulbo A60",
+        "Cuerpo termoplástico disipador con factor de potencia > 0,5",
+        "Garantía comercial de 5 años en la serie PRO"
+      ],
+      "pros": [
+        "Estabilidad térmica muy superior en luminarias cerradas",
+        "Excelente consistencia de tono blanco entre bombillas del mismo lote",
+        "Precio muy contenido por vatio considerando los 5 años de garantía"
+      ],
+      "cons": [
+        "CRI estándar de 80 (suficiente para paso, pero por debajo de Paulmann CRI 90)",
+        "La serie estándar no es compatible con reguladores de pared TRIAC"
+      ],
+      "analysis": "La serie PRO de V-TAC equipada con chips SMD de Samsung se ha consolidado como el estándar práctico para sustituir bombillas en viviendas completas sin pagar sobreprecio de marca premium. Frente a bombillas económicas sin marca de diodo declarada, los chips Samsung mantienen el flujo luminoso por encima del 80 % tras 25.000–30.000 horas de uso, reduciendo el amarilleamiento prematuro del fósforo. Su versión de 11W entrega 1.055 lm reales (equivalente a una incandescente de 75W) con un ángulo de 200° que baña uniformemente plafones y lámparas de pie. En una cocina encendida 4 horas diarias, cada unidad consume apenas 1,32 kWh al mes.",
+      "queryES": "V-TAC bombilla LED E27 chip Samsung",
+      "queryUS": "V-TAC LED bulb E27 Samsung chip"
+    },
+    {
+      "name": "Paulmann LED Coin / GU10 / E27 Regulable CRI 90+",
+      "badge": "Mejor Fidelidad de Color y Óptica",
+      "bestFor": "Salones, comedores, espejos de baño y cuadros donde importa el color real",
+      "powerAndLumens": "6.5W–7W · 460–600 lm (GU10) / 806 lm (E27)",
+      "kelvinAndCri": "2700K o Dim-to-Warm (2000K–2700K) · CRI ≥ 90",
+      "protocolOrSocket": "GU10 / E27 · Compatible con reguladores R+C",
+      "priceRange": "10–16 € / unidad",
+      "keySpecs": [
+        "Índice de reproducción cromática Ra ≥ 90 (R9 elevado para tonos piel y madera)",
+        "Tecnología sin parpadeo perceptible (Eye-Friendly)",
+        "Óptica facetada o cristal satinado sin sombras múltiples",
+        "Versiones regulables por corte de fase o Step-Dim con interruptor normal"
+      ],
+      "pros": [
+        "Reproducción cromática sobresaliente en alimentos, piel y textiles",
+        "Regulación estable hasta niveles bajos sin zumbido del driver",
+        "Acabado mecánico preciso que encaja en aros empotrados estrechos"
+      ],
+      "cons": [
+        "Coste por unidad claramente superior al de Garza o Aigostar",
+        "Menor variedad de megapacks económicos en Amazon"
+      ],
+      "analysis": "Paulmann es una marca alemana enfocada en luminotecnia residencial de precisión, y esa diferencia se nota en cuanto enciendes un foco suyo junto a una bombilla económica de CRI 80. Al alcanzar un CRI ≥ 90 (y valores R9 altos para rojos), las maderas cálidas, los tonos de piel y la comida en la mesa del comedor recuperan saturación natural sin ese matiz verdoso o apagado habitual en LEDs baratos. Sus modelos regulables TRIAC y sus versiones Dim-to-Warm (que pasan de 2700K a 2000K al bajar la intensidad) funcionan con suavidad en instalaciones europeas de 230V, evitando el clásico parpadeo en cámara lenta.",
+      "queryES": "Paulmann bombilla LED CRI 90 regulable",
+      "queryUS": "Paulmann LED bulb CRI 90 dimmable"
+    },
+    {
+      "name": "Garza Pack Bombillas LED E27 / E14 / G9",
+      "badge": "Mejor en Casquillos Especiales y Packs",
+      "bestFor": "Renovar lámparas de varios brazos (E14/G9) o equipar pisos completos",
+      "powerAndLumens": "4W (G9 400 lm) a 10W (E27 806–1055 lm)",
+      "kelvinAndCri": "3000K / 4000K / 6000K · CRI ≥ 80",
+      "protocolOrSocket": "E27 / E14 / G9 (220–240V)",
+      "priceRange": "11–19 € (packs de 4 a 6 uds)",
+      "keySpecs": [
+        "Amplia disponibilidad en formatos compactos G9, vela E14 y esférica G45",
+        "Cubierta de policarbonato resistente a golpes en líneas estándar",
+        "Control de calidad orientado al mercado español y europeo",
+        "Opciones con temperatura neutra 4000K bien calibrada para baños y pasillos"
+      ],
+      "pros": [
+        "Muy fácil encontrar repuestos G9 y E14 de tamaño compacto en Amazon.es",
+        "Relación precio-lúmenes muy competitiva en packs de 5 o 6 unidades",
+        "Disponibilidad inmediata de temperaturas 3000K y 4000K"
+      ],
+      "cons": [
+        "Las cápsulas G9 de silicona pueden sufrir si se encierran en tulipas sin ventilación",
+        "Sin regulación de intensidad en sus multipacks básicos"
+      ],
+      "analysis": "Garza se ha ganado un hueco sólido en el mercado hispano gracias a la facilidad con la que cubre formatos que otras marcas descuidan, especialmente cápsulas G9 de tamaño contenido, velas E14 y esféricas G45 para apliques de baño. En nuestra revisión técnica, sus packs E27 de 10W (806–1055 lm) cumplen con las tolerancias eléctricas europeas de 220–240V y ofrecen un encendido instantáneo sin retardo. Es la alternativa más práctica cuando necesitas cambiar de golpe las seis bombillas de una lámpara de araña o los focos de un pasillo sin disparar el presupuesto.",
+      "queryES": "Garza pack bombillas LED E27 G9",
+      "queryUS": "Garza LED light bulbs pack"
+    },
+    {
+      "name": "Aigostar LED Multipack E27 / E14 (Pack 6–10 uds)",
+      "badge": "Opción Más Económica por Unidad",
+      "bestFor": "Trasteros, garajes, segundas residencias y puntos de luz de uso ocasional",
+      "powerAndLumens": "9W–12W · 806–1080 lm (90 lm/W)",
+      "kelvinAndCri": "3000K / 4000K / 6500K · CRI ≥ 80",
+      "protocolOrSocket": "E27 / E14 (220–240V) · No regulable",
+      "priceRange": "12–17 € (pack de 6 a 10 uds)",
+      "keySpecs": [
+        "Coste unitario por debajo de 2 € en packs de gran volumen",
+        "Cuerpo estándar A60 o vela C37 compatible con la mayoría de lámparas",
+        "Vida útil declarada entre 15.000 y 25.000 horas",
+        "Disponible en blanco cálido 3000K, neutro 4000K y frío 6500K"
+      ],
+      "pros": [
+        "Precio por bombilla imbatible para compras por volumen",
+        "Flujo luminoso inicial correcto para iluminación básica",
+        "Fácil reposición rápida en Amazon"
+      ],
+      "cons": [
+        "Componentes del driver más sencillos y vida útil inferior a V-TAC PRO o Paulmann",
+        "Mayor probabilidad de ligero zumbido o parpadeo residual en instalaciones antiguas"
+      ],
+      "analysis": "Aigostar compite directamente por volumen y precio mínimo por casquillo. Un pack de 6 o 10 bombillas E27 de 9W a 12W permite iluminar un piso de alquiler, un garaje o una segunda residencia por menos de lo que cuesta una sola bombilla de gama alta. Eso sí, conviene situarlas en su contexto técnico: su disipación térmica y condensadores están dimensionados para uso doméstico moderado, no para estar encendidas 14 horas diarias en un comercio ni para luminarias herméticas donde el calor acorta drásticamente la vida del driver.",
+      "queryES": "Aigostar pack bombillas LED E27",
+      "queryUS": "Aigostar LED light bulbs pack"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué diferencia realmente a Garza, Paulmann y V-TAC",
+      "level": 2,
+      "paragraphs": [
+        "Aunque todas cumplen el marcado CE y trabajan en redes de 220–240V (recuerda que para México, Colombia o EE. UU. a 110–127V debes buscar modelos multivoltaje 100–240V o versiones E26 específicas), su ingeniería interna responde a perfiles de usuario distintos. El precio de una bombilla LED no lo marca solo el diodo emisor, sino la calidad de los condensadores electrolíticos del driver y la capacidad de evacuar calor desde la placa PCB.",
+        "Paulmann prioriza la óptica, la precisión del fósforo (CRI ≥ 90) y la compatibilidad con reguladores de intensidad domésticos. V-TAC, especialmente en sus referencias con chip Samsung, busca maximizar la estabilidad del diodo y la eficacia luminosa (lm/W) para uso prolongado. Garza y Aigostar optimizan la cadena de fabricación para ofrecer packs versátiles de acceso rápido con un coste por lumen muy bajo."
+      ],
+      "bullets": [
+        "Revisa el índice lm/W: pasar de 90 lm/W a 125 lm/W ahorra casi un 30 % de electricidad a igualdad de luz.",
+        "En casquillos G9 y E14 pequeños, el espacio para el driver es mínimo; evita potencias superiores a 5W–6W si la tulipa es cerrada."
+      ]
+    },
+    {
+      "heading": "Chips Samsung vs drivers estándar: impacto en vida útil y consumo",
+      "level": 2,
+      "paragraphs": [
+        "Un mito habitual al comprar packs LED es asumir que todas las bombillas de 10W iluminan igual durante años. La degradación lumínica (factor L70) depende de la temperatura de unión del chip LED. Los paquetes SMD de marcas como Samsung o Lumileds soportan mejor picos térmicos y mantienen la tonalidad Kelvin estable sin virar hacia tonos azulados o violáceos tras 5.000 horas.",
+        "Si calculamos el coste total de propiedad en una cocina con 4 focos encendidos 5 horas al día (1.825 horas/año), la diferencia eléctrica entre una bombilla de 9W y otra de 11W apenas supera 1,50 € al año por unidad, pero tener que sustituir bombillas baratas cada 18 meses por fallo del condensador acaba anulando cualquier ahorro inicial."
+      ],
+      "callout": {
+        "label": "Regla práctica de compra",
+        "text": "Invierte en CRI ≥ 90 (Paulmann) para salón y baño; en chip Samsung (V-TAC PRO) para cocina y pasillos de uso diario; y en multipacks (Garza/Aigostar) para puntos de encendido breve."
+      }
+    },
+    {
+      "heading": "Casquillos críticos: E27, GU10 y la trampa del tamaño en G9",
+      "level": 2,
+      "paragraphs": [
+        "Al sustituir bombillas incandescentes o halógenas por LED de Garza, Paulmann o V-TAC, el casquillo E27 rara vez da problemas de tamaño salvo en globos muy cerrados. En cambio, las cápsulas G9 LED suelen ser entre 10 y 18 mm más largas y bastante más anchas que las halógenas G9 originales de cristal.",
+        "Antes de pedir un pack G9, mide el hueco libre dentro de la tulipa de tu aplique o lámpara colgante. Un error frecuente es comprar cápsulas G9 LED de 5W–7W (de unos 55–62 mm de largo) que luego impiden enroscar el difusor de vidrio."
+      ],
+      "bullets": [
+        "Halógena G9 clásica: ~42 mm de largo x 13 mm de ancho.",
+        "LED G9 estándar: 50 a 62 mm de largo x 16 a 18 mm de ancho; busca versiones mini de 48 mm si tu tulipa es justa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre estas marcas sin equivocarte",
+    "paragraphs": [
+      "Define primero dos parámetros antes de añadir al carrito: si la luminaria tiene regulador de pared (dimmer) y cuántas horas diarias permanecerá encendida. Si hay dimmer instalado, descarta los multipacks estándar de Aigostar o Garza no regulables y opta directamente por una referencia marcada como 'Dimmable' de Paulmann o V-TAC, comprobando que la potencia total conectada alcance la carga mínima de tu regulador.",
+      "Para el resto de la vivienda, combina marcas de forma inteligente en lugar de comprar todo idéntico. Reserva el presupuesto extra de un CRI ≥ 90 para el espejo del baño, la mesa del comedor y la zona de lectura, y aprovecha la durabilidad del chip Samsung o el precio por unidad de los packs de 6 para dormitorios de invitados, recibidores, trasteros y lámparas de techo multipunto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Merece la pena pagar más por V-TAC con chip Samsung frente a un pack económico?",
+      "answer": "Sí en estancias donde la luz supera las 3–4 horas diarias (cocina, salón, estudio). El chip Samsung sufre menor pérdida de lúmenes con el paso de los años y la serie PRO incluye 5 años de garantía comercial frente a los 2 años habituales de los multipacks básicos."
+    },
+    {
+      "question": "¿Qué marca es mejor si quiero bombillas sin parpadeo (flicker-free)?",
+      "answer": "Paulmann destaca especialmente por su electrónica sin parpadeo perceptible y alta reproducción cromática (CRI ≥ 90), ideal para zonas de lectura, trabajo o estancias donde grabas vídeo con el móvil."
+    },
+    {
+      "question": "¿Sirven estas bombillas de Amazon.es en México o Colombia?",
+      "answer": "La mayoría de packs de Garza, V-TAC y Paulmann vendidos en Europa están diseñados solo para 220–240V AC (casquillo E27). Si vives en un país con red de 110–127V (casquillo E26), debes verificar en la ficha técnica que admitan entrada multivoltaje 100–240V antes de instalarlas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "cuantos-lumenes-por-metro-cuadrado-necesita-cada-habitacion"
+  ]
+}

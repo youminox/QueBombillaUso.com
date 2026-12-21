@@ -1,0 +1,243 @@
+{
+  "id": 97,
+  "slug": "mejores-tiras-led-blancas-cri90-encimera-cocina",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "tiras-led-rgbic-y-ambilight-tv",
+  "title": "Mejores Tiras LED Blancas CRI 90+ para Encimera de Cocina y Foseado",
+  "metaDescription": "Comparamos tiras LED monocolor y CCT (2700K–6500K) de alta potencia 24V y CRI 90+ ideales para trabajar en encimeras y foseados arquitectónicos.",
+  "primaryKeyword": "mejores tiras led blancas cri 90 cocina",
+  "secondaryKeywords": [
+    "mejores tiras led blancas cri 90 cocina amazon",
+    "mejores tiras led blancas cri 90 cocina opiniones",
+    "mejores tiras led blancas cri 90 cocina especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "BTF-Lighting FCOB CCT 24V CRI 90+",
+    "PAUTIX COB 24V Blanco Neutro 4000K",
+    "Philips Hue Lightstrip Plus V4",
+    "Ledvance LED Strip Performance"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tira LED 24V DC (COB / SMD)",
+    "lumensRange": "800 – 1400 lm/metro",
+    "kelvinRange": "3000K – 4000K / CCT 2700K–6500K",
+    "criOrIp": "CRI ≥ 90–95 · IP20 o IP65 (encimera)",
+    "keyAlert": "Nunca pegues una tira LED de más de 10W/m directamente sobre madera o melamina sin perfil de aluminio disipador."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "9 min de lectura",
+  "wordCount": 1741,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para encimeras de cocina donde cortas alimentos y necesitas fidelidad de color sin reflejos puntuales en el mármol o granito, las tiras FCOB/COB de 24V y CRI ≥ 90 como BTF-Lighting FCOB CCT o PAUTIX COB 4000K son superiores a las tiras SMD tradicionales; si prefieres un kit inteligente listo para enchufar con Matter/Zigbee, la Philips Hue Lightstrip Plus V4 ofrece máxima integración domótica.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores tiras LED blancas de alto CRI para cocina y foseado",
+    "headers": [
+      "Modelo",
+      "Tecnología / Voltaje",
+      "Potencia y Flujo",
+      "CRI / Kelvin",
+      "Qué incluye"
+    ],
+    "rows": [
+      [
+        "BTF-Lighting FCOB CCT 24V",
+        "COB continua 24V (576–640 LEDs/m)",
+        "12–14W/m · ~1100–1300 lm/m",
+        "CRI ≥ 90 · 2700K–6500K",
+        "Solo tira (requiere fuente + perfil)"
+      ],
+      [
+        "PAUTIX COB 24V 4000K",
+        "COB continua 24V (480–528 LEDs/m)",
+        "10–12W/m · ~1000–1150 lm/m",
+        "CRI ≥ 93 · 4000K fijo",
+        "Tira + conectores (o kit según pack)"
+      ],
+      [
+        "Philips Hue Lightstrip Plus V4",
+        "SMD RGBWW 24V Zigbee",
+        "~10W/m (20W / 2m) · 1600 lm totales",
+        "CRI > 80 · 2000K–6500K + RGB",
+        "Kit completo enchufe + controlador"
+      ],
+      [
+        "Ledvance LED Strip Performance",
+        "SMD profesional 24V",
+        "9.6–14W/m · 1000–1500 lm/m",
+        "CRI ≥ 90 · 3000K / 4000K",
+        "Rollo profesional 5 m IP20/IP66"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BTF-Lighting FCOB CCT 24V (CRI 90+, 576 LEDs/m)",
+      "badge": "Mejor Tira COB Regulable en Blanco",
+      "bestFor": "Cocinas abiertas al salón donde quieres 4000K para cocinar y 2700K por la noche",
+      "powerAndLumens": "12–14W/m · 1100–1300 lm/m",
+      "kelvinAndCri": "CCT 2700K–6500K ajustable · CRI ≥ 90",
+      "protocolOrSocket": "24V DC (3 pines: +24V, CW, WW) · Corte cada ~5 cm",
+      "priceRange": "22–32 € / $ (rollo 5 m sin fuente)",
+      "keySpecs": [
+        "Haz de luz 100 % continuo sin puntos individuales ni reflejos moteados",
+        "Doble chip blanco cálido y blanco frío en la misma línea de fósforo",
+        "Tensión de 24V que evita caídas de brillo en tramos de 5 metros",
+        "PCB de cobre de doble capa (2 oz) para mejor disipación térmica"
+      ],
+      "pros": [
+        "Acabado arquitectónico perfecto incluso en perfiles de aluminio poco profundos",
+        "Permite adaptar la cocina de blanco neutro laboral a cálido ambiental",
+        "Excelente fidelidad cromática en carnes, verduras y encimeras"
+      ],
+      "cons": [
+        "Requiere comprar por separado fuente de alimentación 24V y controlador CCT",
+        "Algo más ancha (10 mm) que las COB monocolor de 8 mm"
+      ],
+      "analysis": "La BTF-Lighting FCOB CCT es la referencia favorita de instaladores para encimeras y foseados de pladur cuando se quiere regular tanto intensidad como temperatura de color. Al encapsular más de 576 diodos por metro bajo una banda continua de fósforo, desaparece por completo el efecto 'collar de puntos' reflejado sobre encimeras pulidas de Silestone, granito o acero. Con un controlador Zigbee o Wi-Fi CCT de 24V puedes automatizar 4500K durante la preparación de comida y bajar a 2700K al cenar, manteniendo un CRI superior a 90 en todo el rango.",
+      "queryES": "BTF-Lighting FCOB CCT 24V CRI 90",
+      "queryUS": "BTF-Lighting FCOB CCT 24V CRI 90"
+    },
+    {
+      "name": "PAUTIX COB 24V Blanco Neutro 4000K (CRI 93+)",
+      "badge": "Mejor Calidad-Precio Monocolor",
+      "bestFor": "Bajo muebles altos de cocina con encendido directo desde interruptor de pared",
+      "powerAndLumens": "10–12W/m · ~1050 lm/m",
+      "kelvinAndCri": "4000K fijo (también en 3000K) · CRI ≥ 93",
+      "protocolOrSocket": "24V DC (2 pines) · Compatible con perfil aluminio 10 mm",
+      "priceRange": "18–26 € / $ (rollo 5 m o kit con fuente)",
+      "keySpecs": [
+        "CRI ≥ 93 certificado para reproducción realista de alimentos",
+        "480 a 528 chips/m en banda COB continua de 8 mm de ancho",
+        "Puntos de corte frecuentes cada 4,5–5 cm para ajustar al mueble",
+        "Versiones disponibles en pack con fuente UL/CE y dimmer táctil"
+      ],
+      "pros": [
+        "Instalación muy sencilla con solo 2 cables (+ y -)",
+        "Luz blanca neutra de 4000K limpia, sin tintes verdosos ni rosados",
+        "Anchura de 8 mm que entra en perfiles extraplanos de esquina o empotrados"
+      ],
+      "cons": [
+        "Temperatura fija: no puedes cambiar de 4000K a 2700K después de instalar",
+        "La versión estándar IP20 requiere difusor protector si está justo sobre la placa de cocción"
+      ],
+      "analysis": "Si no necesitas cambiar de color y buscas que la luz de la encimera se encienda al instante desde un interruptor de pared o sensor de mano, la PAUTIX COB de 24V y 4000K es la compra más práctica. Su CRI superior a 93 realza la frescura de los ingredientes y facilita tareas de precisión en la zona de preparación. Con 10W a 12W por metro entrega alrededor de 1.050 lúmenes/m, lo que proyectado desde 50 cm de altura bajo el mueble alto logra unos 600–750 lux reales sobre la tabla de cortar.",
+      "queryES": "PAUTIX COB 24V 4000K CRI 93",
+      "queryUS": "PAUTIX COB LED strip 24V 4000K CRI 93"
+    },
+    {
+      "name": "Philips Hue Lightstrip Plus V4 (Kit 2 m)",
+      "badge": "Mejor Kit Inteligente Todo-en-Uno",
+      "bestFor": "Usuarios ya integrados en Philips Hue / Apple HomeKit que no quieren soldar ni elegir fuentes",
+      "powerAndLumens": "20W (2 m) · 1600 lm totales (800 lm/m)",
+      "kelvinAndCri": "2000K–6500K + RGB · CRI > 80",
+      "protocolOrSocket": "24V DC · Zigbee + Bluetooth · Ampliable hasta 10 m",
+      "priceRange": "65–85 € / $",
+      "keySpecs": [
+        "Incluye fuente de alimentación enchufable, controlador y tira de 2 metros",
+        "Recubrimiento de silicona transparente que protege frente a salpicaduras leves",
+        "Integración instantánea con Hue Bridge, Matter, Alexa y Google",
+        "Conectores de acople rápido para extender con tramos de 1 metro"
+      ],
+      "pros": [
+        "Cero conocimientos eléctricos necesarios: sacar de la caja y enchufar",
+        "Ecosistema domótico más estable y fluido del mercado",
+        "Rango blanco amplísimo desde 2000K muy cálido hasta 6500K"
+      ],
+      "cons": [
+        "Diodos SMD muy separados (~33 cm entre cortes): marca puntos si no usas perfil profundo",
+        "Precio por metro muy superior al de tiras COB profesionales"
+      ],
+      "analysis": "La Philips Hue Lightstrip Plus V4 juega en otra liga: no compite en densidad de diodos COB ni en precio por metro, sino en comodidad total y ecosistema. Viene lista para enchufar, recubierta en silicona fácil de limpiar frente a vapor o grasa ligera de cocina y se enlaza en segundos con interruptores inalámbricos Hue Dimmer o sensores de movimiento. Eso sí, al llevar diodos SMD espaciados, es obligatorio alojarla en un perfil de aluminio con difusor opal si queda a la vista o sobre encimera brillante.",
+      "queryES": "Philips Hue Lightstrip Plus V4",
+      "queryUS": "Philips Hue Lightstrip Plus V4"
+    },
+    {
+      "name": "Ledvance LED Strip Performance 1000 / 1500 (24V CRI 90)",
+      "badge": "Estándar Arquitectónico de Foseado",
+      "bestFor": "Foseados de techo, reformas integrales y proyectos con electricidad profesional",
+      "powerAndLumens": "9.6W/m (1000 lm/m) o 14.4W/m (1500 lm/m)",
+      "kelvinAndCri": "2700K / 3000K / 4000K · CRI ≥ 90 (SDCM ≤ 3)",
+      "protocolOrSocket": "24V DC · Disponible en IP20 e IP66",
+      "priceRange": "35–55 € / $ (rollo 5 m)",
+      "keySpecs": [
+        "Consistencia cromática SDCM ≤ 3 (sin diferencias de tono entre rollos)",
+        "Vida útil L70B50 de hasta 50.000 horas con disipación adecuada",
+        "Versiones IP66 encapsuladas para zonas próximas a fregaderos o vapor",
+        "Adhesivo industrial 3M de alta adherencia térmica"
+      ],
+      "pros": [
+        "Uniformidad de color garantizada al unir varios rollos en foseados largos",
+        "Durabilidad real certificada para uso intensivo diario",
+        "Documentación fotométrica y eléctrica completa"
+      ],
+      "cons": [
+        "Al ser SMD requiere perfil con difusor para ocultar los puntos LED",
+        "Fuente de alimentación 24V y perfil se adquieren aparte"
+      ],
+      "analysis": "Cuando iluminas un foseado de techo de 12 metros en una cocina-salón, el mayor riesgo de las tiras económicas es notar diferencias de tono entre un rollo y otro (uno más rosado y otro más verdoso). La gama Performance de Ledvance garantiza una elipse de MacAdam SDCM ≤ 3 y un CRI ≥ 90 homogéneo en todo el lote. Es una tira pensada para durar años oculta en candilejas o perfiles bajo mueble, con versión IP66 disponible para soportar sin degradarse la humedad del fregadero o la campana.",
+      "queryES": "Ledvance LED Strip Performance CRI 90 24V",
+      "queryUS": "Ledvance LED Strip Performance 24V CRI 90"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el CRI 90+ es crítico en la encimera de cocina",
+      "level": 2,
+      "paragraphs": [
+        "En un pasillo o garaje un CRI de 80 pasa desapercibido, pero sobre la encimera de la cocina la diferencia con un CRI ≥ 90 (y valor R9 > 50 para tonos rojos) resulta evidente al instante. Las tiras económicas de CRI 75–80 apagan el rojo de la carne fresca, vuelven grisáceo el verde de las verduras y alteran el tono natural de encimeras de madera o cuarzo.",
+        "Además, combinar CRI ≥ 90 con una temperatura entre 3500K y 4000K aporta la claridad necesaria para trabajar con cuchillos sin caer en la frialdad clínica de los 6000K–6500K, que resulta cansada si la cocina está abierta al salón."
+      ],
+      "bullets": [
+        "3000K: ideal si tu cocina es abierta al salón con muebles de madera cálida.",
+        "4000K: el estándar de trabajo más equilibrado para encimeras blancas, grises o de piedra."
+      ]
+    },
+    {
+      "heading": "Cómo calcular la fuente de alimentación 24V y el perfil de aluminio",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular la fuente (driver) de 24V DC necesaria, multiplica los metros exactos de tira que vas a instalar por los vatios por metro del fabricante y añade un margen de seguridad del 20 %. Por ejemplo, 3,5 metros de tira PAUTIX de 12W/m consumen 42W; debes instalar una fuente de 24V de al menos 60W (2,5A) para que trabaje holgada y silenciosa.",
+        "El perfil de aluminio no es opcional por estética: evacua el calor generado por los diodos para que el fósforo no se queme en un año, y su cubierta difusora protege la tira de la grasa y el vapor al cocinar. Sobre la encimera funciona muy bien el perfil de esquina a 45° pegado al ángulo entre pared y mueble alto."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si el tramo supera los 5 metros continuos en un foseado, alimenta la tira en paralelo desde ambos extremos o por el centro para evitar caída de tensión y pérdida de brillo al final."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu tira LED de cocina sin complicarte",
+    "paragraphs": [
+      "Si buscas el mejor acabado visual sin puntos reflejados en la encimera, descarta las tiras SMD antiguas y elige una tira COB de 24V como PAUTIX (4000K fijo) o BTF-Lighting FCOB (CCT regulable 2700K–6500K). Recuerda añadir al carrito un perfil de aluminio de superficie o esquina y una fuente de 24V sobredimensionada en un 20 %.",
+      "Si no quieres hacer empalmes ni calcular fuentes y ya utilizas domótica Zigbee o Apple Home, el kit Philips Hue Lightstrip Plus V4 te resuelve la instalación en diez minutos, siempre que lo alojes dentro de un perfil con difusor opal para suavizar sus diodos espaciados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor tira LED de 12V o de 24V para la cocina?",
+      "answer": "Siempre es mejor 24V DC. A igualdad de potencia (por ejemplo 12W/m), una tira de 24V circula la mitad de corriente eléctrica (amperios) que una de 12V, lo que reduce el calentamiento del cableado y evita que la tira pierda intensidad al final de tramos de 4 o 5 metros."
+    },
+    {
+      "question": "¿Necesito protección IP65 para poner una tira LED bajo los muebles de cocina?",
+      "answer": "No es obligatorio si utilizas un perfil de aluminio con difusor de policarbonato cerrado, ya que la tapa protege los diodos de la grasa y el vapor. No obstante, sobre la zona del fregadero o placa de cocción una tira IP65 o el difusor bien sellado aportan mayor durabilidad."
+    },
+    {
+      "question": "¿Se pueden cortar las tiras LED COB sin estropearlas?",
+      "answer": "Sí, todas las tiras LED llevan marcas de tijera con pads de cobre cada pocos centímetros (habitualmente cada 4,5 o 5 cm en modelos de 24V). Solo debes cortar exactamente por la línea marcada con la corriente desconectada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiras-led-inteligentes-rgbic",
+    "mejores-tiras-led-cob-24v-sin-puntos",
+    "govee-envisual-t2-h605c-analisis-opiniones",
+    "tiras-led-12v-vs-24v-vs-220v-cuando-usar-cada-una"
+  ]
+}

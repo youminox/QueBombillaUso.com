@@ -1,0 +1,168 @@
+{
+  "id": 47,
+  "slug": "sensor-pir-vs-radar-microondas-hf-vs-presencia-mmwave",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Sensor PIR vs Radar Microondas HF vs Presencia mmWave: Cuál Elegir",
+  "metaDescription": "Por qué un PIR falla en días de 35 °C, por qué el microondas HF atraviesa puertas y por qué el mmWave es el único ideal para baños y despachos.",
+  "primaryKeyword": "diferencia sensor pir radar microondas y mmwave",
+  "secondaryKeywords": [
+    "diferencia sensor pir radar microondas y mmwave guia",
+    "diferencia sensor pir radar microondas y mmwave calculo",
+    "diferencia sensor pir radar microondas y mmwave consejos"
+  ],
+  "amazonBrandsModels": [
+    "Aqara Presence Sensor FP2 / Steinel IS 140-2"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tecnologías de Detección: PIR · Microondas 5.8 GHz · mmWave 24/60 GHz",
+    "lumensRange": "Compatible con cualquier carga o escena LED",
+    "kelvinRange": "Automatización por lux + ocupación",
+    "criOrIp": "PIR: pilas/230V · Radar/mmWave: alimentación continua",
+    "keyAlert": "Los radares de 5.8 GHz atraviesan tabiques ligeros y puertas de madera; calibra siempre la sensibilidad."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1372,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia clave entre sensor PIR, radar microondas HF y presencia mmWave está en qué detectan: el PIR mide cambios bruscos de calor infrarrojo (ideal a pilas en pasillos y exteriores, pero apaga la luz si te quedas quieto); el radar HF (5.8 GHz) emite microondas económicas que atraviesan cristales y puertas (ideal oculto en plafones); y el radar mmWave (24/60 GHz) capta micro-movimientos respiratorios sin traspasar paredes sólidas, siendo el único fiable para baños, despachos y salones.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre detector PIR, radar microondas HF (5.8 GHz) y radar mmWave (24/60 GHz)",
+    "headers": [
+      "Parámetro técnico",
+      "Sensor PIR (Infrarrojo Pasivo)",
+      "Radar Microondas HF (5.8 GHz)",
+      "Radar Presencia mmWave (24/60 GHz)"
+    ],
+    "rows": [
+      [
+        "Principio físico",
+        "Variación térmica infrarroja (lente Fresnel)",
+        "Efecto Doppler en microondas 5.8 GHz",
+        "Radar FMCW ondas milimétricas 24–60 GHz"
+      ],
+      [
+        "¿Detecta persona quieta?",
+        "No (solo movimiento amplio)",
+        "Parcial (movimientos leves)",
+        "Sí (incluso respiración en reposo)"
+      ],
+      [
+        "¿Atraviesa paredes/puertas?",
+        "No (bloqueado por vidrio y madera)",
+        "Sí (atraviesa pladur, madera y cristal)",
+        "Mínimo en 60 GHz (rebota en paredes)"
+      ],
+      [
+        "Alimentación típica",
+        "Pilas (1–2 años) o 230V/120V",
+        "Cableado continuo (230V o 5V USB)",
+        "Cableado continuo 5V USB-C / 230V"
+      ],
+      [
+        "Mejor ubicación",
+        "Pasillos, exteriores, trasteros",
+        "Interior de plafones, garajes, aseos",
+        "Despachos, salones, baños, dormitorios"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aqara Presence Sensor FP2 (Referencia mmWave 60 GHz)",
+      "badge": "Estándar Doméstico mmWave",
+      "bestFor": "Estancias donde pasas tiempo sentado o inmóvil (estudio, salón, baño)",
+      "powerAndLumens": "USB-C 5V 1A · Sensor de lux integrado (0–2000 lx)",
+      "kelvinAndCri": "Dispara escenas HomeKit, Home Assistant, Alexa y Google",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz · Hasta 30 zonas · IPX5",
+      "priceRange": "75–85 € / $",
+      "keySpecs": [
+        "Radar FMCW de 60 GHz con detección de respiración y hasta 5 personas",
+        "Mapeo espacial en 30 zonas independientes dentro de 40 m²",
+        "No atraviesa muros de ladrillo ni genera falsos disparos desde el pasillo",
+        "Incluye fotómetro de lux para encender solo cuando falta luz natural"
+      ],
+      "pros": [
+        "Cero apagados involuntarios mientras lees, trabajas o te duchas",
+        "Sustituye a múltiples sensores PIR en espacios abiertos salón-comedor",
+        "Integración directa sin hub Zigbee propietario"
+      ],
+      "cons": [
+        "Requiere toma de corriente USB cercana de forma permanente",
+        "Precio muy superior al de un detector PIR clásico de 15 €"
+      ],
+      "analysis": "El Aqara Presence Sensor FP2 ilustra a la perfección por qué la tecnología mmWave de 60 GHz ha desplazado al PIR en estancias de permanencia prolongada. Mientras un PIR convencional te obliga a agitar los brazos cada 3 minutos cuando trabajas concentrado frente al monitor, el radar milimétrico mantiene el estado de ocupación activo de forma continua mientras sigas respirando dentro de la sala. Además, frente a los radares económicos de 5.8 GHz que ven a través de la puerta del pasillo y encienden la luz cuando pasa alguien por fuera, la frecuencia de 60 GHz rebota en la tabiquería convencional, delimitando con exactitud quirúrgica el perímetro real de la habitación.",
+      "queryES": "Aqara Presence Sensor FP2",
+      "queryUS": "Aqara Presence Sensor FP2"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona un sensor PIR y por qué falla cuando hace 35 °C en verano",
+      "level": 2,
+      "paragraphs": [
+        "El sensor infrarrojo pasivo (PIR) es el más extendido en hogares y focos exteriores porque no emite ninguna señal: únicamente 'escucha' la radiación infrarroja del entorno a través de una cúpula facetada llamada lente de Fresnel. Cuando una persona camina frente al sensor, su temperatura superficial (en torno a 32–36 °C en piel y ropa) crea un contraste térmico rápido frente a la pared de fondo (unos 20–24 °C), disparando el relé.",
+        "Este principio explica sus dos grandes limitaciones físicas. Primero, si te sientas en un escritorio o en el inodoro y dejas de cruzar los haces de la lente Fresnel, el sensor interpreta que la sala está vacía y apaga la luz en cuanto expira el temporizador. Segundo, en tardes muy calurosas de verano donde el aire exterior o una fachada alcanzan los 34–37 °C, el contraste térmico entre el cuerpo humano y el fondo desaparece, reduciendo drásticamente el alcance y la sensibilidad del PIR."
+      ],
+      "bullets": [
+        "Ventaja única del PIR: consumo eléctrico microscópico que permite funcionar 1 o 2 años con una pila de botón o AA.",
+        "Inconveniente en exteriores: no atraviesa el cristal de una mampara de ducha ni detecta si caminas directo de frente hacia la lente."
+      ]
+    },
+    {
+      "heading": "Radar de microondas HF (5.8 GHz): invisible tras plafones, pero peligroso con tabiques",
+      "level": 2,
+      "paragraphs": [
+        "Los detectores de alta frecuencia (HF) emiten de forma continua ondas electromagnéticas en la banda de 5.8 GHz y analizan el rebote mediante efecto Doppler. Al ser un radar activo, no depende de la temperatura ambiental: funciona igual a -10 °C en un garaje que a +40 °C en agosto. Además, sus ondas atraviesan plásticos, vidrio y difusores opalinos, por lo que muchos plafones LED de pasillo o portal esconden el módulo HF completamente oculto dentro de la carcasa sin romper la estética.",
+        "Sin embargo, esa misma capacidad de penetración se vuelve en contra dentro de viviendas con tabiques de pladur (cartón-yeso) o puertas huecas de madera. Un sensor HF de 5.8 GHz colocado en el baño puede detectar a alguien caminando por el pasillo contiguo y encender la luz innecesariamente durante toda la noche, obligando a reducir su potenciómetro de alcance al mínimo."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si usas un plafón con radar HF de 5.8 GHz en un pasillo estrecho junto a dormitorios, ajusta su sensibilidad al 25–50 %; de lo contrario, el movimiento dentro de las habitaciones encenderá la luz del pasillo."
+      }
+    },
+    {
+      "heading": "Por qué el radar mmWave (24 GHz y 60 GHz) es el rey de la domótica interior",
+      "level": 2,
+      "paragraphs": [
+        "Los sensores de presencia reales utilizan ondas milimétricas (mmWave) en frecuencias mucho más altas: 24 GHz (habitual en modelos económicos Tuya o Sonoff de nueva generación) y 60 GHz (como Aqara FP2 o FP1E). Al reducirse la longitud de onda a apenas unos milímetros, la señal ya no atraviesa muros de ladrillo ni puertas gruesas con facilidad, pero adquiere una resolución espacial extraordinaria capaz de medir micromovimientos de 1 milímetro, como el latido o la expansión del pecho al respirar.",
+        "Su único peaje técnico es el consumo energético: emitir y procesar radar milimétrico continuo consume entre 0,5W y 2W permanentes, por lo que siempre requieren cable USB-C o conexión directa a red de 230V/120V. A cambio, transforman por completo la experiencia en despachos, baños con mampara de cristal (el 24/60 GHz sí traspasa el vidrio fino o cortina de ducha sin problemas) y salones."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de decisión según cada estancia de tu casa",
+    "paragraphs": [
+      "No existe un único sensor perfecto para toda la vivienda; la combinación inteligente ahorra dinero y cableado. Usa sensores PIR a pilas o 230V en zonas de paso rápido (pasillos, recibidores, escaleras, trasteros y fachadas exteriores), donde nunca te quedas quieto más de 30 segundos y quieres olvidarte de pasar cables.",
+      "Reserva los sensores mmWave (24 o 60 GHz) para las estancias de permanencia estática donde tengas un enchufe accesible: despacho de teletrabajo, cuarto de baño principal, cocina y salón-comedor. Y deja los radares HF de 5.8 GHz para plafones de garaje o portales de obra gruesa donde busques estética limpia sin sensor visible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es peligrosa la radiación de un sensor radar HF o mmWave dentro del dormitorio?",
+      "answer": "No. La potencia de emisión de un sensor doméstico de 5.8 GHz o 60 GHz es extremadamente baja (típicamente inferior a 1–10 mW, decenas de veces menor que la de un teléfono móvil o un router Wi-Fi) y en 60 GHz ni siquiera penetra más allá de las capas superficiales de la piel. Cumplen estrictamente las normativas CE y FCC de exposición electromagnética."
+    },
+    {
+      "question": "¿Pueden interferir varios sensores mmWave si pongo uno en cada habitación?",
+      "answer": "No suelen interferir entre habitaciones porque las ondas de 60 GHz se atenúan casi por completo al atravesar tabiques. Si colocas dos sensores mmWave dentro de la misma sala grande mirando uno frente al otro en la misma frecuencia, conviene espaciarlos o elegir un único modelo multizona como el Aqara FP2 para cubrir todo el espacio."
+    },
+    {
+      "question": "¿Un sensor PIR detecta a través de la mampara de cristal de la ducha?",
+      "answer": "No. El vidrio común bloquea la radiación infrarroja de onda larga que mide el PIR. Si entras en una ducha cerrada con mampara de cristal, el PIR del techo dejará de verte en cuanto cierres la puerta y apagará la luz del baño en pleno enjabonado. Para duchas con mampara necesitas un sensor radar (5.8 GHz o mmWave)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "mejores-luces-nocturnas-sensor-movimiento-pasillos-armarios",
+    "mejores-sensores-presencia-humana-mmwave-domotica"
+  ]
+}

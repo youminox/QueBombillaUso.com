@@ -1,0 +1,173 @@
+{
+  "id": 272,
+  "slug": "formas-bulbo-bombillas-a60-c35-p45-g95-st64",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Formas de Bombilla Explicadas: A60, C35, P45, G95, G125 y ST64",
+  "metaDescription": "Guía de medidas en milímetros de cada silueta de bulbo para asegurarte de que la bombilla encaja dentro de tu lámpara o sobresale con estilo.",
+  "primaryKeyword": "formas de bombillas a60 c35 g95 st64",
+  "secondaryKeywords": [
+    "formas de bombillas a60 c35 g95 st64 guia",
+    "formas de bombillas a60 c35 g95 st64 calculo",
+    "formas de bombillas a60 c35 g95 st64 consejos"
+  ],
+  "amazonBrandsModels": [
+    "OSRAM Vintage 1906 G95 / ST64"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Bulbos A60 · C35 · P45 · G95 · ST64",
+    "lumensRange": "250 – 1521 lm según formato",
+    "kelvinRange": "1800K – 6500K",
+    "criOrIp": "Medidas IEC en milímetros (diámetro)",
+    "keyAlert": "El número tras la letra indica el diámetro exacto en milímetros (ej. A60 = 60 mm, G95 = 95 mm)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1155,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El código de forma de una bombilla combina una letra que define la silueta (A estándar, C vela, P esférica pequeña, G globo, ST Edison alargada) y un número que indica su diámetro máximo en milímetros en el sistema métrico (por ejemplo, A60 mide 60 mm y G95 mide 95 mm). En Estados Unidos y parte de Latinoamérica se usa la escala en octavos de pulgada (A19 equivale a A60).",
+  "comparisonTable": {
+    "caption": "Guía rápida de medidas y usos de los formatos de bombilla más comunes",
+    "headers": [
+      "Código métrico (UE)",
+      "Equivalencia (US/MX)",
+      "Diámetro × Largo aprox.",
+      "Casquillo habitual",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "A60",
+        "A19",
+        "60 mm × 105–112 mm",
+        "E27 / E26",
+        "Lámparas de pie, techos y pantallas estándar"
+      ],
+      [
+        "C35",
+        "B11 / CA11",
+        "35 mm × 98–105 mm",
+        "E14 / E12 / E27",
+        "Lámparas de araña, candelabros y apliques finos"
+      ],
+      [
+        "P45",
+        "G14 / P14",
+        "45 mm × 78–85 mm",
+        "E14 / E27",
+        "Flexos pequeños, mesitas de noche y espejos"
+      ],
+      [
+        "G95",
+        "G30",
+        "95 mm × 135–142 mm",
+        "E27 / E26",
+        "Lámparas colgantes vistas sin pantalla"
+      ],
+      [
+        "G125",
+        "G40",
+        "125 mm × 168–175 mm",
+        "E27 / E26",
+        "Protagonista en cable textil sobre mesa de comedor"
+      ],
+      [
+        "ST64",
+        "ST19",
+        "64 mm × 140–145 mm",
+        "E27 / E26",
+        "Faroles, apliques vintage y jaulas metálicas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OSRAM Vintage 1906 LED Filamento G95 / ST64",
+      "badge": "Referencia Decorativa Vista",
+      "bestFor": "Lámparas colgantes sin pantalla o apliques abiertos donde el bulbo queda completamente a la vista.",
+      "powerAndLumens": "4W–7W · 400–806 lm (hasta 115 lm/W)",
+      "kelvinAndCri": "2200K–2700K (vidrio ámbar o transparente) · CRI ≥ 80",
+      "protocolOrSocket": "E27 (220–240V) · Disponible en E26 para América",
+      "priceRange": "7–13 € / $",
+      "keySpecs": [
+        "Filamentos LED lineales o en espiral de estética clásica",
+        "Disponible en globo G95 (95 mm) y Edison ST64 (64 mm)",
+        "Encendido instantáneo sin calentamiento"
+      ],
+      "pros": [
+        "Estética fiel al filamento incandescente con un 88% menos de consumo",
+        "Acabado dorado o transparente según el nivel de deslumbramiento deseado",
+        "Cristal resistente y dimensiones estándar exactas"
+      ],
+      "cons": [
+        "Las versiones de cristal ámbar muy cálidas (2000K–2200K) dan poca luz funcional",
+        "No todas las referencias son regulables (verificar etiqueta Dimmable)"
+      ],
+      "analysis": "La serie OSRAM Vintage 1906 ejemplifica por qué el formato del bulbo importa tanto como los lúmenes. En formatos G95 (globo de 95 mm) o ST64 (pera alargada Edison de 64 mm), el cristal queda expuesto y forma parte del diseño de la luminaria. Si buscas iluminación ambiental sobre una mesa o barra sin pantalla, el vidrio dorado de 2400K suaviza el brillo directo de los filamentos LED para que no deslumbren al mirarlos, mientras que la versión de cristal transparente de 2700K entrega hasta 806 lúmenes con solo 6,5W–7W de consumo.",
+      "queryES": "OSRAM Vintage 1906 G95 ST64 E27",
+      "queryUS": "OSRAM Vintage 1906 LED ST64 G95"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo leer el código de forma: milímetros en Europa frente a pulgadas en América",
+      "level": 2,
+      "paragraphs": [
+        "Entender la nomenclatura de una bombilla evita el clásico error de comprar una luminaria bonita y descubrir que la bombilla sobresale por debajo de la pantalla o no cabe por la boca del tulipa. En Europa y gran parte de Sudamérica (norma IEC), el número que acompaña a la letra representa exactamente el diámetro máximo del bulbo en milímetros. Así, una A60 mide 60 mm de ancho, una C35 mide 35 mm y una G125 alcanza los 125 mm (12,5 cm de diámetro).",
+        "En Estados Unidos, México y países con estándar ANSI, el número expresa el diámetro en octavos de pulgada (1/8\"). Por eso verás que la bombilla estándar A60 se vende allí como A19 (19 × 1/8 de pulgada = 2,375 pulgadas = 60,3 mm). Del mismo modo, una G95 equivale a una G30 y una ST64 corresponde a una ST19. Aunque las siluetas son idénticas, recuerda comprobar siempre el casquillo: E27 en Europa/Cono Sur/Perú (220–240V) frente a E26 en México/Colombia/EE. UU. (110–127V)."
+      ]
+    },
+    {
+      "heading": "A60, C35 y P45: las tres siluetas funcionales del día a día",
+      "level": 2,
+      "paragraphs": [
+        "La A60 (forma de pera clásica, 60 mm de diámetro y unos 108 mm de largo) es el formato universal del hogar. Ofrece espacio suficiente en su base para alojar drivers de mayor potencia (hasta 1521 lm o 13–15W) y bombillas inteligentes Wi-Fi o Zigbee con buena disipación térmica. Sin embargo, las versiones inteligentes de A60 suelen ser algo más largas (115–120 mm), lo que puede hacer que asomen en plafones planos.",
+        "La C35 (vela o Candle de 35 mm) y la P45 (esférica pequeña o Golfball de 45 mm) nacen para espacios estrechos. La C35 domina las lámparas de araña y apliques de pared con casquillo E14 (rosca fina), mientras que la P45 mide apenas 78–85 mm de longitud total, convirtiéndose en la salvación para flexos cortos, ventiladores de techo con tulipa cerrada, apliques de baño y guirnaldas de exterior."
+      ],
+      "bullets": [
+        "¿No cabe una A60 en el plafón o la mesita? Baja a una P45 (ahorras 15 mm de diámetro y hasta 30 mm de largo).",
+        "¿El brazo de la lámpara de araña apunta hacia arriba? Usa C35 (vela lisa) o BA35 (vela con punta torcida tipo llama)."
+      ]
+    },
+    {
+      "heading": "G95, G125 y ST64: cuándo elegir globos grandes o bombillas Edison",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la bombilla no lleva pantalla que la oculte, pasamos a los formatos decorativos. La ST64 (64 mm × 142 mm) recupera el perfil alargado con punta inferior de las primeras bombillas de Thomas Edison. Encaja de maravilla dentro de jaulas metálicas estrechas, faroles de pared en terrazas y lámparas colgantes de estilo industrial.",
+        "Los formatos globo G95 (9,5 cm) y G125 (12,5 cm) están pensados para colgar desnudos de un cable textil trenzado o agruparse en cascada a distintas alturas sobre la mesa del comedor. Como regla visual, usa G95 en composiciones de tres o más bombillas juntas o en habitaciones pequeñas, y reserva el tamaño imponente de la G125 para puntos individuales sobre mesas de más de 1,40 metros."
+      ],
+      "callout": {
+        "label": "Regla para bombillas vistas",
+        "text": "Si la bombilla va a estar a la altura de los ojos sin pantalla, elige cristal ámbar, ahumado o mate opal de 2200K–2700K y no pases de 450–600 lúmenes por unidad para evitar deslumbramientos molestos."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner una bombilla P45 donde antes había una A60?",
+      "answer": "Sí, siempre que compartan el mismo casquillo (por ejemplo E27) y voltaje. La P45 es más compacta (45 mm frente a 60 mm), así que cabrá sin problemas. Solo ten en cuenta que, al tener un cuerpo más pequeño para disipar calor, las P45 suelen limitarse a 470–806 lúmenes como máximo."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre G95 y G125?",
+      "answer": "Únicamente el tamaño del diámetro de la esfera: la G95 mide 95 milímetros (9,5 cm) de ancho y unos 14 cm de alto, mientras que la G125 mide 125 milímetros (12,5 cm) de ancho y supera los 17 cm de largo. Ambas suelen usar rosca estándar E27/E26."
+    },
+    {
+      "question": "¿Por qué algunas bombillas inteligentes A60 no caben en mi lámpara?",
+      "answer": "Las bombillas inteligentes Wi-Fi o Zigbee integran placas electrónicas adicionales en el cuello, lo que suele estirar su longitud de los 105 mm habituales hasta 115–122 mm (a veces clasificadas como A65). Mide siempre la profundidad interna de la tulipa antes de comprarlas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

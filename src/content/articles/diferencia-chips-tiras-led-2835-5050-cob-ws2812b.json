@@ -1,0 +1,161 @@
+{
+  "id": 154,
+  "slug": "diferencia-chips-tiras-led-2835-5050-cob-ws2812b",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiras-led-rgbic-y-ambilight-tv",
+  "title": "Chips en Tiras LED: Diferencia entre SMD 2835, 5050, COB y WS2812B",
+  "metaDescription": "Qué chip LED entrega más lúmenes por metro en blanco puro, cuál sirve para RGBIC direccionable y por qué los COB dominan la iluminación lineal.",
+  "primaryKeyword": "diferencia tiras led 2835 5050 cob ws2812b",
+  "secondaryKeywords": [
+    "diferencia tiras led 2835 5050 cob ws2812b guia",
+    "diferencia tiras led 2835 5050 cob ws2812b calculo",
+    "diferencia tiras led 2835 5050 cob ws2812b consejos"
+  ],
+  "amazonBrandsModels": [
+    "BTF-Lighting COB 24V / Govee M1"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tiras LED 5V / 12V / 24V (SMD vs COB vs IC)",
+    "lumensRange": "400 – 2000+ lm/metro según chip y densidad",
+    "kelvinRange": "2700K–6500K (2835/COB) · RGB/RGBIC (5050/WS2812B)",
+    "criOrIp": "CRI ≥ 90 en 2835/COB blanco · IP20 / IP65",
+    "keyAlert": "Los números 2835 y 5050 solo indican el tamaño físico del encapsulado en milímetros (2.8×3.5 mm y 5.0×5.0 mm), no el voltaje ni si la tira es inteligente."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal radica en su función óptica y control: el SMD 2835 es el estándar más eficiente para iluminación blanca funcional (hasta 1500+ lm/m), el SMD 5050 aloja tres diodos juntos para color RGB o RGBW básico, el COB integra cientos de microchips bajo fósforo continuo eliminando los puntos de luz sin perfil profundo, y el WS2812B añade un microchip controlador en cada LED para efectos RGBIC direccionables.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de chips en tiras LED domésticas y profesionales",
+    "headers": [
+      "Tipo de chip",
+      "Dimensiones / Tecnología",
+      "Voltaje habitual",
+      "Uso principal recomendado",
+      "Efecto punteado"
+    ],
+    "rows": [
+      [
+        "SMD 2835",
+        "2.8 × 3.5 mm (1 diodo)",
+        "12V / 24V DC",
+        "Blanco puro, cocinas, foseados y trabajo",
+        "Visible si < 120 LED/m sin difusor"
+      ],
+      [
+        "SMD 5050",
+        "5.0 × 5.0 mm (3 diodos)",
+        "12V / 24V DC",
+        "Tiras RGB / RGBW de un solo color simultáneo",
+        "Muy visible (30–60 LED/m)"
+      ],
+      [
+        "COB (Chip on Board)",
+        "Microchips bajo fósforo continuo",
+        "24V DC (o 12V)",
+        "Líneas continuas sin puntos en muebles y techos",
+        "Nulo (línea de luz 100% continua)"
+      ],
+      [
+        "WS2812B / SK6812",
+        "5050 + IC integrado (direccionable)",
+        "5V DC (WS2811/15 en 12V)",
+        "RGBIC, Ambilight TV, WLED y efectos dinámicos",
+        "Visible (requiere perfil opal)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BTF-Lighting Tira LED COB 24V 4000K CRI 90+ (480 LED/m)",
+      "badge": "Referencia Iluminación Lineal",
+      "bestFor": "Bajo muebles de cocina, estanterías, espejos y foseados sin puntos visibles",
+      "powerAndLumens": "10W/m · ~1000–1100 lm/m (105 lm/W)",
+      "kelvinAndCri": "2700K / 3000K / 4000K · CRI ≥ 90",
+      "protocolOrSocket": "24V DC (requiere fuente de alimentación 24V)",
+      "priceRange": "18–28 € / $ (rollo 5 metros)",
+      "keySpecs": [
+        "Densidad de 480 microchips por metro bajo banda continua de fósforo",
+        "Ángulo de apertura amplio de 180° muy uniforme",
+        "Cinta trasera 3M de alta adherencia térmica",
+        "Corte cada 5 cm para adaptar a muebles a medida"
+      ],
+      "pros": [
+        "Elimina por completo el efecto punteado incluso en perfiles de aluminio muy finos",
+        "Excelente fidelidad de color CRI ≥ 90 para encimeras y vestidores",
+        "A 24V sufre mucha menos caída de tensión en tiradas de 5 metros que a 12V"
+      ],
+      "cons": [
+        "No incluye fuente de alimentación ni controlador en el rollo básico",
+        "Si se dobla en ángulos agudos de 90° puede dañar la pista continua de fósforo"
+      ],
+      "analysis": "Para proyectos de iluminación arquitectónica en casa —como iluminar una encimera de cocina, un cabecero o unas vitrinas— las tiras COB de 24V como las de BTF-Lighting han dejado obsoletas a las antiguas SMD 2835 de 60 LED/m. Al empaquetar 480 microdiodos por metro cubiertos por una lámina continua de fósforo, la tira emite un haz lineal sólido sin puntos brillantes reflejados en el mármol o los azulejos, incluso usando perfiles de aluminio empotrados de solo 7 mm de profundidad. Trabajar a 24V reduce la corriente a la mitad respecto a 12V, evitando que el final de una tira de 5 metros brille menos que el principio.",
+      "queryES": "BTF-Lighting tira LED COB 24V CRI 90",
+      "queryUS": "BTF-Lighting COB LED strip 24V CRI 90"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "SMD 2835 vs. SMD 5050: tamaño, eficacia y por qué 5050 no es más potente en blanco",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito muy extendido de que una tira LED SMD 5050 (5.0 × 5.0 mm) alumbra más que una SMD 2835 (2.8 × 3.5 mm) simplemente porque el chip es más grande. En iluminación blanca monocromática ocurre exactamente lo contrario: los chips 2835 modernos tienen una disipación térmica inferior optimizada y alcanzan eficacias de 120 a 150 lm/W, superando con creces a los antiguos 5050 blancos.",
+        "La razón de ser del encapsulado 5050 es el espacio interno: en esos 5 milímetros caben tres diodos independientes (rojo, verde y azul) dentro de un mismo paquete. Por eso, las tiras RGB económicas que cambian de color todas a la vez utilizan casi siempre chips 5050. Si buscas luz blanca cálida o neutra para iluminar de verdad una estancia, elige siempre 2835 o COB, nunca una tira 5050 RGB intentando simular blanco."
+      ],
+      "bullets": [
+        "SMD 2835: imbatible en eficacia (lm/W) y disipación para blanco puro o CCT.",
+        "SMD 5050: pensado para color RGB/RGBW uniforme en toda la tira.",
+        "Nota práctica: en 5050 RGB básico, toda la tira muestra el mismo color al mismo tiempo."
+      ]
+    },
+    {
+      "heading": "Qué aportan las tiras COB frente a las SMD tradicionales",
+      "level": 2,
+      "paragraphs": [
+        "En una tira SMD convencional, cada diodo está separado varios milímetros del siguiente. Si la instalas bajo un mueble alto de cocina encima de una encimera de granito pulido o junto a una pared lisa, verás decenas de reflejos puntuales antiestéticos a menos que uses un perfil de aluminio profundo de al menos 18–20 mm con difusor opal grueso.",
+        "La tecnología COB (Chip on Board) suelda directamente sobre la placa flexible cientos de microchips diminutos (entre 320 y 528 por metro) y los recubre con una banda continua de silicona con fósforo. El resultado es un hilo de luz homogéneo desde el primer centímetro, con un ángulo de apertura de 180° y sin necesidad de perfiles profundos."
+      ]
+    },
+    {
+      "heading": "WS2812B y el mundo direccionable (RGBIC / Ambilight / WLED)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una tira 5050 normal donde todos los LED reciben la misma señal analógica, una tira WS2812B (o variantes como WS2815 a 12V y SK6812 RGBW) integra un pequeño microchip digital dentro de cada encapsulado 5050. Esto permite enviar datos en serie por un tercer cable (DI/DO) para asignar un color y brillo distinto a cada LED individualmente.",
+        "Es la tecnología detrás de las tiras RGBIC comerciales (como Govee M1) y de los sistemas Ambilight caseros sincronizados con televisores o controladores Wi-Fi WLED. Ten en cuenta que las tiras WS2812B clásicas funcionan a 5V DC, por lo que sufren caídas de tensión rápidas a partir de 2–3 metros si no inyectas corriente por ambos extremos."
+      ],
+      "callout": {
+        "label": "Cuidado con el voltaje al comprar fuente",
+        "text": "Nunca conectes una tira WS2812B de 5V a un transformador de 12V o 24V: quemarás todos los microchips al instante. Comprueba siempre la serigrafía impresa sobre la propia tira de cobre (+5V, +12V o +24V)."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor tira LED para iluminar la encimera de la cocina?",
+      "answer": "Una tira LED COB de 24V en 4000K (blanco neutro) con CRI ≥ 90 y una potencia de 10W a 14W por metro. Evita las tiras RGB porque deforman el color de los alimentos y no tienen flujo suficiente para cocinar con comodidad."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una tira WS2812B y una RGBIC de marca como Govee?",
+      "answer": "El principio es el mismo: LEDs direccionables con chip integrado. Sin embargo, muchas tiras RGBIC comerciales a 24V (como Govee M1 o Philips Hue Gradient) agrupan varios diodos bajo un mismo chip IC (por ejemplo, segmentos cada 5–10 cm) para alcanzar mayores longitudes sin pérdida de voltaje, mientras que WS2812B controla cada LED individual a 5V."
+    },
+    {
+      "question": "¿Se pueden cortar y empalmar las tiras COB igual que las 2835?",
+      "answer": "Sí, todas llevan marcas de tijera con pads de cobre cada pocos centímetros. Eso sí, en tiras COB de alta densidad los conectores rápidos a presión a veces hacen mal contacto por el espesor de la silicona; soldar los cables con estaño sigue siendo la unión más fiable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiras-led-inteligentes-rgbic",
+    "mejores-tiras-led-cob-24v-sin-puntos",
+    "govee-envisual-t2-h605c-analisis-opiniones",
+    "mejores-sistemas-ambilight-tv-cualquier-televisor"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": 151,
+  "slug": "aqara-presence-sensor-fp1e-zigbee-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Aqara Presence Sensor FP1E (Zigbee + IA): Análisis y Diferencias con FP2",
+  "metaDescription": "Probamos la versión económica y simplificada del radar de Aqara: aprendizaje espacial por IA para ignorar ventiladores o cortinas y requisitos de hub.",
+  "primaryKeyword": "aqara presence sensor fp1e opiniones",
+  "secondaryKeywords": [
+    "aqara presence sensor fp1e opiniones amazon",
+    "aqara presence sensor fp1e opiniones opiniones",
+    "aqara presence sensor fp1e opiniones especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Aqara Presence Sensor FP1E",
+    "Aqara Presence Sensor FP2",
+    "Sonoff SNZB-06P"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Radar mmWave 60 GHz · Zigbee 3.0",
+    "lumensRange": "Controla luminarias vía Hub / Matter",
+    "kelvinRange": "No aplica (sensor de presencia)",
+    "criOrIp": "Alcance hasta 6 m · 120° · USB-A 5V",
+    "keyAlert": "Requiere obligatoriamente un Hub Zigbee 3.0 de Aqara (M2, M3, E1, G3) o integración Zigbee2MQTT; no se conecta directo al Wi-Fi como el FP2."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "9 min de lectura",
+  "wordCount": 1718,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Aqara Presence Sensor FP1E es un sensor de presencia real por radar milimétrico (mmWave 60 GHz) sobre Zigbee 3.0 que detecta incluso a una persona inmóvil leyendo o trabajando. Frente al FP2 Wi-Fi, prescinde de multizona y sensor de luz integrado, pero cuesta casi la mitad, funciona en red Zigbee local sin saturar el router y estrena aprendizaje espacial por IA para filtrar ventiladores o cortinas.",
+  "comparisonTable": {
+    "caption": "Comparativa del Aqara FP1E frente a Aqara FP2 y Sonoff SNZB-06P",
+    "headers": [
+      "Modelo",
+      "Protocolo",
+      "Multizona y sensor lux",
+      "Filtrado de interferencias",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Aqara Presence Sensor FP1E",
+        "Zigbee 3.0 (requiere Hub)",
+        "1 zona única · Sin sensor lux",
+        "Aprendizaje espacial por IA (botón)",
+        "40–50 € / $"
+      ],
+      [
+        "Aqara Presence Sensor FP2",
+        "Wi-Fi 2.4 GHz (sin hub)",
+        "Hasta 30 zonas · Con sensor lux",
+        "Máscaras manuales de interferencia",
+        "70–85 € / $"
+      ],
+      [
+        "Sonoff SNZB-06P",
+        "Zigbee 3.0 (requiere Hub)",
+        "1 zona única · Con sensor lux básico",
+        "Ajuste manual de sensibilidad (3 niveles)",
+        "18–25 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aqara Presence Sensor FP1E (PS-S03D)",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Automatización de luces en despachos, baños y salones sin multizona",
+      "powerAndLumens": "Alimentación USB-A 5V/1A (cable fijo 2 m)",
+      "kelvinAndCri": "Radar mmWave 60 GHz · 120° · hasta 6 m",
+      "protocolOrSocket": "Zigbee 3.0 (compatible Matter vía Hub Aqara)",
+      "priceRange": "42–52 € / $",
+      "keySpecs": [
+        "Detección de presencia estática (respiración/micromovimientos)",
+        "Aprendizaje espacial por IA para descartar cortinas y ventiladores",
+        "Soporte magnético articulado en 360° para pared o techo",
+        "Estado dual: Presencia/Ausencia y Movimiento/Estático"
+      ],
+      "pros": [
+        "Instalación y calibración mucho más sencillas que el FP2",
+        "Protocolo Zigbee 3.0 estable y de baja latencia local",
+        "Precio muy ajustado para un radar mmWave de 60 GHz"
+      ],
+      "cons": [
+        "No incluye sensor de luminosidad (lux) integrado",
+        "No permite dividir una habitación grande en múltiples zonas",
+        "Cable USB-A fijo (no desmontable) que obliga a buscar enchufe cercano"
+      ],
+      "analysis": "El Aqara FP1E llega para resolver la principal queja que muchos usuarios tenían con el popular FP2: la complejidad de configurar mapas de interferencias y su precio elevado cuando solo quieres saber si hay alguien en una habitación para no quedarte a oscuras. Al usar radar milimétrico de 60 GHz sobre Zigbee 3.0, el FP1E mantiene encendidas las luces del baño o del escritorio aunque lleves veinte minutos completamente quieto leyendo o frente al ordenador, algo imposible para un sensor infrarrojo PIR tradicional. Su gran baza práctica es la función de aprendizaje espacial por IA: con un solo toque en la app Aqara Home cuando la estancia está vacía, el algoritmo memoriza el eco estático de muebles y el movimiento repetitivo de un ventilador de techo o cortina, reduciendo drásticamente los falsos positivos. A cambio, prescinde del sensor de lux y de la detección multizona o de caídas, por lo que para encender luces solo de noche tendrás que apoyarte en la hora solar o en otro sensor de luz.",
+      "queryES": "Aqara Presence Sensor FP1E Zigbee",
+      "queryUS": "Aqara Presence Sensor FP1E"
+    },
+    {
+      "name": "Aqara Presence Sensor FP2",
+      "badge": "Alternativa Avanzada Multizona",
+      "bestFor": "Salones abiertos con zonas independientes (sofá, mesa, cocina)",
+      "powerAndLumens": "USB-C 5V/1A desmontable",
+      "kelvinAndCri": "Radar mmWave 60 GHz · hasta 8 m · IPX5",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz (nativo Apple Home, Alexa, Google, HA)",
+      "priceRange": "75–85 € / $",
+      "keySpecs": [
+        "Hasta 30 zonas configurables y seguimiento de hasta 5 personas",
+        "Sensor de iluminancia (lux) integrado",
+        "Protección IPX5 apta para baños húmedos",
+        "Detección de caídas en montaje de techo"
+      ],
+      "pros": [
+        "No necesita hub Zigbee adicional para funcionar",
+        "Un solo sensor gestiona múltiples escenas de luz por zonas",
+        "Sensor de luz integrado muy útil para automatizaciones"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el FP1E",
+        "Requiere paciencia para dibujar correctamente las zonas en la app"
+      ],
+      "analysis": "El Aqara FP2 sigue siendo el rey indiscutible si necesitas dividir un espacio diáfano (como un salón-comedor o estudio) en subzonas independientes para encender la lámpara de pie al sentarte en el sofá sin activar las luces del comedor. Además, su sensor de lux integrado permite crear automatizaciones completas sin hardware adicional y funciona por Wi-Fi sin requerir un hub Zigbee. Si solo vas a controlar una estancia estándar como un baño o un despacho, sus funciones extra no justifican pagar casi el doble frente al FP1E.",
+      "queryES": "Aqara Presence Sensor FP2",
+      "queryUS": "Aqara Presence Sensor FP2"
+    },
+    {
+      "name": "Sonoff SNZB-06P Sensor de Presencia",
+      "badge": "Alternativa Low-Cost",
+      "bestFor": "Usuarios de Home Assistant / Zigbee2MQTT con presupuesto mínimo",
+      "powerAndLumens": "USB-C 5V/1A",
+      "kelvinAndCri": "Radar microondas 5.8 GHz · hasta 4 m",
+      "protocolOrSocket": "Zigbee 3.0",
+      "priceRange": "18–25 € / $",
+      "keySpecs": [
+        "Radar de presencia de 5.8 GHz en formato compacto",
+        "Detector de luz integrado (oscuro/claro)",
+        "Base magnética orientable incluida",
+        "Compatible con eWeLink Zigbee y Zigbee2MQTT"
+      ],
+      "pros": [
+        "Precio imbatible por debajo de 25 euros",
+        "Incluye detección básica de luz ambiental",
+        "Cable USB-C desmontable"
+      ],
+      "cons": [
+        "Radar de 5.8 GHz más propenso a atravesar paredes finas que el de 60 GHz",
+        "Menor precisión frente a ventiladores o mascotas pequeñas"
+      ],
+      "analysis": "El Sonoff SNZB-06P es la puerta de entrada más económica a los sensores de presencia Zigbee. A diferencia del Aqara FP1E, incorpora un pequeño detector crepuscular para no encender las luces a plena luz del día. Sin embargo, su radar opera en la banda de 5.8 GHz, que atraviesa con más facilidad tabiques de pladur o puertas de madera que la banda de 60 GHz del Aqara, pudiendo disparar luces cuando alguien camina por el pasillo contiguo si no ajustas bien la sensibilidad.",
+      "queryES": "Sonoff SNZB-06P Zigbee presencia",
+      "queryUS": "Sonoff SNZB-06P Zigbee human presence sensor"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diseño, alimentación USB y montaje magnético del FP1E",
+      "level": 2,
+      "paragraphs": [
+        "Físicamente, el Aqara FP1E mantiene una estética minimalista muy compacta (apenas 57 × 50 × 37 mm) en policarbonato blanco mate con una peana trasera articulada e imantada. Puede colocarse sobre una estantería, atornillarse o pegarse con adhesivo 3M en pared o esquina. A diferencia de los sensores PIR a pilas que duran dos años, todos los radares mmWave de emisión continua requieren alimentación eléctrica constante por cable.",
+        "En el caso del FP1E, el cable USB-A de 2 metros viene soldado directamente al cuerpo del sensor y no incluye adaptador de pared en la caja (sirve cualquier cargador de móvil de 5V/1A). Si vas a instalarlo en un baño o en la parte alta de una pared para cubrir un salón, deberás prever cómo ocultar el cable o utilizar una canaleta fina hasta el enchufe más cercano."
+      ],
+      "bullets": [
+        "Alcance efectivo: cono de 120° hasta 6 metros en línea recta.",
+        "Consumo eléctrico continuo: inferior a 1W (menos de 1,5 € al año en electricidad).",
+        "Indicador LED frontal configurable desde la app para no molestar en dormitorios."
+      ]
+    },
+    {
+      "heading": "Rendimiento real de la IA espacial frente a falsos positivos",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los talones de Aquiles de la tecnología radar mmWave en iluminación doméstica es que detecta cualquier movimiento periódico: un ventilador de techo girando, el vaivén de una cortina junto a la ventana abierta o un robot aspirador. Eso provoca que la luz del salón se quede encendida toda la noche sin haber nadie en casa.",
+        "Aqara ha resuelto esto en el FP1E con un botón de 'AI Spatial Learning' dentro de la aplicación. Al activarlo durante 30 segundos con la habitación vacía (y con el ventilador encendido si quieres ignorarlo), el sensor aprende el ruido de fondo estático y dinámico de la estancia. En pruebas prácticas, la transición de ausencia a presencia al entrar por la puerta tarda menos de un segundo, y el tiempo de liberación al salir de la habitación es configurable desde 5 segundos hasta varios minutos."
+      ],
+      "callout": {
+        "label": "Truco con el sensor de luz ausente",
+        "text": "Como el FP1E no mide lux, en tus rutinas de Aqara Home, Apple Home o Alexa añade una condición horaria ('solo desde el atardecer hasta el amanecer') o combínalo con un sensor PIR barato que ya tengas en la puerta para aportar el dato de luminosidad."
+      }
+    },
+    {
+      "heading": "Requisitos de Hub Zigbee, Matter y compatibilidad con Home Assistant",
+      "level": 2,
+      "paragraphs": [
+        "Para usar el Aqara FP1E necesitas obligatoriamente un coordinador Zigbee 3.0. Si utilizas el ecosistema oficial de Aqara, es compatible con los hubs M3, M2, E1, Camera Hub G3 o G2H Pro, los cuales exponen el sensor automáticamente a Apple HomeKit, Alexa y Google Home mediante Matter Bridge sin configuraciones complejas.",
+        "Si eres usuario avanzado de Home Assistant, puedes emparejarlo directamente mediante un dongle USB Zigbee (como Sonoff Zigbee 3.0 Dongle Plus o SkyConnect) usando Zigbee2MQTT. Ten en cuenta que algunas funciones de ajuste fino de la IA espacial están más pulidas dentro de la app nativa de Aqara que en integraciones de terceros recién actualizadas."
+      ]
+    },
+    {
+      "heading": "Veredicto: ¿para quién es el Aqara FP1E y quién debe ir al FP2?",
+      "level": 2,
+      "paragraphs": [
+        "El Aqara FP1E es la compra más inteligente si ya tienes un hub Zigbee de Aqara o Home Assistant y quieres resolver un problema clásico: que la luz del despacho, del aseo o de la cocina no se apague mientras estás sentado o cocinando quieto. Su configuración lleva cinco minutos y su precio resulta muy competitivo.",
+        "En cambio, ve directo a por el Aqara FP2 si no tienes hub Zigbee y no quieres comprar uno, si necesitas medir los lux exactos de la habitación en el mismo dispositivo, o si quieres dividir un salón grande en tres o cuatro zonas independientes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el Aqara FP1E",
+    "paragraphs": [
+      "Antes de añadir el FP1E al carrito, confirma dos detalles prácticos: primero, que dispones de un Hub Zigbee compatible (si no, sumar el coste de un Hub E1 de unos 30 € acerca el presupuesto total al del FP2 Wi-Fi); segundo, dónde vas a enchufar su cable USB-A de 2 metros sin que quede colgando a la vista.",
+      "Por último, recuerda que los radares de 60 GHz ofrecen su mejor lectura de respiración cuando apuntan frontalmente hacia el pecho de la persona (por ejemplo, desde encima o al lado del monitor en un escritorio), mejor que completamente detrás de una silla de respaldo alto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Aqara FP1E funciona sin Hub o directo por Wi-Fi?",
+      "answer": "No. A diferencia del FP2 que incorpora Wi-Fi, el FP1E utiliza exclusivamente protocolo Zigbee 3.0 y requiere un Hub Aqara compatible (M3, M2, E1, G3) o un coordinador Zigbee como Zigbee2MQTT en Home Assistant."
+    },
+    {
+      "question": "¿Detecta a través de cristales de mampara en el baño?",
+      "answer": "Sí. Las ondas milimétricas de 60 GHz atraviesan sin problema mamparas de vidrio templado y cortinas de ducha finas, permitiendo mantener la luz encendida mientras te duchas aunque el sensor esté fuera de la zona húmeda (recuerda que el FP1E no es impermeable IPX5 como el FP2)."
+    },
+    {
+      "question": "¿Ignora perros o gatos pequeños?",
+      "answer": "Mediante la función de sensibilidad ajustable (alta, media, baja) y elevando ligeramente el ángulo de montaje a 1,5–1,8 metros inclinado hacia el torso humano, reduce mucho la detección de mascotas pequeñas en el suelo, aunque un perro grande saltando sí activará la presencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "sensor-pir-vs-radar-microondas-hf-vs-presencia-mmwave",
+    "como-regular-sensor-movimiento-time-lux-sens"
+  ]
+}

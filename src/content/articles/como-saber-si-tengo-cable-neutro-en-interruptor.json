@@ -1,0 +1,167 @@
+{
+  "id": 72,
+  "slug": "como-saber-si-tengo-cable-neutro-en-interruptor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Cómo Saber si Hay Cable Neutro en tu Interruptor (y Opciones sin Neutro)",
+  "metaDescription": "Aprende a identificar los colores de cables en instalaciones de España y Latinoamérica con seguridad y cómo domotizar sin neutro ni parpadeos.",
+  "primaryKeyword": "como saber si tengo cable neutro interruptor",
+  "secondaryKeywords": [
+    "como saber si tengo cable neutro interruptor guia",
+    "como saber si tengo cable neutro interruptor calculo",
+    "como saber si tengo cable neutro interruptor consejos"
+  ],
+  "amazonBrandsModels": [
+    "Aqara Smart Wall Switch H1 Sin Neutro"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Cajas de mecanismos (230V / 120V)",
+    "lumensRange": "Carga mín. 3W–5W (sin neutro)",
+    "kelvinRange": "Compatible con LED, halógeno y CFL",
+    "criOrIp": "Zigbee 3.0 / Wi-Fi · Relé 1 o 2 canales",
+    "keyAlert": "Corta siempre el magnetotérmico general antes de abrir la caja; el color azul o blanco no garantiza al 100 % que sea neutro."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la mayoría de viviendas anteriores a 2010 en España y Latinoamérica no llega cable neutro a la caja del interruptor: solo encontrarás dos cables (fase de entrada y vuelta hacia la lámpara). Si ves un cable azul (norma IEC/REBT en España, Argentina, Chile) o blanco (norma NEC/NOM en México y Colombia) que pasa directo por la caja unido con una regleta o ficha, sí tienes neutro disponible para derivar.",
+  "comparisonTable": {
+    "caption": "Código de colores y verificación de neutro por región (siempre comprobar con multímetro)",
+    "headers": [
+      "Función del conductor",
+      "España / Argentina / Chile / Perú (IEC)",
+      "México / Colombia / USA (NOM / NEC)",
+      "Comprobación con multímetro"
+    ],
+    "rows": [
+      [
+        "Fase (Línea viva)",
+        "Marrón, negro o gris",
+        "Negro o rojo",
+        "230V (o 120V) frente a tierra y neutro"
+      ],
+      [
+        "Vuelta / Retorno a lámpara (L1)",
+        "Marrón, negro, gris o blanco",
+        "Rojo, azul o negro marcado",
+        "0V apagado · 230V/120V encendido"
+      ],
+      [
+        "Neutro (N)",
+        "Azul claro",
+        "Blanco o gris claro",
+        "0V (o <2V) frente a tierra física"
+      ],
+      [
+        "Tierra de protección (PE)",
+        "Verde y amarillo",
+        "Verde o cobre desnudo",
+        "Continuidad a masa / 0V frente a neutro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aqara Smart Wall Switch H1 EU (Sin Neutro)",
+      "badge": "Mejor solución sin neutro",
+      "bestFor": "Viviendas antiguas sin cable neutro en caja de mecanismo que buscan automatización estable sin parpadeos",
+      "powerAndLumens": "Carga máx. 8A (1840W resistivos) · Mínimo 3W LED sin condensador",
+      "kelvinAndCri": "N/A (mecanismo de pared para cualquier bombilla)",
+      "protocolOrSocket": "Zigbee 3.0 (requiere Hub Aqara o Home Assistant) · Caja cuadrada/redonda 86 mm",
+      "priceRange": "35 – 45 € / $",
+      "keySpecs": [
+        "Versión específica 'No Neutral' (terminales L, L1 y L2 en doble botón)",
+        "Disponible en 1 y 2 canales con placa frontal física de pulsación corta",
+        "Soporta carga LED desde 3W con baja incidencia de parpadeo residual",
+        "Compatible con Apple HomeKit, Alexa, Google Home y Home Assistant (Zigbee2MQTT)"
+      ],
+      "pros": [
+        "No requiere pasar un cable neutro nuevo desde la caja de registro",
+        "Al usar Zigbee 3.0 consume mucha menos energía en reposo que un interruptor Wi-Fi",
+        "Permite desvincular el relé para controlar bombillas inteligentes sin cortarles la corriente"
+      ],
+      "cons": [
+        "Necesita un hub Zigbee compatible (Aqara M2/M3/E1 o coordinador USB)",
+        "La trasera mide unos 26 mm de profundidad y exige caja de mecanismo estándar no saturada"
+      ],
+      "analysis": "Cuando confirmas que en tu cajetín solo llegan dos cables (fase y retorno), el Aqara Smart Wall Switch H1 en su variante sin neutro es una de las opciones más fiables del mercado. A diferencia de los interruptores Wi-Fi baratos sin neutro, cuyo chip consume picos de corriente que hacen parpadear o dejar tenuemente encendidas las bombillas LED de 5W a 8W, la radio Zigbee 3.0 de Aqara reduce drásticamente la corriente de fuga a través de la lámpara. En instalaciones de 230V (España, Argentina, Chile) encaja en cajas universales con tornillos, mientras que en América (120V) existe la variante rectangular US de Aqara sin neutro.",
+      "queryES": "Aqara Smart Wall Switch H1 sin neutro Zigbee",
+      "queryUS": "Aqara Smart Wall Switch No Neutral US"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué falta el cable neutro en casi todos los interruptores antiguos",
+      "level": 2,
+      "paragraphs": [
+        "Un interruptor mecánico tradicional es un simple puente físico: abre o cierra el paso de la fase. Por economía de cobre y espacio en los tubos corrugados, el electricista bajaba desde la caja de registro superior únicamente el cable de fase (marrón o negro) y subía el cable de vuelta hacia el punto de luz. El cable neutro (azul en Europa/Cono Sur, blanco en México/Colombia) iba directo de la caja de registro al techo sin pasar jamás por la pared del interruptor.",
+        "Un interruptor inteligente, en cambio, es un pequeño ordenador con relé y antena Wi-Fi, Zigbee o Matter que necesita alimentación continua las 24 horas. Si tiene neutro, cierra su propio circuito interno entre fase y neutro sin molestar a la bombilla. Si no tiene neutro, debe alimentarse robando una minúscula corriente que atraviesa el filamento o el driver de la bombilla incluso cuando está apagada."
+      ],
+      "bullets": [
+        "Si ves exactamente 2 cables conectados al interruptor y ningún cable suelto detrás, no tienes neutro.",
+        "Si ves 3 cables en un interruptor simple y dos de ellos están puenteados o hay una regleta azul/blanca al fondo, probablemente sí hay neutro.",
+        "En llaves conmutadas (dos interruptores que encienden la misma luz), verás 3 o 4 cables: suelen ser fase y dos 'viajeros' o vueltas, tampoco hay neutro."
+      ]
+    },
+    {
+      "heading": "Cómo comprobarlo paso a paso de forma segura",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar un solo tornillo, baja el magnetotérmico (breaker) de alumbrado en el cuadro eléctrico y confirma que la luz de la habitación ya no enciende. Retira la tecla basculante haciendo palanca suave con un destornillador plano y desatornilla el bastidor metálico para asomar los cables sin tirar con fuerza de los empalmes.",
+        "Observa el fondo de la caja de empotrar. A veces el cable neutro pasa de largo hacia un enchufe inferior o hacia otro punto de luz y está recogido detrás del mecanismo en una clema o capuchón. No te fíes ciegamente del color: en reformas antiguas es común encontrar cables azules usados como retorno de fase. Para estar seguro al 100 %, utiliza un multímetro en modo voltaje alterno (AC 600V) con las puntas aisladas."
+      ],
+      "bullets": [
+        "Paso 1: Corta la corriente y saca el mecanismo de la pared manteniendo los cables conectados.",
+        "Paso 2: Si encuentras un manojo de cables azules (o blancos en México/Colombia) unidos en una regleta sin conectar al interruptor, ese es tu candidato a neutro.",
+        "Paso 3: Restablece momentáneamente la luz y mide con el multímetro entre la fase (L) y ese cable: debe marcar ~230V (o ~120V) tanto con la luz encendida como apagada.",
+        "Paso 4: Mide entre ese presunto neutro y el cable de tierra (verde-amarillo): la lectura debe ser cercana a 0V."
+      ],
+      "callout": {
+        "label": "Advertencia de seguridad",
+        "text": "Un buscapolos de neón no sirve para confirmar un neutro: solo detecta presencia de fase. Usa siempre un multímetro digital o comprobador de tensión bipolar."
+      }
+    },
+    {
+      "heading": "Qué opciones tienes si confirmas que NO hay cable neutro",
+      "level": 2,
+      "paragraphs": [
+        "Si en tu cajetín solo hay fase y retorno, tienes tres caminos técnicos reales sin picar la pared. El primero es instalar un interruptor o micromódulo inteligente diseñado específicamente para trabajar sin neutro (como el Aqara H1 sin neutro, Sonoff ZBMINI-L2 o Shelly 1L). Estos dispositivos funcionan muy bien con cargas superiores a 5W–10W, pero si controlan una sola bombilla LED de 4W pueden provocar un parpadeo tenue cuando están apagados.",
+        "Para eliminar ese parpadeo residual se instala un pequeño condensador antiparpadeo (bypass) en paralelo con la bombilla en el techo, justo entre la vuelta y el neutro de la lámpara. La segunda opción es pasar un cable azul nuevo de 1,5 mm² desde la caja de registro superior usando una guía pasacables, algo viable si el tubo corrugado está despejado. La tercera opción es dejar el interruptor tradicional siempre encendido (o bloqueado) y usar bombillas inteligentes con un pulsador inalámbrico a pilas encima."
+      ],
+      "bullets": [
+        "Mínimo de carga: revisa si el interruptor sin neutro exige bypass por debajo de 5W o 20W.",
+        "Tira de LED o ventilador: nunca conectes un interruptor sin neutro a un transformador de tira LED ni a un motor; requieren relé con neutro obligatorio.",
+        "Profundidad de caja: los micromódulos empotrables (Shelly, Sonoff) miden unos 18–22 mm; verifica que quepan detrás de tu tecla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un interruptor inteligente CON neutro si solo tengo fase y retorno?",
+      "answer": "No. Un interruptor con neutro requiere alimentación directa entre los bornes L (fase) y N (neutro) para encender su electrónica. Si conectas L y la vuelta de la lámpara sin neutro, el dispositivo simplemente no encenderá ni se conectará al Wi-Fi."
+    },
+    {
+      "question": "¿Por qué parpadea mi bombilla LED al apagar un interruptor sin neutro?",
+      "answer": "Porque el interruptor sin neutro deja pasar una corriente mínima de mantenimiento (unos pocos miliamperios) a través de la bombilla para seguir conectado. Ese pequeño flujo carga el condensador del driver LED hasta que da un destello periódico. Se soluciona instalando un condensador bypass en la lámpara o usando una bombilla de mayor carga."
+    },
+    {
+      "question": "¿Puedo sacar el neutro de un enchufe que está justo debajo del interruptor?",
+      "answer": "Técnicamente funciona si comparten fase, pero incumple la separación de circuitos (alumbrado 10A / 1,5 mm² frente a tomas 16A / 2,5 mm²) y hará saltar el diferencial si ambos circuitos están protegidos por diferenciales distintos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": 90,
+  "slug": "como-cortar-empalmar-y-soldar-tira-led-esquinas-90",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiras-led-rgbic-y-ambilight-tv",
+  "title": "Dónde Cortar y Cómo Empalmar una Tira LED o COB en Esquinas de 90°",
+  "metaDescription": "Guía práctica de marcas de tijera, conectores rápidos sin soldadura vs estaño, y el aviso vital sobre dónde NO se puede cortar una tira RGBIC.",
+  "primaryKeyword": "como cortar y empalmar tira led esquinas 90",
+  "secondaryKeywords": [
+    "como cortar y empalmar tira led esquinas 90 guia",
+    "como cortar y empalmar tira led esquinas 90 calculo",
+    "como cortar y empalmar tira led esquinas 90 consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tira LED SMD / COB (8 mm o 10 mm · 2 / 3 / 4 / 5 pines)",
+    "lumensRange": "500 – 1600 lm/m",
+    "kelvinRange": "2700K – 6500K / RGB / RGBIC",
+    "criOrIp": "12V o 24V DC · IP20 vs IP65 silicona",
+    "keyAlert": "NUNCA cortes una tira LED fuera de la línea marcada con el icono de tijera o los pads de cobre; en tiras RGBIC digitales, cortar mal anula el tramo completo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1401,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Solo puedes cortar una tira LED o COB exactamente sobre la línea transversal marcada con un icono de tijera (que divide por la mitad los contactos de cobre). Para girar esquinas de 90°, usa conectores rápidos en L sin soldadura respetando el ancho exacto (8 mm o 10 mm) y la polaridad (+/-/R/G/B), o suelda tres cables cortos con estaño para un contacto permanente. En tiras RGBIC direccionables, nunca intentes empalmar tramos sobrantes sin respetar la dirección de datos (DI/DO).",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos para empalmar tiras LED y COB en esquinas de 90°",
+    "headers": [
+      "Método de giro / empalme",
+      "Fiabilidad eléctrica",
+      "Dificultad",
+      "Caben en perfil aluminio",
+      "Recomendado para"
+    ],
+    "rows": [
+      [
+        "Conector rápido en L (clip plástico)",
+        "Media (puede aflojarse)",
+        "Muy fácil (sin herramientas)",
+        "No siempre (son anchos)",
+        "Tiras IP20 en muebles o detrás de TV"
+      ],
+      [
+        "Conector con cable puente flexible",
+        "Media-Alta",
+        "Fácil",
+        "Sí (cable fino)",
+        "Esquinas irregulares o ángulos distintos a 90°"
+      ],
+      [
+        "Soldadura con estaño + cable 22 AWG",
+        "Máxima (permanente)",
+        "Media (requiere soldador)",
+        "Sí (perfil estrecho)",
+        "Tiras COB 24V, cocinas y techos de pladur"
+      ],
+      [
+        "Bucle o pliegue en la propia tira",
+        "Alta (sin corte)",
+        "Fácil",
+        "No en perfil recto",
+        "Detrás de TV o cabeceros ocultos"
+      ]
+    ]
+  },
+  "amazonBrandsModels": [
+    "Conectores Sin Soldadura COB / Govee M1"
+  ],
+  "products": [
+    {
+      "name": "Kit de Conectores Rápidos Sin Soldadura para Tira LED / COB (8 mm y 10 mm)",
+      "badge": "Solución Rápida Sin Soldador",
+      "bestFor": "Instalaciones domésticas en estanterías, muebles de cocina y detrás de televisores",
+      "powerAndLumens": "Soporta hasta 4A–5A (24V hasta 120W)",
+      "kelvinAndCri": "Válido para 2 pines (monocolor/COB), 3 pines (RGBIC) y 4 pines (RGB)",
+      "protocolOrSocket": "Anchos 8 mm (COB/SMD 2835) o 10 mm (RGB 5050) · Presión metálica",
+      "priceRange": "8–14 € / $ (pack 10–12 uds)",
+      "keySpecs": [
+        "Disponibles en formato L rígido, recto y con cable puente flexible",
+        "Pines de mordaza perforante que hacen contacto directo con el cobre",
+        "Modelos transparentes específicos para tiras COB sin sombra oscura en el corte",
+        "Incluye versiones compatibles con tiras Govee M1 y tiras estándar de 3/4/5 pines"
+      ],
+      "pros": [
+        "Instalas esquinas limpias en menos de 2 minutos sin soldador ni estaño",
+        "Los conectores con cable puente permiten girar en cualquier ángulo",
+        "Reutilizables si necesitas corregir la longitud"
+      ],
+      "cons": [
+        "Muchos conectores rígidos en L no caben dentro de perfiles de aluminio de 12 mm",
+        "En tiras IP65 recubiertas de silicona hay que pelar el gel antes de cerrarlos"
+      ],
+      "analysis": "Los conectores rápidos sin soldadura de nueva generación (con mordazas metálicas que perforan o muerden el PCB) han simplificado enormemente el montaje de tiras LED y COB en casa. A diferencia de los antiguos clips blancos voluminosos que fallaban al menor tirón, los modelos transparentes compactos para tiras COB de 8 mm o RGB de 10 mm presionan firmemente sobre los pads de cobre y minimizan la zona oscura entre tramos. Son la opción más práctica cuando quieres rodear el marco de un televisor, iluminar los bajos de un armario de cocina en ángulo recto o empalmar un tramo de tira inteligente como la Govee M1 sin arriesgarte a quemar los diodos con un soldador caliente.",
+      "queryES": "conectores sin soldadura tira LED COB 8mm 10mm esquina",
+      "queryUS": "solderless COB LED strip corner connectors 8mm 10mm"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Dónde cortar exactamente: línea de tijera y distancias de corte",
+      "level": 2,
+      "paragraphs": [
+        "Una tira LED no es un cable continuo; está formada por pequeños circuitos independientes conectados en paralelo (o en serie de 3 o 6 LED por grupo). Por eso, solo puedes pasar las tijeras exactamente por la línea impresa entre dos grupos, donde aparecen unos óvalos o rectángulos de cobre partidos por un símbolo de tijera.",
+        "La distancia entre marcas de corte varía según el voltaje y el tipo de tira: en tiras estándar de 12V suele ser cada 2,5 cm o 5 cm; en tiras de 24V, cada 5 cm o 10 cm; y en tiras COB de alta densidad, cada 2,5 cm o 5 cm. Si cortas 2 milímetros a un lado de la línea, romperás las pistas del circuito y ese último segmento de LED dejará de encenderse para siempre."
+      ],
+      "bullets": [
+        "Desenchufa siempre la fuente de alimentación antes de cortar para evitar cortocircuitos con la hoja metálica de las tijeras.",
+        "Si la tira es impermeable IP65 (con capa de silicona), retira con cuidado 4-5 mm de silicona sobre los contactos de cobre con un cúter antes de poner cualquier conector."
+      ]
+    },
+    {
+      "heading": "2. Aviso vital sobre tiras RGBIC direccionables (Govee, WS2812B)",
+      "level": 2,
+      "paragraphs": [
+        "Las tiras RGBIC —como la Govee M1 o las tiras digitales WS2812B/WS2815— integran pequeños microchips (IC) cada pocos centímetros que permiten mostrar varios colores a la vez y efectos arcoíris en movimiento. A diferencia de una tira blanca o RGB tradicional, estas tiras tienen una dirección única de flujo de datos marcada con pequeñas flechas en el PCB (DI hacia DO).",
+        "Aunque algunas tiras RGBIC permiten cortar el tramo sobrante al final para acortarlas, NO puedes unir un trozo cortado al principio o invertir su sentido, y muchos controladores de fábrica (como los de Govee) vienen calibrados para un número exacto de segmentos: si cortas la tira sin que el modelo lo soporte oficialmente, la app seguirá enviando datos para segmentos inexistentes o cortará el efecto."
+      ],
+      "callout": {
+        "label": "Regla de oro con tiras RGBIC",
+        "text": "Antes de cortar una tira inteligente RGBIC, consulta el manual del fabricante para confirmar si admite corte y recuerda que las flechas de datos deben apuntar siempre alejándose del controlador."
+      }
+    },
+    {
+      "heading": "3. Cómo hacer esquinas de 90° sin que queden sombras ni se despeguen",
+      "level": 2,
+      "paragraphs": [
+        "Para girar una esquina limpia de 90° tienes tres caminos según dónde vaya instalada la tira. Si va oculta detrás de un televisor o mueble y NO está dentro de un perfil de aluminio, ni siquiera necesitas cortar: basta con hacer un pequeño bucle redondeado (tipo lazo) doblando suavemente la tira hacia atrás sin aplastar ningún chip LED ni resistencia.",
+        "Si instalas la tira dentro de un perfil de aluminio empotrado en un foseado de pladur o bajo muebles de cocina, el conector rígido en L suele ser demasiado ancho para entrar en la canaleta. En ese caso, la técnica profesional consiste en cortar en la marca de tijera, colocar dos conectores rectos con cable puente corto (o soldar 3 cm de cable fino 22 AWG entre los pads) y doblar únicamente los cables en la esquina."
+      ]
+    },
+    {
+      "heading": "4. Guía rápida para soldar con estaño sin quemar la tira COB",
+      "level": 2,
+      "paragraphs": [
+        "La soldadura con estaño sigue siendo la unión más fiable y compacta para tiras COB de 24V que van dentro de perfiles estrechos. Para no levantar las pistas de cobre (que son muy finas), ajusta el soldador entre 300 °C y 330 °C, aplica primero una gota minúscula de estaño con núcleo de flux sobre cada contacto limpio de la tira y sobre las puntas peladas de cables de silicona 22 AWG.",
+        "Después, apoya el cable pre-estañado sobre el pad de la tira y toca con la punta del soldador durante apenas 1 o 2 segundos hasta que se fundan juntos. Respeta escrupulosamente la polaridad (+ con + y - con -) y cubre la unión con un trozo de tubo termorretráctil para evitar cortocircuitos contra el perfil de aluminio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo volver a aprovechar el trozo de tira LED que me sobra después de cortar?",
+      "answer": "Sí, en tiras estándar monocolor, CCT o RGB de 12V/24V puedes reutilizar el tramo sobrante conectándolo a otra fuente de alimentación compatible o empalmándolo con cable paralelo a la instalación principal, siempre que no superes la potencia máxima (vatios) del transformador."
+    },
+    {
+      "question": "¿Por qué no enciende la tira después de poner un conector rápido?",
+      "answer": "El 90 % de las veces se debe a dos motivos: o bien has invertido la polaridad (+ conectado al - en el segundo tramo), o bien no has retirado la fina capa de silicona protectora en una tira IP65 antes de cerrar el clip metálico."
+    },
+    {
+      "question": "¿Cómo sé si mi tira LED es de 8 mm o de 10 mm para comprar el conector?",
+      "answer": "Mide el ancho de la cinta blanca o cobriza con una regla escolar. Las tiras monocolor 2835 y las tiras COB estándar suelen medir 8 mm de ancho (2 pines), mientras que las tiras RGB 5050 y RGBIC suelen medir 10 mm (3, 4 o 5 pines). Algunas tiras RGB+CCT profesionales miden 12 mm."
+    },
+    {
+      "question": "¿Qué pasa si doblo la tira LED en ángulo recto sin cortar?",
+      "answer": "Si la doblas en un pliegue afilado de 90° aplastando el PCB, las pistas internas de cobre acabarán partiéndose por fatiga térmica en pocas semanas, haciendo que parpadee o se apague todo el tramo posterior. Si no cortas, deja siempre una curva suave de al menos 2 cm de radio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiras-led-inteligentes-rgbic",
+    "mejores-tiras-led-cob-24v-sin-puntos",
+    "govee-envisual-t2-h605c-analisis-opiniones",
+    "mejores-sistemas-ambilight-tv-cualquier-televisor"
+  ]
+}

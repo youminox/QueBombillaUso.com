@@ -1,0 +1,209 @@
+{
+  "id": 215,
+  "slug": "aqara-fp2-vs-aqara-fp1e-comparativa-mmwave",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Aqara FP2 vs Aqara FP1E: Qué Sensor de Presencia mmWave Comprar",
+  "metaDescription": "Wi-Fi con 30 zonas y detección de caídas frente a Zigbee ultrarrápido con IA simplificada: tabla comparativa y decisión clara según tu habitación.",
+  "primaryKeyword": "aqara fp2 vs aqara fp1e diferencias",
+  "secondaryKeywords": [
+    "aqara fp2 vs aqara fp1e diferencias amazon",
+    "aqara fp2 vs aqara fp1e diferencias opiniones",
+    "aqara fp2 vs aqara fp1e diferencias especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Aqara Presence Sensor FP2",
+    "Aqara Presence Sensor FP1E"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Radar mmWave 60 GHz (Alimentación USB 5V)",
+    "lumensRange": "Sensor lux integrado (solo en FP2)",
+    "kelvinRange": "Automatización iluminación 2700K–6500K",
+    "criOrIp": "IPX5 (FP2) · IP20 (FP1E)",
+    "keyAlert": "El FP2 funciona por Wi-Fi sin hub pero es complejo de calibrar; el FP1E es mucho más barato y estable, pero exige obligatoriamente un Hub Zigbee 3.0."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1663,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Aqara FP2 es el ganador para salones grandes o estudios diáfanos porque divide la habitación en hasta 30 zonas independientes por Wi-Fi, incluye sensor de lux y no necesita hub. El Aqara FP1E es la mejor compra para habitaciones individuales (baños, despachos, pasillos): cuesta la mitad, filtra interferencias automáticamente con IA y responde al instante vía Zigbee 3.0 si ya tienes un hub compatible.",
+  "comparisonTable": {
+    "caption": "Aqara FP2 vs Aqara FP1E: comparativa técnica cara a cara",
+    "headers": [
+      "Especificación",
+      "Aqara Presence Sensor FP2",
+      "Aqara Presence Sensor FP1E"
+    ],
+    "rows": [
+      [
+        "Protocolo de comunicación",
+        "Wi-Fi 2,4 GHz (no requiere Hub Aqara)",
+        "Zigbee 3.0 (requiere Hub Aqara M2/M3/E1 o Zigbee2MQTT)"
+      ],
+      [
+        "Frecuencia y alcance radar",
+        "mmWave 60 GHz · hasta 8 m (40 m²)",
+        "mmWave 60 GHz · hasta 6 m (35 m²)"
+      ],
+      [
+        "Detección multizona",
+        "Sí: hasta 30 zonas configurables en mapa 2D",
+        "No: detección de presencia única por estancia"
+      ],
+      [
+        "Múltiples personas simultáneas",
+        "Sí (hasta 5 personas rastreadas)",
+        "Detecta presencia general (no cuenta individuos)"
+      ],
+      [
+        "Sensor de luz (Lux) integrado",
+        "Sí (permite encender luces solo si está oscuro)",
+        "No (necesitas otro sensor si quieres condicionar por luz)"
+      ],
+      [
+        "Detección de caídas / sueño",
+        "Sí (montaje en techo para caídas; cabecero para sueño)",
+        "No"
+      ],
+      [
+        "Resistencia al agua",
+        "IPX5 (apto para zonas húmedas de baño)",
+        "IP20 (solo interior seco)"
+      ],
+      [
+        "Precio orientativo",
+        "75–85 € / $",
+        "40–50 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aqara Presence Sensor FP2 (Wi-Fi Multizona)",
+      "badge": "El Más Avanzado · Multizona",
+      "bestFor": "Salones amplios, cocinas abiertas o dormitorios donde quieras encender luces distintas según estés en el sofá, la mesa o el escritorio",
+      "powerAndLumens": "5V 1A USB-C · Sensor de iluminancia (lux) integrado",
+      "kelvinAndCri": "Compatible con Apple Home, Alexa, Google Home y Home Assistant",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz + Bluetooth · IPX5",
+      "priceRange": "75–85 € / $",
+      "keySpecs": [
+        "Radar milimétrico de 60 GHz con seguimiento de hasta 5 personas",
+        "Mapa cuadriculado de 30 zonas independientes con bordes y salidas",
+        "Detección de caídas en montaje de techo y monitoreo de sueño",
+        "Integración nativa directa en Apple HomeKit sin puente adicional"
+      ],
+      "pros": [
+        "Un solo sensor controla varias lámparas de un salón diáfano por zonas",
+        "Incluye sensor de lux para no encender las bombillas de día",
+        "Resistencia IPX5 segura frente a salpicaduras y vapor de ducha"
+      ],
+      "cons": [
+        "Requiere calibración paciente de interferencias (cortinas, ventiladores, espejos)",
+        "Cuesta casi el doble que el FP1E y depende de tu red Wi-Fi"
+      ],
+      "analysis": "El Aqara FP2 revolucionó la domótica residencial al llevar la detección por radar milimétrico de 60 GHz al gran público con un nivel de detalle propio de sistemas profesionales. Su gran baza frente al FP1E es la capacidad de mapear una habitación de hasta 40 m² en una cuadrícula de 320 celdas agrupables en 30 zonas: puedes programar que se encienda la tira LED del escritorio solo cuando te sientas en la silla y la lámpara de pie cuando pasas al sofá, apagando cada zona segundos después de abandonarla. Además, al integrar un sensor de lux real en el frontal y conectividad Wi-Fi directa, funciona sin ningún hub en Apple HomeKit o Alexa. Su contrapartida es una puesta en marcha exigente: si hay un ventilador de techo girando o cortinas moviéndose por la ventana, el FP2 puede generar presencias fantasma hasta que marques esas celdas como zonas de interferencia en la app.",
+      "queryES": "Aqara Presence Sensor FP2 sensor presencia",
+      "queryUS": "Aqara Presence Sensor FP2 mmWave"
+    },
+    {
+      "name": "Aqara Presence Sensor FP1E (Zigbee 3.0 con IA)",
+      "badge": "Mejor Calidad-Precio · Plug & Play",
+      "bestFor": "Baños, despachos, pasillos o habitaciones cerradas donde solo necesitas saber si hay alguien dentro",
+      "powerAndLumens": "5V 1A USB-A (cable fijo de 2 m) · Sin sensor de lux",
+      "kelvinAndCri": "Compatible con Apple Home, Alexa, Google y Matter (vía Hub Aqara)",
+      "protocolOrSocket": "Zigbee 3.0 (requiere Hub) · IP20",
+      "priceRange": "40–50 € / $",
+      "keySpecs": [
+        "Radar mmWave 60 GHz con algoritmo de aprendizaje espacial por IA",
+        "Detección de movimiento y estado inmóvil (sentado o tumbado)",
+        "Soporte magnético articulado 360° para pared, techo o esquina",
+        "Latencia Zigbee ultrabaja para encendido instantáneo de luces"
+      ],
+      "pros": [
+        "Configuración en 2 minutos sin mapas complejos ni falsos positivos",
+        "Precio muy contenido para equipar varias estancias de la casa",
+        "Consumo de red mínimo y respuesta local rápida mediante Zigbee"
+      ],
+      "cons": [
+        "Sin sensor de iluminancia (lux) integrado para automatizaciones día/noche",
+        "Exige tener un Hub Aqara M2/M3/E1/G3 o un coordinador Zigbee2MQTT"
+      ],
+      "analysis": "El Aqara FP1E nace precisamente para resolver la mayor queja de los usuarios del FP2: la complejidad de ajuste. En lugar de pedirte que dibujes paredes, sofás y zonas de interferencia en un mapa 2D, el FP1E incorpora un procesador con aprendizaje espacial asistido por IA que analiza el entorno con un botón en la app y aprende automáticamente a ignorar el movimiento repetitivo de un ventilador o una cortina. A cambio de renunciar a las multizonas, al conteo de personas y al sensor de lux, ofrece una estabilidad rock-solid vía Zigbee 3.0 por unos 45 €. En pruebas cotidianas de encendido de luz en un despacho o aseo, el FP1E detecta la entrada en menos de medio segundo y mantiene la luz encendida aunque estés completamente quieto leyendo o frente al ordenador, sin apagones molestos.",
+      "queryES": "Aqara Presence Sensor FP1E Zigbee",
+      "queryUS": "Aqara Presence Sensor FP1E mmWave"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Conectividad y ecosistemas: Wi-Fi directo vs Zigbee 3.0",
+      "level": 2,
+      "paragraphs": [
+        "La primera gran división entre ambos modelos está en cómo hablan con tus bombillas. El Aqara FP2 se conecta directamente a tu router Wi-Fi de 2,4 GHz. Esto significa que puedes comprar uno solo, enchufarlo a un cargador USB-C y vincularlo de inmediato con Apple Home, Alexa o Home Assistant sin gastar dinero en un puente adicional.",
+        "El Aqara FP1E utiliza Zigbee 3.0, por lo que es un ladrillo inútil si no tienes un Hub Zigbee de Aqara (como el Hub E1, M2, M3 o la cámara G3) o un dongle Zigbee en Home Assistant con Zigbee2MQTT. Sin embargo, si ya tienes ecosistema Zigbee en casa, el FP1E es muy superior en estabilidad: no satura tu router Wi-Fi, consume menos ancho de banda y las automatizaciones locales dentro del Hub Aqara disparan las bombillas con menor latencia."
+      ]
+    },
+    {
+      "heading": "Multizona real frente a presencia de habitación única",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde se justifica la diferencia de 35 € entre ambos sensores. El FP2 te permite dividir un salón-cocina de 35 m² en zonas virtuales: Zona Mesa, Zona Sofá y Zona Isla. Así, cuando te levantas del sofá y caminas hacia la cocina, las luces del sofá se atenúan y las regletas de la encimera se encienden automáticamente.",
+        "El FP1E solo entrega un estado binario para toda la habitación: 'Presente' o 'Ausente' (más un ajuste de distancia máxima hasta 6 metros). Para un dormitorio, un cuarto de baño o un despacho pequeño donde todas las luces se encienden juntas, las 30 zonas del FP2 sobran y añaden mantenimiento innecesario."
+      ],
+      "callout": {
+        "label": "El detalle oculto del sensor de Lux",
+        "text": "El FP1E NO mide la luz ambiental. Si quieres que la lámpara del pasillo se encienda solo cuando esté oscuro, con el FP2 te basta el propio sensor; con el FP1E tendrás que usar el horario solar (del atardecer al amanecer) o apoyarte en un sensor de luz externo."
+      }
+    },
+    {
+      "heading": "Falsos positivos con ventiladores, robots aspiradores y mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Todos los radares mmWave de 60 GHz son extremadamente sensibles a micro-movimientos: detectan tu respiración a cuatro metros, pero también las aspas de un ventilador de techo o un robot aspirador pasando por debajo del sofá. En el FP2 debes entrar manualmente en el mapa de la app Aqara Home y pintar las áreas donde hay fuentes de movimiento constante como 'Zonas de interferencia'.",
+        "El FP1E simplifica este paso mediante su calibración espacial con IA ('AI Spatial Learning'). Al ejecutarla con la habitación vacía durante 30 segundos, el sensor registra el ruido de fondo estático y ajusta los filtros para evitar que la presencia se quede bloqueada en 'ocupado' por culpa de un aire acondicionado o una cortina moviéndose."
+      ]
+    },
+    {
+      "heading": "Veredicto final: cuándo comprar el FP2 y cuándo elegir el FP1E",
+      "level": 2,
+      "paragraphs": [
+        "Compra el Aqara FP2 si vas a automatizar una estancia grande con varios ambientes (salón + comedor, estudio abierto), si necesitas obligatoriamente sensor de lux integrado en el mismo dispositivo, si quieres vigilancia de caídas para una persona mayor o si no tienes ningún Hub Zigbee y no planeas comprar uno.",
+        "Compra el Aqara FP1E si ya cuentas con un Hub Aqara o Home Assistant con Zigbee, buscas equipar varias habitaciones individuales (baños, despachos, vestidores) gastando la mitad de presupuesto y prefieres una instalación rápida libre de mapas complejos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos de ubicación para cualquier sensor mmWave",
+    "paragraphs": [
+      "A diferencia de los sensores infrarrojos PIR de toda la vida que funcionan a pilas durante dos años, tanto el FP2 como el FP1E requieren alimentación continua por cable USB de 5V (ninguno incluye el adaptador de pared en la caja, solo el cable). Planifica su ubicación cerca de un enchufe, detrás de una moldura o aprovechando una toma USB oculta encima de un armario para no dejar cables colgando por la pared.",
+      "Evita orientar el radar directamente hacia ventanas grandes que den a la calle o hacia puertas de cristal muy finas, ya que las ondas de 60 GHz pueden rebotar o atravesar materiales ligeros (como tabiques de pladur fino o mamparas de baño) y detectar movimiento en la habitación contigua. En ese caso, reduce la distancia máxima de detección en la app a los metros exactos de tu estancia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Aqara FP1E funciona sin Hub de Aqara?",
+      "answer": "No de forma directa con tu móvil. Es un dispositivo Zigbee 3.0 puro, por lo que necesita obligatoriamente un Hub de Aqara compatible (E1, M2, M3, G3) o un coordinador Zigbee genérico en Home Assistant (como Zigbee2MQTT o ZHA)."
+    },
+    {
+      "question": "¿Por qué ambos sensores necesitan cable de corriente y no llevan pilas?",
+      "answer": "Un radar milimétrico de 60 GHz emite y procesa ondas de radio de forma continua para detectar micro-movimientos como la respiración humana. Este procesamiento constante consume alrededor de 1W–2W de forma ininterrumpida, lo que agotaría una pila de botón en apenas unos días."
+    },
+    {
+      "question": "¿Detectan ambos si estoy tumbado en la cama o quieto en el sofá?",
+      "answer": "Sí. Tanto el FP2 como el FP1E mantienen la detección activa aunque estés completamente inmóvil leyendo, viendo una película o durmiendo, evitando que la luz se apague a los pocos minutos como ocurre con los sensores de movimiento PIR convencionales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "sensor-pir-vs-radar-microondas-hf-vs-presencia-mmwave",
+    "como-regular-sensor-movimiento-time-lux-sens"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": 126,
+  "slug": "como-iluminar-pasillo-largo-estrecho-o-recibidor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plafones-downlights-e-iluminacion-interior",
+  "title": "Cómo Iluminar un Pasillo Largo y Estrecho para Ensancharlo Visualmente",
+  "metaDescription": "Cómo evitar el efecto túnel con apliques de pared indirectos, separación asimétrica de focos y encendido manos libres con sensores.",
+  "primaryKeyword": "como iluminar un pasillo largo y estrecho",
+  "secondaryKeywords": [
+    "como iluminar un pasillo largo y estrecho guia",
+    "como iluminar un pasillo largo y estrecho calculo",
+    "como iluminar un pasillo largo y estrecho consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Focos GU10 orientables / Apliques bañadores Up&Down",
+    "lumensRange": "100 – 150 lm por m² (100–150 lux)",
+    "kelvinRange": "2700K – 3000K (residencial cálido)",
+    "criOrIp": "CRI ≥ 80–90 · Ángulo haz 60°–100° o bañador pared",
+    "keyAlert": "No alinees focos de haz estrecho (36°) justo por el eje central del pasillo: oscurecen las paredes laterales y acentúan el efecto túnel."
+  },
+  "amazonBrandsModels": [
+    "Philips CorePro GU10 / Apliques Pared"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1406,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ensanchar visualmente un pasillo largo y estrecho debes iluminar las paredes verticales en lugar de proyectar luz directa solo al suelo. Coloca focos empotrables GU10 desplazados hacia un lateral (a 30–40 cm de la pared) o en zigzag con separación de 1,2 a 1,5 metros, usa haces abiertos (60°–100°) o apliques de luz indirecta Up&Down a 1,80 m de altura, y mantén 100–150 lux en 2700K–3000K.",
+  "comparisonTable": {
+    "caption": "Estrategias de distribución lumínica según ancho y altura del pasillo",
+    "headers": [
+      "Configuración",
+      "Ancho de pasillo ideal",
+      "Separación entre puntos",
+      "Efecto espacial",
+      "Nivel recomendado"
+    ],
+    "rows": [
+      [
+        "Apliques pared Up&Down (luz indirecta)",
+        "0,85 – 1,20 m",
+        "Cada 2,0 – 2,5 m (un solo lado)",
+        "Ensancha paredes y eleva techo",
+        "100 lux (300–400 lm/aplique)"
+      ],
+      [
+        "Downlights GU10 desplazados a un lado",
+        "0,90 – 1,30 m",
+        "Cada 1,2 – 1,5 m (a 35 cm pared)",
+        "Baña la pared principal / galería",
+        "120 lux (350–450 lm/foco)"
+      ],
+      [
+        "Focos en zigzag asimétrico",
+        "1,10 – 1,50 m",
+        "Cada 1,5 – 1,8 m alternados",
+        "Rompe la línea recta de túnel",
+        "120 – 150 lux"
+      ],
+      [
+        "Foseado lineal LED en un lateral",
+        "Cualquier ancho",
+        "Tira continua 24V COB (10W/m)",
+        "Máxima amplitud y continuidad",
+        "100 – 150 lux indirectos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips CorePro LEDspot GU10 4.6W 60° (Pack)",
+      "badge": "Estándar profesional para pasillos",
+      "bestFor": "Focos empotrables orientables dirigidos a paredes o cuadros en pasillos",
+      "powerAndLumens": "4.6W · 355 lm (equiv. 50W halógena)",
+      "kelvinAndCri": "2700K / 3000K · CRI ≥ 80",
+      "protocolOrSocket": "GU10 · 220–240V AC (versiones 120V en América)",
+      "priceRange": "15–22 € / $ (pack 6–10 uds)",
+      "keySpecs": [
+        "Haz medio-abierto de 60° ideal para bañados suaves sin cortes duros",
+        "Óptica de vidrio con bajo deslumbramiento lateral",
+        "15.000 horas de vida útil con estabilidad cromática",
+        "Compatible con aros empotrables basculantes estándar de 50 mm"
+      ],
+      "pros": [
+        "Su apertura de 60° evita los círculos marcados en la pared de los focos de 36°",
+        "Consumo mínimo: 5 focos consumen solo 23W en total",
+        "Tono cálido uniforme entre todas las unidades del pasillo"
+      ],
+      "cons": [
+        "Esta versión CorePro estándar no es regulable (para dimmer usar Philips Master)",
+        "En pasillos muy altos (> 3 m) conviene subir a 500 lm"
+      ],
+      "analysis": "La Philips CorePro LEDspot GU10 de 60° es el caballo de batalla de los instaladores para corregir pasillos estrechos mediante aros basculantes. Al elegir la óptica de 60° en lugar de la clásica de 36°, el cono de luz se abre lo suficiente como para solapar suavemente un foco con el siguiente sobre la pared, eliminando las zonas oscuras entre luminarias. Con 355 lúmenes por punto en 2700K o 3000K, instalar cinco unidades en un pasillo de 7 metros proporciona unos 120 lux uniformes consumiendo apenas 23W en conjunto.",
+      "queryES": "Philips CorePro GU10 4.6W 60 grados",
+      "queryUS": "Philips LED GU10 2700K 60 degree flood"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El error clásico del efecto túnel y cómo corregirlo con luz vertical",
+      "level": 2,
+      "paragraphs": [
+        "Nuestro cerebro percibe la amplitud de un espacio no por lo iluminado que esté el suelo, sino por la luminancia de las superficies verticales: las paredes y el techo. Cuando se instala una fila rígida de focos empotrables justo en el centro de un pasillo de 95 cm de ancho, la luz cae verticalmente sobre las baldosas o la tarima mientras las paredes laterales permanecen en penumbra. Esa diferencia de brillo acentúa la sensación de estar caminando por un tubo largo y angosto.",
+        "La solución arquitectónica consiste en desplazar el plano de luz hacia las paredes. Si tienes falso techo, descentra los focos a 30–40 cm de una de las paredes (preferiblemente la que tenga cuadros, láminas o puertas de paso bonitas) y usa aros basculantes orientados a 15°–20° hacia ella. Al rebotar en una pared clara (pintura blanca o piedra suave con reflectancia > 70%), la luz se difunde hacia el lado opuesto y ensancha visualmente el pasillo al instante."
+      ],
+      "bullets": [
+        "Si el pasillo supera los 8 metros de largo, evita iluminar el fondo en exceso o parecerá aún más lejano; coloca un punto focal cálido al final para acortar la perspectiva.",
+        "Pinta las paredes en tonos mate claros; las pinturas satinadas o brillantes generan reflejos especulares molestos con apliques cercanos."
+      ]
+    },
+    {
+      "heading": "Cálculo rápido de focos, separación y lúmenes en el pasillo",
+      "level": 2,
+      "paragraphs": [
+        "Al ser una zona de tránsito, un pasillo o recibidor no requiere los 300 lux de una cocina ni los 500 lux de un escritorio: entre 100 y 150 lux son suficientes para desplazarse con seguridad y distinguir colores sin deslumbrar al salir de un dormitorio a oscuras. Para un pasillo de 6 metros de largo por 1 metro de ancho (6 m²), necesitas entre 600 y 900 lúmenes efectivos, aunque si usas apliques indirectos conviene calcular unos 1.200–1.500 lúmenes nominales porque parte del flujo se absorbe en el rebote contra la pared y el techo.",
+        "La regla práctica de separación entre focos de techo equivale a la mitad de la altura del techo (para techos de 2,50 m, separa los focos entre 1,25 y 1,50 m). Empieza el primer foco a 60–75 cm de la puerta de entrada o del recibidor para que el cono de luz cubra bien el umbral."
+      ],
+      "callout": {
+        "label": "Fórmula práctica",
+        "text": "Longitud del pasillo (m) ÷ 1,4 m = número aproximado de focos GU10 de 350–400 lm con haz de 60°."
+      }
+    },
+    {
+      "heading": "Apliques de pared sin falso techo: qué altura y proyección elegir",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas con techo de bovedilla o forjado visto donde no es viable empotrar downlights, los apliques de pared LED son la mejor alternativa para ganar amplitud sin hacer rozas en el techo. Para evitar golpes al pasar con bolsas o muebles en un pasillo de menos de 1,10 m de ancho, elige apliques extraplanos cuya proyección o grosor desde la pared no supere los 7–9 cm.",
+        "La altura estándar de montaje para apliques Up&Down (emisión superior e inferior) se sitúa entre 1,75 m y 1,85 m desde el suelo hasta el centro del aplique. A esa cota, ninguna persona de estatura media verá directamente la fuente LED interior al caminar, evitando el deslumbramiento, mientras el haz superior baña el techo y el inferior dibuja un abanico decorativo hacia el zócalo."
+      ],
+      "bullets": [
+        "Si hay puertas a ambos lados, agrupa los apliques en una sola pared continua para mantener ritmo visual.",
+        "En el recibidor, combina el primer aplique con una lámpara de sobremesa cálida (2700K, 250 lm) sobre la consola para dar bienvenida acogedora."
+      ]
+    },
+    {
+      "heading": "Encendido manos libres con sensores de movimiento y modo noche",
+      "level": 2,
+      "paragraphs": [
+        "Un pasillo largo suele tener tres o cuatro interruptores conmutados o cruzados, y aun así acabas entrando con las manos ocupadas o levantándote de madrugada a tientas. Sustituir el circuito por detectores de movimiento PIR empotrados en el techo o en la caja de mecanismo estándar automatiza el paso de forma silenciosa.",
+        "Si instalas sensores en un pasillo con dormitorios, ajusta el temporizador entre 30 y 45 segundos y busca modelos con sensor crepuscular integrado para que no enciendan la luz a pleno mediodía si entra claridad desde el salón. Para paseos nocturnos al baño, añadir balizas LED empotradas a 30 cm del suelo (de apenas 1,5W en 2700K) evita tener que encender la iluminación principal del pasillo a las cuatro de la mañana."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico para planificar la luz de tu pasillo",
+    "paragraphs": [
+      "Elige siempre temperatura cálida de 2700K o 3000K para mantener coherencia con el salón y los dormitorios; el blanco frío de 4000K o 6000K en un pasillo estrecho genera un aspecto clínico poco acogedor. Prioriza haces abiertos de 60° a 100° en techos o apliques indirectos de perfil delgado si no tienes falso techo.",
+      "Por último, desconfía de los plafones únicos colocados en el centro exacto de un pasillo de más de 4 metros: dejan los extremos en sombra y obligan a subir demasiado los lúmenes del punto central para compensar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos focos LED necesito para un pasillo de 5 metros?",
+      "answer": "Con una separación estándar de 1,3 a 1,5 metros, un pasillo de 5 metros queda perfectamente cubierto con 3 o 4 focos GU10 de 350–400 lúmenes y haz de 60°, empezando el primero a unos 65 cm del inicio del pasillo."
+    },
+    {
+      "question": "¿Es mejor luz cálida (3000K) o neutra (4000K) en un pasillo y recibidor?",
+      "answer": "En viviendas se recomienda 2700K o 3000K. Al ser un espacio sin luz natural, los tonos cálidos resultan mucho más acogedores, suavizan los relieves de la pintura y evitan el contraste frío al salir de las habitaciones."
+    },
+    {
+      "question": "¿Cómo puedo iluminar un pasillo sin hacer obra ni rozas?",
+      "answer": "La forma más limpia es sustituir los puntos de luz existentes en el techo por regletas de focos orientables (apuntando alternativamente hacia izquierda y derecha) o instalar un perfil lineal LED de superficie alimentado desde el punto de luz original."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plafones-led-techo-salon-dormitorio",
+    "mejores-regletas-led-bajo-mueble-cocina",
+    "mejores-downlights-led-empotrables-extraplanos",
+    "mejores-ventiladores-techo-luz-led-silenciosos-dc"
+  ]
+}

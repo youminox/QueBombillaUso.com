@@ -1,0 +1,255 @@
+{
+  "id": 119,
+  "slug": "mejores-sensores-crepusculares-fotocelula-exterior-ip65",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Mejores Sensores Crepusculares (Fotocélula) e Interruptores Astronómicos",
+  "metaDescription": "Enciende fachadas, escaparates y farolas exactamente al anochecer todo el año: comparativa de células fotoeléctricas IP65 Steinel y relojes astronómicos DIN.",
+  "primaryKeyword": "mejores sensores crepusculares fotocelula exterior",
+  "secondaryKeywords": [
+    "mejores sensores crepusculares fotocelula exterior amazon",
+    "mejores sensores crepusculares fotocelula exterior opiniones",
+    "mejores sensores crepusculares fotocelula exterior especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Steinel NightMatic 2000 Crepuscular",
+    "Orbis Data Astro Reloj Astronómico DIN",
+    "Perry Interruptor Crepuscular IP65",
+    "Garza Sensor Crepuscular Exterior"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Fotocélula Exterior IP54–IP65 · Reloj Astronómico DIN",
+    "lumensRange": "Carga LED admisible: 100W – 1.000W",
+    "kelvinRange": "Umbral regulable: 2 – 200 Lux",
+    "criOrIp": "IP54 / IP65 (exterior) · Histéresis anti-parpadeo",
+    "keyAlert": "Si el lugar recibe luz de farolas públicas o escaparates vecinos, una fotocélula entrará en bucle de encendido/apagado; usa un interruptor astronómico en cuadro eléctrico."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "10 min de lectura",
+  "wordCount": 2047,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para automatizar luces exteriores al anochecer, el Steinel NightMatic 2000 es el mejor sensor crepuscular de pared por su precisión de umbral (2–10 lx) y retardo anti-faros; si necesitas apagar a medianoche o evitar que la luz de farolas cercanas engañe a la fotocélula, la solución profesional es el reloj astronómico Orbis Data Astro en carril DIN.",
+  "comparisonTable": {
+    "caption": "Comparativa de sensores crepusculares IP65 e interruptores astronómicos más fiables",
+    "headers": [
+      "Modelo",
+      "Tipo de tecnología",
+      "Protección / Montaje",
+      "Umbral / Programación",
+      "Carga LED máxima"
+    ],
+    "rows": [
+      [
+        "Steinel NightMatic 2000",
+        "Fotocélula electrónica con compensación de luz propia",
+        "IP54 · Pared exterior",
+        "2 – 10 Lux (sin modo ahorro nocturno)",
+        "Hasta 1.000W (óhmica) / ~250W LED"
+      ],
+      [
+        "Orbis Data Astro",
+        "Interruptor horario astronómico por latitud/longitud",
+        "IP20 · Carril DIN (cuadro eléctrico)",
+        "Orto/ocaso automático todo el año + horarios",
+        "16A (hasta 1.500W LED aprox. con relé paso cero)"
+      ],
+      [
+        "Perry Interruptor Crepuscular IP65",
+        "Fotocélula profesional con retardo térmico/electrónico",
+        "IP65 · Pared / Mástil exterior",
+        "2 – 200 Lux regulable",
+        "10A–16A · Compatible LEDs y proyectores"
+      ],
+      [
+        "Garza Sensor Crepuscular Exterior",
+        "Fotocélula compacta residencial",
+        "IP65 · Pared exterior",
+        "5 – 50 Lux regulable",
+        "1.200W / ~300W carga LED"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinel NightMatic 2000 Interruptor Crepuscular",
+      "badge": "Más Preciso en Pared",
+      "bestFor": "Fachadas de viviendas, portales, jardines y letreros que deben encenderse al caer la tarde",
+      "powerAndLumens": "Consumo en reposo < 0,8W · Conmuta hasta 1.000W (máx. 250W en balastos/LED)",
+      "kelvinAndCri": "Umbral de respuesta: 2 – 10 Lux",
+      "protocolOrSocket": "220–240V AC · 3 hilos (Fase, Neutro, Vuelta) · IP54",
+      "priceRange": "32–42 € / $",
+      "keySpecs": [
+        "Sistema inteligente de compensación de luz propia (evita auto-apagarse por la luz que él mismo enciende)",
+        "Retardo electrónico integrado de ~60 segundos frente a relámpagos o faros de coches",
+        "Ajuste fino del nivel crepuscular mediante potenciómetro accesible",
+        "Carcasa resistente a radiación UV con entrada de cable estanca"
+      ],
+      "pros": [
+        "Elimina el clásico efecto discoteca cuando un coche ilumina la fachada por la noche",
+        "Muy fiable tras años a la intemperie gracias a la electrónica alemana de Steinel",
+        "Instalación sencilla en pared con bornes amplios"
+      ],
+      "cons": [
+        "No permite programar un apagado nocturno a las 02:00 AM (para eso hace falta el NightMatic 3000 o un reloj astronómico)",
+        "Protección IP54 (aguanta lluvia oblicua normal, pero mejor bajo un pequeño alero si da viento directo)"
+      ],
+      "analysis": "Las fotocélulas baratas sufren dos problemas crónicos: parpadean cuando pasa un coche con las luces largas y se apagan solas si reflejan parte de la luz del propio foco que acaban de encender. El Steinel NightMatic 2000 resuelve ambos fallos con un circuito de histéresis real y un retardo de confirmación de unos 60 segundos antes de cambiar de estado. Su rango de ajuste entre 2 y 10 lux está pensado exactamente para el crepúsculo civil tardío, evitando que las luces de la fachada se enciendan demasiado pronto en tardes nubladas de invierno.",
+      "queryES": "Steinel NightMatic 2000 interruptor crepuscular",
+      "queryUS": "Steinel NightMatic 2000 twilight switch"
+    },
+    {
+      "name": "Orbis Data Astro Interruptor Horario Astronómico DIN",
+      "badge": "Solución Profesional Cuadro",
+      "bestFor": "Comunidades de vecinos, escaparates comerciales, urbanizaciones y zonas con farolas cerca",
+      "powerAndLumens": "Relé 16A (250V AC) · Soporta hasta 1.500W en iluminación LED de forma segura",
+      "kelvinAndCri": "Cálculo astronómico automático por ciudad/coordenadas",
+      "protocolOrSocket": "Carril DIN 2 módulos · 230V AC · Pila reserva 10 años",
+      "priceRange": "55–75 € / $",
+      "keySpecs": [
+        "Calcula la hora exacta de salida y puesta de sol los 365 días del año sin sensor óptico",
+        "Permite apagar o reducir iluminación en franja nocturna (ej. de 01:00 a 06:00)",
+        "Cambio automático de horario de verano e invierno",
+        "Conmutación en paso por cero para proteger el relé contra picos de arranque de drivers LED"
+      ],
+      "pros": [
+        "Cero mantenimiento: nunca se ensucia un cristal óptico ni le afectan nubes, nieve o farolas vecinas",
+        "Ahorra mucha electricidad al permitir apagar escaparates o rótulos de madrugada",
+        "Se instala protegido dentro del cuadro eléctrico general"
+      ],
+      "cons": [
+        "Requiere espacio libre de 2 módulos en el cuadro eléctrico y configuración inicial en pantalla",
+        "Precio superior al de una célula fotoeléctrica básica"
+      ],
+      "analysis": "Cuando una comunidad de vecinos o un comercio intenta poner una fotocélula en la calle, suele descubrir que los focos del portal, una farola municipal o la suciedad del polvo alteran la lectura diaria. El Orbis Data Astro elimina por completo el sensor óptico de la fachada: basta con introducir tu provincia o código postal en su pantalla para que calcule matemáticamente el anochecer y el amanecer exactos de cada día del año. Además, puedes añadir un adelanto o retraso de +/- 90 minutos y programar un corte nocturno para cumplir normativas municipales de escaparates.",
+      "queryES": "Orbis Data Astro interruptor astronomico",
+      "queryUS": "Orbis astronomical time switch DIN rail"
+    },
+    {
+      "name": "Perry Interruptor Crepuscular Exterior IP65",
+      "badge": "Máxima Estanqueidad IP65",
+      "bestFor": "Mástiles de jardín, farolas sin tejadillo, muros expuestos a lluvia intensa y riego",
+      "powerAndLumens": "Contacto 16A · Apto para cargas LED hasta 350W",
+      "kelvinAndCri": "Regulación amplia: 2 – 200 Lux",
+      "protocolOrSocket": "230V AC · Prensaestopas inferior estanco · IP65",
+      "priceRange": "24–34 € / $",
+      "keySpecs": [
+        "Grado de estanqueidad real IP65 con junta perimetral y prensaestopas para tubo o manguera",
+        "Rango de ajuste extendido hasta 200 lux (útil para zonas muy sombrías o patios interiores)",
+        "Retardo de conmutación para ignorar destellos puntuales",
+        "Bornes de tornillo robustos para cable de hasta 2,5 mm²"
+      ],
+      "pros": [
+        "Soporta intemperie total sin necesidad de tejadillo protector",
+        "El rango hasta 200 lux permite encender antes en patios estrechos o porches cubiertos",
+        "Marca italiana muy consolidada en material eléctrico de instalación"
+      ],
+      "cons": [
+        "Diseño industrial funcional (más pensado para muro técnico o farola que para fachada decorativa)",
+        "Sin programación horaria nocturna"
+      ],
+      "analysis": "El interruptor crepuscular de Perry es el caballo de batalla favorito de muchos electricistas cuando la célula tiene que quedar completamente a la intemperie en un muro de jardín o en el poste de una farola. Su carcasa con sello IP65 real y prensaestopas inferior impide que la condensación o la lluvia dirigida por el viento sulfate la placa electrónica, algo frecuente en sensores económicos mal sellados. Su margen de calibración desde 2 hasta 200 lux resulta especialmente práctico en patios interiores donde oscurece mucho antes que en campo abierto.",
+      "queryES": "Perry interruptor crepuscular IP65",
+      "queryUS": "Perry twilight switch IP65 outdoor"
+    },
+    {
+      "name": "Garza Sensor Crepuscular Exterior IP65",
+      "badge": "Económico Residencial",
+      "bestFor": "Porches particulares, entradas de garaje y apliques de terraza con presupuesto ajustado",
+      "powerAndLumens": "Máx. 1.200W incandescente / ~300W LED",
+      "kelvinAndCri": "Umbral regulable: 5 – 50 Lux",
+      "protocolOrSocket": "220–240V AC · 3 hilos · IP65",
+      "priceRange": "12–18 € / $",
+      "keySpecs": [
+        "Tamaño muy compacto fácil de disimular junto a cajas de registro exteriores",
+        "Ajuste manual de sensibilidad entre 5 y 50 lux con destornillador plano",
+        "Grado de protección IP65 apto para exteriores",
+        "Esquema de conexión claro de 3 colores (marrón, azul, rojo)"
+      ],
+      "pros": [
+        "Precio muy accesible para automatizar 1 o 2 apliques domésticos",
+        "Fácil de instalar en 15 minutos con herramientas básicas",
+        "Bajo consumo propio en espera"
+      ],
+      "cons": [
+        "Menor protección del relé interno frente a picos de arranque si conectas muchos proyectores LED grandes juntos",
+        "Retardo de disparo más corto que modelos profesionales como Steinel"
+      ],
+      "analysis": "Si quieres automatizar un par de apliques de terraza o la luz de cortesía de la entrada del garaje sin gastar más que en el propio foco, el sensor crepuscular de Garza cumple con solvencia. Ofrece protección IP65 real, un tamaño discreto y un ajuste sencillo entre 5 y 50 lux. Para que dure muchos años sin quedarse pegado el relé interno, respeta la regla práctica de no superar los 250–300W reales de carga LED conectada directamente (suficiente para 15 o 20 apliques LED domésticos) y oriéntalo siempre hacia el cielo abierto lejos del haz directo de la bombilla que controla.",
+      "queryES": "Garza sensor crepuscular exterior IP65",
+      "queryUS": "outdoor photocell dusk to dawn sensor IP65"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fotocélula en pared vs Reloj astronómico en cuadro: cuál conviene",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre ambos sistemas no es solo el lugar de montaje, sino la fiabilidad ante condiciones reales. Una fotocélula mide la luz ambiental en tiempo real: si una tormenta muy oscura oscurece el cielo a las 16:00 de la tarde, encenderá las luces automáticamente, lo cual es una ventaja en entradas de garaje o senderos sombríos. Sin embargo, si el sensor se ensucia con polvo o queda orientado hacia una farola municipal, encenderá tarde o apagará a deshoras.",
+        "El interruptor astronómico (como el Orbis Data Astro) no mira el cielo: calcula la hora exacta del ocaso y el orto según tu ubicación geográfica. Es inmune a la suciedad, al alumbrado público vecino y a los reflejos de escaparates, y además permite programar un apagado de madrugada (por ejemplo, encender al anochecer y apagar a las 00:30) para ahorrar energía sin obras en la fachada."
+      ],
+      "bullets": [
+        "Elige fotocélula IP65 si necesitas montaje rápido junto a la lámpara exterior o quieres que se encienda también en días muy nublados.",
+        "Elige reloj astronómico DIN si controlas un escaparate, portal comunitario o jardín con varias líneas desde el cuadro eléctrico."
+      ]
+    },
+    {
+      "heading": "El peligro oculto de los drivers LED: por qué fallan los relés baratos",
+      "level": 2,
+      "paragraphs": [
+        "Muchas fichas técnicas indican 'Carga máxima 1.200W o 2.000W', pero esa cifra corresponde a bombillas incandescentes antiguas (carga puramente resistiva). Los proyectores y farolas LED modernos llevan drivers con condensadores que generan un pico de corriente de arranque (inrush current) de hasta 20 o 40 veces su corriente nominal durante unos milisegundos.",
+        "Si conectas 600W de focos LED a una fotocélula económica pensada para 1.200W resistivos, la chispa del arranque acabará soldando los contactos del relé y las luces se quedarán encendidas de día y de noche. Como regla de instalador, divide entre 4 o 5 la potencia máxima declarada para saber cuántos vatios LED reales admite el sensor de forma segura, o intercala un contactor modular si gobiernas una línea grande de farolas."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Instala siempre la fotocélula mirando hacia el norte (en el hemisferio norte) o en una zona sin sol directo ni reflejos de la propia luminaria, y con el prensaestopas de cables mirando hacia abajo para evitar filtraciones por capilaridad."
+      }
+    },
+    {
+      "heading": "Cómo conectar una fotocélula de 3 hilos paso a paso con seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los sensores crepusculares exteriores utilizan un esquema de 3 cables (Fase de entrada, Neutro común y Fase conmutada o vuelta hacia la lámpara). Antes de tocar ningún cable, baja el magnetotérmico de alumbrado en el cuadro eléctrico y comprueba ausencia de tensión.",
+        "Conecta la Fase de red (marrón o negro) al borne L de entrada; conecta el Neutro (azul) tanto al borne N del sensor como al neutro de la lámpara exterior; y lleva la salida conmutada del sensor (normalmente cable rojo o borne L') hasta la fase de la luminaria. Al volver a dar corriente, muchas fotocélulas tardan entre 30 y 60 segundos en estabilizarse: si la pruebas de día, tápala por completo con un paño oscuro opaco durante un minuto entero para verificar el encendido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el sensor crepuscular correcto para tu instalación",
+    "paragraphs": [
+      "Primero evalúa el entorno óptico: si la pared recibe luz de coches, farolas o letreros vecinos, descarta los sensores sin retardo largo o pasa directamente a un reloj astronómico en el cuadro eléctrico. Si el entorno es despejado, una fotocélula con histéresis electrónica como la Steinel NightMatic 2000 o una Perry IP65 te dará años de servicio sin parpadeos.",
+      "Segundo, suma la potencia total en vatios de todas las luminarias LED que colgarán del sensor y verifica que no superas el límite específico para cargas LED/capacitivas del fabricante. Si estás en México, Colombia o EE. UU. con red de 110–127V, asegúrate de seleccionar la versión multivoltaje (110–240V) o específica de 120V AC antes de comprar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre un sensor crepuscular y un sensor de movimiento PIR?",
+      "answer": "El sensor crepuscular mantiene las luces encendidas de forma continua desde que oscurece hasta que amanece (ideal para fachadas, carteles y farolas). El sensor de movimiento PIR solo enciende la luz durante unos minutos cuando detecta el paso de una persona, siempre que también sea de noche."
+    },
+    {
+      "question": "¿A cuántos lux conviene ajustar el encendido crepuscular?",
+      "answer": "Un ajuste entre 10 y 20 lux equivale al momento exacto del atardecer cuando ya cuesta distinguir detalles sin luz artificial. Si lo pones a 50–100 lux se encenderá demasiado pronto a media tarde en días lluviosos; si lo bajas a 2 lux esperará hasta noche cerrada."
+    },
+    {
+      "question": "¿Por qué mi foco LED parpadea cuando lo conecta la fotocélula?",
+      "answer": "Ocurre por dos motivos: o bien la luz del propio foco rebota en la célula engañándola para que se apague en bucle, o bien estás usando un sensor barato de 2 hilos sin neutro que deja pasar una microcorriente residual haciendo parpadear los LEDs. Usa siempre sensores de 3 hilos con neutro real."
+    },
+    {
+      "question": "¿Puedo usar una fotocélula con una regleta o varias farolas a la vez?",
+      "answer": "Sí, siempre que conectes todas las farolas en paralelo a la salida conmutada del sensor y la suma de sus vatios LED no supere el máximo capacitivo admitido por el relé del sensor (habitualmente 250W–350W LED sin contactor)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "sensor-pir-vs-radar-microondas-hf-vs-presencia-mmwave",
+    "como-regular-sensor-movimiento-time-lux-sens"
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": 297,
+  "slug": "sonoff-zbminil2-extreme-sin-neutro-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "Sonoff ZBMINIL2 Extreme (Sin Neutro): Análisis e Instalación en Caja",
+  "metaDescription": "Probamos el micro relé Zigbee sin cable neutro más vendido en Amazon: tamaño ultracompacto, funcionamiento sin bypass y comparativa con Shelly.",
+  "primaryKeyword": "sonoff zbminil2 extreme analisis opiniones",
+  "secondaryKeywords": [
+    "sonoff zbminil2 extreme analisis opiniones amazon",
+    "sonoff zbminil2 extreme analisis opiniones opiniones",
+    "sonoff zbminil2 extreme analisis opiniones especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Sonoff ZBMINIL2 Extreme",
+    "Shelly 1 Mini Gen3",
+    "Aqara Single Switch T1"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Micro relé Zigbee 3.0 sin neutro (100-240V AC)",
+    "lumensRange": "Carga mínima LED desde 3 W (sin módulo bypass)",
+    "kelvinRange": "Compatible con cualquier bombilla LED on/off",
+    "criOrIp": "IP20 (empotrado en caja) · Máx. 6 A (1440 W a 240V)",
+    "keyAlert": "Es un interruptor Zigbee End Device (no hace de repetidor de señal) y requiere un coordinador Zigbee como Sonoff ZBBridge-P, Echo Zigbee o Zigbee2MQTT."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "10 min de lectura",
+  "wordCount": 1919,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Sonoff ZBMINIL2 Extreme es el micro relé Zigbee sin cable neutro más compacto para cajas de mecanismos europeas y americanas (39,5 x 32 x 18,4 mm). Funciona con bombillas LED desde apenas 3 W sin requerir condensador bypass en la lámpara y soporta hasta 6 A. Es la mejor opción para domotizar interruptores antiguos sin pasar cables nuevos, aunque exige un hub Zigbee 3.0 y no actúa como repetidor de malla.",
+  "comparisonTable": {
+    "caption": "Sonoff ZBMINIL2 Extreme frente a Shelly 1 Mini Gen3 y Aqara Single Switch T1 (No Neutral)",
+    "headers": [
+      "Modelo",
+      "Protocolo",
+      "¿Requiere neutro?",
+      "Dimensiones (mm)",
+      "Carga máxima y mínima"
+    ],
+    "rows": [
+      [
+        "Sonoff ZBMINIL2 Extreme",
+        "Zigbee 3.0 (End Device)",
+        "No (sin bypass desde 3 W)",
+        "39,5 × 32 × 18,4 mm",
+        "6 A máx. · 3 W mín. LED"
+      ],
+      [
+        "Shelly 1 Mini Gen3",
+        "Wi-Fi + Bluetooth + Matter (vía update)",
+        "Sí (requiere Fase + Neutro)",
+        "29 × 34 × 16 mm",
+        "8 A máx. · Sin mínimo (contacto seco)"
+      ],
+      [
+        "Aqara Single Switch Module T1 (No Neutral)",
+        "Zigbee 3.0 (End Device)",
+        "No (requiere mín. 3 W)",
+        "42,9 × 40 × 19,9 mm",
+        "5 A máx. (1250 W) · 3 W mín."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sonoff ZBMINIL2 Extreme (Zigbee 3.0 Sin Neutro)",
+      "badge": "Modelo Analizado",
+      "bestFor": "Cajas de interruptores estrechas en viviendas antiguas sin cable neutro",
+      "powerAndLumens": "100-240V AC · Máx. 6 A · Mín. 3 W LED sin bypass",
+      "kelvinAndCri": "Interruptor On/Off (mantiene el interruptor físico existente)",
+      "protocolOrSocket": "Zigbee 3.0 · eWeLink, Home Assistant (ZHA/Z2M), Alexa (Echo Hub)",
+      "priceRange": "13–18 € / $",
+      "keySpecs": [
+        "Tamaño un 40 % inferior al ZBMINI-L original (solo 18,4 mm de grosor)",
+        "No necesita módulo anti-parpadeo (bypass) con cargas LED desde 3 W",
+        "Compatible con interruptores basculantes estándar y pulsadores momentáneos",
+        "Soporta circuitos conmutados de dos vías (dos interruptores para una luz)"
+      ],
+      "pros": [
+        "Cabe sin problemas detrás de mecanismos modernos en cajas universales de 40 mm",
+        "Instalación muy limpia al prescindir del condensador bypass en el techo",
+        "Integración nativa impecable en Home Assistant (Zigbee2MQTT y ZHA)"
+      ],
+      "cons": [
+        "No actúa como router/repetidor Zigbee al no tener cable neutro",
+        "Límite de 6 A (solo para iluminación; no apto para enchufes ni motores pesados)",
+        "No mide el consumo energético en vatios ni regula la intensidad (no es dimmer)"
+      ],
+      "analysis": "El Sonoff ZBMINIL2 Extreme solucionó de golpe los dos mayores quebraderos de cabeza que tenían los instaladores con los micro relés sin neutro de primera generación: el volumen excesivo en la caja de mecanismo y el parpadeo fantasma de bombillas LED de baja potencia. Con apenas 39,5 × 32 × 18,4 mm, entra cómodamente detrás de mecanismos Simon, Niessen, Schneider o Legrand incluso en cajas estándar poco profundas donde otros módulos obligan a picar la pared. Además, su electrónica optimizada permite controlar tiras o bombillas LED desde apenas 3 W sin necesidad de instalar un condensador bypass en paralelo en el plafón. Al operar por Zigbee 3.0 a 100-240V ~ 50/60Hz, sirve tanto en redes de 230V (España, Argentina, Chile, Perú) como en instalaciones de 120V (México, Colombia). Su única limitación técnica importante es que funciona como End Device: no reenvía señal Zigbee a otros dispositivos y requiere un coordinador Zigbee cercano.",
+      "queryES": "Sonoff ZBMINIL2 Extreme Zigbee sin neutro",
+      "queryUS": "SONOFF ZBMINIL2 Extreme Zigbee Smart Switch No Neutral"
+    },
+    {
+      "name": "Shelly 1 Mini Gen3",
+      "badge": "Alternativa Wi-Fi (Con Neutro)",
+      "bestFor": "Instalaciones modernas donde sí llega cable neutro a la caja y se busca control Wi-Fi directo",
+      "powerAndLumens": "110-240V AC · Máx. 8 A · Contacto seco libre de potencial",
+      "kelvinAndCri": "Interruptor On/Off · Admite cargas AC y DC",
+      "protocolOrSocket": "Wi-Fi 2,4 GHz + Bluetooth + Scripts locales / MQTT / Home Assistant",
+      "priceRange": "15–19 € / $",
+      "keySpecs": [
+        "Formato ultraminiatura (29 × 34 × 16 mm), aún más pequeño que el ZBMINIL2",
+        "Relé de contacto seco (dry contact) hasta 8 A (2000 W)",
+        "No necesita hub externo: se conecta directamente al router Wi-Fi",
+        "Incluye chip ESP-Shelly-C38F con 8 MB de flash y servidor web local"
+      ],
+      "pros": [
+        "No requiere puente Zigbee y funciona 100 % en local sin nube",
+        "Contacto seco útil también para puertas de garaje, calderas o bombillas de 12V",
+        "Dimensiones minúsculas incluso más compactas que Sonoff"
+      ],
+      "cons": [
+        "Exige obligatoriamente cable neutro en la caja del interruptor",
+        "Consume algo más en reposo (~1 W) que un módulo Zigbee (~0,3 W)"
+      ],
+      "analysis": "El Shelly 1 Mini Gen3 suele aparecer junto al Sonoff ZBMINIL2 por su tamaño diminuto, pero es crucial no confundir sus requisitos eléctricos: el Shelly 1 Mini Gen3 sí necesita cable neutro en la caja para alimentarse. Si tienes neutro disponible (o puedes bajarlo desde la caja de registro superior) y prefieres evitar comprar un coordinador Zigbee, el Shelly ofrece mayor versatilidad gracias a su relé de contacto seco de 8 A y a su firmware abierto con soporte nativo para Home Assistant, MQTT y webhooks locales sin depender de servidores externos.",
+      "queryES": "Shelly 1 Mini Gen3 WiFi",
+      "queryUS": "Shelly 1 Mini Gen3 Smart Switch"
+    },
+    {
+      "name": "Aqara Single Switch Module T1 (No Neutral)",
+      "badge": "Alternativa Zigbee Apple Home",
+      "bestFor": "Usuarios de Apple HomeKit con Hub Aqara M2/M3 que buscan certificación nativa",
+      "powerAndLumens": "100-250V AC · Máx. 5 A (1250 W) · Mín. 3 W",
+      "kelvinAndCri": "Interruptor On/Off (versión sin neutro SSM-U02)",
+      "protocolOrSocket": "Zigbee 3.0 · Aqara Home, Apple HomeKit (vía Hub Aqara), Home Assistant",
+      "priceRange": "28–35 € / $",
+      "keySpecs": [
+        "Integración nativa oficial en Apple HomeKit a través de cualquier Hub Aqara",
+        "Protección integrada contra sobrecalentamiento y sobrecarga",
+        "Funciona sin neutro con cargas desde 3 W",
+        "Antena externa flexible para mejorar cobertura en cajas metálicas"
+      ],
+      "pros": [
+        "Certificación nativa Apple HomeKit / Matter vía Hub Aqara",
+        "Construcción muy robusta con antena externa incluida",
+        "Excelente estabilidad en redes Zigbee Aqara"
+      ],
+      "cons": [
+        "Cuesta prácticamente el doble que el Sonoff ZBMINIL2 Extreme",
+        "Tamaño mayor (42,9 × 40 mm), más difícil de encajar en cajas poco profundas"
+      ],
+      "analysis": "El Aqara Single Switch Module T1 (versión No Neutral, código SSM-U02) comparte filosofía con el Sonoff ZBMINIL2 Extreme, pero apunta al usuario de Apple HomeKit que ya utiliza el ecosistema Aqara. Aunque cuesta cerca del doble y es algo más voluminoso, ofrece una antena externa que mejora la recepción en paredes de hormigón y se expone de forma oficial en la app Casa de Apple mediante un Hub Aqara. Si usas Home Assistant con Zigbee2MQTT o ZHA, el Sonoff ZBMINIL2 ofrece el mismo resultado por la mitad de precio y ocupa menos espacio.",
+      "queryES": "Aqara Single Switch Module T1 sin neutro",
+      "queryUS": "Aqara Single Switch Module T1 No Neutral"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona un relé sin cable neutro y por qué no necesita bypass",
+      "level": 2,
+      "paragraphs": [
+        "En las instalaciones eléctricas antiguas (muy habituales en viviendas construidas antes de 2010 en España y gran parte de Latinoamérica), a la caja del interruptor de pared únicamente llegan dos cables: la fase viva (L) y el retorno hacia la bombilla (L out). El cable neutro (azul) va directo desde la caja de registro hasta el punto de luz del techo, dejando al interruptor sin alimentación continua cuando el circuito está abierto.",
+        "El Sonoff ZBMINIL2 Extreme resuelve esto dejando circular una corriente residual minúscula (de apenas unos miliamperios) a través de la propia bombilla cuando está apagada, suficiente para mantener vivo su microcontrolador Zigbee sin llegar a encender el LED. Mientras los relés antiguos hacían parpadear bombillas de menos de 10 W si no añadías un condensador bypass en paralelo en el techo, la electrónica del ZBMINIL2 gestiona cargas reales desde 3 W de forma limpia. Ten en cuenta que, al no haber neutro, la carga máxima está limitada a 6 A (unos 1440 W a 240V o 720 W a 120V), más que sobrado para circuitos de iluminación pero prohibido para enchufes o termos."
+      ],
+      "bullets": [
+        "Bornes del ZBMINIL2: L In (fase), L Out (hacia bombilla), S1 y S2 (hacia el interruptor físico).",
+        "No conectes nunca fase directa en S1 o S2: estos bornes van únicamente al interruptor de pared libre de tensión.",
+        "Admite cambio de modo entre interruptor basculante clásico y pulsador mediante triple clic en el botón del módulo."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Desconecta siempre el magnetotérmico general en el cuadro antes de tocar la caja de mecanismo. Si vas a instalarlo en un circuito conmutado (dos interruptores que encienden la misma luz del pasillo), el ZBMINIL2 debe colocarse en la caja donde sale el cable de vuelta hacia la lámpara, conectando el puente de los conmutadores a S1 y S2."
+      }
+    },
+    {
+      "heading": "Compatibilidad Zigbee: eWeLink, Alexa y Home Assistant",
+      "level": 2,
+      "paragraphs": [
+        "Al ser un dispositivo Zigbee 3.0 puro, el Sonoff ZBMINIL2 Extreme no puede conectarse directamente al Wi-Fi de casa. Necesita un coordinador Zigbee. Si buscas sencillez Plug & Play, funciona directamente con el puente Sonoff ZBBridge-P o iHost en la app eWeLink, así como con altavoces Amazon Echo que incorporen hub Zigbee integrado (Echo 4.ª generación, Echo Plus, Echo Studio).",
+        "Donde realmente brilla es en Home Assistant utilizando Zigbee2MQTT o ZHA con un dongle USB como el Sonoff ZBDongle-E o ZBDongle-P. Se empareja en segundos, permite configurar el comportamiento tras un corte eléctrico (encendido, apagado o último estado), cambiar el tipo de interruptor (Edge, Follow o Pulse) y activar el modo \"Detach Relay\" en firmwares recientes si quieres que el interruptor controle bombillas inteligentes sin cortarles la corriente. Recuerda que, al ser un End Device por falta de neutro, conviene tener algún enchufe inteligente Zigbee o bombilla Zigbee conectada a neutro en la misma planta para reforzar la cobertura."
+      ]
+    },
+    {
+      "heading": "Dimensiones reales y trucos para cajas poco profundas",
+      "level": 2,
+      "paragraphs": [
+        "Con 39,5 mm de ancho, 32 mm de alto y 18,4 mm de grosor, el Sonoff ZBMINIL2 Extreme es uno de los pocos relés sin neutro capaces de entrar en cajas universales de 40 mm de profundidad detrás de mecanismos modernos de perfil delgado. Aun así, en cajas antiguas donde pasan varios cables de derivación o regletas de empalme, cada milímetro cuenta.",
+        "Para ganar espacio sin forzar los cables ni doblar en exceso los bornes de cobre, sustituye las viejas regletas de tornillo por conectores rápidos compactos tipo Wago 221 de 2 o 3 vías y recorta ligeramente el sobrante de cable rígido si es excesivo. Coloca el ZBMINIL2 en posición vertical en el fondo de la caja antes de atornillar el bastidor metálico del interruptor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar el Sonoff ZBMINIL2 Extreme y cuándo buscar otra opción",
+    "paragraphs": [
+      "El Sonoff ZBMINIL2 Extreme es la compra más acertada si quieres domotizar luces ya existentes manteniendo tus interruptores de pared tradicionales (sin que nadie en casa tenga que aprender a usar apps ni deje sin corriente a bombillas inteligentes), no dispones de cable neutro en la caja y ya cuentas con un hub Zigbee o Home Assistant.",
+      "Por el contrario, no compres este módulo si quieres regular la intensidad de la luz (dimming), si necesitas medir el consumo eléctrico en tiempo real o si la carga supera los 6 A (como un radiador eléctrico o un motor de persiana pesado). En el caso de necesitar atenuación sin neutro, deberás mirar opciones como el Shelly Dimmer 2; y si tienes neutro y no quieres usar Zigbee, el Shelly 1 Mini Gen3 es más directo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Sonoff ZBMINIL2 Extreme funciona con bombillas LED regulables o inteligentes?",
+      "answer": "Funciona como interruptor de encendido y apagado (On/Off) para cualquier bombilla LED estándar, dicroica o foco de hasta 6 A (mínimo 3 W). Si lo usas con bombillas inteligentes Wi-Fi o Zigbee, recuerda que si el relé corta la corriente física, la bombilla quedará desconectada hasta que vuelva a activarse."
+    },
+    {
+      "question": "¿Sirve para un circuito conmutado con dos interruptores en un pasillo o dormitorio?",
+      "answer": "Sí, el Sonoff ZBMINIL2 Extreme es compatible con circuitos conmutados de dos interruptores (y cruzamientos). Debes identificar en cuál de las dos cajas está el cable de vuelta directo a la lámpara, instalar ahí el módulo y conectar el cable común del segundo conmutador a los bornes S1 y S2."
+    },
+    {
+      "question": "¿Puedo usarlo directamente con Alexa sin comprar el puente de Sonoff?",
+      "answer": "Solo si tienes un altavoz Amazon Echo con hub Zigbee integrado, como el Echo (4.ª generación, el modelo esférico grande), Echo Studio o Echo Show 10. Si tienes un Echo Dot o Echo Pop estándar, necesitarás obligatoriamente un puente Zigbee como el Sonoff ZBBridge-P."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

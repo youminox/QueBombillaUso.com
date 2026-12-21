@@ -1,0 +1,171 @@
+{
+  "id": 130,
+  "slug": "cuantas-guirnaldas-exterior-se-pueden-empalmar-en-serie",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-solares-y-exterior-jardin",
+  "title": "Cuántas Guirnaldas LED Exterior se Pueden Empalmar sin Fundir el Fusible",
+  "metaDescription": "Cómo calcular la suma máxima de vatios permitida por el cable del fabricante (ej. máx. 400W) y cómo sellar las uniones macho-hembra contra lluvia.",
+  "primaryKeyword": "cuantas guirnaldas luces exterior se pueden conectar",
+  "secondaryKeywords": [
+    "cuantas guirnaldas luces exterior se pueden conectar guia",
+    "cuantas guirnaldas luces exterior se pueden conectar calculo",
+    "cuantas guirnaldas luces exterior se pueden conectar consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Guirnalda LED Exterior (220-240V / 110-127V o Baja Tensión 24V)",
+    "lumensRange": "1W – 2W por bombilla S14/G40 LED",
+    "kelvinRange": "2200K – 2700K (ámbar/cálido terraza)",
+    "criOrIp": "IP65 estanco · Cable H05RN-F / SJTW · Máx. 300W–700W",
+    "keyAlert": "No confundas la capacidad del enchufe de tu casa con el límite de la primera guirnalda: el cable y el fusible del primer tramo marcan el tope máximo."
+  },
+  "amazonBrandsModels": [
+    "Bomcosy Guirnalda Exterior IP65"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1313,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El número de guirnaldas LED de exterior que puedes empalmar en serie depende de la potencia máxima admisible del cable y fusible del primer tramo (habitualmente entre 300W y 700W en modelos de 230V/120V, o un límite fijo de 2–3 tramos en modelos de 24V con transformador). Si cada guirnalda LED de 15 metros consume 15W–25W, en un cable homologado para 400W podrías conectar teóricamente hasta 15 tramos, aunque por caída de tensión y seguridad térmica se recomienda no superar los 60–75 metros continuos.",
+  "comparisonTable": {
+    "caption": "Límites de empalme según el tipo de alimentación de la guirnalda exterior",
+    "headers": [
+      "Sistema de guirnalda",
+      "Consumo típico por 15 m",
+      "Límite habitual fabricante",
+      "Factor que limita el empalme",
+      "Distancia máxima segura"
+    ],
+    "rows": [
+      [
+        "Directa a red (220-240V E27/S14 LED)",
+        "15W – 30W",
+        "400W – 700W totales",
+        "Sección del cable y fusible macho",
+        "Hasta 60–90 metros (4–6 tramos)"
+      ],
+      [
+        "Directa a red (110-127V G40/S14 LED)",
+        "15W – 25W",
+        "300W – 432W totales",
+        "Fusible en clavija (3A–5A)",
+        "Hasta 45–60 metros (3–4 tramos)"
+      ],
+      [
+        "Baja tensión con adaptador (24V DC)",
+        "12W – 18W",
+        "2 a 3 tramos máximo",
+        "Potencia del transformador (24W–36W)",
+        "30–45 metros"
+      ],
+      [
+        "Bombillas incandescentes clásicas",
+        "150W – 250W",
+        "Máx. 2–3 tramos (400W)",
+        "Sobrecalentamiento de cable",
+        "30 metros máximo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bomcosy Guirnalda Luces Exterior IP65 (15m / 30m)",
+      "badge": "Estándar Empalmable para Terraza",
+      "bestFor": "Pérgolas, patios y jardines que requieren conectar varios tramos continuos bajo lluvia",
+      "powerAndLumens": "1W por bombilla LED S14 (15W por cada tramo de 15 m)",
+      "kelvinAndCri": "2200K – 2700K blanco muy cálido · CRI ≥ 80",
+      "protocolOrSocket": "Enchufe directo a red + Conector roscado IP65 (máx. 400W–700W)",
+      "priceRange": "26–42 € / $ (según longitud)",
+      "keySpecs": [
+        "Bombillas LED S14 irrompibles de policarbonato (1W c/u)",
+        "Conector final hembra con tapón roscado y junta tórica estanca",
+        "Cable grueso engomado resistente a radiación UV y heladas",
+        "Permite empalmar múltiples tramos respetando el límite de vatios"
+      ],
+      "pros": [
+        "Consumo bajísimo (15W–20W por tramo) que permite cubrir grandes perímetros",
+        "Si una bombilla se funde o rompe, el resto sigue funcionando (conexión en paralelo)",
+        "Juntas de goma en cada portalámparas para resistir lluvia directa"
+      ],
+      "cons": [
+        "En versiones de 24V (baja tensión) el transformador incluido limita el empalme a menos metros que la versión 230V",
+        "Conviene usar cable guía de acero si se tiende al aire en vanos de más de 5 metros"
+      ],
+      "analysis": "Las guirnaldas Bomcosy con bombillas S14 irrompibles son un buen ejemplo de cómo cambia el cálculo al pasar de incandescente a LED. Mientras una guirnalda tradicional de 15 bombillas de 11W consumía 165W (permitiendo conectar apenas dos tramos en un cable de 400W), cada bombilla LED S14 de Bomcosy consume solo 1W. Esto deja el consumo total de un tramo de 15 metros en unos 15W, permitiendo empalmar varios tramos con total holgura térmica siempre que se asegure la estanqueidad del conector intermedio y se respete la capacidad de la versión (red directa frente a adaptador de 24V).",
+      "queryES": "Bomcosy guirnalda exterior IP65 empalmable",
+      "queryUS": "Bomcosy outdoor string lights IP65 connectable"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo calcular el número máximo de guirnaldas paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las guirnaldas se conecten una detrás de otra formando una línea continua (lo que coloquialmente llamamos 'en serie'), eléctricamente sus bombillas están conectadas en paralelo. Esto significa que toda la corriente que consumen la segunda, tercera y cuarta guirnalda tiene que circular íntegra a través de los dos hilos de cobre del primer cable y de la primera clavija.",
+        "Para saber cuántas puedes unir sin riesgo de fundir el fusible de la clavija o recalentar el cable, busca la etiqueta adherida cerca del enchufe de la primera guirnalda. Si indica 'Máx. 432W' (típico en redes de 120V con fusible de 3,6A–5A) o 'Máx. 700W' (habitual en cable grueso de 230V), divide esa cifra entre el consumo real de cada tramo. Por ejemplo, si cada guirnalda de 15 metros tiene 15 bombillas LED de 2W (30W por tramo), 400W ÷ 30W = 13 tramos teóricos. Sin embargo, si cambias alguna bombilla por una incandescente de 25W o mezclas tramos antiguos, el cálculo cambia radicalmente."
+      ],
+      "bullets": [
+        "En modelos con transformador de 24V CC en el enchufe: el límite no lo pone el cable, sino la potencia del adaptador (por ejemplo, 24W o 36W). Si el tramo consume 12W y el transformador es de 24W, solo puedes conectar 2 guirnaldas.",
+        "No mezcles nunca guirnaldas de 24V con tramos de conexión directa a 230V/120V (tienen conectores distintos por seguridad)."
+      ]
+    },
+    {
+      "heading": "Por qué no conviene superar los 60–75 metros aunque sobren vatios",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las matemáticas de vatios permitan empalmar diez guirnaldas LED de 15 metros (150 metros lineales), en la práctica aparecen dos problemas físicos: la caída de tensión en los extremos —especialmente en sistemas de 24V o cable fino de 0,75 mm²— y la resistencia mecánica de las uniones.",
+        "A partir de cuatro o cinco tramos seguidos (60–75 metros), es mucho más seguro y limpio sacar una toma en 'T' estanca desde un punto central o usar dos circuitos independientes conectados al mismo enchufe exterior mediante una base múltiple IP65. Además, recuerda que el peso de 60 metros de cable colgando al viento exige tender previamente un cable fiador de acero inoxidable para no tensar los empalmes eléctricos."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica exterior",
+        "text": "Cualquier circuito de guirnaldas en jardín o terraza debe estar protegido en el cuadro eléctrico por un interruptor diferencial de alta sensibilidad (30 mA)."
+      }
+    },
+    {
+      "heading": "Cómo sellar los empalmes macho-hembra y el tapón final contra lluvia",
+      "level": 2,
+      "paragraphs": [
+        "El 95% de los disparos del diferencial en días de tormenta no ocurren en las bombillas, sino en la unión intermedia entre dos guirnaldas o en el conector hembra final dejado abierto en el extremo. Antes de enroscar dos tramos, comprueba que la junta tórica de goma (O-ring) está bien asentada en su ranura y aprieta la rosca exterior hasta el tope sin forzar el plástico.",
+        "Si la unión queda colgada en horizontal expuesta a lluvia directa, protégela con una funda termorretráctil con adhesivo interior, una caja estanca pasacables IP65 o cinta autovulcanizable. Y en la última guirnalda de la línea, no olvides roscar firmemente el tapón ciego que incluye el fabricante en el extremo hembra: dejarlo abierto permite la entrada de humedad y provoca cortocircuitos al instante."
+      ],
+      "bullets": [
+        "Orienta los conectores ligeramente hacia abajo para crear un 'bucle de goteo' que impida que el agua resbale por el cable hacia la rosca.",
+        "Comprueba cada temporada que ninguna bombilla falte en su casquillo; un casquillo E27/E12 vacío hacia arriba se llena de agua como un vaso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido antes de ampliar tus guirnaldas",
+    "paragraphs": [
+      "Lee siempre la etiqueta del enchufe de tu primera guirnalda para confirmar si funciona a tensión de red directa (230V / 120V) o mediante transformador de 24V, y anota los vatios máximos permitidos. Suma el consumo real de todas las bombillas que vas a colgar dejando al menos un 20% de margen de seguridad.",
+      "Por último, asegúrate de comprar el tramo de ampliación de la misma marca y serie: aunque parezcan iguales, muchos fabricantes cambian el paso de rosca o la polaridad de sus conectores impermeables propietarios."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas guirnaldas de 15 metros puedo conectar seguidas?",
+      "answer": "En guirnaldas LED conectadas directamente a red (220–240V o 120V), lo habitual es poder unir entre 4 y 6 tramos (60 a 90 metros) sin superar el límite de 400W–700W ni sufrir caídas de tensión. En modelos de 24V con transformador, el límite suele ser de solo 2 o 3 tramos."
+    },
+    {
+      "question": "¿Qué pasa si supero los vatios máximos al empalmar guirnaldas?",
+      "answer": "Si la clavija incorpora fusible (obligatorio en muchos modelos de 120V y enchufes tipo UK), el fusible se fundirá al instante para proteger el cable. En cables sin fusible en clavija, el primer tramo se recalentará progresivamente pudiendo derretir el aislamiento y provocar un cortocircuito."
+    },
+    {
+      "question": "¿Puedo cambiar las bombillas por otras de más vatios en una guirnalda empalmada?",
+      "answer": "Sí, siempre que la suma total de vatios de todas las bombillas conectadas en la línea no exceda la potencia máxima indicada en el cable de la primera guirnalda ni el límite por portalámparas (normalmente 10W–15W máx. por casquillo)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-focos-solares-exterior-sensor-movimiento",
+    "mejores-guirnaldas-luces-exterior-ip65-terraza",
+    "mejores-proyectores-led-exterior-cableados-ip66",
+    "mejores-luces-solares-jardin-caminos-vallas"
+  ]
+}

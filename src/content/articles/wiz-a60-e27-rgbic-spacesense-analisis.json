@@ -1,0 +1,217 @@
+{
+  "id": 295,
+  "slug": "wiz-a60-e27-rgbic-spacesense-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bombillas-e-iluminacion-inteligente",
+  "title": "WiZ A60 E27 Color con SpaceSense: Análisis Real Sin Puente",
+  "metaDescription": "Evaluamos la bombilla inteligente WiZ de Signify: calidad de luz circadiana, función SpaceSense que detecta movimiento por Wi-Fi y comparativa con Tapo.",
+  "primaryKeyword": "wiz a60 e27 opiniones spacesense",
+  "secondaryKeywords": [
+    "wiz a60 e27 opiniones spacesense amazon",
+    "wiz a60 e27 opiniones spacesense opiniones",
+    "wiz a60 e27 opiniones spacesense especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "WiZ A60 E27 Color",
+    "TP-Link Tapo L535E Matter",
+    "Philips Hue White & Color"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "E27 (220-240V) / E26 (120V América)",
+    "lumensRange": "806 lm (versión estándar) · hasta 1521 lm en A67",
+    "kelvinRange": "2200K – 6500K + 16M colores",
+    "criOrIp": "CRI ≥ 90 · IP20 (interior)",
+    "keyAlert": "SpaceSense requiere al menos 2 dispositivos WiZ en la misma habitación separados entre 2 y 5 metros; con una sola bombilla no detecta movimiento."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "9 min de lectura",
+  "wordCount": 1864,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La bombilla WiZ A60 E27 Color de Signify ofrece 806 lúmenes con 8 W (100,7 lm/W), un excelente CRI ≥ 90, compatibilidad Matter sin puente y la función SpaceSense, que detecta movimiento analizando alteraciones en la señal Wi-Fi entre dos o más bombillas. Es la mejor opción Wi-Fi por calidad de luz y ritmos circadianos, superando a Tapo en reproducción cromática aunque con un precio algo mayor.",
+  "comparisonTable": {
+    "caption": "WiZ A60 E27 Color frente a TP-Link Tapo L535E Matter y Philips Hue White & Color",
+    "headers": [
+      "Modelo",
+      "Flujo y consumo",
+      "Calidad de luz (CRI)",
+      "Protocolo y Hub",
+      "Función diferencial"
+    ],
+    "rows": [
+      [
+        "WiZ A60 E27 Color (Matter)",
+        "806 lm · 8 W (100,7 lm/W)",
+        "2200K–6500K + RGB · CRI ≥ 90",
+        "Wi-Fi 2,4 GHz + Matter (sin hub)",
+        "SpaceSense (detección por Wi-Fi)"
+      ],
+      [
+        "TP-Link Tapo L535E Matter",
+        "1055 lm · 8,6 W (122,6 lm/W)",
+        "2500K–6500K + RGB · CRI ≥ 80",
+        "Wi-Fi 2,4 GHz + Matter (sin hub)",
+        "Mayor flujo (1055 lm) y menor precio"
+      ],
+      [
+        "Philips Hue White & Color 1100",
+        "1055–1100 lm · 9,5 W",
+        "2000K–6500K + RGB · CRI > 80–90",
+        "Zigbee + Bluetooth (Bridge opcional)",
+        "Regulación ultra baja (< 1%) y Hue Sync"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WiZ A60 E27 Color (Compatible con Matter y SpaceSense)",
+      "badge": "Modelo Analizado",
+      "bestFor": "Salones, pasillos y dormitorios que buscan CRI 90, Matter y automatización sin sensores PIR",
+      "powerAndLumens": "8 W · 806 lm (100,7 lm/W)",
+      "kelvinAndCri": "2200K–6500K + RGB · CRI ≥ 90",
+      "protocolOrSocket": "E27 (220-240V) · Wi-Fi 2,4 GHz + Bluetooth + Matter",
+      "priceRange": "13–17 € / $",
+      "keySpecs": [
+        "Índice de reproducción cromática CRI ≥ 90 certificado por Signify",
+        "Detección de movimiento SpaceSense sin sensores infrarrojos adicionales",
+        "Certificación Matter sobre Wi-Fi para Apple Home, Alexa, Google y SmartThings",
+        "Modo Ritmo Circadiano automático que adapta Kelvin y brillo según la hora"
+      ],
+      "pros": [
+        "Fidelidad cromática CRI 90 muy superior a la media de bombillas Wi-Fi económicas",
+        "SpaceSense funciona sorprendentemente bien en pasillos y salones con 2+ bombillas",
+        "Control local rápido vía Matter sin necesidad de comprar ningún puente"
+      ],
+      "cons": [
+        "SpaceSense no funciona si solo instalas una bombilla en la estancia",
+        "Flujo de 806 lm superado por rivales recientes de 1055 lm como la Tapo L535E"
+      ],
+      "analysis": "La WiZ A60 E27 Color se ha posicionado como la puerta de entrada seria de Signify (propietaria también de Philips Hue) para quienes no desean instalar un puente Zigbee en el router. Su principal baza frente a bombillas Wi-Fi más baratas es la calidad fotométrica: ofrece un CRI ≥ 90 real, lo que significa que los rojos, tonos de piel y maderas naturales se ven vivos y precisos, sin el tinte apagado típico de los diodos CRI 80. Su consumo de 8 W para entregar 806 lúmenes mantiene una buena eficacia de 100,7 lm/W y una vida útil de 25.000 horas. En el apartado inteligente, las unidades actuales integran Matter de fábrica, permitiendo enlazarlas con Apple HomeKit, Alexa o Google Home en segundos. Por su parte, SpaceSense convierte un par de bombillas en un detector de presencia invisible: al analizar microvariaciones en las ondas Wi-Fi cuando alguien entra en la sala, enciende la luz automáticamente sin tener que pegar sensores en la pared.",
+      "queryES": "WiZ bombilla LED A60 E27 Color Matter",
+      "queryUS": "WiZ A19 E26 Color Matter Smart Bulb"
+    },
+    {
+      "name": "TP-Link Tapo L535E (Matter, 1055 lm)",
+      "badge": "Más Potencia por Euro",
+      "bestFor": "Estancias que necesitan más brillo (1055 lm) con compatibilidad Matter económica",
+      "powerAndLumens": "8,6 W · 1055 lm (122,6 lm/W)",
+      "kelvinAndCri": "2500K–6500K + RGB · CRI ≥ 80",
+      "protocolOrSocket": "E27 · Wi-Fi 2,4 GHz + Matter",
+      "priceRange": "11–14 € / $",
+      "keySpecs": [
+        "1055 lúmenes reales (equivalente a 75 W incandescentes) con solo 8,6 W",
+        "Certificación Matter compatible con los principales ecosistemas",
+        "Estadísticas de consumo energético en la app Tapo",
+        "Ajuste fino de estado tras corte de corriente"
+      ],
+      "pros": [
+        "249 lúmenes más de flujo máximo que la WiZ A60",
+        "Mayor eficacia energética (122,6 lm/W)",
+        "Precio habitualmente 2 o 3 euros inferior por unidad"
+      ],
+      "cons": [
+        "CRI ≥ 80 inferior al CRI 90 de WiZ",
+        "No incluye detección de movimiento por Wi-Fi tipo SpaceSense"
+      ],
+      "analysis": "Si comparamos la WiZ A60 directamente con la TP-Link Tapo L535E, la batalla se resume en calidad de luz frente a potencia bruta. La Tapo L535E también incluye certificación Matter y control local sin hub, pero sube hasta los 1055 lúmenes con apenas 8,6 W de consumo. Esa diferencia la hace más adecuada para habitaciones grandes con un único punto de luz en el techo donde 806 lúmenes pueden quedarse algo justos. No obstante, Tapo mantiene un CRI ≥ 80 y carece de tecnología equivalente a SpaceSense o a los modos circadianos tan pulidos de la app WiZ V2.",
+      "queryES": "TP-Link Tapo L535E Matter E27",
+      "queryUS": "TP-Link Tapo L535E Matter Smart Bulb"
+    },
+    {
+      "name": "Philips Hue White & Color Ambiance (1100 lm)",
+      "badge": "Referencia Domótica",
+      "bestFor": "Instalaciones grandes de más de 15 bombillas que exigen Zigbee y latencia cero",
+      "powerAndLumens": "9,5 W · 1055–1100 lm (115 lm/W)",
+      "kelvinAndCri": "2000K–6500K + RGB · CRI > 80–90",
+      "protocolOrSocket": "E27 · Zigbee + Bluetooth (Hue Bridge opcional)",
+      "priceRange": "45–55 € / $",
+      "keySpecs": [
+        "Malla Zigbee robusta que no satura la red Wi-Fi doméstica",
+        "Regulación de brillo ultrabaja hasta el 0,2 % sin parpadeos",
+        "Sincronización con TV, música y juegos mediante Hue Sync",
+        "Amplísimo catálogo de interruptores inalámbricos y sensores físicos"
+      ],
+      "pros": [
+        "Fiabilidad y velocidad de respuesta insuperables con Hue Bridge",
+        "Transiciones suaves y atenuación mínima real mucho más baja que WiZ",
+        "No depende de la estabilidad del router Wi-Fi"
+      ],
+      "cons": [
+        "Cuesta más del triple que una bombilla WiZ A60",
+        "Para desbloquear todas sus funciones requiere comprar el Hue Bridge"
+      ],
+      "analysis": "Al compartir matriz en Signify, es inevitable comparar la WiZ A60 con su hermana mayor Philips Hue White & Color. Hue triplica el precio, pero lo justifica en dos terrenos donde WiZ no llega: la malla Zigbee (fundamental cuando instalas 20 o 30 puntos de luz y no quieres congestionar el Wi-Fi) y la electrónica de regulación profunda, capaz de bajar la intensidad por debajo del 1 % real para luz nocturna sin saltos. Si solo vas a equipar un dormitorio o el salón con 2 a 6 bombillas, WiZ ofrece el 85 % de la experiencia luminosa por una fracción del coste.",
+      "queryES": "Philips Hue White and Color E27 1100 lm",
+      "queryUS": "Philips Hue White and Color A19 1100 lm"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona SpaceSense en la práctica y sus requisitos reales",
+      "level": 2,
+      "paragraphs": [
+        "SpaceSense es la función estrella que diferencia a las bombillas WiZ de cualquier otra alternativa Wi-Fi en Amazon. En lugar de utilizar un sensor infrarrojo (PIR) o de microondas adicional, las bombillas miden continuamente la intensidad de la señal Wi-Fi (RSSI) entre ellas. Cuando una persona camina por la habitación, su cuerpo absorbe y refleja parte de esas ondas de 2,4 GHz, generando una alteración que el algoritmo de WiZ interpreta como presencia para encender las luces.",
+        "Para que SpaceSense funcione sin falsos positivos ni zonas muertas, existen reglas físicas estrictas. Necesitas al menos dos productos WiZ compatibles (pueden ser dos bombillas, o una bombilla y un enchufe inteligente WiZ) en la misma habitación de la app, colocados a una distancia de entre 2 y 5 metros entre sí. Desde la aplicación WiZ V2 puedes calibrar la sensibilidad en una escala de 1 a 9: esto es vital si tienes mascotas como perros o gatos, ya que una sensibilidad alta disparará la luz cuando pase tu mascota, mientras que un ajuste medio-bajo filtra objetos pequeños."
+      ],
+      "bullets": [
+        "Funciona únicamente en la banda de 2,4 GHz y con firmware actualizado de WiZ.",
+        "No requiere que el router tenga funciones especiales, solo estabilidad de señal.",
+        "Puedes programar horarios para que SpaceSense solo actúe de noche o al atardecer."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "En pasillos largos o recibidores, coloca una bombilla WiZ en cada extremo (separadas unos 3-4 metros) para crear una barrera invisible perfecta. Si las pones juntas dentro de una misma lámpara de doble casquillo, SpaceSense no tendrá suficiente separación espacial para detectar cambios."
+      }
+    },
+    {
+      "heading": "Calidad fotométrica: CRI ≥ 90 y ritmos circadianos",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de los colores RGB para ver películas o crear ambiente, una bombilla de uso diario pasa el 90 % del tiempo emitiendo luz blanca. Aquí es donde el CRI ≥ 90 de la WiZ A60 marca una diferencia palpable frente a modelos económicos de Xiaomi o Tapo. Un índice de reproducción cromática alto evita que los tonos cálidos pierdan matices y reduce la sensación de luz artificial plana.",
+        "La app WiZ V2 complementa este hardware con el modo Ritmo Circadiano, uno de los más sencillos y efectivos del mercado. Tras activarlo en una habitación, la bombilla arranca por la mañana con un blanco neutro-frío energizante cercano a los 4500K–5000K, alcanza su pico de claridad al mediodía y desciende progresivamente hacia 2200K–2700K al caer la tarde. Además, la función WiZclick permite asignar dos escenas distintas al interruptor físico de la pared: un clic rápido enciende luz funcional de día y un doble clic rápido (apagar y encender en menos de un segundo) activa luz nocturna tenue."
+      ]
+    },
+    {
+      "heading": "Matter sin puente e integración eléctrica (220-240V vs 110-127V)",
+      "level": 2,
+      "paragraphs": [
+        "Las unidades actuales de la WiZ A60 E27 llevan el logotipo de Matter impreso en la caja. Gracias a ello, puedes escanear el código Matter directamente desde Apple Home, Google Home o Alexa para tener control local rápido sin depender de servidores externos de la nube. Conviene recordar que las bombillas WiZ más antiguas (anteriores a 2023) no recibieron actualización a Matter por limitaciones de memoria flash, así que revisa que el anuncio especifique compatibilidad Matter.",
+        "En cuanto a compatibilidad eléctrica, la variante europea A60 E27 trabaja a 220-240V ~ 50/60Hz (apta para España, Argentina, Chile y Perú), mientras que en México, Colombia o Estados Unidos se comercializa bajo formato A19 con casquillo E26 a 120V ~ 60Hz. En ambos casos, su consumo en reposo conectado al Wi-Fi se sitúa en torno a 0,4 W."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Para quién merece la pena la WiZ A60 E27 Color",
+    "paragraphs": [
+      "La WiZ A60 E27 Color es la compra más equilibrada si buscas entre 2 y 10 bombillas inteligentes de buena calidad cromática sin gastar lo que cuesta un ecosistema Philips Hue. Su CRI ≥ 90, el modo WiZclick para seguir usando el interruptor de pared tradicional con dos escenas, y la integración Matter la sitúan por encima de las opciones puramente baratas.",
+      "Si necesitas iluminar una estancia amplia con un solo casquillo y 806 lúmenes te parecen escasos, ten en cuenta que WiZ también comercializa la versión A67 de 1521 lúmenes (13 W, equivalente a 100 W incandescentes) con las mismas prestaciones de color y SpaceSense, aunque con un bulbo ligeramente más ancho que conviene medir antes si va dentro de una tulipa estrecha."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito el mando WiZmote o un puente para usar SpaceSense?",
+      "answer": "No necesitas puente ni el mando WiZmote. SpaceSense funciona únicamente con al menos dos bombillas o dispositivos WiZ compatibles conectados a la misma red Wi-Fi de 2,4 GHz. El WiZmote es un accesorio opcional muy práctico si quieres un control físico rápido sin sacar el móvil."
+    },
+    {
+      "question": "¿Las bombillas WiZ son compatibles con la app de Philips Hue?",
+      "answer": "No. Aunque ambas marcas pertenecen a Signify, Philips Hue utiliza Zigbee + Hue Bridge y WiZ funciona por Wi-Fi/Matter. Cada marca tiene su propia aplicación y no se pueden mezclar dentro de la app Philips Hue, aunque sí puedes controlar ambas juntas desde Apple Home, Alexa o Google Home."
+    },
+    {
+      "question": "¿Qué pasa con SpaceSense si tengo perro o gato en casa?",
+      "answer": "En la configuración de SpaceSense dentro de la app WiZ V2 puedes ajustar la sensibilidad del sistema (niveles 1 a 9). Bajando la sensibilidad a niveles medios o bajos (entre 2 y 4), el algoritmo ignora movimientos pequeños a ras de suelo y solo activa las luces ante el desplazamiento de una persona."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-inteligentes-calidad-precio",
+    "mejores-interruptores-inteligentes-sin-neutro",
+    "philips-hue-vs-tp-link-tapo",
+    "tp-link-tapo-l530e-vs-tapo-l535e-matter"
+  ]
+}

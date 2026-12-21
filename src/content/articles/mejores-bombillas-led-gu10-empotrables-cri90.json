@@ -1,0 +1,256 @@
+{
+  "id": 2,
+  "slug": "mejores-bombillas-led-gu10-empotrables-cri90",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Mejores Bombillas LED GU10 Empotrables: Regulables y CRI 90+",
+  "metaDescription": "Comparamos los mejores focos LED GU10 de 230V para ojos de buey en cocina, baño y salón por ángulo de apertura (36° a 120°), lúmenes y durabilidad.",
+  "primaryKeyword": "mejores bombillas led gu10",
+  "secondaryKeywords": [
+    "mejores bombillas led gu10 amazon",
+    "mejores bombillas led gu10 opiniones",
+    "mejores bombillas led gu10 especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Philips Master LEDspot ExpertColor GU10",
+    "Philips CorePro LEDspot GU10 5W",
+    "OSRAM Parathom GU10 Regulable",
+    "V-TAC GU10 Samsung Chip 6.5W"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "GU10 (220-240V AC · Bi-pin giro)",
+    "lumensRange": "355 – 600 lm",
+    "kelvinRange": "2700K – 4000K",
+    "criOrIp": "CRI 80 – 97 · IP20 (foco)",
+    "keyAlert": "Comprueba el ángulo de haz (36° focal vs 110°-120° general) y si tu regulador es compatible con LED."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "10 min de lectura",
+  "wordCount": 1986,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-bombillas-led-gu10-empotrables-cri90.webp",
+  "imageAlt": "Focos LED empotrables GU10 instalados en falso techo blanco proyectando haces de luz neutra 4000K sobre una encimera de cocina",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El mejor foco LED GU10 para salones, cocinas de diseño y zonas donde importa la fidelidad cromática es el Philips Master LEDspot ExpertColor (CRI 97 y regulación profunda). Para iluminar habitaciones completas en packs económicos con excelente fiabilidad, el Philips CorePro LEDspot de 5W (36° o 120°) y el V-TAC con chip Samsung de 6.5W (550-600 lm) ofrecen el mayor rendimiento por euro.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores focos LED GU10 empotrables en Amazon",
+    "headers": [
+      "Modelo",
+      "Potencia y Flujo",
+      "Ángulo de Haz",
+      "CRI y Regulación",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Philips Master ExpertColor",
+        "5.5W · 355–380 lm",
+        "25° / 36° / 60°",
+        "CRI 97 · Regulable",
+        "Salones, cuadros, cocinas de autor"
+      ],
+      [
+        "Philips CorePro LEDspot 5W",
+        "4.6W–5W · 355–390 lm",
+        "36° (focal)",
+        "CRI 80 · No regulable",
+        "Pasillos, baños y focos estándar"
+      ],
+      [
+        "OSRAM Parathom GU10 Dim",
+        "4.5W · 350 lm",
+        "36°",
+        "CRI 90 · Regulable",
+        "Comedores y dormitorios con dimmer"
+      ],
+      [
+        "V-TAC GU10 Samsung Chip",
+        "6.5W · 550–600 lm",
+        "110°–120°",
+        "CRI 80 · No regulable",
+        "Iluminación general amplia en techos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Master LEDspot ExpertColor GU10",
+      "badge": "Máxima Fidelidad (CRI 97)",
+      "bestFor": "Salones, comedores, vitrinas y cocinas donde los colores reales importan",
+      "powerAndLumens": "5.5W · 355–380 lm (68 lm/W)",
+      "kelvinAndCri": "2700K / 3000K / 4000K · CRI 97",
+      "protocolOrSocket": "GU10 · 220-240V AC · Regulable",
+      "priceRange": "12–16 € / $ (unidad)",
+      "keySpecs": [
+        "Índice de reproducción cromática CRI 97 (R9 > 80)",
+        "Regulación profunda suave hasta el 10 % sin parpadeo",
+        "Vida útil profesional de 40.000 horas",
+        "Óptica de lente personalizada en 25°, 36° o 60°"
+      ],
+      "pros": [
+        "Los tonos de madera, alimentos y tejidos se ven idénticos a un halógeno",
+        "Sin bordes amarillentos ni halos sucios en el cono de luz",
+        "Construcción térmica sólida apta para funcionamiento prolongado"
+      ],
+      "cons": [
+        "Precio muy superior al de focos residenciales básicos",
+        "Menor flujo total (355-380 lm) que focos de apertura ancha de 120°"
+      ],
+      "analysis": "La gama Philips Master LEDspot ExpertColor representa el estándar profesional para sustituir antiguos focos halógenos dicróicos de 50W en falso techo. Su mayor virtud no son los lúmenes brutos, sino la calidad espectral: un CRI 97 con un valor R9 elevado que devuelve la viveza a los rojos, maderas cálidas, obras de arte y alimentos en la encimera de la cocina. Frente a los LED económicos con CRI 80 que apagan los tonos piel o verdosos, la diferencia al encender un ExpertColor es inmediata. Incorpora además un driver de regulación compatible con la mayoría de dimmers de corte de fase (trailing edge) y ofrece una vida útil de 40.000 horas, duplicando la longevidad de los modelos domésticos.",
+      "queryES": "Philips Master LEDspot ExpertColor GU10 5.5W CRI 97",
+      "queryUS": "Philips Master LEDspot ExpertColor GU10 dimmable"
+    },
+    {
+      "name": "Philips CorePro LEDspot GU10 5W",
+      "badge": "Mejor Estándar Calidad-Precio",
+      "bestFor": "Renovar ojos de buey en pasillos, baños y dormitorios sin dimmer",
+      "powerAndLumens": "4.6W–5W · 355–390 lm (78 lm/W)",
+      "kelvinAndCri": "2700K / 3000K / 4000K · CRI ≥ 80",
+      "protocolOrSocket": "GU10 · 220-240V AC · No regulable",
+      "priceRange": "15–22 € (pack de 10 uds)",
+      "keySpecs": [
+        "Equivalente directo a halógeno de 50W con 90 % menos consumo",
+        "Óptica de 36° con lente prismática limpia",
+        "Medidas estándar PAR16 (50 x 54 mm) compatibles con cualquier aro",
+        "Vida útil de 15.000 horas"
+      ],
+      "pros": [
+        "Coste muy bajo por foco comprando cajas de 6 o 10 unidades",
+        "Encaja sin roces en aros empotrables estrechos y ojos de buey IP65",
+        "Control estricto del tono Kelvin entre lotes"
+      ],
+      "cons": [
+        "No permite regulación con dimmer de pared",
+        "Haz de 36° concentrado: requiere suficiente densidad de focos en techo"
+      ],
+      "analysis": "Cuando necesitas reemplazar diez o veinte dicroicas en un piso completo sin gastar cientos de euros, el Philips CorePro LEDspot GU10 de 4.6W-5W es la referencia más equilibrada del mercado. Mantiene exactamente las cotas físicas de un foco halógeno PAR16 (50 mm de diámetro por 54 mm de profundidad), por lo que entra sin problemas en aros empotrables antiguos o porta-lámparas estancos IP44/IP65 de cuarto de baño. Su haz de 36° proyecta una luz limpia sobre zonas concretas —como el espejo del lavabo, la encimera o un pasillo— evitando el deslumbramiento lateral gracias a su lente prismática hundida.",
+      "queryES": "Philips CorePro LEDspot GU10 4.6W 5W pack",
+      "queryUS": "Philips CorePro LEDspot GU10 50W equivalent pack"
+    },
+    {
+      "name": "OSRAM Parathom GU10 Regulable",
+      "badge": "Mejor Dimmable CRI 90",
+      "bestFor": "Salones y dormitorios con regulador de intensidad instalado",
+      "powerAndLumens": "4.5W · 350 lm (78 lm/W)",
+      "kelvinAndCri": "2700K / 3000K / 4000K · CRI ≥ 90",
+      "protocolOrSocket": "GU10 · 220-240V AC · Regulable",
+      "priceRange": "7–10 € / $ (unidad)",
+      "keySpecs": [
+        "Índice cromático CRI 90 a precio intermedio",
+        "Compatible con amplia lista de reguladores de pared europeos",
+        "Cuerpo de cristal frontal de estética halógena",
+        "Vida útil de 25.000 horas y 100.000 ciclos"
+      ],
+      "pros": [
+        "Equilibrio óptimo entre alto CRI (90) y precio por foco",
+        "Regulación estable sin zumbido eléctrico en cajas empotradas",
+        "Acabado en cristal muy cuidado incluso con la luz apagada"
+      ],
+      "cons": [
+        "En dimmers antiguos de bobina para halógenos puede tener un mínimo alto",
+        "Flujo de 350 lm algo justo en techos superiores a 3 metros"
+      ],
+      "analysis": "La serie OSRAM Parathom PRO/ADV GU10 Regulable ocupa el punto dulce entre los focos básicos de CRI 80 y la gama profesional ExpertColor. Con un CRI ≥ 90 y cuerpo de vidrio facetado que imita fielmente la estética de los antiguos focos halógenos, aporta una luz rica y natural en estancias de convivencia. Su electrónica soporta hasta 100.000 conmutaciones y regula de manera progresiva cuando se empareja con reguladores LED modernos de corte descendente (RC). Es una opción muy sólida para salones con dos circuitos de techo o dormitorios donde se busca bajar la intensidad al 20 % por la noche.",
+      "queryES": "OSRAM Parathom GU10 regulable CRI 90",
+      "queryUS": "OSRAM Ledvance GU10 dimmable CRI 90"
+    },
+    {
+      "name": "V-TAC GU10 Samsung Chip 6.5W",
+      "badge": "Más Potente y Apertura 110°",
+      "bestFor": "Iluminación general de cocinas y habitaciones con pocos focos",
+      "powerAndLumens": "6.5W · 550–600 lm (92 lm/W)",
+      "kelvinAndCri": "3000K / 4000K / 6400K · CRI ≥ 80",
+      "protocolOrSocket": "GU10 · 220-240V AC · No regulable",
+      "priceRange": "14–19 € (pack de 5 o 10 uds)",
+      "keySpecs": [
+        "Diodos SMD fabricados por Samsung de alta eficiencia",
+        "Ángulo de apertura amplio de 110°–120°",
+        "Garantía extendida del fabricante (hasta 5 años según serie)",
+        "Flujo elevado de hasta 600 lúmenes por foco"
+      ],
+      "pros": [
+        "Cubre mucha más superficie con menos puntos empotrados en el techo",
+        "Excelente relación lúmenes/euro en formato multipack",
+        "Menor caída de flujo luminoso tras miles de horas gracias al chip Samsung"
+      ],
+      "cons": [
+        "Al abrir a 110° produce mayor deslumbramiento si miras hacia el techo",
+        "No es regulable y tiene acabado opal plástico en lugar de lente facetada"
+      ],
+      "analysis": "No todos los techos están diseñados con una cuadrícula densa de focos. Cuando una cocina de 10 m² solo tiene cuatro ojos de buey, montar bombillas GU10 de 36° deja zonas oscuras en las paredes y sombras duras en la encimera. El foco V-TAC de 6.5W con chip Samsung resuelve ese problema entregando entre 550 y 600 lúmenes reales con una apertura de 110° a 120°. En lugar de un cono estrecho, baña toda la estancia de manera uniforme como un pequeño downlight. Además, los diodos Samsung mantienen una degradación térmica muy controlada y el fabricante respalda esta línea con garantías ampliadas frente a marcas blancas genéricas.",
+      "queryES": "V-TAC GU10 Samsung Chip 6.5W 600 lm",
+      "queryUS": "V-TAC GU10 LED 6.5W Samsung Chip"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Ángulo de apertura en GU10: 36° focal vs 110° iluminación general",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comprar bombillas GU10 por internet es fijarse solo en los lúmenes y olvidar el ángulo de apertura del haz. Un foco de 380 lúmenes a 36° concentra toda la energía en un cono estrecho, generando una iluminancia (lux) muy alta justo debajo —perfecta para resaltar una mesa, un cuadro o la zona de cocción— pero dejando las esquinas de la habitación en penumbra si los focos están separados más de 1,5 metros.",
+        "Por el contrario, un foco GU10 con difusor amplio de 100° a 120° reparte la luz lateralmente, suavizando las sombras en paredes y techos. Como criterio de instalador: usa 36° o 40° en pasillos estrechos, iluminación de acento o techos con muchos focos separados entre 80 y 110 cm; elige 100°–120° cuando tengas pocos puntos de luz en la estancia y necesites luz ambiental homogénea."
+      ],
+      "bullets": [
+        "24°–36° (Spot): iluminación de acento, vitrinas, cuadros y zonas de encimera.",
+        "60° (Flood): equilibrio ideal para salones y dormitorios con altura estándar (2,5 m).",
+        "110°–120° (Wide Flood): iluminación general uniforme en cocinas o baños con pocos focos."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si instalas focos GU10 dentro de la zona de ducha o sobre la bañera, la protección frente al agua (IP44 o IP65) la aporta el aro empotrable estanco con cristal protector, no la bombilla GU10 en sí."
+      }
+    },
+    {
+      "heading": "Por qué el CRI 90+ marca la diferencia en cocina y baño",
+      "level": 2,
+      "paragraphs": [
+        "El índice de reproducción cromática (CRI o Ra) mide del 0 al 100 la capacidad de una fuente de luz para mostrar los colores reales de los objetos comparados con la luz natural. La mayoría de focos GU10 económicos se quedan en CRI 80, suficiente para zonas de paso, pero deficiente cuando evaluamos tonos sutiles. Con un CRI bajo, la carne o las verduras frescas en la cocina adquieren un aspecto apagado y el maquillaje frente al espejo del baño puede verse distinto al salir a la calle.",
+        "Invertir en focos GU10 con CRI 90 o CRI 97 (como Philips ExpertColor u OSRAM Parathom) añade un componente espectral rojo (índice R9) mucho más completo. Además de mejorar la estética de la vivienda, reduce la fatiga visual en estancias donde realizas tareas de precisión."
+      ]
+    },
+    {
+      "heading": "Compatibilidad con reguladores (dimmers) y tamaño en falsos techos",
+      "level": 2,
+      "paragraphs": [
+        "Si tu vivienda tenía reguladores rotativos antiguos pensados para halógenos de 50W, es muy probable que al sustituirlos por LED GU10 regulables aparezcan parpadeos, zumbidos o que las luces no lleguen a apagarse del todo. Esto ocurre porque los dimmers tradicionales exigen una carga mínima de 20W a 40W para operar establemente, mientras que cuatro focos LED suman apenas 20W. La solución pasa por instalar un regulador LED de corte de fase descendente (Trailing Edge / RC) con carga mínima desde 3W o 5W.",
+        "Respecto al tamaño, verifica que la bombilla tenga formato estándar PAR16 (50 mm de diámetro x 54 mm de alto). Algunos focos LED de alta potencia o modelos inteligentes (como GU10 Wi-Fi/Zigbee) alcanzan los 58-62 mm de longitud y pueden tropezar con la pinza trasera o la caja de conexiones en falsos techos con poca cámara de aire."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tus focos LED GU10 empotrables en Amazon",
+    "paragraphs": [
+      "Antes de comprar, retira uno de tus focos actuales girándolo un cuarto de vuelta en sentido antihorario y comprueba dos datos: que efectivamente sea casquillo GU10 (dos pines gruesos con base de botón conectados directo a 220-240V o 110-127V según tu país, nunca confundir con MR16/GU5.3 de 12V que llevan transformador) y la profundidad disponible en el hueco del falso techo.",
+      "A continuación define la temperatura de color por estancia: 2700K o 3000K para salón y dormitorios; 4000K neutro para cocina, baño y zona de estudio. Si buscas la mejor fidelidad visual y cuentas con regulador de pared, elige Philips Master ExpertColor o OSRAM Parathom CRI 90. Si simplemente quieres renovar toda la casa con garantías y bajo coste, combina packs de Philips CorePro 36° en pasillos con V-TAC 110° en estancias amplias."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner bombillas LED GU10 donde antes había focos halógenos?",
+      "answer": "Sí, siempre que los focos antiguos fueran GU10 conectados directamente a la red eléctrica (230V en Europa o 120V en América). Si tus focos antiguos tenían dos agujas finas y lisas (casquillo GU5.3 / MR16 a 12V), tendrás que cambiar el portalámparas a GU10 y retirar el transformador previo."
+    },
+    {
+      "question": "¿Cuántos lúmenes debe tener una bombilla GU10 para iluminar bien una cocina?",
+      "answer": "Para una cocina estándar de unos 9-12 m², lo recomendable es instalar entre 4 y 6 focos de 400 a 550 lúmenes cada uno en temperatura neutra de 4000K, sumando entre 2.200 y 3.000 lúmenes totales para alcanzar los 300 lux necesarios sobre la encimera."
+    },
+    {
+      "question": "¿Por qué parpadean mis bombillas GU10 nuevas al apagar el interruptor?",
+      "answer": "El parpadeo o leve brillo residual en apagado suele deberse a interruptores con piloto luminoso de neón/LED que dejan pasar una microcorriente por el circuito, o a que el interruptor corta el neutro en lugar de la fase. Instalar un condensador antiparpadeo en paralelo con el primer foco suele resolverlo al instante."
+    },
+    {
+      "question": "¿Qué diferencia hay entre GU10 de 5W y de 7W?",
+      "answer": "La diferencia está en el flujo luminoso y la dispersión. Un GU10 de 4,5W–5W entrega unos 350-400 lúmenes (ideal en 36°), mientras que uno de 6,5W–7W alcanza 550-650 lúmenes (habitual en ópticas abiertas de 110° para iluminar habitaciones completas)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "cuantos-lumenes-por-metro-cuadrado-necesita-cada-habitacion",
+    "diferencia-entre-lumenes-lux-candelas-y-vatios"
+  ]
+}

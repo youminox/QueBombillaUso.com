@@ -1,0 +1,172 @@
+{
+  "id": 240,
+  "slug": "automatizar-luces-por-geolocalizacion-salir-llegar-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Cómo Apagar Todas las Luces al Salir de Casa y Encenderlas al Llegar",
+  "metaDescription": "Configuración paso a paso de geofencing fiable multi-usuario en Apple Home, Google Home, Alexa y Philips Hue sin apagar la casa cuando queda alguien.",
+  "primaryKeyword": "automatizar luces al salir y llegar a casa gps",
+  "secondaryKeywords": [
+    "automatizar luces al salir y llegar a casa gps guia",
+    "automatizar luces al salir y llegar a casa gps calculo",
+    "automatizar luces al salir y llegar a casa gps consejos"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Geofencing GPS + Wi-Fi + Zigbee/Matter",
+    "lumensRange": "Escena bienvenida: 200–400 lm cálidos (2700K)",
+    "kelvinRange": "2700K (llegada nocturna) · Apagado total al salir",
+    "criOrIp": "Radio óptimo: 100 – 150 m · Multi-usuario",
+    "keyAlert": "Nunca configures el apagado al salir solo con tu móvil si convives con otras personas; usa siempre la condición 'cuando la última persona se marche'."
+  },
+  "amazonBrandsModels": [
+    "Philips Hue Bridge / TP-Link Tapo"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1383,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para apagar todas las luces al salir de casa y encenderlas automáticamente al llegar sin fallos, debes activar el geofencing multi-usuario ('cuando la última persona sale' / 'cuando la primera llega') en Apple Home, Google Home, Alexa o Philips Hue, conceder permiso de ubicación 'Siempre' sin ahorro de batería y restringir el encendido de llegada a la franja entre el atardecer y el amanecer.",
+  "comparisonTable": {
+    "caption": "Fiabilidad del geofencing por plataforma domótica para luces automáticas",
+    "headers": [
+      "Plataforma",
+      "Soporte multi-usuario nativo",
+      "Condición solar (tras atardecer)",
+      "Hub necesario en casa",
+      "Fiabilidad real en iOS/Android"
+    ],
+    "rows": [
+      [
+        "Apple Home (Casa)",
+        "Sí ('Cuando la última persona salga')",
+        "Sí (nativa en cada automatización)",
+        "HomePod mini o Apple TV 4K",
+        "Muy alta en iPhone (95%+)"
+      ],
+      [
+        "Philips Hue App",
+        "Sí (Fuera de casa multihogar)",
+        "Sí ('Solo después del atardecer')",
+        "Philips Hue Bridge",
+        "Alta si la app no se suspende"
+      ],
+      [
+        "Google Home",
+        "Sí (Rutina Ausente / En casa)",
+        "Sí (mediante editor de scripts o horario)",
+        "No obligatorio (mejor con Nest Hub)",
+        "Media-Alta (depende de Android)"
+      ],
+      [
+        "Amazon Alexa",
+        "Limitado (por dispositivo individual)",
+        "Sí (franja horaria o atardecer)",
+        "No obligatorio (Echo mejora respuesta)",
+        "Media (requiere permiso segundo plano)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue Bridge (Puente Zigbee v2)",
+      "badge": "Controlador Más Estable para Geofencing",
+      "bestFor": "Viviendas que buscan automatizaciones instantáneas de llegada/salida con bombillas y enchufes Zigbee",
+      "powerAndLumens": "Consumo 1,5W–3W · Controla hasta 50 luces y 12 accesorios",
+      "kelvinAndCri": "Compatible con toda la gama Hue White, Ambiance y Color",
+      "protocolOrSocket": "Ethernet RJ45 al router + Zigbee 3.0 + Matter",
+      "priceRange": "49–59 € / $",
+      "keySpecs": [
+        "Gestión nativa multi-usuario para 'Salir de casa' y 'Volver a casa'",
+        "Condición automática de encendido solo desde el crepúsculo",
+        "Ejecución local en red doméstica sin latencia perceptible",
+        "Compatible con Apple HomeKit, Alexa, Google Home y SmartThings"
+      ],
+      "pros": [
+        "No satura el router Wi-Fi aunque tengas 30 bombillas conectadas",
+        "Encendido instantáneo de recibidor y salón antes de abrir la puerta",
+        "Permite simular presencia aleatoria cuando estás de viaje"
+      ],
+      "cons": [
+        "Requiere conexión por cable Ethernet directo al router",
+        "Las bombillas Zigbee tienen mayor coste inicial que las Wi-Fi básicas"
+      ],
+      "analysis": "Aunque existen bombillas Wi-Fi económicas como TP-Link Tapo que ofrecen geofencing desde su app, cuando quieres que 10 o 15 luminarias se apaguen al instante al cerrar la puerta o se enciendan justo al aparcar, la diferencia entre la nube Wi-Fi y un puente local como el Philips Hue Bridge es notable. El Bridge se conecta por cable al router y coordina las órdenes Zigbee en menos de 200 milisegundos, evitando que una bombilla aislada se quede encendida por un microcorte de señal. Además, su función 'Fuera de casa' detecta varios teléfonos de la familia y permite limitar la escena de bienvenida únicamente a las horas nocturnas.",
+      "queryES": "Philips Hue Bridge puente",
+      "queryUS": "Philips Hue Bridge Smart Hub"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué falla el geofencing y cómo evitar apagarle la luz a tu familia",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al configurar rutinas por GPS es vincular el apagado general únicamente a tu propio teléfono móvil. Si sales a comprar el pan mientras tu pareja o tus hijos siguen en el salón, toda la casa quedará a oscuras de repente. Por eso es imprescindible usar ecosistemas con detección de presencia colectiva ('cuando la última persona salga de casa' y 'cuando la primera persona llegue').",
+        "El segundo motivo de fallo es la gestión energética del teléfono. Tanto iOS como Android cierran las aplicaciones en segundo plano si no tienen permiso explícito de ubicación configurado en 'Permitir siempre' (y 'Ubicación precisa' activada). En teléfonos Android (especialmente Xiaomi, Samsung o Oppo), además debes excluir la app domótica de la optimización de batería del sistema para que no pierda la señal GPS."
+      ],
+      "callout": {
+        "label": "Radio de geocerca recomendado",
+        "text": "Fija un radio de entre 100 y 150 metros alrededor de tu vivienda. Un radio de 30 metros provoca falsos apagados por saltos de señal GPS dentro de casa, mientras que 500 metros encenderá las luces demasiado pronto."
+      }
+    },
+    {
+      "heading": "Configuración paso a paso en Apple Home, Google Home y Alexa",
+      "level": 2,
+      "paragraphs": [
+        "En Apple Home (Casa): necesitas un HomePod mini o Apple TV 4K actuando como central doméstica. Abre la app Casa, pulsa '+' -> Añadir automatización -> 'Cuando alguien salga' -> selecciona 'La última persona en salir'. Elige todas las luces de la vivienda y marca 'Desactivar'. Luego crea otra automatización para 'Cuando la primera persona llegue', selecciona el recibidor y la luz de cortesía del salón, y en el apartado 'Hora' marca 'Por la noche' (del anochecer al amanecer).",
+        "En Google Home: entra en Configuración -> Presencia -> Activa 'Detección de presencia' vinculando los teléfonos de todos los miembros del hogar y, si tienes altavoces Nest, permite que usen la actividad de red. Después edita las rutinas predefinidas 'En casa' y 'Ausente' para añadir los interruptores y bombillas que deben apagarse o encenderse.",
+        "En Amazon Alexa: ve a Más -> Rutinas -> '+' -> Cuando ocurra -> Ubicación -> 'Sale de' o 'Llega a' tu dirección. Como Alexa no gestiona de serie la presencia multi-usuario en rutinas simples, es recomendable combinar la llegada con un sensor de puerta o movimiento en el recibidor si vives acompañado."
+      ]
+    },
+    {
+      "heading": "El problema de los interruptores de pared y la solución híbrida",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna automatización por GPS funcionará si alguien de casa sigue apagando las bombillas inteligentes desde el interruptor clásico de la pared. Al cortar la corriente física, la bombilla queda desconectada y no recibirá la orden de encendido al llegar por la noche.",
+        "La solución definitiva en reformas o viviendas en alquiler es sustituir los interruptores críticos (recibidor, pasillo, salón) por interruptores inteligentes cableados (Zigbee o Wi-Fi con o sin neutro) que mantengan las bombillas alimentadas o controlen directamente bombillas LED normales. Como alternativa sin obra, puedes fijar tapas protectoras magnéticas sobre el interruptor tradicional y pegar al lado un pulsador inalámbrico."
+      ]
+    },
+    {
+      "heading": "Escena inteligente de bienvenida: cuánto ahorras al año",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la comodidad de no entrar a oscuras con bolsas de la compra, apagar automáticamente luces olvidadas al salir supone un ahorro tangible. Si una familia deja olvidadas una media de 40W en luminarias durante 4 horas diarias (pasillo, baño o luz de cocina), hablamos de 58,4 kWh al año desperdiciados, unos 10–15 € / $ anuales que se eliminan por completo con el geofencing.",
+        "Para la escena de llegada nocturna, programa únicamente el encendido del recibidor y una lámpara auxiliar del salón al 35% de brillo en 2700K durante 10 minutos, en lugar de encender toda la casa al 100%."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué hardware necesitas para que la geolocalización nunca falle",
+    "paragraphs": [
+      "Si quieres la máxima fiabilidad sin depender de que el móvil envíe la señal GPS justo al entrar en un garaje subterráneo sin cobertura, combina el geofencing del teléfono con la detección de conexión al Wi-Fi de casa o un sensor de apertura magnético en la puerta de entrada. De ese modo, si el GPS falla en el sótano, la casa sabe que has llegado en cuanto el teléfono se conecta al router o se abre la cerradura.",
+      "Ten en cuenta también el consumo en espera de los dispositivos: una bombilla inteligente estándar consume entre 0,3W y 0,5W apagada por software (unos 3–4 kWh al año por unidad). Si tienes muchas luces secundarias que casi nunca usas, un interruptor inteligente de pared que controle varias bombillas LED convencionales consume lo mismo que una sola bombilla smart y reduce el gasto en standby."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué se encienden las luces al llegar a casa aunque sea pleno mediodía?",
+      "answer": "Porque falta añadir la condición horaria o astronómica ('Solo después de la puesta de sol' o 'Entre el atardecer y el amanecer') dentro de la rutina de llegada. Sin esa restricción, el disparador GPS ejecutará la escena a cualquier hora del día."
+    },
+    {
+      "question": "¿Gasta mucha batería del móvil tener la geolocalización siempre activa?",
+      "answer": "No. Las APIs modernas de geofencing de iOS y Android no mantienen el chip GPS encendido de forma continua; utilizan las antenas de telefonía móvil y las redes Wi-Fi cercanas para detectar cuándo cruzas el perímetro de 150 metros con un impacto inferior al 1–2% diario."
+    },
+    {
+      "question": "¿Qué ocurre si viene una visita o un familiar sin acceso a la app domótica?",
+      "answer": "Si dejas a alguien en casa sin smartphone vinculado al sistema, la rutina de salida pensará que la vivienda está vacía y apagará las luces. Para evitarlo, crea un 'Modo Invitado' virtual que desactive temporalmente la automatización de salida o usa sensores de presencia mmWave en el salón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "mejores-luces-nocturnas-sensor-movimiento-pasillos-armarios",
+    "mejores-sensores-presencia-humana-mmwave-domotica"
+  ]
+}

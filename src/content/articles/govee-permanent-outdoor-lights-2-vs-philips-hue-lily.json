@@ -1,0 +1,199 @@
+{
+  "id": 201,
+  "slug": "govee-permanent-outdoor-lights-2-vs-philips-hue-lily",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "luces-solares-y-exterior-jardin",
+  "title": "Govee Permanent Outdoor Lights 2 vs Philips Hue Lily: Exterior Smart",
+  "metaDescription": "Lavado arquitectónico de fachada desde el alero frente a proyectores de suelo 24V Zigbee en jardín: coste por metro, brillo y resistencia climática.",
+  "primaryKeyword": "govee permanent outdoor lights vs philips hue lily",
+  "secondaryKeywords": [
+    "govee permanent outdoor lights vs philips hue lily amazon",
+    "govee permanent outdoor lights vs philips hue lily opiniones",
+    "govee permanent outdoor lights vs philips hue lily especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Govee Permanent Outdoor Lights 2 H705A",
+    "Philips Hue Lily Outdoor Spot"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tira de Pucks Alero (H705) vs Focos Jardín 24V (Lily)",
+    "lumensRange": "40 lm/puck (Govee) vs 600 lm/foco (Hue Lily)",
+    "kelvinRange": "2700K–6500K + RGBIC vs 2000K–6500K + RGB",
+    "criOrIp": "IP67 (Luces) / IP65 (Fuente) · Baja tensión segura 24V/36V",
+    "keyAlert": "No cubren el mismo plano luminoso: Govee baña la fachada desde arriba bajo el alero, mientras Hue Lily proyecta haces dirigibles desde el suelo hacia árboles o muros."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1568,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige Govee Permanent Outdoor Lights 2 si quieres perfilar toda la fachada de tu vivienda desde el alero del tejado con efectos RGBIC dinámicos y un coste por metro muy contenido (desde ~100 €/15 m). Elige Philips Hue Lily si buscas proyectores orientables de 600 lúmenes en el jardín para iluminar árboles, setos o muros con máxima fiabilidad Zigbee.",
+  "comparisonTable": {
+    "caption": "Govee Permanent Outdoor Lights 2 vs Philips Hue Lily: comparativa técnica cara a cara",
+    "headers": [
+      "Parámetro técnico",
+      "Govee Permanent Outdoor Lights 2 (H705D/E/F)",
+      "Philips Hue Lily Outdoor Spot (Kit 3 focos)"
+    ],
+    "rows": [
+      [
+        "Formato e instalación",
+        "Guirnalda de pucks adhesivos + clips bajo alero",
+        "Focos orientables con piqueta suelo o base muro"
+      ],
+      [
+        "Flujo luminoso",
+        "40 lm por puck (36 pucks en 15 m = 1440 lm totales)",
+        "590–600 lm por foco (1800 lm en kit de 3)"
+      ],
+      [
+        "Temperatura de blanco y color",
+        "2700K–6500K + RGBIC segmentado",
+        "2000K–6500K + 16M colores (White & Color)"
+      ],
+      [
+        "Protocolo inteligente",
+        "Wi-Fi + Bluetooth + Matter nativo",
+        "Zigbee 3.0 (Requiere Hue Bridge para exterior)"
+      ],
+      [
+        "Protección IP y temperatura",
+        "IP67 luces / IP65 adaptador (-20 °C a 60 °C)",
+        "IP65 focos y fuente 24V (-20 °C a 45 °C)"
+      ],
+      [
+        "Precio orientativo",
+        "100–130 €/$ (15 m) · 180–220 €/$ (30 m)",
+        "250–300 €/$ (Kit base 3 focos + fuente)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee Permanent Outdoor Lights 2 (Serie H705D 15m / H705E 30m)",
+      "badge": "Mejor para Fachadas y Aleros",
+      "bestFor": "Chales y casas unifamiliares que quieren iluminación arquitectónica continua en aleros y cornisas",
+      "powerAndLumens": "36V DC · 40 lm por nodo LED (hasta 4000 lm en kits de 45 m)",
+      "kelvinAndCri": "2700K–6500K (LED blanco dedicado mejorado) + RGBIC · CRI ≥ 80",
+      "protocolOrSocket": "Wi-Fi 2.4 GHz + Bluetooth + Matter · Fuente IP65 (100–240V AC)",
+      "priceRange": "100–220 € / $ (según longitud)",
+      "keySpecs": [
+        "Efecto de lavado de pared triangular gracias a su lente óptica de 100°",
+        "Soporte nativo Matter para Apple Home, Google Home y Alexa",
+        "Fijación doble con cinta VHB 3M premontada + clips atornillables",
+        "Hasta 100 modos de escena animados para festivos o blanco cálido diario"
+      ],
+      "pros": [
+        "Coste por metro imbatible para cubrir fachadas completas de 15 a 45 metros",
+        "Blanco cálido de 2700K mucho más limpio que la primera generación",
+        "Fácil ampliación mediante conectores estancos roscados de 5 metros"
+      ],
+      "cons": [
+        "No sirve para iluminar árboles aislados o caminos lejos de la fachada",
+        "Requiere fijar clips con tornillos en madera o PVC para que el adhesivo no ceda con el calor"
+      ],
+      "analysis": "La segunda generación de las Govee Permanent Outdoor Lights (H705D/E/F) resuelve la mayor carencia del modelo original: incorpora un diodo blanco mejorado capaz de emitir un blanco cálido real de 2700K a 40 lúmenes por módulo, suficiente para usar la fachada en modo arquitectónico elegante todo el año y no solo en Navidad. Al colocarse entre 5 y 10 cm de la pared bajo el alero, cada lente proyecta un cono triangular nítido sobre el ladrillo o mortero sin deslumbrar a los vecinos. Además, el salto a Matter permite integrarlas en Apple HomeKit o Home Assistant sin depender exclusivamente de la nube de Govee, mientras que su fuente de alimentación universal (100–240V) las hace compatibles tanto en Europa como en América.",
+      "queryES": "Govee Permanent Outdoor Lights 2 H705",
+      "queryUS": "Govee Permanent Outdoor Lights 2 50ft 100ft"
+    },
+    {
+      "name": "Philips Hue Lily Outdoor Spot (Kit Base 3 Focos 24V)",
+      "badge": "Mejor para Jardín y Paisajismo",
+      "bestFor": "Jardines, terrazas, árboles ornamentales y fachadas sin alero donde iluminar desde el suelo",
+      "powerAndLumens": "24V DC (8W por foco) · 590–600 lm por proyector",
+      "kelvinAndCri": "2000K–6500K + RGB 16M colores · CRI ≥ 80",
+      "protocolOrSocket": "Zigbee 3.0 (Requiere Hue Bridge) · Sistema modular Plug & Play 24V",
+      "priceRange": "250–300 € / $ (Kit 3 focos + fuente 40W)",
+      "keySpecs": [
+        "Cuerpo de aluminio fundido negro resistente a golpes y lluvia IP65",
+        "Incluye piquetas para césped/tierra y soportes atornillables para pared",
+        "Cableado de baja tensión 24V seguro para mascotas y jardinería",
+        "Integración perfecta con sensores Hue Outdoor y geocercado"
+      ],
+      "pros": [
+        "Construcción metálica premium muy superior al plástico de las tiras",
+        "Potencia concentrada de 600 lm capaz de iluminar copas de árboles de 5–6 metros",
+        "Ecosistema Zigbee ultrafiables con cables extensores y conectores en T"
+      ],
+      "cons": [
+        "Precio muy elevado por punto de luz (~85–100 €/$ por foco adicional)",
+        "Obliga a tener el Hue Bridge instalado en interior dentro del alcance Zigbee"
+      ],
+      "analysis": "Los proyectores Philips Hue Lily pertenecen a una categoría constructiva distinta: son focos de aluminio anodizado con grado IP65 diseñados para vivir a la intemperie durante décadas. Cada unidad entrega casi 600 lúmenes en haz concentrado, lo que permite bañar desde abajo la copa de un olivo, destacar una pared de piedra o iluminar un sendero sin cables de alta tensión peligrosos gracias a su bus de 24V DC. El kit base incluye tres focos, fuente estanca de 40W (que admite hasta cinco unidades Lily antes de necesitar una fuente de 100W) y cables con conectores roscados herméticos. Su única barrera es el presupuesto y la necesidad de usar un Philips Hue Bridge.",
+      "queryES": "Philips Hue Lily kit 3 focos exterior",
+      "queryUS": "Philips Hue Lily Outdoor Spot Light Base Kit"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Lavado descendente desde el alero vs proyección ascendente desde el suelo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comparar precios o aplicaciones móviles, conviene entender que Govee y Philips Hue Lily resuelven proyectos luminotécnicos opuestos. Las Govee Permanent Outdoor Lights 2 están diseñadas para instalarse boca abajo bajo el alero del tejado o una pérgola, separadas unos 8 centímetros del muro; su efecto visual es una sucesión rítmica de arcos de luz descendentes que dibujan la silueta arquitectónica de la casa.",
+        "Por el contrario, los focos Philips Hue Lily se clavan en la tierra o se atornillan en el zócalo para proyectar luz hacia arriba o en diagonal. Son la única solución válida si tu casa tiene cubierta plana sin alero, o si el protagonista de tu exterior es el jardín (palmeras, setos, fuentes, muros de piedra) más que la propia fachada."
+      ]
+    },
+    {
+      "heading": "Calidad de luz blanca, potencia real y efectos RGBIC vs RGB",
+      "level": 2,
+      "paragraphs": [
+        "En calidad de blanco funcional, Philips Hue Lily mantiene ventaja en los tonos ultracálidos (baja hasta 2000K frente a los 2700K de Govee) y ofrece un haz potente de 600 lúmenes concentrados en un solo punto. Esto se nota muchísimo al iluminar vegetación densa o piedra oscura, donde los 40 lúmenes por módulo de Govee se quedarían cortos.",
+        "Sin embargo, en creatividad cromática, Govee gana por goleada gracias a la tecnología RGBIC: cada uno de sus 36, 72 o 108 pucks independientes puede mostrar un color distinto simultáneamente, creando degradados suaves, persecuciones y escenas festivas imposibles en los focos Hue Lily, donde cada foco solo puede mostrar un único color sólido a la vez."
+      ]
+    },
+    {
+      "heading": "Instalación eléctrica, seguridad 24V/36V y resistencia climática",
+      "level": 2,
+      "paragraphs": [
+        "Ambos sistemas trabajan en baja tensión segura (36V DC en Govee y 24V DC en Hue Lily), por lo que no requieren abrir zanjas profundas ni contratar boletines eléctricos complejos como ocurriría con luminarias de 230V/120V enterradas. Basta con conectar su transformador a un enchufe exterior estanco IP54/IP66.",
+        "En durabilidad física, el aluminio fundido de Philips Hue Lily resiste mejor los golpes accidentales de cortacésped y la radiación UV extrema que la carcasa de policarbonato de Govee. Si instalas las Govee Permanent Outdoor Lights 2 en zonas muy calurosas (España sur, México norte), no confíes únicamente en el adhesivo 3M trasero: utiliza siempre los clips con tornillo incluidos cada 2 o 3 módulos para evitar despegues en verano."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si instalas Philips Hue Lily lejos de casa, recuerda que la señal Zigbee atraviesa peor muros gruesos de hormigón; coloca una bombilla o enchufe Hue cerca de la ventana que da al jardín para que actúe como puente repetidor."
+      }
+    },
+    {
+      "heading": "Veredicto cerrado: cuándo comprar Govee y cuándo Philips Hue Lily",
+      "level": 2,
+      "paragraphs": [
+        "Compra Govee Permanent Outdoor Lights 2 si tienes un tejado con alero perimetral, quieres iluminar entre 15 y 45 metros de fachada de forma continua, valoras tener efectos festivos multicolores RGBIC y buscas compatibilidad Matter directa sin gastar cientos de euros en accesorios.",
+        "Compra Philips Hue Lily si tu prioridad es el paisajismo del jardín, necesitas proyectores orientables robustos de aluminio para árboles o muros sin voladizo, y ya utilizas el ecosistema Philips Hue Bridge con sensores de movimiento exteriores."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Claves prácticas antes de pedir tu kit exterior",
+    "paragraphs": [
+      "Mide con exactitud el perímetro de tu alero antes de elegir el kit de Govee (15 m, 30 m o 45 m) y ten en cuenta que no se recomienda cortar la tira más allá de las instrucciones oficiales de empalme del fabricante para no perder la garantía estanca. Si te sobran un par de metros, es preferible ocultarlos bajo una esquina del tejado o elegir el kit inferior con extensiones sueltas.",
+      "En el caso de Philips Hue Lily, recuerda que la fuente incluida en el kit de 3 focos es de 40W: cada foco Lily consume 8W (puedes añadir hasta 5 focos Lily en una sola fuente, o combinarlos con focos Hue Calla de camino sin superar el 80% de carga)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden cortar las luces Govee Permanent Outdoor Lights 2 si sobran?",
+      "answer": "Govee no recomienda cortar los cables de la versión estándar H705D/E/F (esa función está reservada principalmente a la gama Pro). Es mejor planificar el recorrido con los tramos modulares de 5 metros y cables de extensión incluidos."
+    },
+    {
+      "question": "¿Necesito el Hue Bridge para usar los focos Philips Hue Lily?",
+      "answer": "Sí. A diferencia de las bombillas Hue modernas con Bluetooth, los focos de exterior Philips Hue Lily operan exclusivamente mediante Zigbee y requieren obligatoriamente un Hue Bridge (o coordinador Zigbee compatible en Home Assistant)."
+    },
+    {
+      "question": "¿Pueden quedarse instaladas todo el año bajo lluvia y sol intenso?",
+      "answer": "Sí. Ambos sistemas cuentan con certificación estanca (IP67 en módulos Govee e IP65 en focos Hue Lily y fuentes de alimentación) y están diseñados para instalación permanente durante todo el año."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-focos-solares-exterior-sensor-movimiento",
+    "mejores-guirnaldas-luces-exterior-ip65-terraza",
+    "guia-grados-proteccion-ip-ip44-ip54-ip65-ip67-ip68-ik",
+    "por-que-luces-solares-jardin-duran-poco-invierno-solucion"
+  ]
+}

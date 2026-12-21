@@ -1,0 +1,204 @@
+{
+  "id": 25,
+  "slug": "guia-tipos-casquillos-bombillas-e27-e14-gu10-g9-r7s",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombillas-led-casquillos-y-eficiencia",
+  "title": "Guía Completa de Tipos de Casquillos de Bombillas (E27 a T8)",
+  "metaDescription": "Identifica sin error tu casquillo o rosca antes de comprar: medidas exactas y voltajes de E27, E26, E14, GU10, MR16, G9, G4, R7s, B22 y T8.",
+  "primaryKeyword": "tipos de casquillos de bombillas",
+  "secondaryKeywords": [
+    "tipos de casquillos de bombillas guia",
+    "tipos de casquillos de bombillas calculo",
+    "tipos de casquillos de bombillas consejos"
+  ],
+  "amazonBrandsModels": [
+    "Philips CorePro LEDspot GU10"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Rosca · Pines · Bayoneta · Lineal",
+    "lumensRange": "150 – 3600 lm según formato",
+    "kelvinRange": "2200K – 6500K",
+    "criOrIp": "12V DC/AC vs 110–240V AC",
+    "keyAlert": "Nunca confundas GU10 (220–240V, pines con cabeza ancha) con GU5.3/MR16 (12V, pines finos) ni intentes forzar una bombilla E27 europea en un portalámparas E26 americano."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1516,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los casquillos de bombillas se identifican por una letra que indica el mecanismo de fijación (E = rosca Edison, G = pines, B = bayoneta, R = contactos empotrados, T = tubo) y un número con la medida en milímetros. Los más comunes en vivienda son E27/E26 (rosca estándar de 27/26 mm), E14 (rosca fina de 14 mm), GU10 (focos 230V), GU5.3/MR16 (focos 12V), G9 (cápsula 230V) y R7s (halógena lineal).",
+  "comparisonTable": {
+    "caption": "Tabla técnica de identificación rápida de casquillos de bombillas más usados",
+    "headers": [
+      "Casquillo",
+      "Tipo y Medida Exacta",
+      "Voltaje Típico",
+      "Distancia / Diámetro",
+      "Uso Habitual"
+    ],
+    "rows": [
+      [
+        "E27 / E26",
+        "Rosca Edison estándar",
+        "220–240V (E27) / 110–127V (E26)",
+        "27 mm / 26 mm diámetro",
+        "Lámparas de techo, pie y mesilla"
+      ],
+      [
+        "E14 / E12",
+        "Rosca Edison fina (vela)",
+        "220–240V (E14) / 110–127V (E12)",
+        "14 mm / 12 mm diámetro",
+        "Apliques, arañas, campanas y flexos"
+      ],
+      [
+        "GU10",
+        "Bi-pin giratorio (cierre bayoneta)",
+        "220–240V (o 120V en US)",
+        "10 mm entre centros de pin",
+        "Focos empotrables de techo y carriles"
+      ],
+      [
+        "GU5.3 (MR16)",
+        "Bi-pin recto fino",
+        "12V AC/DC (requiere trafo)",
+        "5.3 mm entre pines finos",
+        "Focos empotrables antiguos o baños"
+      ],
+      [
+        "G9",
+        "Bi-pin en lazo / plano",
+        "220–240V directo",
+        "9 mm entre contactos",
+        "Lámparas compactas, apliques y diseño"
+      ],
+      [
+        "G4",
+        "Bi-pin aguja miniatura",
+        "12V AC/DC (requiere driver)",
+        "4 mm entre pines de 0.7 mm",
+        "Vitrinas, muebles cocina y caravanas"
+      ],
+      [
+        "R7s",
+        "Lineal doble contacto",
+        "220–240V directo",
+        "78 mm o 118 mm de largo",
+        "Lámparas de pie indirectas y proyectores"
+      ],
+      [
+        "B22 / G13 (T8)",
+        "Bayoneta / Tubo fluorescente",
+        "220–240V (B22) / Balasto o directo",
+        "22 mm (B22) / 13 mm pines T8",
+        "Reino Unido/Francia (B22) / Garajes (T8)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips CorePro LEDspot MV GU10 4.6W (355 lm)",
+      "badge": "Estándar Empotrable Fiable",
+      "bestFor": "Sustituir dicroicas halógenas GU10 de 50W en falsos techos de pasillos, cocinas y baños",
+      "powerAndLumens": "4.6W · 355 lm (77 lm/W)",
+      "kelvinAndCri": "2700K / 3000K / 4000K · CRI 80",
+      "protocolOrSocket": "GU10 · 220–240V directo (sin transformador)",
+      "priceRange": "4–6 € / unidad (packs de 6 o 10 muy económicos)",
+      "keySpecs": [
+        "Casquillo GU10 con separación exacta de 10 mm y cabeza de bloqueo por giro",
+        "Ángulo de apertura de 36° con lente de cristal transparente tipo halógena",
+        "Altura estándar de 54 mm para encajar en aros empotrables poco profundos",
+        "Vida útil de 15,000 horas con encendido instantáneo"
+      ],
+      "pros": [
+        "Tamaño idéntico a la halógena tradicional (evita problemas de fondo en el falso techo)",
+        "Conexión directa a 230V sin necesidad de transformadores externos",
+        "Consumo un 90 % inferior frente a una dicroica de 50W"
+      ],
+      "cons": [
+        "Versión estándar no regulable (existe variante CorePro Dimmable específica)",
+        "CRI 80 correcto para zonas de paso, aunque inferior a la serie ExpertColor"
+      ],
+      "analysis": "La Philips CorePro LEDspot GU10 es el ejemplo más claro de por qué medir bien el casquillo y la altura física ahorra devoluciones. Al sustituir focos antiguos en falsos techos de pladur, muchos usuarios confunden el casquillo GU10 (que va directo a 220–240V y se fija girando un cuarto de vuelta) con el GU5.3/MR16 (que entra a presión y funciona a 12V con transformador). Este modelo respeta las cotas exactas de 50 × 54 mm de la antigua lámpara dicroica de 50W, garantizando que el aro metálico cierre sin chocar con el cuerpo de la bombilla.",
+      "queryES": "Philips CorePro LEDspot GU10 4.6W",
+      "queryUS": "Philips CorePro LED GU10 120V"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Casquillos de rosca Edison: E27, E26, E14 y E12",
+      "level": 2,
+      "paragraphs": [
+        "La letra 'E' rinde homenaje a Thomas Edison y el número indica el diámetro exterior de la rosca metálica en milímetros. En España, Argentina, Chile y Perú, las dos roscas universales son la E27 (27 mm, rosca gruesa estándar) y la E14 (14 mm, conocida como rosca fina, mignon o de vela para lámparas de araña, apliques y campanas extractoras).",
+        "En México, Colombia, Centroamérica y Estados Unidos, debido a la red de 110–127V, la rosca estándar es la E26 (26 mm) y la fina es la E12 (12 mm, candelabro). Aunque una bombilla E26 a veces entra físicamente en un portalámparas E27, no es recomendable mezclarlas por el distinto voltaje nominal y porque el contacto central del fondo puede quedar flojo provocando arcos eléctricos y calentamiento."
+      ],
+      "bullets": [
+        "E27 / E26: mide ~2.6–2.7 cm de ancho en la rosca metálica.",
+        "E14: mide 1.4 cm (casi como el grosor de un dedo meñique).",
+        "E12: mide 1.2 cm, muy habitual en ventiladores de techo americanos."
+      ]
+    },
+    {
+      "heading": "Casquillos de focos empotrables: cómo distinguir GU10 de GU5.3 (MR16)",
+      "level": 2,
+      "paragraphs": [
+        "Es la confusión número uno en iluminación doméstica porque por delante ambos focos miden exactamente 50 mm de diámetro (formato MR16). La diferencia está en la parte trasera y en el voltaje de alimentación. El casquillo GU10 tiene dos pines cortos y gruesos con un pequeño ensanchamiento en la punta separados por 10 mm; se inserta en el portalámparas cerámico y se gira 90° para bloquearlo. Funciona directamente a 220–240V (o 120V en Norteamérica).",
+        "Por el contrario, el casquillo GU5.3 (llamado comercialmente MR16) tiene dos agujas finas y rectas separadas por 5.3 mm, entra a presión y trabaja a 12 voltios. Si quitas una halógena GU5.3 y pones una LED GU5.3 sin revisar el transformador antiguo del techo, es muy frecuente que parpadee o ni siquiera encienda porque los transformadores halógenos requieren una carga mínima (por ejemplo, 20W) que una sola bombilla LED de 5W no alcanza."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si estás renovando focos MR16 de 12V antiguos con transformadores ferromagnéticos pesados o electrónicos viejos, suele salir más barato y fiable sustituir el portalámparas por un casquillo cerámico GU10 directo a 230V y eliminar el transformador."
+      }
+    },
+    {
+      "heading": "Cápsulas G9 y G4, lineales R7s y bayoneta B22",
+      "level": 2,
+      "paragraphs": [
+        "Las bombillas G9 son pequeñas cápsulas de 220–240V con dos contactos planos o en forma de bucle separados 9 mm, muy usadas en lámparas de diseño con tulipas de cristal estrechas. Al pasar de halógena G9 a LED G9, mide siempre el diámetro y el largo disponible en tu tulipa: muchas G9 LED son más anchas y largas que la cápsula halógena original y no caben dentro del cristal.",
+        "Las G4 tienen dos pines finos a 4 mm de distancia y funcionan a 12V (típicas de muebles de cocina, vitrinas y caravanas). Por su parte, las R7s son barras lineales con contactos en ambos extremos disponibles en dos longitudes estándar: 78 mm y 118 mm; en versión LED también son bastante más gruesas (20–30 mm de diámetro) que el tubo de cuarzo halógeno original de 8 mm, por lo que conviene verificar el espacio del reflector antes de comprar. Finalmente, el casquillo B22 (bayoneta de 22 mm con dos tetones laterales) sigue presente en viviendas antiguas de Francia, Reino Unido y algunas lámparas importadas."
+      ]
+    },
+    {
+      "heading": "Tubos LED T8 (casquillo G13): cuidado con el cebador y el balasto",
+      "level": 2,
+      "paragraphs": [
+        "En cocinas, garajes y oficinas, los tubos fluorescentes clásicos T8 (26 mm de diámetro de tubo y pines G13 separados 13 mm) vienen en longitudes normalizadas de 60 cm (equivale a 18W), 120 cm (36W) y 150 cm (58W). Al cambiar a tubo LED T8 tienes dos opciones según la instalación existente.",
+        "Si tu regleta lleva cebador clásico y reactancia magnética, puedes usar un tubo LED compatible que incluye un 'cebador LED' (en realidad un puente fusible) para reemplazar el cebador antiguo en 10 segundos. Sin embargo, si la pantalla tiene balasto electrónico moderno sin cebador, la opción más segura y eficiente consiste en puentear el balasto y alimentar el tubo LED directamente por un extremo (fase y neutro en el mismo lado, marcado como L y N en el tubo)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist de 3 pasos antes de pedir tu bombilla",
+    "paragraphs": [
+      "Primero, saca la bombilla fundida y mide con una regla la separación entre pines (10 mm = GU10, 5.3 mm = GU5.3, 9 mm = G9, 4 mm = G4) o el diámetro de la rosca (27/26 mm vs 14/12 mm). Segundo, lee la serigrafía del cuerpo de la bombilla vieja para confirmar si trabaja a tensión de red (220–240V / 120V) o a bajo voltaje (12V).",
+      "Tercero, en formatos compactos como G9, G4 o R7s, mide el espacio libre dentro de la tulipa o reflector en milímetros: las bombillas LED necesitan albergar el driver electrónico en su interior, por lo que casi siempre son más voluminosas que las halógenas a las que sustituyen."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un adaptador de casquillo E14 a E27?",
+      "answer": "Sí, existen adaptadores mecánicos de E14 a E27 y viceversa homologados para baja potencia LED (5W–15W). Sin embargo, ten en cuenta que el adaptador añade entre 3 y 4 cm de longitud extra, por lo que la bombilla sobresaldrá más de la pantalla o tulipa."
+    },
+    {
+      "question": "¿Por qué no funciona una bombilla LED GU5.3 o G4 en mi lámpara de 12V?",
+      "answer": "Porque la mayoría de transformadores halógenos antiguos requieren una carga mínima de 20W a 35W para arrancar correctamente. Si conectas una o dos LED de 4W, el transformador no detecta carga suficiente y provoca parpadeos o apagados. La solución es instalar un driver LED específico de 12V DC."
+    },
+    {
+      "question": "¿Qué diferencia hay entre E27 y E26?",
+      "answer": "La E27 tiene 27 mm de diámetro y es el estándar en Europa y Sudamérica (220–240V), mientras que la E26 tiene 26 mm y se usa en México, Colombia y Estados Unidos (110–127V). Aunque físicamente casi encajan, no deben intercambiarse por diferencias de voltaje y aislamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bombillas-led-e27-bajo-consumo",
+    "mejores-bombillas-led-gu10-empotrables-cri90",
+    "philips-ultra-efficient-led-e27-clase-a-analisis",
+    "mejores-bombillas-led-filamento-vintage-edison"
+  ]
+}

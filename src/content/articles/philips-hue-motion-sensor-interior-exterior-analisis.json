@@ -1,0 +1,224 @@
+{
+  "id": 167,
+  "slug": "philips-hue-motion-sensor-interior-exterior-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sensores-movimiento-y-automatizacion",
+  "title": "Philips Hue Motion Sensor (Interior y Exterior IP54): Análisis Real",
+  "metaDescription": "Reseña del sensor PIR con medición de temperatura y luz ambiental de Philips Hue: velocidad de respuesta Zigbee, autonomía de pilas y frente a Tapo.",
+  "primaryKeyword": "philips hue motion sensor opiniones analisis",
+  "secondaryKeywords": [
+    "philips hue motion sensor opiniones analisis amazon",
+    "philips hue motion sensor opiniones analisis opiniones",
+    "philips hue motion sensor opiniones analisis especificaciones"
+  ],
+  "amazonBrandsModels": [
+    "Philips Hue Motion Sensor Interior",
+    "Philips Hue Outdoor Sensor IP54",
+    "TP-Link Tapo T100"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Sensor PIR Zigbee + Lux + Temperatura",
+    "lumensRange": "Disparo < 0,5 s (hasta 5 m interior / 12 m exterior)",
+    "kelvinRange": "Escenas Día / Noche automáticas por hora",
+    "criOrIp": "IP20 (Interior) · IP54 (Exterior intemperie)",
+    "keyAlert": "Requiere obligatoriamente el Philips Hue Bridge (o coordinador Zigbee compatible) para funcionar; no se conecta directo por Wi-Fi."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "10 min de lectura",
+  "wordCount": 1950,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Philips Hue Motion Sensor (disponible en versión Interior IP20 y Outdoor IP54) es el sensor PIR más rápido y estable para automatizar luces Hue: dispara las bombillas en menos de medio segundo vía Zigbee, integra sensor de luz ambiental (lux) y termómetro, y alcanza más de dos años de batería. Su única barrera es el precio y la necesidad obligatoria de contar con un Hue Bridge.",
+  "comparisonTable": {
+    "caption": "Comparativa entre Philips Hue Motion Sensor (Interior y Exterior) y su rival económico TP-Link Tapo T100",
+    "headers": [
+      "Modelo",
+      "Protocolo y Hub",
+      "Alcance y ángulo PIR",
+      "Sensores extra",
+      "Protección y batería"
+    ],
+    "rows": [
+      [
+        "Philips Hue Motion Sensor (Interior)",
+        "Zigbee 3.0 (Requiere Hue Bridge)",
+        "5 m · 100° H / 100° V",
+        "Luz ambiental (Lux) + Temperatura",
+        "IP20 · 2 pilas AAA (~2 años)"
+      ],
+      [
+        "Philips Hue Outdoor Sensor",
+        "Zigbee 3.0 (Requiere Hue Bridge)",
+        "12 m · 160° H / 80° V",
+        "Luz ambiental (Lux) + Temperatura",
+        "IP54 · 2 pilas AA (~2 años)"
+      ],
+      [
+        "TP-Link Tapo T100",
+        "Sub-1GHz (Requiere Hub H100)",
+        "7 m · 120°",
+        "Ninguno (solo movimiento PIR)",
+        "IP20 · 1 pila CR2450 (~1-2 años)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips Hue Motion Sensor (Versión Interior IP20)",
+      "badge": "Referencia en Velocidad Zigbee",
+      "bestFor": "Pasillos, escaleras, baños y recibidores con bombillas Philips Hue que buscan encendido instantáneo",
+      "powerAndLumens": "2 pilas AAA incluidas · Latencia < 0,5 segundos",
+      "kelvinAndCri": "Automatización día/noche (ej. luz nocturna al 10% tras las 23:00)",
+      "protocolOrSocket": "Zigbee 3.0 · Compatible con Hue Bridge, HomeKit, Alexa y Home Assistant",
+      "priceRange": "38–45 € / $",
+      "keySpecs": [
+        "Triple sensor integrado: movimiento PIR, iluminancia en lux y temperatura",
+        "Soporte magnético orientable + tornillo para esquina o pared plana",
+        "Configuración de dos franjas horarias independientes (Día y Noche)",
+        "Atenuación progresiva antes de apagarse para avisar sin dejarte a oscuras"
+      ],
+      "pros": [
+        "Respuesta prácticamente instantánea sin depender de servidores en la nube",
+        "El sensor de lux evita encender las luces si entra suficiente claridad por la ventana",
+        "Soporte magnético comodísimo para reorientar el ángulo en segundos"
+      ],
+      "cons": [
+        "No funciona de forma autónoma sin un Philips Hue Bridge o coordinador Zigbee",
+        "Precio casi tres veces superior al de sensores PIR básicos como Tapo o Aqara"
+      ],
+      "analysis": "A diferencia de los sensores Wi-Fi baratos que tardan entre dos y tres segundos en despertar y mandar la orden a la nube —tiempo suficiente para que ya hayas cruzado medio pasillo a oscuras—, el Philips Hue Motion Sensor opera localmente sobre Zigbee con una latencia inferior a 500 milisegundos. Su verdadero valor reside en la precisión de sus dos sensores secundarios: mide la luminosidad ambiente de la estancia para no desperdiciar energía de día y registra la temperatura ambiental (útil en Apple HomeKit o Home Assistant para crear rutinas climáticas). La app Hue permite programar dos comportamientos distintos según la hora: por ejemplo, luz blanca brillante de 4000K al 100% durante la tarde, y una escena tenue de 2200K al 5% si pasas por el pasillo de madrugada. Con dos pilas AAA estándar supera sin problemas los 24 meses de autonomía.",
+      "queryES": "Philips Hue Motion Sensor interior",
+      "queryUS": "Philips Hue Smart Motion Sensor Indoor"
+    },
+    {
+      "name": "Philips Hue Outdoor Motion Sensor (Versión Exterior IP54)",
+      "badge": "Mejor para Jardín y Garaje",
+      "bestFor": "Porches, entradas de garaje, terrazas y fachadas expuestas a lluvia o frío",
+      "powerAndLumens": "2 pilas AA incluidas · Alcance hasta 12 metros",
+      "kelvinAndCri": "Dispara focos Hue exteriores o luces interiores de bienvenida",
+      "protocolOrSocket": "Zigbee 3.0 (Requiere Hue Bridge) · IP54",
+      "priceRange": "45–55 € / $",
+      "keySpecs": [
+        "Carcasa sellada IP54 resistente a lluvia directa y polvo (-20 °C a +45 °C)",
+        "Cobertura gran angular de 160° horizontal y hasta 12 metros de alcance",
+        "Incluye soporte para pared plana y soporte específico para esquina exterior",
+        "Funciona de forma inalámbrica sin cableado eléctrico en fachada"
+      ],
+      "pros": [
+        "Detecta coches o personas desde 12 metros con gran fiabilidad",
+        "Puede encender simultáneamente las luces del jardín y el recibidor interior",
+        "Pilas AA de mayor capacidad para soportar temperaturas bajo cero"
+      ],
+      "cons": [
+        "Requiere que la señal Zigbee del Bridge llegue hasta el exterior (o tener una bombilla Hue intermedia haciendo de repetidor)",
+        "Estética algo voluminosa en color negro mate"
+      ],
+      "analysis": "La versión Outdoor no es simplemente el modelo interior con una junta de goma: cambia por completo la óptica Fresnel frontal para ampliar el campo de visión hasta los 160° horizontales y estirar el alcance de detección desde los 5 hasta los 12 metros. Además, sustituye las pilas AAA por dos pilas AA de mayor capacidad energética, indispensables cuando el termómetro baja de 0 °C en invierno. Gracias a su protección IP54 soporta lluvia y salpicaduras sin problemas, y al formar parte de la malla Zigbee puede desencadenar alertas de seguridad o encender focos exteriores como los Hue Lily o Discover nada más abrir la puerta del garaje.",
+      "queryES": "Philips Hue Outdoor Sensor exterior",
+      "queryUS": "Philips Hue Outdoor Motion Sensor"
+    },
+    {
+      "name": "TP-Link Tapo T100 + Hub H100",
+      "badge": "Alternativa Económica Sub-1GHz",
+      "bestFor": "Hogares con bombillas y tiras TP-Link Tapo que buscan automatización básica al menor coste",
+      "powerAndLumens": "1 pila CR2450 · Respuesta rápida Sub-1GHz",
+      "kelvinAndCri": "Acciona dispositivos Tapo Wi-Fi localmente vía Hub",
+      "protocolOrSocket": "Sub-1GHz (868/922 MHz) · Requiere Hub Tapo H100",
+      "priceRange": "15–20 € sensor (+ 25 € hub)",
+      "keySpecs": [
+        "Alcance de detección de hasta 7 metros y 120°",
+        "Tres niveles de sensibilidad física/software ajustable",
+        "Soporte magnético compacto y adhesivo 3M incluido",
+        "Frecuencia Sub-1GHz de gran penetración en muros gruesos"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el sensor de Philips Hue",
+        "La banda Sub-1GHz atraviesa paredes mejor que Zigbee 2.4 GHz",
+        "Tamaño muy discreto para colocar en marcos de puerta"
+      ],
+      "cons": [
+        "Carece de sensor de luminosidad (lux) y de temperatura",
+        "Incompatible con bombillas Philips Hue sin pasarelas externas"
+      ],
+      "analysis": "El TP-Link Tapo T100 es el competidor más sensato si tu casa está equipada con bombillas Tapo (L530E o L535E) en lugar de Philips Hue. Su enlace en banda Sub-1GHz hacia el Hub H100 ofrece muy buena velocidad de disparo y atraviesa tabiques de ladrillo con facilidad. Sin embargo, su recorte de precio se nota en la ausencia de sensor de luz ambiental: no sabe cuánta claridad natural entra en el pasillo, por lo que depende únicamente de horarios fijos para decidir si enciende o no la luz. Para un armario o un baño interior sin ventanas cumple perfectamente; para un salón con ventanales, el sensor de lux del Philips Hue resulta mucho más inteligente.",
+      "queryES": "TP-Link Tapo T100 sensor movimiento",
+      "queryUS": "TP-Link Tapo T100 Motion Sensor"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Construcción, fijación magnética y diferencias entre IP20 e IP54",
+      "level": 2,
+      "paragraphs": [
+        "El Philips Hue Motion Sensor de interior apuesta por un diseño minimalista cuadrado de 5,5 cm en plástico blanco mate con una pequeña cúpula Fresnel central. Se apoya sobre una pieza semiesférica magnética: puedes dejarlo simplemente apoyado sobre una estantería o atornillar la base a la pared y orientar el sensor en cualquier ángulo sin herramientas. Su protección IP20 lo limita a interiores secos o baños bien ventilados lejos de chorros directos de ducha.",
+        "Por el contrario, la versión Outdoor IP54 crece hasta los 7,6 cm, adopta un acabado negro mate resistente a radiación UV y sustituye el imán por un soporte rígido articulado con dos adaptadores (plano y esquinero de 45°). Si vas a vigilar un porche cubierto, el modelo interior puede sobrevivir en climas templados, pero en cuanto haya humedad nocturna, niebla o lluvia racheada es imprescindible montar el modelo IP54."
+      ],
+      "bullets": [
+        "Para evitar falsos disparos por mascotas pequeñas en el pasillo, coloca el sensor a 1,8–2,1 metros de altura e inclínalo ligeramente hacia arriba o en horizontal, nunca apuntando al suelo.",
+        "En la versión Outdoor, evita orientarlo directamente hacia ramas de árboles que se muevan con el viento bajo sol intenso."
+      ]
+    },
+    {
+      "heading": "Velocidad de respuesta Zigbee y precisión del sensor de luz ambiental",
+      "level": 2,
+      "paragraphs": [
+        "En domótica de iluminación, una latencia de dos segundos arruina la experiencia: nadie quiere esperar a oscuras frente a la puerta del baño. Al trabajar sobre Zigbee 3.0 en red local directa con el Hue Bridge, el sensor de Philips Hue activa las bombillas en menos de medio segundo desde que cruzas el umbral. Incluso cuando no hay internet en casa, las automatizaciones siguen funcionando porque toda la lógica reside dentro del puente local.",
+        "El sensor de luminosidad ambiental integrado evita uno de los fallos más absurdos de las luces automáticas: encender las bombillas a plena potencia a las doce del mediodía. Desde la app Hue calibras el umbral de sensibilidad a la luz diurna en tiempo real mientras estás en la habitación; si entra claridad suficiente por la ventana, el sensor ignora tu paso y ahorra batería y electricidad."
+      ],
+      "callout": {
+        "label": "Aviso antes de apagar",
+        "text": "Una función muy pulida del ecosistema Hue es la atenuación de aviso: 30 segundos antes de cumplirse el tiempo de inactividad configurado, las luces bajan al 50% de brillo durante medio minuto. Si sigues en la habitación quieto leyendo, basta un ligero gesto de mano para que vuelvan al 100%."
+      }
+    },
+    {
+      "heading": "Instalación, compatibilidad y uso fuera de la app Philips Hue",
+      "level": 2,
+      "paragraphs": [
+        "La puesta en marcha lleva menos de tres minutos: retiras la pestaña plástica de las pilas, abres la app Philips Hue, pulsas 'Añadir accesorio' y el Bridge lo empareja automáticamente. No requiere cableado eléctrico en 230V ni 120V, por lo que sirve igual en España, México o Estados Unidos.",
+        "Un punto técnico muy valorado por usuarios avanzados es que este sensor no está encerrado únicamente en el jardín de Philips Hue. Si tienes un servidor doméstico con Home Assistant y un coordinador USB Zigbee (como SkyConnect o Sonoff ZBDongle), puedes emparejar el sensor directamente mediante Zigbee2MQTT o ZHA sin usar el Hue Bridge, aprovechando su lectura de lux y temperatura para disparar tiras LED de otras marcas, extractores de baño o termostatos."
+      ]
+    },
+    {
+      "heading": "Para quién sí merece la pena y cuándo elegir otro tipo de sensor",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes un Philips Hue Bridge y bombillas Hue en pasillos, escaleras, garaje o recibidor, el Philips Hue Motion Sensor es la compra más redonda posible: su fiabilidad tras años de uso continuo y la integración nativa de dos franjas horarias justifican su coste frente a sensores baratos que pierden conexión.",
+        "Sin embargo, recuerda una limitación física de todos los sensores infrarrojos pasivos (PIR): detectan movimiento corporal, no presencia inmóvil. Si quieres automatizar la luz de un escritorio donde pasas horas tecleando casi sin moverte, o la zona de la ducha tras una mampara de cristal (el vidrio bloquea el infrarrojo), un sensor PIR se apagará mientras estás dentro. Para esos casos concretos necesitas un sensor de presencia por radar mmWave como el Aqara FP2."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué versión comprar y cómo maximizar su alcance",
+    "paragraphs": [
+      "Elige la versión Interior IP20 para cualquier estancia dentro de casa (pasillos, vestidores, baños y escaleras): es más discreta, lleva imán orientable y sus 5 metros de alcance cubren sobradamente habitaciones domésticas. Reserva el modelo Outdoor IP54 para jardines, entradas de vehículos, patios o garajes húmedos donde necesites cubrir hasta 12 metros de distancia o soportar temperaturas extremas.",
+      "Antes de instalar el modelo Outdoor en el fondo del jardín, comprueba la cobertura Zigbee: como Zigbee trabaja en 2,4 GHz, las fachadas de hormigón armado o ladrillo grueso atenúan la señal. Si el sensor está a más de 15 metros del Hue Bridge, instala una bombilla o baliza Hue intermedia cerca de una ventana para que actúe como repetidor de la malla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona el Philips Hue Motion Sensor sin el Hue Bridge?",
+      "answer": "No con la aplicación oficial de Philips Hue, ya que el sensor utiliza exclusivamente protocolo Zigbee y no tiene Wi-Fi ni Bluetooth directo hacia el móvil. La única excepción es emparejarlo directamente con un coordinador Zigbee alternativo como Home Assistant o un Amazon Echo con hub Zigbee integrado."
+    },
+    {
+      "question": "¿Cuánto duran realmente las pilas y qué tipo utiliza?",
+      "answer": "Con un uso medio de 20 a 30 detecciones diarias, las pilas alcalinas incluidas superan los 24 meses de autonomía. La versión interior utiliza 2 pilas AAA estándar, mientras que la versión exterior IP54 emplea 2 pilas AA."
+    },
+    {
+      "question": "¿Puedo ver la temperatura de la habitación en la app Philips Hue?",
+      "answer": "La app oficial de Philips Hue utiliza el termómetro interno principalmente en automatizaciones de laboratorio o Hue Labs, pero si vinculas el Hue Bridge con Apple HomeKit, Alexa o Home Assistant, la lectura exacta de temperatura ambiental aparece como un sensor independiente en tiempo real."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sensores-movimiento-presencia-casa",
+    "aqara-presence-sensor-fp2-analisis-opiniones",
+    "sensor-pir-vs-radar-microondas-hf-vs-presencia-mmwave",
+    "como-regular-sensor-movimiento-time-lux-sens"
+  ]
+}

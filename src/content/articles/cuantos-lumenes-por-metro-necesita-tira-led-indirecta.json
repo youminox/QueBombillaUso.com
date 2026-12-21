@@ -1,0 +1,161 @@
+{
+  "id": 266,
+  "slug": "cuantos-lumenes-por-metro-necesita-tira-led-indirecta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiras-led-rgbic-y-ambilight-tv",
+  "title": "Cuántos Lúmenes por Metro Necesita una Tira LED Decorativa vs Funcional",
+  "metaDescription": "Guía rápida de potencia en W/m y lm/m: 400–600 lm/m para ambiente suave, 1000–1400 lm/m para luz indirecta principal y 1500+ lm/m para encimeras.",
+  "primaryKeyword": "cuantos lumenes por metro tira led indirecta",
+  "secondaryKeywords": [
+    "cuantos lumenes por metro tira led indirecta guia",
+    "cuantos lumenes por metro tira led indirecta calculo",
+    "cuantos lumenes por metro tira led indirecta consejos"
+  ],
+  "amazonBrandsModels": [
+    "BTF-Lighting COB 24V 14W/m"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Tiras LED 12V / 24V CC (SMD y COB)",
+    "lumensRange": "400 lm/m (ambiente) a 1800+ lm/m (trabajo)",
+    "kelvinRange": "2700K – 4000K (según uso)",
+    "criOrIp": "CRI ≥ 90 · IP20 interior / IP65 cocina y baño",
+    "keyAlert": "Los difusores opales de aluminio absorben entre un 20 % y un 30 % del flujo; calcula siempre un 25 % extra de lúmenes por metro."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1152,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una tira LED decorativa de ambiente suave necesita entre 400 y 600 lúmenes por metro (4–6 W/m), mientras que una tira para iluminación indirecta principal en foseados de techo requiere entre 1.000 y 1.400 lm/m (10–14 W/m). Para iluminación funcional directa bajo muebles de cocina o bancos de trabajo, conviene elegir tiras de 1.500 a 2.000 lm/m (14–20 W/m) a 24V con CRI ≥ 90.",
+  "comparisonTable": {
+    "caption": "Tabla de potencia (W/m), lúmenes por metro (lm/m) y aplicación recomendada para tiras LED",
+    "headers": [
+      "Nivel de Uso",
+      "Flujo Recomendado (lm/m)",
+      "Potencia Típica (W/m)",
+      "Voltaje Recomendado",
+      "Aplicaciones Típicas"
+    ],
+    "rows": [
+      [
+        "Decorativa / Señalización",
+        "250 – 500 lm/m",
+        "3 – 5 W/m",
+        "12V o 24V (5V en USB)",
+        "Tras TV, zócalos, peldaños, cabeceros suaves"
+      ],
+      [
+        "Ambiente / Vitrinas",
+        "500 – 800 lm/m",
+        "6 – 8 W/m",
+        "24V CC",
+        "Estanterías, armarios, muebles de salón"
+      ],
+      [
+        "Luz Indirecta Principal",
+        "1.000 – 1.400 lm/m",
+        "10 – 14 W/m",
+        "24V CC obligatorio",
+        "Foseados de escayola, cortineros, techos de salón"
+      ],
+      [
+        "Funcional / Trabajo Directo",
+        "1.500 – 2.000+ lm/m",
+        "14 – 20 W/m",
+        "24V CC + perfil aluminio",
+        "Encimeras de cocina, espejos de baño, talleres"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BTF-Lighting Tira LED COB 24V (14W/m · 480 LEDs/m)",
+      "badge": "Estándar Profesional para Luz Indirecta",
+      "bestFor": "Foseados de techo, encimeras de cocina y vitrinas donde no quieres que se vean puntos LED",
+      "powerAndLumens": "14W/m · ~1.300–1.400 lm/m (6.500–7.000 lm en 5 m)",
+      "kelvinAndCri": "2700K, 3000K o 4000K · CRI ≥ 90",
+      "protocolOrSocket": "24V CC (requiere fuente externa y perfil de aluminio)",
+      "priceRange": "18–26 € / $ (rollo de 5 m sin fuente)",
+      "keySpecs": [
+        "Tecnología COB (Chip-on-Board) de 480 chips/m sin puntos visibles",
+        "CRI ≥ 90 para colores naturales en alimentos y madera",
+        "Bus de 24V que evita caída de brillo en tiradas de 5 metros",
+        "Cortable cada 5 cm aproximadamente según variante"
+      ],
+      "pros": [
+        "Línea de luz continua perfecta incluso en perfiles de aluminio poco profundos",
+        "Flujo real de 1.300+ lm/m válido tanto para foseados como para encimeras",
+        "Excelente relación lúmenes/precio frente a tiras SMD antiguas"
+      ],
+      "cons": [
+        "No incluye fuente de alimentación de 24V ni controlador en el rollo básico",
+        "A 14W/m es obligatorio pegarla sobre perfil de aluminio para disipar calor"
+      ],
+      "analysis": "La BTF-Lighting COB 24V de 14W/m se ha convertido en el estándar favorito de instaladores para sustituir las viejas tiras SMD 5050 de 60 LEDs/m. Gracias a sus 480 microdiodos por metro encapsulados bajo una banda continua de fósforo, emite un haz uniforme de 180° sin el molesto efecto punteado sobre encimeras de granito o techos pintados en satinado. Sus 1.300 a 1.400 lúmenes por metro permiten cubrir con holgura tanto un foseado perimetral de salón (usándola regulada al 70–80 %) como una encimera de cocina en 4000K donde necesitas ver con precisión.",
+      "queryES": "BTF-Lighting COB LED 24V 5m CRI 90",
+      "queryUS": "BTF-Lighting COB LED Strip 24V 5m CRI 90"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los vatios por metro (W/m) ya no bastan para calcular la luz",
+      "level": 2,
+      "paragraphs": [
+        "Durante años se recomendaba comprar tiras LED fijándose únicamente en los vatios por metro: «pon una de 14,4W/m en el techo». Sin embargo, la eficacia luminosa de los chips ha evolucionado enormemente. Una tira SMD 5050 barata de 14,4W/m entrega apenas 800–900 lm/m con un CRI mediocre, mientras que una tira COB o SMD 2835 moderna de alta eficiencia alcanza esos mismos 900 lm/m consumiendo solo 8W/m, y con 14W/m supera los 1.400 lm/m.",
+        "Por eso el único dato fiable para proyectar cuánta luz tendrás en la habitación son los lúmenes por metro (lm/m), idealmente verificados a la salida del conjunto. Recuerda también descontar las pérdidas ópticas: si metes la tira dentro de un perfil de aluminio con difusor opal lechoso, perderás entre un 20 % y un 30 % de flujo (si el difusor es negro humo, hasta un 55 %)."
+      ],
+      "bullets": [
+        "Difusor transparente: pierde ~5–8 % de luz, pero deja ver los puntos de tiras SMD.",
+        "Difusor opal blanco: pierde ~22–28 % de luz, pero suaviza totalmente el haz.",
+        "Luz indirecta en foseado de escayola: el rebote en techo blanco mate devuelve ~75–80 % de la luz."
+      ]
+    },
+    {
+      "heading": "Ejemplo real: calcular los lm/m para un salón vs una cocina",
+      "level": 2,
+      "paragraphs": [
+        "Imagina un salón rectangular de 20 m² con 18 metros lineales de foseado perimetral en el techo y paredes blancas. Si buscas una luz ambiental general de unos 150 lm/m² (3.000 lúmenes útiles en la sala) y estimas que entre el difusor y el rebote en el techo aprovechas el 60 % de la luz emitida, necesitarás emitir 5.000 lúmenes brutos en total. Dividiendo 5.000 lm entre los 18 metros de tira salen apenas 278 lm/m. En la práctica, montar una tira de 500–600 lm/m con regulador te dará margen de sobra para bajarla al 50 % por la noche.",
+        "Ahora traslada el cálculo a una encimera de cocina de 3 metros de longitud donde necesitas entre 400 y 500 lux reales sobre la tabla de cortar. Aunque la luz sea directa desde los muebles altos (a 55 cm de la encimera), con un difusor opal necesitas al menos 1.400–1.600 lm/m brutos para no trabajar con sombras."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "En tiras de más de 10 W/m (más de 1.000 lm/m) instala siempre un perfil de aluminio para evacuar el calor y un regulador (dimmer 24V). Es mucho mejor instalar una tira de 1.400 lm/m y atenuarla al 60 % que quedarse corto con una de 500 lm/m."
+      }
+    },
+    {
+      "heading": "Por qué evitar tiras de 12V cuando superas los 1.000 lm/m",
+      "level": 2,
+      "paragraphs": [
+        "A igualdad de potencia, una tira de 12V exige el doble de amperaje que una de 24V (Ley de Ohm: P = V × I). En una tira potente de 14W/m a 12V circulan casi 6 amperios en un rollo de 5 metros, lo que provoca una fuerte caída de tensión en las finas pistas de cobre: el primer metro brillará al 100 % y el quinto metro se verá apagado y más amarillento.",
+        "Al pasar a 24V CC, la corriente se reduce a la mitad, permitiendo tiradas continuas de 5 a 10 metros sin pérdida visible de luminosidad y con menor calentamiento de las pistas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos lúmenes por metro necesita una tira LED detrás del televisor?",
+      "answer": "Para luz de sesgo (bias lighting) detrás del televisor basta con 250 a 450 lm/m. Un exceso de brillo detrás de la pantalla reduce el contraste percibido y cansa la vista; lo ideal es regularla entre el 20 % y el 40 % de su capacidad máxima."
+    },
+    {
+      "question": "¿Es obligatorio usar perfil de aluminio con tiras de 1.200 lm/m o más?",
+      "answer": "Sí. A partir de 10–12 W/m los chips LED generan calor suficiente como para despegar el adhesivo 3M y degradar el fósforo en pocos meses si se pegan directamente sobre madera, pladur o pintura. El aluminio actúa como disipador térmico pasivo y duplica la vida útil."
+    },
+    {
+      "question": "¿Qué fuente de alimentación necesito para 5 metros de tira de 14W/m?",
+      "answer": "Multiplica los metros por la potencia (5 m × 14 W/m = 70 W) y añade un margen de seguridad del 20 % para no forzar el transformador al 100 %. En este caso necesitarás una fuente de 24V CC de al menos 85W–100W (aprox. 4A)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiras-led-inteligentes-rgbic",
+    "mejores-tiras-led-cob-24v-sin-puntos",
+    "govee-envisual-t2-h605c-analisis-opiniones",
+    "mejores-sistemas-ambilight-tv-cualquier-televisor"
+  ]
+}

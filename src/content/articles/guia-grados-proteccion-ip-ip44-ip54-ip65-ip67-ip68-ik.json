@@ -1,0 +1,193 @@
+{
+  "id": 52,
+  "slug": "guia-grados-proteccion-ip-ip44-ip54-ip65-ip67-ip68-ik",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-solares-y-exterior-jardin",
+  "title": "Guía de Grados de Protección IP (IP20 a IP68) e Impacto IK en Iluminación",
+  "metaDescription": "Qué significa cada dígito IP para no quemar luces en porches, jardines, baños o piscinas: tabla exacta de equivalencias y zonas recomendadas.",
+  "primaryKeyword": "grados proteccion ip44 ip65 ip67 ip68 iluminacion",
+  "secondaryKeywords": [
+    "grados proteccion ip44 ip65 ip67 ip68 iluminacion guia",
+    "grados proteccion ip44 ip65 ip67 ip68 iluminacion calculo",
+    "grados proteccion ip44 ip65 ip67 ip68 iluminacion consejos"
+  ],
+  "amazonBrandsModels": [
+    "Ledvance Endura Flood IP65"
+  ],
+  "lightingSpecBadge": {
+    "socketOrType": "Norma IEC 60529 (IP) · IEC 62262 (IK)",
+    "lumensRange": "1.er dígito: Polvo (0–6) · 2.º dígito: Agua (0–9)",
+    "kelvinRange": "Exterior lluvia directa: mínimo IP65",
+    "criOrIp": "Porche: IP44 · Jardín/suelo: IP67 · Piscina: IP68",
+    "keyAlert": "Una luminaria IP65 resiste lluvia intensa y chorros a baja presión, pero NO puede quedar sumergida en un charco; para suelo inundable exige IP67."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1243,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El código IP (Ingress Protection) indica mediante dos cifras la resistencia de una luminaria frente a sólidos/polvo (primer dígito, de 0 a 6) y agua (segundo dígito, de 0 a 8). Para interiores secos basta IP20; en baños y porches cubiertos exige IP44; bajo lluvia directa usa IP65 o IP66; en focos empotrados en suelo húmedo usa IP67; y bajo el agua en piscinas, IP68.",
+  "comparisonTable": {
+    "caption": "Tabla práctica de grados IP más usados en iluminación residencial y exterior",
+    "headers": [
+      "Grado IP",
+      "Protección frente a polvo / sólidos",
+      "Protección frente al agua",
+      "Dónde instalarlo sin riesgo",
+      "Dónde NO debe instalarse"
+    ],
+    "rows": [
+      [
+        "IP20",
+        "Objetos > 12.5 mm (dedos)",
+        "Ninguna (0)",
+        "Salón, dormitorio, pasillo seco",
+        "Baños, terrazas abiertas, porches"
+      ],
+      [
+        "IP44",
+        "Objetos > 1 mm (cables pequeños)",
+        "Salpicaduras desde cualquier ángulo",
+        "Espejo de baño, porche techado",
+        "Lluvia directa, zona de ducha"
+      ],
+      [
+        "IP54",
+        "Entrada limitada de polvo",
+        "Salpicaduras desde cualquier ángulo",
+        "Fachada bajo alero, garaje polvoriento",
+        "Jardín abierto sin techo"
+      ],
+      [
+        "IP65",
+        "Estanco total al polvo (6)",
+        "Chorros de agua a baja presión y lluvia",
+        "Fachadas, jardines, guirnaldas, ducha",
+        "Suelos donde se formen charcos"
+      ],
+      [
+        "IP66",
+        "Estanco total al polvo (6)",
+        "Chorros potentes y temporal intenso",
+        "Proyectores en fachadas expuestas",
+        "Inmersión permanente"
+      ],
+      [
+        "IP67",
+        "Estanco total al polvo (6)",
+        "Inmersión temporal (hasta 1 m / 30 min)",
+        "Balizas empotradas en césped o suelo",
+        "Interior continuo de piscina"
+      ],
+      [
+        "IP68",
+        "Estanco total al polvo (6)",
+        "Inmersión continua bajo presión",
+        "Focos sumergidos en piscina o fuente",
+        "Uso sin transformador 12V en baño/piscina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ledvance Endura Flood Proyector LED IP65",
+      "badge": "Sellado Exterior Certificado",
+      "bestFor": "Fachadas, patios y accesos expuestos a lluvia intensa todo el año sin cubierta.",
+      "powerAndLumens": "30W (2,700 lm) / 50W (4,500 lm) · 90 lm/W",
+      "kelvinAndCri": "3000K / 4000K · CRI ≥ 80",
+      "protocolOrSocket": "Cableado 220-240V · IP65 · IK06/IK07",
+      "priceRange": "20 – 35 €",
+      "keySpecs": [
+        "Estanqueidad real IP65 con prensaestopas sellado y vidrio templado",
+        "Resistencia mecánica al impacto IK06/IK07 frente a granizo o golpes",
+        "Cuerpo de aluminio fundido con soporte orientable de 180 grados",
+        "Rango térmico operativo de -20 °C a +45 °C"
+      ],
+      "pros": [
+        "Certificación IP65 verificada por marca de primer nivel (Osram/Ledvance)",
+        "Vidrio esmerilado que evita el deslumbramiento directo",
+        "Fácil montaje en pared sin abrir la óptica sellada de fábrica"
+      ],
+      "cons": [
+        "El cable de acometida incluido requiere caja de empalmes estanca IP65/IP68 aparte",
+        "No es regulable mediante dimmer convencional"
+      ],
+      "analysis": "Muchas luminarias baratas anuncian un 'IP65' en la caja pero fallan al segundo invierno porque la junta de silicona del cristal se reseca o entra humedad por la entrada del cable. El Ledvance Endura Flood demuestra cómo debe construirse un foco IP65 real: óptica sellada perimetralmente bajo vidrio templado, carcasa de aluminio anticorrosión y salida de cable preformada que obliga a realizar el empalme eléctrico fuera del foco dentro de una caja estanca.",
+      "queryES": "Ledvance Endura Flood 30W IP65",
+      "queryUS": "Ledvance Endura Flood LED IP65"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo leer un código IP: primer y segundo dígito explicados",
+      "level": 2,
+      "paragraphs": [
+        "La norma internacional IEC 60529 define el índice IP (Ingress Protection) mediante exactamente dos cifras numéricas que nunca deben mezclarse. El primer dígito, que va del 0 al 6, mide la protección frente a la intrusión de objetos sólidos y polvo en suspensión. Un 2 impide que entre un dedo accidentalmente; un 4 bloquea insectos pequeños o alambres de 1 mm; un 5 limita el polvo; y un 6 garantiza estanqueidad total al polvo fino.",
+        "El segundo dígito, que va del 0 al 9 (habitualmente hasta el 8 en iluminación doméstica), mide la resistencia frente a la entrada de agua dulce. Un 4 soporta salpicaduras desde cualquier dirección; un 5 aguanta chorros de agua con manguera o lluvia fuerte; un 6 resiste oleadas o chorros potentes de alta presión; un 7 permite inmersión accidental de hasta 1 metro durante 30 minutos; y un 8 certifica inmersión permanente bajo presión."
+      ],
+      "callout": {
+        "label": "Cuidado con el punto débil real",
+        "text": "Un foco IP65 se estropeará igualmente si realizas el empalme de cables con simple cinta aislante al aire libre. Utiliza siempre cajas de derivación estancas IP65/IP68 con prensaestopas o conectores rellenos de gel dieléctrico."
+      }
+    },
+    {
+      "heading": "Qué grado IP elegir en cada zona de tu casa y jardín",
+      "level": 2,
+      "paragraphs": [
+        "Sobredimensionar el grado IP encarece innecesariamente la reforma, pero quedarse corto provoca cortocircuitos, disparos constantes del diferencial y oxidación de los drivers LED en pocos meses. En interiores secos (salón, dormitorios, pasillos) el estándar IP20 es suficiente. En cuartos de baño, cualquier aplique sobre el lavabo o plafón fuera de la ducha requiere IP44 mínimo para resistir el vapor y las salpicaduras.",
+        "En exteriores la regla es igual de clara: bajo un porche cubierto donde nunca da la lluvia directa basta IP44 o IP54; en muros, vallas, pérgolas abiertas y guirnaldas expuestas a la intemperie exige IP65 o IP66; y si vas a empotrar balizas a ras del césped o en un camino de grava donde se acumula agua de riego o lluvia, necesitas obligatoriamente IP67."
+      ],
+      "bullets": [
+        "Baño (espejo y techo general): mínimo IP44.",
+        "Ducha o bañera (Zona 1): mínimo IP65 (y preferible 12V/24V).",
+        "Porche techado: IP44 – IP54.",
+        "Fachada y jardín sin techo: IP65 – IP66.",
+        "Empotrado en suelo o césped: IP67.",
+        "Sumergido en piscina o estanque: IP68 a 12V AC/DC."
+      ]
+    },
+    {
+      "heading": "Qué es el grado IK y cuándo importa en iluminación",
+      "level": 2,
+      "paragraphs": [
+        "Junto al grado IP, en fichas técnicas de proyectores, campanas de garaje y balizas de suelo aparece el código IK (norma IEC 62262), que va de IK00 a IK10 y mide la resistencia mecánica frente a impactos físicos medidos en julios (J). Mientras el IP protege contra el agua y el polvo, el IK protege el difusor y el cuerpo frente a golpes, pelotazos o granizo.",
+        "En iluminación doméstica de interior no es relevante, pero en garajes con techos bajos, pasillos comunitarios, pistas deportivas o balizas de jardín transitables donde alguien puede pisar o golpear el foco con el cortacésped, conviene buscar al menos un IK07 (2 julios) o IK08 (5 julios) con difusor de policarbonato o vidrio templado."
+      ]
+    },
+    {
+      "heading": "Por qué fallan las tiras LED y focos 'IP65' mal sellados",
+      "level": 2,
+      "paragraphs": [
+        "Una confusión habitual ocurre con las tiras LED recubiertas de silicona IP65. Aunque la tira en sí está encapsulada por encima, los extremos donde se sueldan los cables o se corta la tira quedan abiertos. Si cortas una tira IP65 para adaptarla a una terraza y no sellas la punta con un tapón de silicona y pegamento neutro, la humedad entrará por capilaridad oxidando las pistas de cobre en cuestión de semanas.",
+        "Del mismo modo, en focos solares o proyectores con carcasa de plástico barato, los cambios bruscos de temperatura entre el día y la noche generan condensación interna (efecto vacío) si la junta no es de silicona de calidad o carece de válvula compensadora de presión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una luz IP44 para ponerla en el jardín sin techo?",
+      "answer": "No es recomendable. El grado IP44 solo protege frente a salpicaduras suaves y lluvia ligera lateral, pero no resiste chaparrones intensos ni viento con agua. Para cualquier luminaria expuesta directamente a la intemperie debes elegir mínimo IP65."
+    },
+    {
+      "question": "¿Qué diferencia hay entre IP65 e IP67?",
+      "answer": "Ambos son totalmente estancos al polvo (6), pero IP65 solo resiste chorros de agua y lluvia sin quedar sumergido, mientras que IP67 soporta inmersión temporal accidental en agua de hasta 1 metro durante 30 minutos (imprescindible en focos empotrados en el suelo o zonas con riesgo de charcos)."
+    },
+    {
+      "question": "¿Puedo usar un foco IP67 dentro de una piscina?",
+      "answer": "No. Para inmersión continua bajo el agua es obligatorio el grado IP68 acompañado de alimentación a muy baja tensión de seguridad (12V) mediante transformador aislador homologado fuera de la zona de baño."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-focos-solares-exterior-sensor-movimiento",
+    "mejores-guirnaldas-luces-exterior-ip65-terraza",
+    "mejores-proyectores-led-exterior-cableados-ip66",
+    "mejores-luces-solares-jardin-caminos-vallas"
+  ]
+}
