@@ -8,7 +8,7 @@ export const LAUNCH_DATE_ISO = "2026-12-21";
 export const ITEMS_PER_HUB_PAGE = 24;
 
 export const LEGAL_OWNER = {
-  name: "CARLOS LINGAN BORJA",
+  name: "CARLOS EDEN LINGAN BORJA",
   address: "Lima, Peru",
   email: "info@charlielingan.com",
   domain: SITE_DOMAIN,
